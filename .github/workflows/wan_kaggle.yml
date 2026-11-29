@@ -1,6 +1,7 @@
 name: Deneme - Wan görselden video (Kaggle, ücretsiz)
 # Deneme: yumurta videosunun iki dikey gravürünü Kaggle'ın ücretsiz GPU'sunda Wan 2.2 ile canlandırır; klipler
 # "deneme-wan" ön-sürümüne yüklenir. Kredi/kart gerekmez (Kaggle haftalık ücretsiz GPU kotası). Yalnızca deneme dalında.
+# Kimlik: KAGGLE_USERNAME + KAGGLE_KEY (yeni KGAT_ token ya da eski kaggle.json anahtarı); telefon doğrulaması GPU için şart.
 on:
   push:
     branches: [ccr-e19e83c8-1g83oh-wan]
