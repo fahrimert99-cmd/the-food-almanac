@@ -32,20 +32,26 @@ jobs:
           KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
           KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
-          echo "KULLANICI=$KAGGLE_USERNAME" >> "$GITHUB_ENV"
+          U=$(printf %s "$KAGGLE_USERNAME" | tr -d '[:space:]'); T=$(printf %s "$KAGGLE_KEY" | tr -d '[:space:]')
+          [ "$U" != "$KAGGLE_USERNAME" ] && echo "not: kullanıcı adında boşluk vardı, temizlendi"
+          [ "$T" != "$KAGGLE_KEY" ] && echo "not: anahtarda boşluk/satır sonu vardı, temizlendi"
+          echo "::add-mask::$T"
+          echo "KULLANICI=$U" >> "$GITHUB_ENV"
           mkdir -p ~/.kaggle
-          if [[ "$KAGGLE_KEY" == KGAT_* ]]; then
-            printf %s "$KAGGLE_KEY" > ~/.kaggle/access_token
-            echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> "$GITHUB_ENV"
+          if [[ "$T" == KGAT_* ]]; then
             echo "anahtar biçimi: yeni (KGAT_)"
-            env -u KAGGLE_USERNAME -u KAGGLE_KEY KAGGLE_API_TOKEN="$KAGGLE_KEY" kaggle kernels list --mine --page-size 1 && echo "Kaggle kimliği: TAMAM"
+            printf %s "$T" > ~/.kaggle/access_token
+            echo "KAGGLE_API_TOKEN=$T" >> "$GITHUB_ENV"
           else
-            python3 -c 'import json,os; json.dump({"username": os.environ["KAGGLE_USERNAME"], "key": os.environ["KAGGLE_KEY"]}, open(os.path.expanduser("~/.kaggle/kaggle.json"), "w"))'
             echo "anahtar biçimi: eski (kaggle.json)"
+            python3 -c 'import json,os,sys; json.dump({"username": sys.argv[1], "key": sys.argv[2]}, open(os.path.expanduser("~/.kaggle/kaggle.json"), "w"))' "$U" "$T"
           fi
           chmod 600 ~/.kaggle/*
-          if [[ "$KAGGLE_KEY" != KGAT_* ]]; then
-            env -u KAGGLE_USERNAME -u KAGGLE_KEY kaggle kernels list --mine --page-size 1 && echo "Kaggle kimliği: TAMAM"
+          if env -u KAGGLE_USERNAME -u KAGGLE_KEY KAGGLE_API_TOKEN="$([[ "$T" == KGAT_* ]] && echo "$T")" kaggle kernels list --mine --page-size 1 >/dev/null 2>&1; then
+            echo "Kaggle kimliği: TAMAM"
+          else
+            echo "::error::Kaggle anahtarı geçersiz ya da süresi dolmuş (Kaggle sunucusu reddetti). kaggle.com/settings/api'den yeni token üretip KAGGLE_KEY'i güncelleyin."
+            exit 1
           fi
       - name: Kernel klasörünü hazırla
         run: |
