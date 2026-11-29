@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-11-29T18:15:02Z",
+  "tarih": "2026-11-29T18:20:18Z",
   "aralik": [
     "2026-10-09",
     "2026-11-29"
@@ -338,7 +338,7 @@
   ],
   "kanal": {
     "subscriberCount": "125",
-    "viewCount": "8219",
+    "viewCount": "8197",
     "videoCount": "58"
   },
   "anlik": {
@@ -875,7 +875,7 @@
           "yayin": "2026-10-28T16:30:08Z",
           "sure": "PT9M23S",
           "dil": "en",
-          "izlenme": "298",
+          "izlenme": "297",
           "begeni": "9",
           "yorum": "0",
           "etiketler": [
@@ -1374,7 +1374,7 @@
           "yayin": "2026-09-21T03:15:10Z",
           "sure": "PT13M28S",
           "dil": "en",
-          "izlenme": "971",
+          "izlenme": "970",
           "begeni": "42",
           "yorum": "4",
           "etiketler": [
@@ -1886,7 +1886,7 @@
           "yayin": "2026-08-31T03:15:23Z",
           "sure": "PT10M15S",
           "dil": "en",
-          "izlenme": "53316",
+          "izlenme": "53310",
           "begeni": "757",
           "yorum": "56",
           "etiketler": [
@@ -10179,7 +10179,132 @@
     }
   },
   "gosterim": {
-    "hata": "<HttpError 429 when requesting https://youtubereporting.googleapis.com/v1/media/CHANNEL/QworUMz3vuLujt7yHibsww/jobs/0b80e152-55ff-47d0-8018-7c2e2a37daa6/reports/17700426678?alt=media returned \"Quota exceeded for quota metric 'Free requests' and limit 'Free requests per minute' of service 'youtubereporting.googleapis.com' for consumer 'project_number:318605312688'.\". Details: \"[{'@type': 'type.googleapis.com/google.rpc.ErrorInfo', 'reason': 'RATE_LIMIT_EXCEEDED', 'domain': 'googleapis.com', 'meta"
+    "rapor_sayisi": 116,
+    "gunler": [
+      "20261009",
+      "20261010",
+      "20261011",
+      "20261012",
+      "20261013",
+      "20261014",
+      "20261015",
+      "20261016",
+      "20261017",
+      "20261018",
+      "20261019",
+      "20261020",
+      "20261021",
+      "20261022",
+      "20261023",
+      "20261024",
+      "20261025",
+      "20261026",
+      "20261027",
+      "20261028",
+      "20261029",
+      "20261030",
+      "20261031",
+      "20261101",
+      "20261102",
+      "20261103",
+      "20261104",
+      "20261105",
+      "20261106",
+      "20261107",
+      "20261108",
+      "20261109",
+      "20261110",
+      "20261111",
+      "20261112",
+      "20261113",
+      "20261114",
+      "20261115",
+      "20261116",
+      "20261117",
+      "20261118",
+      "20261119",
+      "20261120",
+      "20261121",
+      "20261122",
+      "20261123",
+      "20261124",
+      "20261125",
+      "20261126",
+      "20261127"
+    ],
+    "video": {
+      "B58MDYmrwGQ": {
+        "gosterim": 2848,
+        "tiklama_orani": 0.0372
+      },
+      "P87RM6gsPnE": {
+        "gosterim": 2065,
+        "tiklama_orani": 0.0169
+      },
+      "oU08ELnOpG0": {
+        "gosterim": 1185,
+        "tiklama_orani": 0.0169
+      },
+      "FnhfbVuH6N0": {
+        "gosterim": 879,
+        "tiklama_orani": 0.041
+      },
+      "W_OyxRiQMnA": {
+        "gosterim": 850,
+        "tiklama_orani": 0.0224
+      },
+      "AxPV1xa_6so": {
+        "gosterim": 817,
+        "tiklama_orani": 0.022
+      },
+      "83c-U5D0fLA": {
+        "gosterim": 616,
+        "tiklama_orani": 0.0357
+      },
+      "5QYM4NhE2b8": {
+        "gosterim": 553,
+        "tiklama_orani": 0.0253
+      },
+      "vEIeutv0q_M": {
+        "gosterim": 527,
+        "tiklama_orani": 0.0114
+      },
+      "ODv9piaf6rE": {
+        "gosterim": 474,
+        "tiklama_orani": 0.0316
+      },
+      "EuPzVQZA3eo": {
+        "gosterim": 440,
+        "tiklama_orani": 0.0136
+      },
+      "lGWkim1Fpak": {
+        "gosterim": 391,
+        "tiklama_orani": 0.0409
+      },
+      "V8hsBq-mpPQ": {
+        "gosterim": 342,
+        "tiklama_orani": 0.0263
+      },
+      "tn2rHqSYbxs": {
+        "gosterim": 296,
+        "tiklama_orani": 0.0169
+      },
+      "WUgBI3ROt9U": {
+        "gosterim": 295,
+        "tiklama_orani": 0.0271
+      },
+      "tK0egQpS6H8": {
+        "gosterim": 200,
+        "tiklama_orani": 0.045
+      }
+    },
+    "ulke": {
+      "?": {
+        "gosterim": 12778,
+        "tiklama_orani": 0.0269
+      }
+    },
+    "not": "tiklama_orani, YouTube'un CSV'deki video_thumbnail_impressions_ctr birimiyle gösterim ağırlıklı ortalamadır"
   },
   "kisa_videolar": [
     {
@@ -11500,7 +11625,7 @@
       "commentCount": "1"
     },
     "_A2I7fTSwLs": {
-      "viewCount": "92",
+      "viewCount": "94",
       "likeCount": "5",
       "dislikeCount": "0",
       "favoriteCount": "0",
@@ -11591,11 +11716,11 @@
       "commentCount": "0"
     },
     "gg72jS0uSDI": {
-      "viewCount": "8",
-      "likeCount": "1",
+      "viewCount": "7",
+      "likeCount": "0",
       "dislikeCount": "0",
       "favoriteCount": "0",
-      "commentCount": "1"
+      "commentCount": "0"
     },
     "uEHDV_DSNbQ": {
       "viewCount": "0",
