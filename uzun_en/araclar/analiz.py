@@ -24,11 +24,13 @@ import io
 import os
 import re
 import sys
+import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ortak as O  # noqa: E402
 import youtube_api as YY  # noqa: E402
 from googleapiclient.discovery import build  # noqa: E402
+from googleapiclient.errors import HttpError  # noqa: E402
 from googleapiclient.http import MediaIoBaseDownload  # noqa: E402
 
 CIKTI = os.path.join(O.KOK, "analiz")
@@ -117,17 +119,30 @@ def gosterim(kimlik, ids, bas):
             sayfa = r.get("nextPageToken")
             if not sayfa:
                 break
-        video, ulke, gunler = {}, {}, set()
+        son = {}                                    # aynı gün yeniden üretilen raporlardan yalnızca en yenisi
         for rp in raporlar:
-            if rp.get("startTime", "")[:10] < bas:
-                continue
-            istek = yr.media().download(resourceName=" ")
-            istek.uri = rp["downloadUrl"]
-            tampon = io.BytesIO()
-            indir = MediaIoBaseDownload(tampon, istek, chunksize=-1)
-            bitti = False
-            while not bitti:
-                _, bitti = indir.next_chunk(num_retries=DENEME)
+            g_ = rp.get("startTime", "")[:10]
+            if g_ >= bas and rp.get("createTime", "") >= son.get(g_, {}).get("createTime", ""):
+                son[g_] = rp
+        video, ulke, gunler = {}, {}, set()
+        for rp in son.values():
+            # Ücretsiz katman dakikada sınırlı istek kabul eder (29 Kasım 2026: 45 günlük rapor arka arkaya
+            # indirilince 429). İndirmeler arasında kısa bekleme; 429'da dakikanın dolmasını bekleyip tekrar dene.
+            for deneme in range(4):
+                try:
+                    istek = yr.media().download(resourceName=" ")
+                    istek.uri = rp["downloadUrl"]
+                    tampon = io.BytesIO()
+                    indir = MediaIoBaseDownload(tampon, istek, chunksize=-1)
+                    bitti = False
+                    while not bitti:
+                        _, bitti = indir.next_chunk(num_retries=DENEME)
+                    break
+                except HttpError as e:
+                    if e.resp.status != 429 or deneme == 3:
+                        raise
+                    time.sleep(65)
+            time.sleep(1.5)
             for satir in csv.DictReader(io.StringIO(tampon.getvalue().decode("utf-8"))):
                 if satir.get("video_id") not in ids:
                     continue
