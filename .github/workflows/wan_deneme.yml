@@ -2,10 +2,7 @@ name: Deneme - Wan görselden video (Flow'suz)
 # Deneme: yumurta videosunun iki dikey gravürünü Modal'da Wan 2.2 ile canlandırır; klipler "deneme-wan" ön-sürümüne
 # yüklenir. Modal kredisi harcar (A100, klip başına yaklaşık birkaç dakika). Yalnızca bu deneme dalında çalışır.
 on:
-  push:
-    branches: [ccr-e19e83c8-1g83oh-wan]
-    paths: ["uzun_en/deneyler/wan/**", ".github/workflows/wan_deneme.yml"]
-  workflow_dispatch:
+  workflow_dispatch:  # Modal kart istediği için yalnızca elle; ücretsiz deneme: wan_kaggle.yml
 
 permissions:
   contents: write

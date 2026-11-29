@@ -1,0 +1,80 @@
+name: Deneme - Wan görselden video (Kaggle, ücretsiz)
+# Deneme: yumurta videosunun iki dikey gravürünü Kaggle'ın ücretsiz GPU'sunda Wan 2.2 ile canlandırır; klipler
+# "deneme-wan" ön-sürümüne yüklenir. Kredi/kart gerekmez (Kaggle haftalık ücretsiz GPU kotası). Yalnızca deneme dalında.
+on:
+  push:
+    branches: [ccr-e19e83c8-1g83oh-wan]
+    paths: ["uzun_en/deneyler/wan/wan_kaggle.py", "uzun_en/deneyler/wan/isler.json", ".github/workflows/wan_kaggle.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wan-kaggle
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Kaggle CLI
+        run: pip install -q kaggle
+      - name: Kernel klasörünü hazırla
+        run: |
+          mkdir -p kernel
+          python3 - <<'PY'
+          import json, os
+          isler = open("uzun_en/deneyler/wan/isler.json").read()
+          kod = open("uzun_en/deneyler/wan/wan_kaggle.py").read().replace("__ISLER__", json.dumps(json.loads(isler)))
+          open("kernel/wan_kaggle.py", "w").write(kod)
+          json.dump({
+              "id": f"{os.environ['KAGGLE_USERNAME']}/food-almanac-wan-deneme",
+              "title": "food-almanac-wan-deneme",
+              "code_file": "wan_kaggle.py",
+              "language": "python",
+              "kernel_type": "script",
+              "is_private": True,
+              "enable_gpu": True,
+              "enable_internet": True,
+              "machine_shape": "NvidiaTeslaT4",
+              "dataset_sources": [], "competition_sources": [], "kernel_sources": [],
+          }, open("kernel/kernel-metadata.json", "w"), indent=1)
+          PY
+      - name: Kaggle'a gönder
+        run: kaggle kernels push -p kernel
+      - name: Bitmesini bekle
+        run: |
+          K="$KAGGLE_USERNAME/food-almanac-wan-deneme"
+          for i in $(seq 1 220); do
+            s=$(kaggle kernels status "$K" 2>&1 || true)
+            echo "$(date -u +%H:%M) $s"
+            case "$s" in
+              *COMPLETE*|*complete*) exit 0 ;;
+              *ERROR*|*error*|*CANCEL*|*cancel*) echo "Kaggle hata verdi"; exit 0 ;;
+            esac
+            sleep 60
+          done
+          echo "zaman aşımı"; exit 1
+      - name: Çıktıyı al
+        run: |
+          mkdir -p cikti
+          kaggle kernels output "$KAGGLE_USERNAME/food-almanac-wan-deneme" -p cikti
+          ls -la cikti
+          tail -c 6000 cikti/*.log 2>/dev/null || true
+          ls cikti/*.mp4
+      - name: Ön-sürüme yükle
+        run: |
+          gh release view deneme-wan >/dev/null 2>&1 || \
+            gh release create deneme-wan --prerelease --title "Deneme: Wan görselden video" \
+              --notes "Flow'suz hareketli gravür denemesi. Yayın için değil."
+          gh release upload deneme-wan cikti/*.mp4 --clobber
