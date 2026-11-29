@@ -1,7 +1,7 @@
 # The Food Almanac — otonom YouTube kanalı
 
 **The Food Almanac** (@FoodAlmanacTV) için video üretim sistemi. Kanal kanıta dayalı İngilizce gıda bilimi
-anlatımları yayınlar. Her **Salı ve Cuma 14:00 UTC'de** (17:00 TR) 10–11 dakikalık bir video çıkar; üretim tamamen
+anlatımları yayınlar. Her **Pazartesi, Çarşamba ve Cuma 14:00 UTC'de** (17:00 TR) 10–11 dakikalık bir video çıkar; üretim tamamen
 GitHub Actions'ta, kendiliğinden yapılır.
 
 ```

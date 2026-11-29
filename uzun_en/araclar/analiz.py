@@ -163,9 +163,11 @@ def main():
     try:
         k = yt.channels().list(part="statistics", mine=True).execute(num_retries=DENEME)["items"][0]["statistics"]
         R["kanal"] = {x: k.get(x) for x in ("subscriberCount", "viewCount", "videoCount")}
-        if vs:
-            r = yt.videos().list(part="statistics", id=",".join(v["id"] for v in vs)).execute(num_retries=DENEME)
-            R["anlik"] = {i["id"]: i.get("statistics", {}) for i in r.get("items", [])}
+        R["anlik"] = {}
+        for i in range(0, len(vs), 50):  # videos.list en çok 50 kimlik kabul eder
+            r = yt.videos().list(part="statistics", id=",".join(v["id"] for v in vs[i:i + 50])).execute(
+                num_retries=DENEME)
+            R["anlik"].update({x["id"]: x.get("statistics", {}) for x in r.get("items", [])})
     except Exception as e:  # noqa: BLE001
         R["kanal"] = {"hata": str(e)[:500]}
 
