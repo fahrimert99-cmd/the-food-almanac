@@ -126,6 +126,20 @@ Fields:
   - The key number must be on screen by the second part (about 5 s in), as a `vurgu` badge with its source chip.
   - Avoid sentences that start with "So", "And", "But" or "That" and need earlier context.
   - No sentence that only restates the question ("So what does the research say?") anywhere in the first 10 s.
+- **Give the Short a shape: tension, then the why, then the payoff.** You only choose recorded sentences, so look for
+  these four kinds of sentence in `kisa_liste.md` and put them in this order:
+  1. **Hook, best kind first:** a contradiction between what people believe and what the study found ("Doctors told
+     people to limit eggs for decades. A 32-year study found…"), then the most surprising number, then the viewer's
+     own situation. Pick the strongest one the video actually has.
+  2. **Tension (1–3 parts):** the key number with its source, then the catch, the doubt or the other side, so the
+     viewer still wants the answer.
+  3. **The why (1–2 parts):** the mechanism sentence, especially one with an everyday comparison ("it works like a
+     sponge…"). Prefer it over a second study number; a reason is easier to remember than a statistic.
+  4. **Payoff:** the practical takeaway. If the video has one, choose a takeaway that answers the hook in the same
+     words or number, so the loop back to the hook makes sense ("1 EGG A DAY" → "one egg a day is fine for most
+     people"). Never pick a twist that is stronger than the evidence.
+  - If the video has no contradiction or mechanism sentence that stands on its own, skip that step. Do not stretch a
+    sentence to fill it.
 - **Self-contained.** Every sentence must make sense without the ones you skipped. Check pronouns ("this", "they",
   "that study") and numbers that refer back. When in doubt, choose another sentence.
 - **Stay honest.**
