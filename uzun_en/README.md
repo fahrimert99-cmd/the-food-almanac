@@ -1,6 +1,6 @@
 # The Food Almanac — İngilizce uzun video hattı (otonom)
 
-Bu hat The Food Almanac kanalının (@FoodAlmanacTV) bütün videolarını üretir. Her hafta **Salı ve Cuma 14:00 UTC'de**
+Bu hat The Food Almanac kanalının (@FoodAlmanacTV) bütün videolarını üretir. Her hafta **Pazartesi, Çarşamba ve Cuma 14:00 UTC'de**
 (17:00 TR, 10:00 New York) birer adet, yaklaşık 10–11 dakikalık İngilizce video yayınlar. Videolar kanıta dayalı
 beslenme ve gıda bilimi anlatımlarıdır.
 
