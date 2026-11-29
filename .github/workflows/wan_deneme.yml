@@ -1,0 +1,44 @@
+name: Deneme - Wan görselden video (Flow'suz)
+# Deneme: yumurta videosunun iki dikey gravürünü Modal'da Wan 2.2 ile canlandırır; klipler "deneme-wan" ön-sürümüne
+# yüklenir. Modal kredisi harcar (A100, klip başına yaklaşık birkaç dakika). Yalnızca bu deneme dalında çalışır.
+on:
+  push:
+    branches: [ccr-e19e83c8-1g83oh-wan]
+    paths: ["uzun_en/deneyler/wan/**", ".github/workflows/wan_deneme.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wan-deneme
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      MODAL_TOKEN_ID: ${{ secrets.MODAL_TOKEN_ID }}
+      MODAL_TOKEN_SECRET: ${{ secrets.MODAL_TOKEN_SECRET }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Modal
+        run: pip install -q "modal>=1.0,<2"
+      - name: Gravürleri indir
+        working-directory: uzun_en/deneyler/wan
+        run: gh release download uzun-en-eggs-and-cholesterol -p dikey_01.jpg -p dikey_08.jpg --clobber
+      - name: Klipleri üret
+        working-directory: uzun_en/deneyler/wan
+        run: modal run wan_i2v.py --isler isler.json --cikti cikti
+      - name: Ön-sürüme yükle
+        working-directory: uzun_en/deneyler/wan
+        run: |
+          gh release view deneme-wan >/dev/null 2>&1 || \
+            gh release create deneme-wan --prerelease --title "Deneme: Wan görselden video" \
+              --notes "Flow'suz hareketli gravür denemesi. Yayın için değil."
+          gh release upload deneme-wan cikti/*.mp4 dikey_01.jpg dikey_08.jpg --clobber
