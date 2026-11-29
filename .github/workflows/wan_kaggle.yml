@@ -19,8 +19,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 240
     env:
-      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
-      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
@@ -30,18 +28,25 @@ jobs:
       - name: Kaggle CLI
         run: pip install -q kaggle six
       - name: Kaggle kimliği (eski kaggle.json ya da yeni KGAT_ token; değer yazdırılmaz)
+        env:
+          KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+          KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
         run: |
+          echo "KULLANICI=$KAGGLE_USERNAME" >> "$GITHUB_ENV"
           mkdir -p ~/.kaggle
           if [[ "$KAGGLE_KEY" == KGAT_* ]]; then
             printf %s "$KAGGLE_KEY" > ~/.kaggle/access_token
             echo "KAGGLE_API_TOKEN=$KAGGLE_KEY" >> "$GITHUB_ENV"
             echo "anahtar biçimi: yeni (KGAT_)"
+            env -u KAGGLE_USERNAME -u KAGGLE_KEY KAGGLE_API_TOKEN="$KAGGLE_KEY" kaggle kernels list --mine --page-size 1 && echo "Kaggle kimliği: TAMAM"
           else
             python3 -c 'import json,os; json.dump({"username": os.environ["KAGGLE_USERNAME"], "key": os.environ["KAGGLE_KEY"]}, open(os.path.expanduser("~/.kaggle/kaggle.json"), "w"))'
             echo "anahtar biçimi: eski (kaggle.json)"
           fi
           chmod 600 ~/.kaggle/*
-          kaggle kernels list --mine --page-size 1 >/dev/null && echo "Kaggle kimliği: TAMAM"
+          if [[ "$KAGGLE_KEY" != KGAT_* ]]; then
+            env -u KAGGLE_USERNAME -u KAGGLE_KEY kaggle kernels list --mine --page-size 1 && echo "Kaggle kimliği: TAMAM"
+          fi
       - name: Kernel klasörünü hazırla
         run: |
           mkdir -p kernel
@@ -51,7 +56,7 @@ jobs:
           kod = open("uzun_en/deneyler/wan/wan_kaggle.py").read().replace("__ISLER__", json.dumps(json.loads(isler)))
           open("kernel/wan_kaggle.py", "w").write(kod)
           json.dump({
-              "id": f"{os.environ['KAGGLE_USERNAME']}/food-almanac-wan-deneme",
+              "id": f"{os.environ['KULLANICI']}/food-almanac-wan-deneme",
               "title": "food-almanac-wan-deneme",
               "code_file": "wan_kaggle.py",
               "language": "python",
@@ -67,7 +72,7 @@ jobs:
         run: kaggle kernels push -p kernel
       - name: Bitmesini bekle
         run: |
-          K="$KAGGLE_USERNAME/food-almanac-wan-deneme"
+          K="$KULLANICI/food-almanac-wan-deneme"
           for i in $(seq 1 220); do
             s=$(kaggle kernels status "$K" 2>&1 || true)
             echo "$(date -u +%H:%M) $s"
@@ -81,7 +86,7 @@ jobs:
       - name: Çıktıyı al
         run: |
           mkdir -p cikti
-          kaggle kernels output "$KAGGLE_USERNAME/food-almanac-wan-deneme" -p cikti
+          kaggle kernels output "$KULLANICI/food-almanac-wan-deneme" -p cikti
           ls -la cikti
           tail -c 6000 cikti/*.log 2>/dev/null || true
           ls cikti/*.mp4
