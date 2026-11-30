@@ -1,0 +1,106 @@
+{
+  "eklenme": "2026-11-30",
+  "konu": "How much protein do you need after 60?",
+  "ses": "Charon",
+  "kanca": [
+    "PROTEIN AFTER 60",
+    "ENOUGH?"
+  ],
+  "baslik_yt": "Protein After 60: What 2,066 Older Adults Revealed",
+  "aciklama": "In the Health ABC study, adults aged 70 to 79 who ate the most protein lost about 40% less lean mass over three years than those who ate the least. It was observational, so it shows a link, not proof. Here is what experts now advise, and who should not raise their protein.",
+  "kaynaklar": [
+    "Institute of Medicine (National Academies). Dietary Reference Intakes for Energy, Carbohydrate, Fiber, Fat, Fatty Acids, Cholesterol, Protein, and Amino Acids. National Academies Press, 2005.",
+    "Houston DK, Nicklas BJ, Ding J, et al. Dietary protein intake is associated with lean mass change in older, community-dwelling adults: the Health, Aging, and Body Composition (Health ABC) Study. American Journal of Clinical Nutrition. 2008;87(1):150-155. PMID 18175749.",
+    "Bauer J, Biolo G, Cederholm T, et al. Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. Journal of the American Medical Directors Association. 2013;14(8):542-559. DOI 10.1016/j.jamda.2013.05.021."
+  ],
+  "kaynak_etiketleri": {
+    "2": "IOM · Dietary Reference Intakes · 2005",
+    "3": "Houston et al. · AJCN · 2008",
+    "4": "Houston et al. · AJCN · 2008",
+    "5": "Bauer et al. · PROT-AGE · 2013",
+    "6": "Bauer et al. · PROT-AGE · 2013",
+    "7": "Bauer et al. · PROT-AGE · 2013"
+  },
+  "sahneler": [
+    {
+      "aksiyon": "a thick slice of roast chicken, a boiled egg and a bowl of lentils on a wooden table, steam rising, an egg rolls slowly toward the bowl, morning light, no person",
+      "anlatim": "After 60, the standard protein target may be too low for your muscles.",
+      "vurgu": [
+        "60",
+        "too",
+        "low"
+      ],
+      "sure_sn": 5.64,
+      "ses_adi": "Charon Protein S1"
+    },
+    {
+      "aksiyon": "the Almanac reader turns the pages of a thick old government book at his desk, then sets a small brass weight on a scale pan, candle flames flickering",
+      "anlatim": "The official RDA is 0.8 grams per kilogram, set to prevent deficiency, not muscle loss.",
+      "vurgu": [
+        "0.8",
+        "deficiency"
+      ],
+      "sure_sn": 9.08,
+      "ses_adi": "Charon Protein S2"
+    },
+    {
+      "aksiyon": "the Almanac reader quickly flips through stacks of ledgers on a long desk, writing notes with a quill, a tall pile of record cards grows beside him, pages turning",
+      "anlatim": "In 2,066 adults aged 70 to 79, top protein eaters lost about 40% less lean mass.",
+      "vurgu": [
+        "2,066",
+        "40%",
+        "less"
+      ],
+      "sure_sn": 10.76,
+      "ses_adi": "Charon Protein S3"
+    },
+    {
+      "aksiyon": "a brass magnifying glass slides slowly over an open ledger whose pages turn by themselves, a single candle flame flickers beside it, no person",
+      "anlatim": "That was observational, so it can't prove protein caused the difference.",
+      "vurgu": [
+        "observational",
+        "prove"
+      ],
+      "sure_sn": 5.88,
+      "ses_adi": "Charon Protein S4"
+    },
+    {
+      "aksiyon": "the Almanac reader cracks two eggs into an iron pan that sizzles, then spoons beans onto a plate, steam rising, he smiles, no other people anywhere",
+      "anlatim": "Experts in the PROT-AGE group advise 1.0 to 1.2 grams per kilogram after 65.",
+      "vurgu": [
+        "1.0",
+        "1.2",
+        "65"
+      ],
+      "sure_sn": 8.76,
+      "ses_adi": "Charon Protein S5"
+    },
+    {
+      "aksiyon": "three plates appear one after another on a long breakfast, lunch and dinner table, each with eggs, fish and beans, steam rising from each, no person",
+      "anlatim": "For a 77-kilogram adult, that's about 77 to 93 grams a day, ideally 25 to 30 per meal.",
+      "vurgu": [
+        "77",
+        "93",
+        "25",
+        "30"
+      ],
+      "sure_sn": 10.16,
+      "ses_adi": "Charon Protein S6"
+    },
+    {
+      "aksiyon": "the Almanac reader sits at a sunny window and writes a note with a quill, then folds it and smiles, curtains moving gently, no other people anywhere",
+      "anlatim": "With serious kidney disease, don't raise protein; ask your doctor first.",
+      "vurgu": [
+        "kidney",
+        "doctor"
+      ],
+      "sure_sn": 6.12,
+      "ses_adi": "Charon Protein S7"
+    }
+  ],
+  "uretim": {
+    "arac": "Almanac Studio (Google Flow)",
+    "tarih": "2026-11-30",
+    "kredi": 84
+  }
+}
