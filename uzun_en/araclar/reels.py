@@ -55,6 +55,8 @@ def adaylar():
         m = re.fullmatch(r"kisa(?:_(\d+))?_yayin\.json", os.path.basename(yol))
         if not (m and y.get("video_id") and y.get("slot")):
             continue
+        if y.get("zamanlama_kaldirildi") or y.get("silindi"):   # Flow Shorts çakışması: YouTube'da yayınlanmadı
+            continue
         out.append((tarih(y["slot"]), os.path.basename(os.path.dirname(yol)), int(m.group(1) or 1), y))
     return sorted(out, key=lambda a: a[0])
 

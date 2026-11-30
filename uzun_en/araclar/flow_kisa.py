@@ -212,6 +212,57 @@ def cakismalari_kaldir(kuru=False):
         O.json_yaz(yol, k)
 
 
+SIL_LISTESI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "flow", "silinecekler.json")
+
+
+def sil(kuru=False):
+    """uzun_en/flow/silinecekler.json'daki ({"video_idler": [...]}) Shorts'ları YouTube'dan KALICI siler.
+
+    Güvenlik: yalnızca bir kisa*_yayin.json'da "zamanlama_kaldirildi" ile işaretlenmiş ve YouTube'da hâlâ gizli,
+    yayın tarihi olmayan videolar silinir. Diğerleri atlanır. Kayda "silindi" yazılır; video_id korunur ki otomatik hat
+    o Shorts'u yeniden yüklemesin. İşlenen kimlikler listeden çıkarılır.
+    """
+    istek = O.json_oku(SIL_LISTESI, {}) or {}
+    ids = [str(x) for x in istek.get("video_idler", [])]
+    if not ids:
+        O.log("Silinecek video yok.")
+        return
+    kayitlar = {}
+    for yol in glob.glob(os.path.join(O.PROJELER, "*", "kisa*_yayin.json")):
+        k = O.json_oku(yol, {}) or {}
+        if k.get("video_id"):
+            kayitlar[k["video_id"]] = (yol, k)
+    yt = None
+    if not kuru:
+        from googleapiclient.discovery import build
+        import youtube_api as YY
+        yt = build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False)
+    kalan = []
+    for vid in ids:
+        yol, k = kayitlar.get(vid, (None, None))
+        if not k or not k.get("zamanlama_kaldirildi"):
+            O.log(f"! {vid}: zamanlaması Flow Shorts için kaldırılmış bir Shorts değil — silinmedi")
+            continue
+        if kuru:
+            O.log(f"[kuru] silinecek: {vid} ({k.get('baslik')})")
+            kalan.append(vid)
+            continue
+        r = yt.videos().list(part="status", id=vid).execute().get("items") or []
+        if not r:
+            O.log(f"  {vid}: kanalda yok (zaten silinmiş)")
+        else:
+            st = r[0]["status"]
+            if st.get("privacyStatus") != "private" or st.get("publishAt"):
+                O.log(f"! {vid}: gizli/zamansız değil ({st.get('privacyStatus')}, {st.get('publishAt')}) — silinmedi")
+                kalan.append(vid)
+                continue
+            yt.videos().delete(id=vid).execute()
+            O.log(f"  {vid}: YouTube'dan silindi ({k.get('baslik')})")
+        k["silindi"] = z(dt.datetime.now(dt.timezone.utc))
+        O.json_yaz(yol, k)
+    O.json_yaz(SIL_LISTESI, {"video_idler": kalan})
+
+
 def bekleyenler(tek=None):
     return [s for s in projeler() if (tek in (None, s)) and not kayit(s).get("video_id")]
 
@@ -222,6 +273,7 @@ def main():
     ap.add_argument("--yukle", action="store_true")
     ap.add_argument("--proje")
     ap.add_argument("--kuru", action="store_true")
+    ap.add_argument("--sil", action="store_true", help="flow/silinecekler.json'daki çakışan Shorts'ları kalıcı sil")
     ap.add_argument("--cakisma", action="store_true", help="aynı güne düşen otomatik Shorts'ların zamanlamasını kaldır")
     a = ap.parse_args()
     simdi = dt.datetime.now(dt.timezone.utc)
@@ -230,6 +282,10 @@ def main():
             k = kayit(s)
             O.log(f"{s}: " + (f"yüklendi {k['video_id']} -> {k['slot']}" if k.get("video_id") else "bekliyor"))
         return
+    if a.sil:
+        sil(a.kuru)
+        if not (a.yukle or a.cakisma):
+            return
     if a.cakisma and not a.yukle:
         cakismalari_kaldir(a.kuru)
         return
