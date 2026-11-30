@@ -1,7 +1,8 @@
 # Flow Shorts hattı (The Food Almanac)
 
-Haftada bir, yayınlanmış bir uzun videonun konusunu Google Flow'da **hareketli gravür** stilinde 40–55 saniyelik bir
-Shorts olarak anlatır. Video Flow'da (Claude masaüstü uygulaması + "Almanac Studio" aracı) üretilir; yükleme ve
+Haftada bir, yayınlanmış bir uzun videonun konusunu Google Flow'da **hareketli renkli suluboya** stilinde 40–60 saniyelik
+bir Shorts olarak anlatır. Gravür, kanalın uzun videoları ve otomatik Shorts'ları için; Flow Shorts'ları bilerek farklı
+görünür ve her hafta farklı bir **format** kullanır (aşağıda). Video Flow'da (Claude masaüstü uygulaması + "Almanac Studio" aracı) üretilir; yükleme ve
 zamanlama GitHub'da otomatiktir. Otomatik Shorts hattından (`kisa*_yayin.json`, `uzun_en_kisa.yml`) tamamen ayrıdır.
 
 ```
@@ -20,8 +21,9 @@ konu (yayınlanmış uzun video) → Claude: kaynak kontrolü + 7 sahnelik senar
    `python3 uzun_en/flow/son_islem.py --proje SLUG --girdi almanac_studio.mp4 --cikti flow_kisa.mp4`
    Araç birleştiremezse hata ekranındaki sahne kliplerini ve `ses1..N.wav`'ı bir klasöre koy:
    `python3 uzun_en/flow/son_islem.py --proje SLUG --klipler KLASOR --cikti flow_kisa.mp4`
-4. **Yayına koy:** `gh release upload uzun-en-SLUG flow_kisa.mp4 --clobber`, sonra `projeler/SLUG/flow_kisa.json`'u
-   main'e gönder. `flow_kisa.yml` bir sonraki boş Cumartesi 17:00 UTC (20:00 TR) için zamanlanmış yükler ve
+4. **Yayına koy:** `flow_kisa.mp4`'ü `flow-medya` dalına `SLUG/flow_kisa.mp4` olarak koy (ya da
+   `gh release upload uzun-en-SLUG flow_kisa.mp4 --clobber`), sonra `projeler/SLUG/flow_kisa.json`'u main'e gönder.
+   İş akışı videoyu dalda bulursa sürüme kendisi yükler. `flow_kisa.yml` bir sonraki boş Cumartesi 17:00 UTC (20:00 TR) için zamanlanmış yükler ve
    `flow_kisa_yayin.json`'u yazar. Haftada en çok bir Flow Shorts; gün/saat `marka.json` içinde
    `"flow_kisa": {"gun": 5, "saat_utc": "17:00"}` ile değiştirilebilir (gun: 0 = Pazartesi).
 
@@ -39,9 +41,24 @@ Deneme: Actions → "Flow Shorts yükleme" → Run workflow → "Kuru çalışma
 | `kaynaklar` | Açıklamadaki SOURCES listesi (yoksa `proje.json` kaynakları) |
 | `kaynak_etiketleri` | `{"sahne no": "Yazar · Dergi · Yıl"}` — bulgu verilen sahnelerde ekranda |
 | `sahneler[]` | `aksiyon`, `anlatim`, `vurgu` (sarı yazılacak kelimeler), `sure_sn` (Flow'daki ses süresi), `ses_adi` |
+| `format` | `tahmin`, `efsane`, `rakam`, `mutfak` (eski videolar `klasik`) — kancadaki etiket ve vurgu rengi buna göre |
+| `damgalar` | İsteğe bağlı `{"sahne no": "MYTH"}` / `"FACT"` — sahnenin ortasında eğik damga (efsane formatı) |
+| `geri_sayim` | İsteğe bağlı sahne no — o sahnenin sonunda 3-2-1 (tahmin formatı; cevap sonraki sahnede) |
 | `uretim` | Not amaçlı: araç, tarih, kredi |
 
 Örnek: `projeler/eggs-and-cholesterol/flow_kisa.json`.
+
+## Formatlar (her hafta sıradaki)
+
+Aynı kalıbın tekrar etmemesi için Flow Shorts'ları sırayla şu formatları kullanır. Sıra: tahmin → efsane → rakam →
+mutfak → tahmin … Bir önceki Flow Shorts'un formatı `flow_kisa.json` dosyalarındaki en yeni `eklenme`'den bulunur.
+
+| Format | Kalıp | Ekranda |
+|---|---|---|
+| `tahmin` | Sahne 1–2: soru ("Which has more protein?"), seçenekler yan yana; sahne 2 sonunda 3-2-1; sahne 3: cevap + kaynak; kalan sahneler neden ve sınırlar | "GUESS BEFORE THE ANSWER", mavi; `geri_sayim: 2` |
+| `efsane` | Sahne 1: yaygın inanış; sahne 2: MYTH; sahne 3–4: çalışma ne buldu (FACT); sınırlar; pratik sonuç | "MYTH OR FACT?", mor; `damgalar: {"2":"MYTH","3":"FACT"}` |
+| `rakam` | Tek bir sayının etrafında: sayı ne, nereden, ne anlama gelir, ne anlama gelmez | "BY THE NUMBERS", yeşil |
+| `mutfak` | Karakter yok: eller, tabak, tartı, tencere yakın çekim; "bugün mutfakta ne yapmalı" | "KITCHEN TEST", turuncu |
 
 ## Almanac Studio (Flow aracı)
 
@@ -60,7 +77,7 @@ SCENE 1 | ACTION: ... | NARRATION: ...
 - Hata olursa araç başa dönmez: hatayı Türkçe gösterir; **Sadece Birleştir** yeni kredi harcamadan yalnızca
   birleştirmeyi tekrarlar. **Yeniden Dene** yeni üretimdir (kredi harcar, onay ister).
 
-### ACTION yazım kuralları (hareketli gravür)
+### ACTION yazım kuralları (hareketli suluboya)
 
 - Her sahnede görünür bir **hareket** olsun: buhar yükselir, sayfalar döner, yumurta kırılır, yağ cızırdar, karakter
   ısırık alır, mum titrer. "still life" yazma (araç zaten siler); hareketsiz tarif = fotoğraf gibi klip.
@@ -82,8 +99,9 @@ password. If a sign-in page appears, STOP and tell me to sign in myself.
 
 STEP 0 - EVIDENCE: Read uzun_en/projeler/SLUG/proje.json (its kaynaklar and script). Use only findings that are in
 those sources or that you open yourself; name each as "Author · Journal · Year". Never invent numbers.
-STEP 1 - SCRIPT: Write SCENE COUNT scenes following uzun_en/flow/README.md (hook < 4 s, key number + source in scene 2,
-mechanism, limits/other side, practical takeaway; every ACTION has visible motion; 12-14 words per narration).
+STEP 1 - SCRIPT: Pick the next FORMAT in the rotation (uzun_en/flow/README.md, Formatlar) and write SCENE COUNT scenes
+in that pattern (hook < 4 s, source on every finding, limits/other side, practical takeaway; every ACTION has visible
+motion; 12-14 words per narration). Set format / damgalar / geri_sayim in flow_kisa.json.
 STEP 2 - TOOL: Open my most recent Flow project, Tools, the pinned "Almanac Studio". Click "Temizle", paste the VOICE,
 MODE and SCENE lines, check the scene count.
 STEP 3 - VOICES: For each scene card: "Ses ekle", original Charon, narration line, the performance text above,

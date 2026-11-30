@@ -24,13 +24,27 @@ arg = ap.parse_args()
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 t_ = json.load(open(os.path.join(KOK, "projeler", arg.proje, "flow_kisa.json"), encoding="utf-8"))
 cfg = {"durs": [s["sure_sn"] for s in t_["sahneler"]], "hook": t_["kanca"],
-       "lines": [[s["anlatim"], s.get("vurgu", [])] for s in t_["sahneler"]], "chips": t_.get("kaynak_etiketleri", {})}
+       "lines": [[s["anlatim"], s.get("vurgu", [])] for s in t_["sahneler"]], "chips": t_.get("kaynak_etiketleri", {}),
+       "format": t_.get("format", "klasik"), "stamps": t_.get("damgalar", {}), "count": t_.get("geri_sayim")}
+# Format = haftadan haftaya değişen anlatım kalıbı. Her biri kancada farklı etiket ve renk kullanır, böylece
+# Flow Shorts'ları birbirinden ve otomatik Shorts'lardan ayrışır.
+FORMATLAR = {
+    "klasik": {"etiket": "THE FOOD ALMANAC", "renk": (178, 58, 43)},
+    "tahmin": {"etiket": "GUESS BEFORE THE ANSWER", "renk": (36, 110, 160)},
+    "efsane": {"etiket": "MYTH OR FACT?", "renk": (150, 40, 110)},
+    "rakam":  {"etiket": "BY THE NUMBERS", "renk": (32, 120, 92)},
+    "mutfak": {"etiket": "KITCHEN TEST", "renk": (200, 110, 30)},
+}
+if cfg["format"] not in FORMATLAR:
+    sys.exit(f"bilinmeyen format: {cfg['format']} (geçerli: {', '.join(FORMATLAR)})")
 W, H = 1080, 1920
 ANTON = os.environ.get("FONT_ANTON", "/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf")
 SERIF = os.environ.get("FONT_SERIF", "/usr/share/fonts/truetype/google-fonts/ofl/crimsontext/CrimsonText-SemiBold.ttf")
-INK, CREAM, RUST, AMBER = (28, 26, 23), (243, 233, 210), (178, 58, 43), (242, 179, 61)
+INK, CREAM, AMBER = (28, 26, 23), (243, 233, 210), (242, 179, 61)
 WHITE = (255, 255, 255)
 OUT = tempfile.mkdtemp(prefix="flow_ov_")
+RUST = FORMATLAR[cfg["format"]]["renk"]      # vurgu rengi formata göre
+DAMGA_RENK = {"MYTH": (178, 40, 40), "FACT": (32, 130, 70)}
 F = lambda p, s: ImageFont.truetype(p, s)
 
 # sahne zaman çizelgesi: anlatım süresi + 0.4 s
@@ -95,7 +109,7 @@ def cap_png(words, keys, path):
 
 def hook_png(lines, path):
     img = Image.new("RGBA", (W, 460), (0, 0, 0, 0)); d = ImageDraw.Draw(img)
-    tag = F(SERIF, 40); tt = "THE FOOD ALMANAC"; w = d.textlength(tt, font=tag)
+    tag = F(SERIF, 40 if cfg["format"] == "klasik" else 54); tt = FORMATLAR[cfg["format"]]["etiket"]; w = d.textlength(tt, font=tag)
     d.text(((W - w) / 2, 6), tt, font=tag, fill=CREAM, stroke_width=3, stroke_fill=INK)
     y = 70
     for i, ln in enumerate(lines):
@@ -116,6 +130,20 @@ def strip_png(path):
     t = "FULL VIDEO ON THE CHANNEL"; w = d.textlength(t, font=f); d.text(((W - w) / 2, 14), t, font=f, fill=CREAM)
     img.save(path)
 
+def stamp_png(text, path):
+    """MYTH / FACT gibi eğik damga (sahnenin üst kısmında)."""
+    f = F(ANTON, 170); c = DAMGA_RENK.get(text.upper(), RUST)
+    img = Image.new("RGBA", (W, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(img); w = d.textlength(text.upper(), font=f)
+    box = ((W - w) / 2 - 40, 110, (W + w) / 2 + 40, 310)
+    d.rounded_rectangle(box, 18, outline=c + (255,), width=14, fill=CREAM + (215,))
+    d.text(((W - w) / 2, 112), text.upper(), font=f, fill=c)
+    img.rotate(-8, resample=Image.BICUBIC).save(path)
+
+def count_png(n, path):
+    f = F(ANTON, 300); img = Image.new("RGBA", (W, 420), (0, 0, 0, 0)); d = ImageDraw.Draw(img); t = str(n)
+    w = d.textlength(t, font=f); d.ellipse((W / 2 - 190, 20, W / 2 + 190, 400), fill=RUST + (235,), outline=CREAM, width=10)
+    d.text(((W - w) / 2, 30), t, font=f, fill=CREAM); img.save(path)
+
 ev = []
 for i, (line, keys) in enumerate(cfg["lines"]):
     s0, d = starts[i]; ch = chunks(line.split()); L = [len(" ".join(c)) for c in ch]; t0 = s0 + 0.2
@@ -125,6 +153,13 @@ for i, (line, keys) in enumerate(cfg["lines"]):
 for k, (sc, text) in enumerate(cfg["chips"].items()):
     p = f"{OUT}/chip{k}.png"; chip_png(text, p); s0, d = starts[int(sc) - 1]
     ev.append((p, s0 + 0.3, s0 + d + 0.4, 1150))
+for k, (sc, text) in enumerate(cfg["stamps"].items()):
+    p = f"{OUT}/stamp{k}.png"; stamp_png(text, p); s0, d = starts[int(sc) - 1]
+    ev.append((p, s0 + 0.15, s0 + d + 0.4, 720))
+if cfg["count"]:   # tahmin formatı: o sahnenin sonunda 3-2-1 (cevap bir sonraki sahnede)
+    s0, d = starts[int(cfg["count"]) - 1]; t1 = s0 + d + 0.4 - 1.8
+    for k, n in enumerate((3, 2, 1)):
+        p = f"{OUT}/count{n}.png"; count_png(n, p); ev.append((p, t1 + 0.6 * k, t1 + 0.6 * (k + 1), 700))
 hook_png(cfg["hook"], f"{OUT}/hook.png"); strip_png(f"{OUT}/strip.png")
 h_end = starts[0][1] + 0.4; last0 = starts[-1][0]
 

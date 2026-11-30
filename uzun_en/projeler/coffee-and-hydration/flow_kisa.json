@@ -98,5 +98,6 @@
     "tarih": "2026-11-23",
     "kredi": 84,
     "birlestirme": "uzun_en/flow/son_islem.py (Flow birleştirme adımı codec hatası verdi)"
-  }
+  },
+  "format": "klasik"
 }
