@@ -15,6 +15,7 @@ Aynı video iki kez yüklenmez: projeler/SLUG/yayin.json ya da kanalda aynı ba�
 Gerekli: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (youtube.force-ssl izni).
 """
 import argparse, datetime as dt, glob, os, re, shutil, sys, time
+from zoneinfo import ZoneInfo
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ortak as O  # noqa: E402
@@ -313,8 +314,9 @@ def kisa_takvim_plani(simdi):
     """Yayınlanmamış Shorts'lar için yeni gün planı {kayıt yolu: (eski slot, yeni slot)}.
     Kural (1 Aralık 2026, kanal sahibi): uzun video günlerinde ve Flow Shorts günlerinde otomatik Shorts yok
     (O.kisa_yasak_gunler + marka.json yayin.gunler); günde en çok bir Shorts. Shorts'lar bugünkü sıralarıyla (eski
-    slot) ilk uygun güne dizilir: uzun videodan ve aynı videonun önceki Shorts'undan en az bir gün sonra. Sığmayanlar
-    ileri kayar (kuyruk). Flow Shorts yüzünden zamanlaması kaldırılmış Shorts'lar da yeniden yerleştirilir."""
+    slot) korunur: kurala uyan Shorts yerinde kalır, uymayanlar (uzun video/Flow günü, aynı güne ikinci Shorts, uzun
+    videodan önce) uzun videodan sonraki ilk boş uygun güne taşınır; boş gün yoksa kuyruğun sonuna. Flow Shorts
+    yüzünden zamanlaması kaldırılmış Shorts'lar da yeniden yerleştirilir. Kurala uyan takvimde plan boştur."""
     yayin = O.marka()["yayin"]
     sa, dk = map(int, yayin["saat_utc"].split(":"))
     hafta = set(yayin["gunler"])
@@ -330,52 +332,78 @@ def kisa_takvim_plani(simdi):
             k = O.json_oku(yol, {}) or {}
             if not (k.get("video_id") and k.get("slot")) or k.get("silindi"):
                 continue
-            g = ts(k["slot"]).date()
-            if g >= alt or k.get("zamanlama_kaldirildi"):
+            t = ts(k["slot"])
+            if k.get("zamanlama_kaldirildi") or t >= simdi + dt.timedelta(hours=3):
                 kisalar.append((k["slot"], slug, yol))
-            elif ts(k["slot"]) > simdi:                              # birkaç saat içinde yayında: gününe dokunma
-                dolu.add(g)
-    plan, son = {}, {}
-    for eski, slug, yol in sorted(kisalar):                         # sıra korunur (eski slota göre)
-        g = max(alt, uzun.get(slug, alt) + dt.timedelta(days=1), son.get(slug, alt) + dt.timedelta(days=1))
-        while g in dolu or g.weekday() in hafta or g.isoformat() in yasak:
+            elif t.date() >= simdi.date():                   # bugün yayınlanmış ya da birkaç saat içinde: gününe dokunma
+                dolu.add(t.date())
+    uygun = lambda g: g.weekday() not in hafta and g.isoformat() not in yasak     # noqa: E731
+    tasinacak = []
+    for eski, slug, yol in sorted(kisalar):          # kurala uyan Shorts yerinde kalır (gereksiz taşıma = kota)
+        g = ts(eski).date()
+        if (not (O.json_oku(yol, {}) or {}).get("zamanlama_kaldirildi") and uygun(g) and g not in dolu
+                and g >= alt and g > uzun.get(slug, alt - dt.timedelta(days=1))):
+            dolu.add(g)
+        else:
+            tasinacak.append((eski, slug, yol))
+    plan = {}
+    for eski, slug, yol in tasinacak:                 # kurala uymayanlar sırayla ilk boş uygun güne
+        g = max(alt, uzun.get(slug, alt) + dt.timedelta(days=1))
+        while g in dolu or not uygun(g):
             g += dt.timedelta(days=1)
         dolu.add(g)
-        son[slug] = g
         plan[yol] = (eski, slot(g))
-    return {y_: v for y_, v in plan.items()
-            if v[0] != v[1] or (O.json_oku(y_, {}) or {}).get("zamanlama_kaldirildi")}
+    return plan
 
 
-def kisa_takvim_uygula(yt):
-    """kisa_takvim_plani'nı uygular (YouTube publishAt + kisa*_yayin.json). Tamamlanırsa plan sayısı, yarıda kalırsa None."""
-    plan = kisa_takvim_plani(dt.datetime.now(dt.timezone.utc))
-    try:
-        for yol, (eski, yeni) in sorted(plan.items(), key=lambda x: x[1][1]):
-            k = O.json_oku(yol, {}) or {}
+KISA_TAKVIM_GUNLUK = 60   # günde en çok bu kadar Shorts taşınır (~51 kota birimi/Shorts ≈ 3.000 / 10.000); kalan ertesi gün
+
+
+def kisa_takvim_uygula(yt, azami=None):
+    """kisa_takvim_plani'nı uygular (YouTube publishAt + kisa*_yayin.json), en çok `azami` Shorts.
+    Dönüş (taşınan sayı, bitti mi). YouTube kotası dolarsa hata vermez: kalanı sonraki çalıştırmaya bırakır."""
+    plan = sorted(kisa_takvim_plani(dt.datetime.now(dt.timezone.utc)).items(), key=lambda x: x[1][1])
+    n = 0
+    for yol, (eski, yeni) in plan:
+        if azami is not None and n >= azami:
+            return n, False
+        k = O.json_oku(yol, {}) or {}
+        try:
             if not yayin_zamani_tasi(yt, k["video_id"], yeni):
                 continue
-            k["slot"] = yeni
-            k.pop("zamanlama_kaldirildi", None)
-            O.json_yaz(yol, k)
-            O.log(f"• Shorts {os.path.relpath(yol, O.PROJELER)}: {eski[:10]} -> {yeni[:10]}")
-    except Exception as e:
-        O.log(f"! Shorts takvimi yarıda kaldı ({str(e)[:160]})")
-        return None
-    return len(plan)
+        except Exception as e:
+            if kota_hatasi(e):
+                O.log(f"YouTube günlük kotası doldu; {n} Shorts taşındı, kalanlar kota yenilenince taşınacak")
+            else:
+                O.log(f"Shorts takvimi bu çalıştırmada durdu ({str(e)[:160]}); sonraki çalıştırma sürdürür")
+            return n, False
+        k["slot"] = yeni
+        k.pop("zamanlama_kaldirildi", None)
+        O.json_yaz(yol, k)
+        n += 1
+        O.log(f"• Shorts {os.path.relpath(yol, O.PROJELER)}: {eski[:10]} -> {yeni[:10]}")
+    return n, True
 
 
 def kisa_takvim_istegi(yt):
-    """calistir.json "kisa_takvim": true isteği (tek seferlik): Shorts'ları kisa_takvim_plani'na göre taşır. Kota
-    biterse istek korunur; sonraki çalıştırma kalanları taşır (yapılanlar tekrar yapılmaz)."""
+    """calistir.json "kisa_takvim" isteği: Shorts'ları kisa_takvim_plani'na göre taşır. Kotayı korumak için günde en çok
+    KISA_TAKVIM_GUNLUK Shorts; kalan ertesi gün sürer (istek {"gun", "sayi"} ile ilerlemeyi tutar). Bitince silinir."""
     cyol = os.path.join(O.KOK, "calistir.json")
-    n = kisa_takvim_uygula(yt)
-    if n is None:
-        return O.log("! istek korunur, sonraki çalıştırmada devam")
     c = O.json_oku(cyol, {}) or {}
-    c.pop("kisa_takvim", None)
+    bugun = dt.datetime.now(ZoneInfo("America/Los_Angeles")).date().isoformat()   # YouTube kotası Pasifik gece yarısı yenilenir
+    ist = c.get("kisa_takvim")
+    kullanilan = ist.get("sayi", 0) if isinstance(ist, dict) and ist.get("gun") == bugun else 0
+    if kullanilan >= KISA_TAKVIM_GUNLUK:
+        return O.log(f"Shorts takvimi: bugünkü pay ({KISA_TAKVIM_GUNLUK}) kullanıldı; kalanlar yarın taşınacak")
+    n, bitti = kisa_takvim_uygula(yt, KISA_TAKVIM_GUNLUK - kullanilan)
+    c = O.json_oku(cyol, {}) or {}
+    if bitti:
+        c.pop("kisa_takvim", None)
+        O.log(f"✓ Shorts takvimi yenilendi ({n} Shorts taşındı)")
+    else:
+        c["kisa_takvim"] = {"gun": bugun, "sayi": kullanilan + n}
+        O.log(f"Shorts takvimi sürüyor: bugün {kullanilan + n} Shorts taşındı, kalanlar sonraki çalıştırmalarda")
     O.json_yaz(cyol, c)
-    O.log(f"✓ Shorts takvimi yenilendi ({n} Shorts)")
 
 
 def kisa_yenile_istegi(yt):

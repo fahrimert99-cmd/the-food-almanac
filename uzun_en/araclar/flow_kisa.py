@@ -180,8 +180,12 @@ def cakismalari_kaldir(kuru=False):
         return
     from googleapiclient.discovery import build
     import youtube_api as YY
-    n = Y.kisa_takvim_uygula(build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False))
-    O.log(f"Shorts takvimi: {n} Shorts taşındı" if n is not None else "! Shorts takvimi yarıda kaldı; sonraki çalıştırma sürdürür")
+    n, bitti = Y.kisa_takvim_uygula(build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False), azami=20)
+    O.log(f"Shorts takvimi: {n} Shorts taşındı" + ("" if bitti else "; kalanlar sonraki çalıştırmada"))
+    if not bitti:                                       # kalanı uzun video hattı (calistir.json isteği) tamamlar
+        c = O.json_oku(os.path.join(O.KOK, "calistir.json"), {}) or {}
+        c.setdefault("kisa_takvim", True)
+        O.json_yaz(os.path.join(O.KOK, "calistir.json"), c)
 
 
 SIL_LISTESI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "flow", "silinecekler.json")
