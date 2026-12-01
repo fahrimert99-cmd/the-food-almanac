@@ -163,53 +163,25 @@ def yukle(slug, slot, kuru=False):
 
 
 def cakismalari_kaldir(kuru=False):
-    """Flow Shorts ile aynı UTC gününe zamanlanmış otomatik Shorts'ların (kisa*_yayin.json) zamanlamasını kaldırır.
+    """Flow Shorts gününe (ya da uzun video gününe) denk gelen otomatik Shorts'ları ilk uygun güne taşır.
 
-    Video silinmez: YouTube'da gizli kalır, publishAt kaldırılır (geri alınabilir). Kayda
-    "zamanlama_kaldirildi" eklenir; "slot" alanı korunur ki otomatik hat o günü yeniden doldurmasın.
+    Kural (1 Aralık 2026, kanal sahibi): uzun video ve Flow Shorts günlerinde otomatik Shorts yok, günde en çok bir
+    Shorts; sığmayanlar sırayla ileri kayar (yukle.kisa_takvim_plani). Eskiden bu Shorts'ların zamanlaması kaldırılıp
+    gizli bırakılıyordu; o şekilde bekleyenler de yeniden zamanlanır.
     """
-    simdi = dt.datetime.now(dt.timezone.utc)
-    gunler = {}
-    for s in projeler():
-        k = kayit(s)
-        if k.get("video_id") and k.get("slot") and ts(k["slot"]) > simdi:
-            gunler[k["slot"][:10]] = s
-    hedefler = []
-    for yol in sorted(glob.glob(os.path.join(O.PROJELER, "*", "kisa*_yayin.json"))):
-        k = O.json_oku(yol, {}) or {}
-        sl = str(k.get("slot") or "")
-        if k.get("video_id") and sl[:10] in gunler and ts(sl) > simdi and not k.get("zamanlama_kaldirildi"):
-            hedefler.append((yol, k, gunler[sl[:10]]))
-    if not hedefler:
+    import yukle as Y
+    plan = Y.kisa_takvim_plani(dt.datetime.now(dt.timezone.utc))
+    if not plan:
         O.log("Çakışma yok.")
         return
-    yt = None
-    if not kuru:
-        from googleapiclient.discovery import build
-        import youtube_api as YY
-        yt = build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False)
-    for yol, k, flow_slug in hedefler:
-        vid = k["video_id"]
-        O.log(f"Çakışma: {os.path.relpath(yol, O.PROJELER)} {vid} ({k.get('slot')}) — Flow Shorts {flow_slug} ile aynı gün")
-        if kuru:
-            continue
-        r = yt.videos().list(part="status", id=vid).execute().get("items") or []
-        if not r:
-            O.log(f"! {vid} kanalda bulunamadı, atlanıyor")
-            continue
-        st = r[0]["status"]
-        if st.get("privacyStatus") != "private" or not st.get("publishAt"):
-            O.log(f"! {vid} zaten zamanlı değil ({st.get('privacyStatus')}), dokunulmadı")
-        else:
-            yeni = {"privacyStatus": "private"}
-            for a in ("embeddable", "license", "publicStatsViewable", "selfDeclaredMadeForKids", "containsSyntheticMedia"):
-                if a in st:
-                    yeni[a] = st[a]
-            yt.videos().update(part="status", body={"id": vid, "status": yeni}).execute()
-            O.log(f"  {vid}: zamanlama kaldırıldı, video gizli kaldı")
-        k["zamanlama_kaldirildi"] = {"tarih": z(simdi), "eski_slot": k.get("slot"),
-                                     "neden": f"Flow Shorts ({flow_slug}) ile aynı gün"}
-        O.json_yaz(yol, k)
+    if kuru:
+        for yol, (eski, yeni) in sorted(plan.items(), key=lambda x: x[1][1]):
+            O.log(f"(kuru) Shorts {os.path.relpath(yol, O.PROJELER)}: {eski[:10]} -> {yeni[:10]}")
+        return
+    from googleapiclient.discovery import build
+    import youtube_api as YY
+    n = Y.kisa_takvim_uygula(build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False))
+    O.log(f"Shorts takvimi: {n} Shorts taşındı" if n is not None else "! Shorts takvimi yarıda kaldı; sonraki çalıştırma sürdürür")
 
 
 SIL_LISTESI = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "flow", "silinecekler.json")

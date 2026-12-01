@@ -92,6 +92,10 @@ plan.py ─► (konu havuzu boşsa) KONU ajanı
 - **Analiz:** Kanal Analizi iş akışı her pazartesi YouTube Analytics verisini `analiz/<tarih>.json` dosyasına
   yazar: ülke, trafik kaynağı, abone durumu, izleyici tutma. Gelir verisi alınmaz. Hemen çalıştırmak için
   `analiz/tetik.json` içindeki sayıyı artırın.
+- **Shorts takvimi:** Uzun video günlerinde (Pzt, Çar, Cuma ve takvimdeki ek günler) ve Flow Shorts günlerinde otomatik
+  Shorts çıkmaz; günde en çok bir Shorts. Shorts'lar sırayla ilk boş güne yerleşir, sığmayanlar ileri kayar
+  (`yukle.py` `kisa_takvim_plani`/`kisa_slot`; 1 Aralık 2026, kanal sahibinin isteği). Mevcut Shorts'ları yeniden
+  dizmek: `calistir.json` → `"kisa_takvim": true`.
 - **Instagram Reels:** YouTube'da yayınlanan Shorts'lar günde en çok bir tane Reels olarak paylaşılır.
   - **Kuyruk:** `reels.yml` her gün 06:23, 10:23 ve 12:23 UTC'de çalışır (`araclar/reels.py`); GitHub zamanlayıcısı gecikebildiği için üç deneme var, günde yine en çok bir Reels eklenir.
     - Yayınlanmış ve henüz paylaşılmamış en eski Shorts'u seçer.

@@ -69,9 +69,10 @@ def bosluklar(simdi=None):
     if not tum:
         return [], uzun
     bas, son = simdi.date() + dt.timedelta(days=1), max(tum)
+    yasak = O.kisa_yasak_gunler()                  # uzun video ve Flow Shorts günleri (1 Aralık 2026 kuralı)
     out, g = [], bas
     while g <= son:
-        if g.weekday() not in uzun_gunler and g not in kisa_gun:
+        if g.weekday() not in uzun_gunler and g not in kisa_gun and g.isoformat() not in yasak:
             # bu gün bir yeni videonun kendi Shorts günü mü? (Salı -> Çar/Per, Cuma -> Cmt/Paz)
             sahip = next((uzun[g - dt.timedelta(days=k)] for k in (1, 2)
                           if (g - dt.timedelta(days=k)).weekday() in uzun_gunler and (g - dt.timedelta(days=k)) in uzun), None)
