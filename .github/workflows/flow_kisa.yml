@@ -64,4 +64,4 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          bash uzun_en/araclar/kaydet.sh "flow_kisa - Flow Shorts zamanlandı" uzun_en/projeler uzun_en/flow/silinecekler.json
+          bash uzun_en/araclar/kaydet.sh "flow_kisa - Flow Shorts zamanlandı" uzun_en/projeler uzun_en/flow/silinecekler.json uzun_en/calistir.json
