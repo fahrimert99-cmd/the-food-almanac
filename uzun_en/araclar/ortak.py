@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """İngilizce uzun video hattının ortak yolları ve yardımcıları."""
+import glob
 import json, math, os, re, subprocess, wave
 
 ARACLAR = os.path.dirname(os.path.abspath(__file__))
@@ -65,6 +66,22 @@ def durum():
 
 def durum_yaz(d):
     json_yaz(DURUM, d)
+
+
+def kisa_yasak_gunler():
+    """Otomatik Shorts konmayacak günler {"YYYY-AA-GG"}: takvimdeki her uzun video günü (ek günler dahil) ve Flow
+    Shorts günleri. Haftanın uzun video günleri (marka.json yayin.gunler) ayrıca hafta günü olarak dışlanır.
+    Kural (1 Aralık 2026, kanal sahibi): uzun video ve Shorts aynı gün çıkmaz; günde en çok bir Shorts."""
+    g = set()
+    for slug, v in durum().get("videolar", {}).items():
+        if v.get("slot"):
+            g.add(v["slot"][:10])
+    for desen in ("yayin.json", "flow_kisa_yayin.json"):
+        for y_ in glob.glob(os.path.join(PROJELER, "*", desen)):
+            s_ = (json_oku(y_, {}) or {}).get("slot")
+            if s_:
+                g.add(str(s_)[:10])
+    return g
 
 
 def proje_dir(slug):
