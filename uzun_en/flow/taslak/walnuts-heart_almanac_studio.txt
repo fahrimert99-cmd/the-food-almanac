@@ -1,0 +1,9 @@
+VOICE: Charon
+MODE: FLOW VOICE
+SCENE 1 | ACTION: a heap of walnuts in a wooden bowl on a farmhouse table, shells crack open one by one, a small hourglass beside it with sand pouring, soft morning light, no person | NARRATION: Daily walnuts for two years. How far did LDL fall?
+SCENE 2 | ACTION: three small clay bowls slide into a row on the table, one with a few walnut halves, one half full, one heaped high, walnuts tumble into them, no person | NARRATION: Guess: about 4, about 20, or about 40 milligrams per deciliter?
+SCENE 3 | ACTION: the Almanac reader lifts the smallest bowl and nods, then turns the pages of a thick ledger by candlelight, the flame flickering, no other people anywhere | NARRATION: About 4. In 628 adults aged 63 to 79, LDL fell 4.3 points.
+SCENE 4 | ACTION: a long table fills with small bowls of walnuts appearing one after another, a brass balance scale beside them tilts slowly and settles level, no person | NARRATION: Pooled across 26 trials, walnut diets lowered LDL about 5.5, with no weight gain.
+SCENE 5 | ACTION: a pat of butter slides off a slice of toast and walnut halves roll into its place, steam rising from a teacup beside the plate, no person | NARRATION: Small but real, likely because walnut fats replace saturated fat on your plate.
+SCENE 6 | ACTION: the Almanac reader holds a brass magnifying glass over an open ledger whose pages turn by themselves, a small coin purse on the desk tips over and spills coins, no other people anywhere | NARRATION: These trials measured cholesterol, not heart attacks, and the WAHA trial was industry funded.
+SCENE 7 | ACTION: a bowl of potato chips slides away across a sunny kitchen table and a small handful of walnuts pours into a little bowl beside a cup of tea, curtains moving gently, no person | NARRATION: Swap a quarter cup for chips daily: a steady habit, not a quick fix.
