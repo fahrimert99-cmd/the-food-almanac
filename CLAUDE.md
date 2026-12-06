@@ -1,0 +1,69 @@
+# The Food Almanac: oturum başlangıç notu
+
+Bu dosya her yeni Claude oturumunda otomatik okunur. Kanal sahibi (Fahri Mert) işleri her oturumda baştan anlatmak
+zorunda kalmasın diye var. Bir iş bittiğinde ya da yeni bir karar alındığında **bu dosyayı güncelle** (bir satır yeter).
+Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
+
+## Kim, ne
+
+- Kullanıcıyla her zaman **Türkçe** konuş; kısa, somut, rakamlı. Teknik laf kalabalığı yok.
+- Kanal: **The Food Almanac** (@FoodAlmanacTV), İngilizce, kanıta dayalı gıda bilimi. Depo: `fahrimert99-cmd/the-food-almanac`.
+- Üretim tamamen GitHub Actions'ta otonom: senaryo → görsel → ses (Kokoro `am_michael`) → Remotion render → YouTube'a
+  zamanlanmış yükleme → Shorts → Reels. Saatlik iş akışı `uzun_en.yml`. Kod ve kurallar `uzun_en/` altında.
+- Yayın günleri: **Pazartesi, Çarşamba, Cuma 14:00 UTC** (17:00 TR). Canlı maraton: Çarşamba ve Cumartesi 17:47 UTC.
+
+## Değişmez kurallar (kullanıcı koydu)
+
+- **Kredi harcama yok.** Ücretsiz katmanlar ve abonelik OAuth'u dışında ücretli API kullanma. Ücretli bir şey önermeden sor.
+- **YouTube videolarını ve maraton kayıtlarını silme** (açık onay olmadan). Issue kapatma ve dal silme için de önce sor.
+- **Ses değişmez** (Kokoro Michael); ses klonuna geçiş kararı kullanıcıyla birlikte, onaysız değiştirme.
+- Make senaryosu `8110313`'e dokunma. Sırları (token, anahtar) asla yazdırma.
+- Commit ve PR'lerde model adı yazma (sistemin verdiği imza satırları hariç). Dosyalarda JSON'u minimal düzenle.
+- Senaryo kurallarını ve Shorts planını, kullanıcı istemedikçe değiştirme. Kural değişikliği önermeden önce sor.
+- **Shorts takvimi (1 Aralık 2026):** uzun video ve Flow Shorts günlerinde otomatik Shorts yok; günde en çok bir Shorts.
+- **Üretim DURDURULMUŞ** (`uzun_en/marka.json` → `uretim_durdur: true`, 23 Kasım 2026'dan beri), `uretim_tek: "yeni"` ile
+  gerektiğinde tek video üretilir. Yeniden başlatma ancak kullanıcı "başlat" derse.
+
+## Nasıl çalışılır (bu ortamda)
+
+- **GitHub:** `gh api` (REST) çalışır; GraphQL ve `gh pr` / `gh issue` / `gh workflow run` çalışmaz. Akış: dal
+  `claude/jolly-johnson-m92l9s` → `git push -qf` → `gh api -X POST repos/fahrimert99-cmd/the-food-almanac/pulls` →
+  `check-runs` ("kontrol" ×2) bitene kadar bekle → `gh api -X PUT .../pulls/N/merge -f merge_method=squash` →
+  `git fetch origin main && git reset --hard origin/main && git push -qf`. PR taslak açıldıysa önce
+  `gh api repos/.../pulls/N/ccr/ready_for_review`. Stop hook "unpushed commit" derse dalı main'e eşitleyip gönder.
+- **İş akışını elle çalıştırmak:** `gh workflow run` 403 verir; `uzun_en/calistir.json` içindeki `tetik` sayısını
+  artırıp PR ile main'e gönder. (Canlı: `uzun_en/canli/tetik.json`, analiz: `uzun_en/analiz/tetik.json`.)
+- Ön plandaki `sleep N; komut` engelli; `until` döngüsü ya da arka plan komutu kullan.
+- **Bu ortamdan yapılamayanlar:** Google Flow'a girmek (ağ + giriş), Google'a giriş yapmak, kullanıcının bilgisayarına
+  bağlanmak (Remote Control klasörleri bulut oturumlarına kapalı). Bunlar için kullanıcıdan dosya (MP4) iste.
+- Veri: YouTube Analytics 1–2 gün gecikmeli. Analiz çıktısı `uzun_en/analiz/*.json`.
+- Model: günlük işleri Sonnet yapar, danışman Opus 5.5 (kullanıcı seçti). Büyük ve riskli işlerden önce danışmana sor.
+
+## Bu ana kadar alınan kararlar ve öğrenilenler
+
+- **Senaryo yapısı (23 Kasım):** açılışta cevap verilmez (16 Kasım verisi: cevabı erken veren videolarda izleyicinin %70'i
+  30 sn'de çıktı). Zorunlu **merak haritası** (`merak`: soru, ac, cevap), en geç 2. dakikada ana soru cevaplanır, en çok 8
+  bölüm. Yeni yapı daha iyi sayıldı; ilk test videosu **chamomile-sleep** (1 Aralık'ta yayınlandı).
+- **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
+- Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
+  videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
+- **Gemini 3.8 Flash denendi, iptal** (Google sürekli 503 "yoğun"). Gemini yalnızca Claude kotası biterse yedek.
+- Gemini/Remotion/Flow dışı araç incelemeleri (auto-editor, cinecode, MoneyPrinterTurbo, Open Generative AI,
+  Heretic, reverse-api-engineer): kurulmadı; çoğu bizde zaten var ya da risk taşıyor. Yeniden önermeye gerek yok.
+- Flow Shorts: haftada bir, Cumartesi 17:00 UTC, kullanıcı Flow'da üretir (ya da MP4 gönderir), geri kalanı hat yapar.
+
+## Bekleyenler (güncel tut)
+
+1. **Ceviz Flow Shorts'u** (`walnuts-heart`): senaryo taslağı hazır (tahmin formatı, kanca `WALNUTS DAILY / LDL DROP?`).
+   Taslaklar: `uzun_en/flow/taslak/walnuts-heart_flow_kisa.json` (hazır JSON; `sure_sn` ve `uretim` MP4'ten sonra
+   doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:
+   `son_islem.py` → sürüme yükle → JSON'u `uzun_en/projeler/walnuts-heart/flow_kisa.json` olarak main'e koy → hat 19 Aralık
+   Cumartesi 17:00 UTC'ye zamanlar (o gün otomatik Shorts kaydırılır).
+2. **11 Aralık 2026, 12:17 TR: karşılaştırma analizi** (zamanlanmış görev `trig_01Fu45NVi9b2iiZyNedn1fxs`): chamomile-sleep
+   ilk 30 sn / 1 dk kalan oranı (eski videolar: sarımsak %9, yumurta %12, yulaf %50 ilk dakikada), 4 yenilenen kapağın
+   tıklanma oranı, aylık özet ve **ses kararı**. Aylık analiz görevi (`trig_01KpzunTgZdwxufFEt6HCBnr`) 1 Aralık için
+   kapatıldı; 11 Aralık görevi onu yeniden açar.
+3. **Make bağlantıları (Facebook/Instagram) 21 Aralık'tan önce yenilenecek.** Kullanıcıya hatırlat.
+4. Açık eski Shorts yükleme hataları: issue #341, #363, #370 (günlük tarama yeniden dener; kapatmadan önce sor).
+5. Kullanıcı bir bilgisayar almayı düşünüyor (RTX 5060 Ti'li masaüstü ~105–135 bin TL önerildi); karar onda.
+6. Yorum cevapları kullanıcı tarafından Studio'dan yazılıyor (otomatik cevap sistemi yok); istenirse taslak yaz.
