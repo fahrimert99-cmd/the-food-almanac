@@ -55,15 +55,16 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 ## Bekleyenler (güncel tut)
 
 1. **Ceviz Flow Shorts'u** (`walnuts-heart`): senaryo taslağı hazır (tahmin formatı, kanca `WALNUTS DAILY / LDL DROP?`).
-   Taslaklar: `uzun_en/flow/taslak/walnuts-heart_flow_kisa.json` (hazır JSON; `sure_sn` ve `uretim` MP4'ten sonra
+   (19 Aralık'ta MP4 gelmedi, o hafta Flow Shorts çıkmadı.) Taslaklar: `uzun_en/flow/taslak/walnuts-heart_flow_kisa.json` (hazır JSON; `sure_sn` ve `uretim` MP4'ten sonra
    doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:
    `son_islem.py` → sürüme yükle → JSON'u `uzun_en/projeler/walnuts-heart/flow_kisa.json` olarak main'e koy → hat 19 Aralık
    Cumartesi 17:00 UTC'ye zamanlar (o gün otomatik Shorts kaydırılır).
-2. **11 Aralık 2026, 12:17 TR: karşılaştırma analizi** (zamanlanmış görev `trig_01Fu45NVi9b2iiZyNedn1fxs`): chamomile-sleep
-   ilk 30 sn / 1 dk kalan oranı (eski videolar: sarımsak %9, yumurta %12, yulaf %50 ilk dakikada), 4 yenilenen kapağın
-   tıklanma oranı, aylık özet ve **ses kararı**. Aylık analiz görevi (`trig_01KpzunTgZdwxufFEt6HCBnr`) 1 Aralık için
-   kapatıldı; 11 Aralık görevi onu yeniden açar.
-3. **Make bağlantıları (Facebook/Instagram) 21 Aralık'tan önce yenilenecek.** Kullanıcıya hatırlat.
+2. **11 Aralık analizi geç geldi, 20 Aralık'ta yapıldı** (veri: `uzun_en/analiz/2026-12-15.json`; aylık görev 1 Ocak için
+   yeniden açıldı). Sonuç: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
+   1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
+   (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
+   **Yeni yapı kalsın mı / üretim yeniden başlasın mı / ses kararı: kullanıcıya sorulacak, henüz yanıt yok.**
+3. **ACİL: Make bağlantıları (Facebook/Instagram) 21 Aralık 2026'dan önce yenilenmeli** (kullanıcı yapar). 20 Aralık'ta hatırlatıldı; yapıldı mı sor.
 4. Açık eski Shorts yükleme hataları: issue #341, #363, #370 (günlük tarama yeniden dener; kapatmadan önce sor).
 5. Kullanıcı bir bilgisayar almayı düşünüyor (RTX 5060 Ti'li masaüstü ~105–135 bin TL önerildi); karar onda.
 6. Yorum cevapları kullanıcı tarafından Studio'dan yazılıyor (otomatik cevap sistemi yok); istenirse taslak yaz.
