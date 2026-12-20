@@ -41,9 +41,11 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 
 ## Bu ana kadar alınan kararlar ve öğrenilenler
 
-- **Senaryo yapısı (23 Kasım):** açılışta cevap verilmez (16 Kasım verisi: cevabı erken veren videolarda izleyicinin %70'i
-  30 sn'de çıktı). Zorunlu **merak haritası** (`merak`: soru, ac, cevap), en geç 2. dakikada ana soru cevaplanır, en çok 8
-  bölüm. Yeni yapı daha iyi sayıldı; ilk test videosu **chamomile-sleep** (1 Aralık'ta yayınlandı).
+- **Senaryo yapısı: ESKİ YAPIYA DÖNÜLDÜ (20 Aralık 2026, kullanıcı kararı).** 16 Kasım "cevapsız açılış" kuralı ve 23 Kasım
+  "merak haritası" (+ ana soru 2 dk, en çok 8 bölüm denetimi) kaldırıldı: `gorev/SENARYO.md` ve `araclar/proje_kontrol.py`
+  #354 öncesi hâline döndü (video bazında trafik analizi `analiz.py`'de duruyor). Sebep: ilk test videosu chamomile-sleep
+  zayıf çıktı (18 izlenme, 1. dakikada %8). Ayrıca `uretim_tek: "yeni"` aracı `plan.py`'de duruyor. Chamomile yayında kalır.
+  Yeni kural önermeden önce sor.
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
@@ -63,7 +65,7 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
    yeniden açıldı). Sonuç: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
    1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
    (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
-   **Yeni yapı kalsın mı / üretim yeniden başlasın mı / ses kararı: kullanıcıya sorulacak, henüz yanıt yok.**
+   Yeni yapı kalsın mı: kullanıcı **eski yapıya dön** dedi (yapıldı). Üretim durdurulmuş kalır; yeniden başlatma ve **ses kararı** hâlâ kullanıcıya sorulmadı.
 3. **ACİL: Make bağlantıları (Facebook/Instagram) 21 Aralık 2026'dan önce yenilenmeli** (kullanıcı yapar). 20 Aralık'ta hatırlatıldı; yapıldı mı sor.
 4. Açık eski Shorts yükleme hataları: issue #341, #363, #370 (günlük tarama yeniden dener; kapatmadan önce sor).
 5. Kullanıcı bir bilgisayar almayı düşünüyor (RTX 5060 Ti'li masaüstü ~105–135 bin TL önerildi); karar onda.

@@ -20,9 +20,7 @@ SAYI = re.compile(r"\d|\b(two|three|four|five|six|seven|eight|nine|ten|eleven|tw
                   r"sixty|seventy|eighty|ninety|hundred|thousand|percent|half|third|quarter|dozen)\b", re.I)
 ACILIS_AZAMI = 70   # ilk üç sahne (gorev/SENARYO.md: en çok 60 kelime; küçük pay)
 DOLGU = re.compile(r"here(?:'s| is) what the research (?:really )?(?:shows|says)|what does the (?:research|science) "
-                   r"(?:really |actually )?say|let'?s (?:take a look|find out|dive in)|you won'?t believe|shocking|"
-                   r"you(?:'ve| have) probably heard|here(?:'s| is) something worth knowing|"
-                   r"that(?:'s| is) the (?:finding|answer|verdict)", re.I)  # 16 Kasım 2026: kalıp giriş + erken cevap
+                   r"(?:really |actually )?say|let'?s (?:take a look|find out|dive in)|you won'?t believe|shocking", re.I)
 ABARTI_BUYUK = {"really", "never", "always", "stop", "warning", "danger", "what", "this", "does", "your", "eat", "now",
                 "must", "worst", "best", "truth", "secret", "every", "after", "before", "real", "happens"}
 NVIDIA_RISKLI = re.compile(r"\b(blood|gore|wound|anatomy|anatomical|cut-away|label|labels|callout|chart|diagram|text|"
@@ -37,53 +35,6 @@ def kahraman_payi(p):
     desen = re.compile(r"\b" + re.escape(k[:-1] if k.endswith("s") else k), re.I)   # tekil/çoğul ikisi de sayılır
     g = [s for s in p.get("sahneler", []) if s.get("tip", "gorsel") == "gorsel" and s.get("gorsel")]
     return sum(1 for s in g if desen.search(s["gorsel"])) / max(1, len(g))
-
-
-MERAK_ARALIK = 120          # sn: iki cevap (merak haritası) arası en çok; hedef 60–90 sn (gorev/SENARYO.md)
-MERAK_ILK = 120             # sn: açılıştaki ana soru en geç bu anda cevaplanır (karar 1–2. dakikada)
-BOLUM_AZAMI = 8             # yazım: 5–7 bölüm + Recap; papatya testinde 11 bölüm çıktı (YouTube bölüm listesi kalabalık)
-
-
-def merak_denetle(p, S, hiz):
-    """Merak haritası (`merak`): her soru bir sahnede açılır, daha sonraki bir sahnede cevaplanır; aynı anda en çok 2
-    açık soru; 1. soru açılışta (1–3) açılır; iki cevap arası ~2 dakikayı geçmez. Fikir: sarpstar/cinecode (MIT)."""
-    h = []
-    M = p.get("merak")
-    if not isinstance(M, list) or not 5 <= len(M) <= 10:
-        return ["merak: 5–10 soruluk merak haritası gerekli: [{\"soru\", \"ac\": sahne id, \"cevap\": sahne id}] (gorev/SENARYO.md)"]
-    ids = [s.get("id") for s in S]
-    bas, t = {}, 0.0                    # sahnenin başladığı tahmini saniye
-    for s in S:
-        bas[s.get("id")] = t
-        t += len(s.get("metin", "").split()) / hiz
-    recap = next((s.get("id") for s in S if (s.get("bolum") or "").strip().lower() == "recap"), ids[-1] if ids else 0)
-    for i, q in enumerate(M, 1):
-        a, c = q.get("ac"), q.get("cevap")
-        if not (q.get("soru") and a in bas and c in bas and a < c):
-            h.append(f"merak {i}: 'soru' ve geçerli sahne id'leri gerekli, cevap açılıştan sonra gelmeli (ac {a}, cevap {c})")
-    if h:
-        return h
-    ilk = min(M, key=lambda q: q["ac"])
-    if ilk["ac"] > 3:
-        h.append("merak: ilk soru açılışta (sahne 1–3) açılmalı")
-    elif bas[ilk["cevap"]] > MERAK_ILK:         # papatya testi (23 Kasım 2026): ana soru 2:42'de cevaplandı
-        h.append(f"merak: açılıştaki ana soru {bas[ilk['cevap']] / 60:.1f}. dakikada cevaplanıyor; en geç 2. dakikada "
-                 "(sahne ~16'dan önce) cevaplanmalı, sonra yeni bir soru açılır")
-    for sid in ids:
-        acik = [q["soru"] for q in M if q["ac"] <= sid < q["cevap"]]
-        if len(acik) > 2:
-            h.append(f"merak: {sid}. sahnede {len(acik)} soru aynı anda açık; en çok 2 (izleyici kaybolur)")
-            break
-    if any(q["cevap"] >= recap for q in M):
-        h.append("merak: her soru özetten (Recap) önce cevaplanmalı")
-    zaman = sorted(bas[q["cevap"]] for q in M) + [bas[recap]]
-    onceki = 0.0
-    for z in zaman:
-        if z - onceki > MERAK_ARALIK:
-            h.append(f"merak: {onceki / 60:.1f}. ile {z / 60:.1f}. dakika arası hiçbir soru cevaplanmıyor "
-                     f"({z - onceki:.0f} sn); her 60–90 saniyede bir cevap ya da ters köşe gelmeli")
-        onceki = z
-    return h
 
 
 def denetle(slug, asgari_dk=None, yazim=False):
@@ -215,16 +166,12 @@ def denetle(slug, asgari_dk=None, yazim=False):
                      "açılışlı videolarda izleyicinin yarısı ilk dakikada çıktı (analiz 9 Kasım 2026)")
         dolgu = DOLGU.search(" ".join(x.get("metin", "") for x in acik3))
         if dolgu:
-            h.append(f"açılış: soruyu tekrarlayan/abartan dolgu yok ('{dolgu.group(0)}'); cevabı açılışta vermeyin, gerilim kurun (gorev/SENARYO.md)")
+            h.append(f"açılış: soruyu tekrarlayan/abartan dolgu yok ('{dolgu.group(0)}'); doğrudan bulguya girin")
         if any(x.get("tip") == "kart" for x in acik3):
             h.append("açılış: ilk üç sahnede yazı kartı ('kart') olmaz; hepsi görselli sahne olmalı")
         if S and re.match(r"\s*(picture|imagine|think about|let'?s start|have you ever)\b", S[0].get("metin", ""), re.I):
             h.append("açılış: ilk cümle sahne kurmamalı ('Picture…', 'Imagine…'); izleyicinin kendi durumuna ya da "
                      "çarpıcı bulguya doğrudan girmeli (1. videoda izleyicilerin %73'ü ilk 30 saniyede çıktı)")
-    if yazim and len(bolumler) > BOLUM_AZAMI:
-        h.append(f"en çok {BOLUM_AZAMI} bölüm ('bolum' alanı, Recap dahil) olmalı (şu an {len(bolumler)}); 5–7 bölüm + Recap")
-    if yazim:
-        h += merak_denetle(p, S, MOTOR_KELIME_SN.get(p.get("ses_motoru") or m.get("ses_motoru", "piper"), KELIME_SN))
     pay = kahraman_payi(p)
     if pay is not None and pay < 0.45:
         h.append(f"kahraman '{p['kahraman']}' görselli sahnelerin yalnızca %{pay * 100:.0f}'inde; en az yarısının "
