@@ -135,19 +135,11 @@ Aim for about 1,650–1,800 narration words, which is about 10.5–11.5 minutes 
    earn the next one. The validator now rejects a cold open over about 60 words, filler such as "here is what the
    research shows" or "let's take a look", and any `kart` in scenes 1–3.
    - Scene 1 has a `bolum` (the first chapter title).
-   - **Do not give away the verdict in the cold open.** Data from 16 November 2026: on the two videos whose cold
-     open answered the title's question in the first or second sentence ("no clear extra risk", "nearly nine points…
-     That is the finding"), about 70% of viewers had left by 30 seconds and over 90% by one minute. Viewers who get the
-     answer in 15 seconds have no reason to stay. The clear verdict comes at the end of the key-study chapter, about
-     1–2 minutes in, never in scenes 1–3.
-   - The very first sentence goes straight in: a surprising, concrete fact or a real conflict between studies. Never
-     open with scene-setting ("Picture…", "Imagine…"). Vary the first sentence from video to video; do not use the
-     worn patterns "If you …, you've probably heard …" or "here is something worth knowing".
-   - Scene 1 gives one concrete, cited number that creates tension rather than settling the question, for example
-     two large studies that seem to disagree, or a big number with a catch ("A review of 20 trials found garlic lowered
-     blood pressure. But the people who gained the most were not who you'd expect.").
-   - Scene 2 opens the curiosity gap: the twist, the condition or the catch that the video resolves, still without
-     the final answer.
+   - The very first sentence goes straight in: it speaks to the viewer's own situation ("If you eat eggs most
+     mornings, …") or states the surprising finding. Never open with scene-setting ("Picture…", "Imagine…").
+   - Scene 1 gives the concrete, cited finding with its number: what was studied, in whom, and what changed.
+   - Scene 2 opens a curiosity gap: the twist, the condition or the catch that the video resolves ("But it only
+     worked for one group, and most people get the dose wrong.").
    - Scene 3 promises the specific practical payoff the viewer gets by the end, for example "By the end, you'll know
      when to start walking and how long is enough." The video must deliver it.
    - No filler that restates the question ("So what does the research really say? Let's take a look."). No hype ("you
@@ -157,7 +149,7 @@ Aim for about 1,650–1,800 narration words, which is about 10.5–11.5 minutes 
      "This is The Food Almanac. Let's start with what's actually inside an oat." The validator requires the channel
      name in the first 8 scenes.
    - Do not use a separate "Welcome" title card: a text-only card at about 30 seconds is where viewers were leaving.
-3. **5–7 chapters** (at most 8 scenes with `bolum` in total, the Recap included; the validator rejects more). Each chapter's first scene has `bolum` (at most 40 characters). Most chapters open with a `kart` scene whose `ust` is a short kicker ("THE EXPERIMENT", "INSIDE YOUR BODY", "THE HONEST PART", "HOW TO USE IT"). A good arc:
+3. **5–7 chapters.** Each chapter's first scene has `bolum` (at most 40 characters). Most chapters open with a `kart` scene whose `ust` is a short kicker ("THE EXPERIMENT", "INSIDE YOUR BODY", "THE HONEST PART", "HOW TO USE IT"). A good arc:
    - the basics: what the thing is and how it works in the body, in plain language;
    - the key study or studies: what was done and what was found, with one `grafik` scene of real numbers;
    - the mechanism: why it might work;
@@ -166,25 +158,10 @@ Aim for about 1,650–1,800 narration words, which is about 10.5–11.5 minutes 
 4. **Forward references.** Once or twice in the middle of the video, point briefly to something specific that comes
    later, for example "In the practical part, there's one timing detail that changes how well this works." Every
    forward reference must be paid off later in the video. Never promise something the video doesn't deliver.
-5. **Curiosity map (`merak`, required).** Plan the questions that keep the viewer watching before you write the
-   scenes, and record them as a top-level list: `[{"soru": "Why did the gluten-free group gain weight?", "ac": 2,
-   "cevap": 12}, …]`, where `ac` is the scene that raises the question and `cevap` the scene that answers it.
-   Channel data shows most viewers leave in the first minute; a question the video still owes them is what keeps them.
-   - 5–10 questions. The first one opens in the cold open (scenes 1–3); its answer is the verdict, 1–2 minutes in.
-     The validator rejects it if that answer comes later than 2 minutes (about scene 16); open a new question then.
-   - At most two questions open at the same time.
-   - A payoff (an answer, a reveal or a reversal) at least every 60–90 seconds. The validator rejects a gap of more
-     than about 2 minutes between answers (it counts about 2.59 words per second), and any question answered at or
-     after the Recap.
-   - Plant, don't tell: raise each question with a concrete detail or a single image, not an information block that
-     answers it early. Never answer a question before the viewer has had time to want the answer.
-   - Your forward references (point 4) are questions in this map too.
-   - Every question in the map must really be asked in its `ac` scene and really be answered in its `cevap` scene.
-   (Idea adapted from the open-source cinecode project, sarpstar/cinecode, MIT.)
-6. **Recap.**
+5. **Recap.**
    - A `kart` scene with `"bolum": "Recap"`, `kart.ust` "THE TAKEAWAY", and narration "Let's recap."
    - Then 3–4 recap scenes.
-7. **Last scene: outro card.** Use this exact pattern:
+6. **Last scene: outro card.** Use this exact pattern:
    - narration: "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one."
    - `kart`: `{"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}`
 
@@ -237,7 +214,6 @@ Aim for about 1,650–1,800 narration words, which is about 10.5–11.5 minutes 
   hashtags, no advice, no claims about the channel (such as "I read every comment").
 - `kahraman`: only for videos about one food or drink. The hero food in one or two lowercase words, exactly as written in
   the `gorsel` descriptions (for example `"garlic"`, `"oats"`, `"beet juice"`). Omit it for habit or myth topics.
-- `merak`: the curiosity map, as described in Step 3.
 - `etiketler`: 8–12 search tags in lowercase.
 - `seslendirme_duzelt`: pronunciation fixes for the voice only. Example: `{"HbA1c": "H B A 1 C", "GLP-1": "G L P 1"}`. Spell out acronyms the voice would read wrongly.
 
@@ -254,7 +230,7 @@ Aim for about 1,650–1,800 narration words, which is about 10.5–11.5 minutes 
 - **Credit.** When you describe a study, credit the researchers or the institution.
 
 ## Before you finish
-Check your own work against the rules: scene ids, required fields, chapter count (at least 4 scenes with `bolum`), word count, and the curiosity map (scene ids, at most two open questions, an answer every 60–90 seconds).
+Check your own work against the rules: scene ids, required fields, chapter count (at least 4 scenes with `bolum`), and word count.
 - The workflow runs `uzun_en/araclar/proje_kontrol.py` afterwards.
 - An independent fact-checker then verifies every claim against your sources.
 
