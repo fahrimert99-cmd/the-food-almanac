@@ -48,6 +48,9 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   #354 öncesi hâline döndü (video bazında trafik analizi `analiz.py`'de duruyor). Sebep: ilk test videosu chamomile-sleep
   zayıf çıktı (18 izlenme, 1. dakikada %8). Ayrıca `uretim_tek: "yeni"` aracı `plan.py`'de duruyor. Chamomile yayında kalır.
   Yeni kural önermeden önce sor.
+- **how-much-protein kapağı (21 Aralık 2026, kullanıcı seçti):** elle yapılmış "RDA TOO LOW?" kapağı repoya `projeler/how-much-protein/kapak_yt.jpg`
+  olarak konuldu (repo dosyası önceliklidir; `kapak_yenile.py` çalıştırılırsa ezilir). Ölçüm: `kapak_etkisi.py --proje how-much-protein
+  --tarih 2026-12-22` (öncesi %1,8 tıklanma, 2.366 gösterim). 23 Kasım şablonu eskisinden kötü çıkmadı (%1,98 vs %1,62).
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
