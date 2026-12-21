@@ -51,6 +51,10 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 - **how-much-protein kapağı (21 Aralık 2026, kullanıcı seçti):** elle yapılmış "RDA TOO LOW?" kapağı repoya `projeler/how-much-protein/kapak_yt.jpg`
   olarak konuldu (repo dosyası önceliklidir; `kapak_yenile.py` çalıştırılırsa ezilir). Ölçüm: `kapak_etkisi.py --proje how-much-protein
   --tarih 2026-12-22` (öncesi %1,8 tıklanma, 2.366 gösterim). 23 Kasım şablonu eskisinden kötü çıkmadı (%1,98 vs %1,62).
+- **Kapak denemesi (21 Aralık 2026):** yayın öncesi 3 videoya farklı kapak fikri: cooking-and-vegetable-nutrients = mevcut şablon (kontrol),
+  dark-chocolate-heart = soru ("GOOD FOR YOUR HEART?"), cooling-rice-resistant-starch = dev sayı ("–18% COOLED RICE?"). Elle yapılmış
+  `kapak_yt.jpg` repo dosyaları (öncelikli). Değerlendirme: yayından ~10 gün sonra `kapak_etkisi.py --proje SLUG --ilk 7` ile üçünün ilk 7 gün
+  tıklanma oranını kıyasla (referans: yeni videolar %1–2; protein %1,8). Örnek küçük, kesin hüküm verme.
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.

@@ -5,6 +5,7 @@
 
   python3 uzun_en/araclar/kapak_etkisi.py --proje garlic-blood-pressure --tarih 2026-11-17
   python3 uzun_en/araclar/kapak_etkisi.py --video 5QYM4NhE2b8 --tarih 2026-11-17 [--gun 14]
+  python3 uzun_en/araclar/kapak_etkisi.py --proje dark-chocolate-heart --ilk 7   # yayından sonraki ilk 7 gün (videolar arası kıyas)
 
 --tarih değişikliğin gününden sonraki ilk tam gündür (o günden itibaren "sonra" sayılır). --gun: her iki tarafta en çok
 kaç gün bakılacağı (varsayılan 14). Tıklanma oranı gösterim ağırlıklı ortalamadır. YouTube verisi 1–3 gün gecikir.
@@ -32,7 +33,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--proje")
     ap.add_argument("--video")
-    ap.add_argument("--tarih", required=True, help="YYYY-AA-GG")
+    ap.add_argument("--tarih", help="YYYY-AA-GG (değişiklik günü; --ilk ile kullanılmaz)")
+    ap.add_argument("--ilk", type=int, help="verinin ilk N gününün gösterim ve tıklanma oranı (yeni yayınlanan videoları kıyaslamak için)")
     ap.add_argument("--gun", type=int, default=14)
     a = ap.parse_args()
     vid = a.video
@@ -43,6 +45,16 @@ def main():
     veri = (O.json_oku(DOSYA, {}) or {}).get("video", {})
     if vid not in veri:
         sys.exit(f"{vid} için günlük veri yok (dosya: {os.path.relpath(DOSYA, O.REPO)}); analiz bir kez çalışmalı")
+    if a.ilk:
+        gunler = veri[vid]
+        ilk = sorted(gunler)[:a.ilk]
+        g = sum(gunler[k]["g"] for k in ilk)
+        c = sum(gunler[k]["g"] * (gunler[k]["c"] or 0) for k in ilk) / g if g else None
+        print(f"{vid} | ilk {len(ilk)} gün ({ilk[0] if ilk else '-'}..{ilk[-1] if ilk else '-'}): {g} gösterim, tıklanma "
+              f"{'-' if c is None else '%' + format(c * 100, '.1f')}")
+        return
+    if not a.tarih:
+        sys.exit("--tarih ya da --ilk gerekli")
     (g0, c0, n0), (g1, c1, n1) = tara(veri[vid], a.tarih.replace("-", ""), a.gun)
     f = lambda c: "-" if c is None else f"%{c * 100:.1f}"                              # noqa: E731
     print(f"{vid} | değişiklik {a.tarih}")
