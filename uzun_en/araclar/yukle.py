@@ -506,7 +506,7 @@ def kisa_yorum_bekleyenler(simdi):
     for slug in O.durum()["videolar"]:
         for kyol in sorted(glob.glob(os.path.join(O.proje_dir(slug), "kisa*_yayin.json"))):
             k = O.json_oku(kyol, {}) or {}
-            if k.get("video_id") and k.get("slot") and not k.get("yorum_tamam") \
+            if k.get("video_id") and k.get("slot") and not k.get("yorum_tamam") and not k.get("silindi") \
                     and dt.datetime.fromisoformat(k["slot"].replace("Z", "+00:00")) <= simdi:
                 out.append((slug, kyol, k))
     return out
