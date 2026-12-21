@@ -37,6 +37,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 - **Bu ortamdan yapılamayanlar:** Google Flow'a girmek (ağ + giriş), Google'a giriş yapmak, kullanıcının bilgisayarına
   bağlanmak (Remote Control klasörleri bulut oturumlarına kapalı). Bunlar için kullanıcıdan dosya (MP4) iste.
 - Veri: YouTube Analytics 1–2 gün gecikmeli. Analiz çıktısı `uzun_en/analiz/*.json`.
+  Günlük gösterim ve tıklanma oranı (video × gün) kümülatif `uzun_en/analiz/gunluk_gosterim.json`'da birikir; kapak ya da
+  başlık etkisini ölçmek için `python3 uzun_en/araclar/kapak_etkisi.py --proje SLUG --tarih YYYY-AA-GG` (önce/sonra).
 - Model: günlük işleri Sonnet yapar, danışman Opus 5.5 (kullanıcı seçti). Büyük ve riskli işlerden önce danışmana sor.
 
 ## Bu ana kadar alınan kararlar ve öğrenilenler

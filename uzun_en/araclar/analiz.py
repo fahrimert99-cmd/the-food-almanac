@@ -101,6 +101,39 @@ def rakip(yt, handle, en_cok=50):
         return {"hata": str(e)[:500]}
 
 
+GUNLUK_DOSYA = "gunluk_gosterim.json"      # kümülatif: video -> gün -> gösterim ve tıklama oranı (kapak/başlık etkisini ölçmek için)
+
+
+def gun_topla(birikim, satir):
+    """Reporting API CSV satırını {video: {gün: [gösterim, gösterim×tıklama]}} içine ekler (ülke satırları toplanır)."""
+    v, d = satir.get("video_id"), satir.get("date", "")
+    if not v or not d:
+        return
+    g = float(satir.get("video_thumbnail_impressions") or 0)
+    o = float(satir.get("video_thumbnail_impressions_ctr") or 0)
+    x = birikim.setdefault(v, {}).setdefault(d, [0.0, 0.0])
+    x[0] += g
+    x[1] += g * o
+
+
+def gun_ozet(birikim):
+    return {v: {d: {"g": int(x[0]), "c": round(x[1] / x[0], 4) if x[0] else None} for d, x in sorted(g.items())}
+            for v, g in birikim.items()}
+
+
+def gunluk_birlestir(yeni, klasor):
+    """Günlük gösterim verisini kümülatif dosyaya yazar: aynı günün verisi yenisiyle değişir, eski günler kalır
+    (Reporting API raporlarını yalnızca sınırlı süre tutar)."""
+    yol = os.path.join(klasor, GUNLUK_DOSYA)
+    mevcut = O.json_oku(yol, {}) or {}
+    tum = mevcut.get("video", {})
+    for v, gunler in yeni.items():
+        tum.setdefault(v, {}).update(gunler)
+    O.json_yaz(yol, {"not": "video_id -> YYYYMMDD -> {g: gösterim, c: tıklama oranı (gösterim ağırlıklı)}. "
+                            "Ölçmek için: uzun_en/araclar/kapak_etkisi.py", "video": tum})
+    return sum(len(g) for g in tum.values())
+
+
 def gosterim(kimlik, ids, bas):
     """Gösterim ve tıklama oranı (Analytics API vermez): Reporting API'nin günlük 'channel_reach_basic_a1' raporları.
     İlk çalıştırmada rapor işi oluşturulur; YouTube ilk raporları birkaç gün içinde üretir."""
@@ -124,7 +157,7 @@ def gosterim(kimlik, ids, bas):
             g_ = rp.get("startTime", "")[:10]
             if g_ >= bas and rp.get("createTime", "") >= son.get(g_, {}).get("createTime", ""):
                 son[g_] = rp
-        video, ulke, gunler = {}, {}, set()
+        video, ulke, gunler, gunluk = {}, {}, set(), {}
         for rp in son.values():
             # Ücretsiz katman dakikada sınırlı istek kabul eder (29 Kasım 2026: 45 günlük rapor arka arkaya
             # indirilince 429). İndirmeler arasında kısa bekleme; 429'da dakikanın dolmasını bekleyip tekrar dene.
@@ -146,6 +179,7 @@ def gosterim(kimlik, ids, bas):
             for satir in csv.DictReader(io.StringIO(tampon.getvalue().decode("utf-8"))):
                 if satir.get("video_id") not in ids:
                     continue
+                gun_topla(gunluk, satir)
                 g = float(satir.get("video_thumbnail_impressions") or 0)
                 o = float(satir.get("video_thumbnail_impressions_ctr") or 0)
                 gunler.add(satir.get("date", ""))
@@ -157,7 +191,7 @@ def gosterim(kimlik, ids, bas):
                               "tiklama_orani": round(v["tiklama"] / v["gosterim"], 4) if v["gosterim"] else None}
                           for k, v in sorted(d.items(), key=lambda kv: -kv[1]["gosterim"])}
         return {"rapor_sayisi": len(raporlar), "gunler": sorted(gunler), "video": ozet(video),
-                "ulke": dict(list(ozet(ulke).items())[:25]),
+                "ulke": dict(list(ozet(ulke).items())[:25]), "_gunluk": gun_ozet(gunluk),
                 "not": "tiklama_orani, YouTube'un CSV'deki video_thumbnail_impressions_ctr birimiyle gösterim ağırlıklı ortalamadır"}
     except Exception as e:  # noqa: BLE001
         return {"hata": str(e)[:500]}
@@ -219,6 +253,9 @@ def main():
         } for v in yayinda}
 
         R["gosterim"] = gosterim(kimlik, {v["id"] for v in vs}, bas)
+        gun = R["gosterim"].pop("_gunluk", None)          # rapora girmez, kümülatif dosyaya gider
+        if gun:
+            print(f"günlük gösterim dosyası: {gunluk_birlestir(gun, CIKTI)} video-gün")
 
     # Shorts: ayrı bölüm (kanal izlenmesinin çoğu buradan geliyor)
     ks = kisalar()
