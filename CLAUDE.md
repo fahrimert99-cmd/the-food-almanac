@@ -75,7 +75,7 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
    1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
    (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
    Yeni yapı kalsın mı: kullanıcı **eski yapıya dön** dedi (yapıldı). Üretim durdurulmuş kalır; yeniden başlatma ve **ses kararı** hâlâ kullanıcıya sorulmadı.
-3. **ACİL: Make bağlantıları (Facebook/Instagram) 21 Aralık 2026'dan önce yenilenmeli** (kullanıcı yapar). 20 Aralık'ta hatırlatıldı; yapıldı mı sor.
+3. Make bağlantıları (Facebook/Instagram): kullanıcı 21 Aralık 2026'da "gerek yok" dedi, yenilenmeyecek. Hatırlatma. Reels/Facebook paylaşım hataları beklenen sonuçtur, kullanıcıya hata diye sunma.
 4. Açık eski Shorts yükleme hataları: issue #341, #363, #370 (günlük tarama yeniden dener; kapatmadan önce sor).
 5. Kullanıcı bir bilgisayar almayı düşünüyor (RTX 5060 Ti'li masaüstü ~105–135 bin TL önerildi); karar onda.
 6. Yorum cevapları kullanıcı tarafından Studio'dan yazılıyor (otomatik cevap sistemi yok); istenirse taslak yaz.
