@@ -72,8 +72,9 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
    `son_islem.py` → sürüme yükle → JSON'u `uzun_en/projeler/walnuts-heart/flow_kisa.json` olarak main'e koy → hat 19 Aralık
    Cumartesi 17:00 UTC'ye zamanlar (o gün otomatik Shorts kaydırılır).
 2. **11 Aralık analizi geç geldi, 20 Aralık'ta yapıldı** (veri: `uzun_en/analiz/2026-12-15.json`).
-   **Aylık analiz görevi 22 Aralık 2026'da yeniden kuruldu** (`trig_01DQ8gFbTP43CqiXznoPsB89`; eskisi hesapta yoktu): her ayın 7'si
-   09:34 TR, ilki 7 Ocak 2027 (aylık karşılaştırma + üç kapak denemesi + ses kararının verileri). 20 Aralık sonucu: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
+   **Aylık analiz görevi 22 Aralık 2026'da yeniden kuruldu** (`trig_01EqAJ6BhfFyXrmLLvsPNQqn`; eskisi hesapta yoktu): her ayın 7'si
+   09:34 TR, ilki 7 Ocak 2027 (aylık karşılaştırma + üç kapak denemesi + ses kararının verileri). "The Food Almanac aylık analiz
+   (arşivlemeyin)" oturumunda çalışır: her seferinde yeni oturum açan görev depoya yazamıyor (403, denendi). 20 Aralık sonucu: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
    1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
    (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
    Yeni yapı kalsın mı: kullanıcı **eski yapıya dön** dedi (yapıldı). Üretim durdurulmuş kalır; yeniden başlatma ve **ses kararı** hâlâ kullanıcıya sorulmadı.
