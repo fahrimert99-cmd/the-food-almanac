@@ -50,7 +50,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   Yeni kural önermeden önce sor.
 - **how-much-protein kapağı (21 Aralık 2026, kullanıcı seçti):** elle yapılmış "RDA TOO LOW?" kapağı repoya `projeler/how-much-protein/kapak_yt.jpg`
   olarak konuldu (repo dosyası önceliklidir; `kapak_yenile.py` çalıştırılırsa ezilir). Ölçüm: `kapak_etkisi.py --proje how-much-protein
-  --tarih 2026-12-22` (öncesi %1,8 tıklanma, 2.366 gösterim). 23 Kasım şablonu eskisinden kötü çıkmadı (%1,98 vs %1,62).
+  --tarih 2026-12-22 --gun 60` (öncesi %1,8 tıklanma, 2.366 gösterim; `--gun` verilmezse "önce" yalnızca 57 gösterim). Video artık
+  günde 3–4 kez gösteriliyor, 300 gösterim ~3 ay sürer. 23 Kasım şablonu eskisinden kötü çıkmadı (%1,98 vs %1,62).
 - **Kapak denemesi (21 Aralık 2026):** yayın öncesi 3 videoya farklı kapak fikri: cooking-and-vegetable-nutrients = mevcut şablon (kontrol),
   dark-chocolate-heart = soru ("GOOD FOR YOUR HEART?"), cooling-rice-resistant-starch = dev sayı ("–18% COOLED RICE?"). Elle yapılmış
   `kapak_yt.jpg` repo dosyaları (öncelikli). Değerlendirme: yayından ~10 gün sonra `kapak_etkisi.py --proje SLUG --ilk 7` ile üçünün ilk 7 gün
@@ -70,12 +71,17 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
    doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:
    `son_islem.py` → sürüme yükle → JSON'u `uzun_en/projeler/walnuts-heart/flow_kisa.json` olarak main'e koy → hat 19 Aralık
    Cumartesi 17:00 UTC'ye zamanlar (o gün otomatik Shorts kaydırılır).
-2. **11 Aralık analizi geç geldi, 20 Aralık'ta yapıldı** (veri: `uzun_en/analiz/2026-12-15.json`; aylık görev 1 Ocak için
-   yeniden açıldı). Sonuç: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
+2. **11 Aralık analizi geç geldi, 20 Aralık'ta yapıldı** (veri: `uzun_en/analiz/2026-12-15.json`).
+   **Aylık analiz görevi 22 Aralık 2026'da yeniden kuruldu** (`trig_01EqAJ6BhfFyXrmLLvsPNQqn`; eskisi hesapta yoktu): her ayın 7'si
+   09:34 TR, ilki 7 Ocak 2027 (aylık karşılaştırma + üç kapak denemesi + ses kararının verileri). "The Food Almanac aylık analiz
+   (arşivlemeyin)" oturumunda çalışır: her seferinde yeni oturum açan görev depoya yazamıyor (403, denendi). 20 Aralık sonucu: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
    1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
    (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
    Yeni yapı kalsın mı: kullanıcı **eski yapıya dön** dedi (yapıldı). Üretim durdurulmuş kalır; yeniden başlatma ve **ses kararı** hâlâ kullanıcıya sorulmadı.
 3. Make bağlantıları (Facebook/Instagram): kullanıcı 21 Aralık 2026'da "gerek yok" dedi, yenilenmeyecek. Hatırlatma. Reels/Facebook paylaşım hataları beklenen sonuçtur, kullanıcıya hata diye sunma.
-4. Açık eski Shorts yükleme hataları: issue #341, #363, #370 (günlük tarama yeniden dener; kapatmadan önce sor).
+4. Eski Shorts yükleme hataları: issue #339, #341, #363 çözüldü (Shorts'lar sonradan yüklendi), kapatmak için kullanıcı onayı bekleniyor.
+   #370 (gluten-free-healthier 1) açık: üretim durdurulmuşken günlük tarama yeniden denemez.
 5. Kullanıcı bir bilgisayar almayı düşünüyor (RTX 5060 Ti'li masaüstü ~105–135 bin TL önerildi); karar onda.
 6. Yorum cevapları kullanıcı tarafından Studio'dan yazılıyor (otomatik cevap sistemi yok); istenirse taslak yaz.
+7. **Canlı maraton geç başlıyor** (22 Aralık 2026'da bulundu): GitHub zamanlayıcısı yüzünden son 11 maraton 17:47 UTC'den 3,5–26 saat
+   sonra başladı. Ücretsiz düzeltme kullanıcıya önerildi, yanıt bekleniyor.
