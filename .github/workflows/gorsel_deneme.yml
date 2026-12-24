@@ -1,0 +1,48 @@
+name: Gorsel Deneme (The Food Almanac)
+# NVIDIA görsel modeli denemesi: uzun_en/gorsel_deneme.json'daki modeli bir projenin sahne tarifleriyle dener, mevcut
+# görsellerle yan yana levha yapar ve 'gorsel-deneme' ön-sürümüne yükler. Üretim hattına ve projelere dokunmaz.
+# Tetik: claude/** dalında gorsel_deneme.json içindeki "tetik" artırılıp gönderilir (main'e gerek yok).
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [uzun_en/gorsel_deneme.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gorsel-deneme
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  deneme:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Bağımlılıklar
+        run: pip install -q -r requirements.txt
+      - name: Modeli dene
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: |
+          SLUG=$(python3 -c "import json;print(json.load(open('uzun_en/gorsel_deneme.json'))['proje'])")
+          mkdir -p /tmp/mevcut && gh release download "uzun-en-$SLUG" --dir /tmp/mevcut --pattern '*.jpg' || true
+          python3 uzun_en/araclar/gorsel_deneme.py /tmp/deneme /tmp/mevcut
+      - name: Sürüme yükle
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view gorsel-deneme >/dev/null 2>&1 || gh release create gorsel-deneme --prerelease --latest=false \
+            --title "Görsel model denemeleri" --notes "NVIDIA görsel modeli karşılaştırması. Üretimde kullanılmaz."
+          ls -la /tmp/deneme
+          gh release upload gorsel-deneme /tmp/deneme/* --clobber

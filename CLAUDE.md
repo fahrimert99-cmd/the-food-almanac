@@ -62,6 +62,11 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 - **3 boyutlu Shorts denemesi (Three.js):** kullanıcı "şimdi yapma, bekle" dedi. Kod `uzun_en/deneme_3d/`; yayınlanmadı. İstenmeden önerme.
 - **Ses ortamı kilitli (24 Aralık 2026):** torch 2.16.0 Kokoro'yu bozunca sürümler `uzun_en/ses_kilit.txt` (+ iş akışında `torch==2.15.0`) ile
   sabitlendi. Yükseltmeden önce `ses_ornek.yml` ile dene. `kisa_durdur` hattın kendi başlattığı Shorts'ları da durdurur.
+- **Görsel kaynağı (24 Aralık 2026):** NVIDIA `flux.1-dev` 6 Aralık'ta kapandı (HTTP 410); görseller yalnızca 2 ücretsiz Cloudflare hesabından
+  geliyor, günde ~3 uzun videoya yetiyor (kota 03:00 TR'de yenilenir, hat kendisi bekleyip sürdürür). NVIDIA'nın yeni modeli
+  `flux.2-klein-4b` denendi: anahtar ve 1344x768 kabul ediliyor, 3–5 sn, ama 19 Aralık'tan beri herkeste her tarifi filtreleyip siyah görsel
+  veriyor (NVIDIA arızası); hatta eklenmedi. Yeniden denemek için `uzun_en/gorsel_deneme.json` → `tetik` (claude/ dalında). Düzelirse
+  `nvidia_gorsel.py`: `seed` gönderilmez, adım 4, tarif en çok 800 karakter (kapak ve dikey tarifler uzun, kısaltılmalı).
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
