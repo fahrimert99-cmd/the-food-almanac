@@ -6,7 +6,7 @@ sahne tarifleriyle denenir; sürümdeki mevcut (Cloudflare) görsellerle yan yan
 Önce modelin kabul ettiği boyut ve adım sayısı bulunur (hata gövdesi yazdırılır), sonra görseller hattaki gibi iki
 iş parçacığıyla üretilir. Kullanım: gorsel_deneme.py CIKTI_KLASORU [MEVCUT_GORSELLER_KLASORU]
 """
-import concurrent.futures as cf, json, os, sys, time, urllib.error, urllib.request
+import concurrent.futures as cf, hashlib, json, os, sys, time, urllib.error, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gorsel as G  # noqa: E402
@@ -15,8 +15,24 @@ import ortak as O  # noqa: E402
 from PIL import Image  # noqa: E402
 
 
+YASAK_ALAN = set()      # modelin "Extra inputs are not permitted" dediği alanlar: sonraki isteklerde gönderilmez
+
+
 def iste(model, govde, timeout=180):
-    """(durum, görsel baytları | None, açıklama, saniye)"""
+    """(durum, görsel baytları | None, açıklama, saniye). Modelin reddettiği alanlar çıkarılıp yeniden denenir."""
+    while True:
+        r = _iste({k: v for k, v in govde.items() if k not in YASAK_ALAN}, model, timeout)
+        try:
+            yeni = {d["loc"][-1] for d in json.loads(r[2])["detail"] if d["type"] == "extra_forbidden"} if r[0] == 422 else set()
+        except Exception:
+            yeni = set()
+        if not yeni - YASAK_ALAN:
+            return r
+        YASAK_ALAN.update(yeni)
+        print(f"model bu alanları kabul etmiyor: {sorted(yeni)}")
+
+
+def _iste(govde, model, timeout):
     hdr = {"Content-Type": "application/json", "Accept": "application/json", "Authorization": f"Bearer {NA._anahtar()}"}
     t = time.time()
     try:
@@ -44,7 +60,7 @@ def main():
     rapor = {"model": model, "yoklama": [], "gorseller": []}
 
     # 1) Kabul edilen boyut ve adım
-    secim = None
+    secim, ilk = None, None
     for w, h in ayar["boyutlar"]:
         for adim in ayar["adimlar"]:
             govde = {"prompt": hedefler[sahneler[0]], "width": w, "height": h, "seed": 0}
@@ -54,6 +70,7 @@ def main():
             print(f"yoklama {w}x{h} adım {adim}: HTTP {kod}, {sn:.1f} sn, {not_}")
             rapor["yoklama"].append({"boyut": [w, h], "adim": adim, "kod": kod, "sn": round(sn, 1), "not": not_})
             if ham:
+                ilk = hashlib.sha1(ham).hexdigest()
                 secim = (w, h, adim)
                 break
             if kod in (401, 402, 403, 404, 410):
@@ -76,6 +93,8 @@ def main():
         kod, ham, not_, sn = iste(model, govde)
         yol, boyut, bos = os.path.join(cikti, f"yeni_{ad}.jpg"), None, None
         if ham:
+            if ad == sahneler[0]:
+                print(f"aynı tarif ikinci kez: {'AYNI görsel' if hashlib.sha1(ham).hexdigest() == ilk else 'farklı görsel'}")
             with open(yol + ".ham", "wb") as f:
                 f.write(ham)
             boyut, bos = Image.open(yol + ".ham").size, G._bos_mu(yol + ".ham")
