@@ -601,6 +601,139 @@
       "durum": "yayinda"
     },
     {
+      "slug": "creatine-after-60",
+      "soru": "Should you take creatine after 60?",
+      "aci": "Creatine and aging muscle: meta-analyses of creatine plus resistance training in older adults (lean mass and strength), what happens without exercise, the two-year bone trial in postmenopausal women, the thin evidence on memory, and what is known about kidney safety. Clear on dose, food sources and who should ask a doctor first.",
+      "anahtar": [
+        "creatine over 60",
+        "creatine for seniors",
+        "creatine for women over 60",
+        "creatine kidneys",
+        "creatine muscle loss"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "peanut-butter-heart",
+      "soru": "Is peanut butter good for your heart?",
+      "aci": "Peanuts versus peanut butter: large cohort studies link nuts and peanuts to less heart disease, but the link for peanut butter itself is weaker. Trials on LDL cholesterol, calories and portion size, and what added sugar, salt and hydrogenated oil on the label change.",
+      "anahtar": [
+        "is peanut butter healthy",
+        "peanut butter cholesterol",
+        "peanut butter every day",
+        "best peanut butter for heart"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "fruit-blood-sugar",
+      "soru": "Which fruits raise blood sugar the least?",
+      "aci": "Whole fruit versus juice: the 2013 BMJ analysis of three US cohorts on specific fruits and type 2 diabetes risk, a randomized trial that limited fruit in people with type 2 diabetes, glycemic index versus portion size, and what ripeness and fiber change. Everyday US fruits, no treatment claims.",
+      "anahtar": [
+        "best fruits for blood sugar",
+        "fruit and diabetes",
+        "fruits that spike blood sugar",
+        "is fruit bad for blood sugar"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "collagen-joints",
+      "soru": "Does collagen really help aching joints?",
+      "aci": "Collagen for knee pain: what digestion does to collagen, small randomized trials and meta-analyses in osteoarthritis, how large the pain change was, who funded the studies, and what major arthritis guidelines say. What to look for if someone still wants to try it.",
+      "anahtar": [
+        "collagen for joint pain",
+        "collagen peptides knees",
+        "does collagen work",
+        "collagen for arthritis"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "potatoes-blood-sugar",
+      "soru": "Are potatoes really bad for your blood sugar?",
+      "aci": "Fries versus boiled and baked: US cohort data on potatoes and type 2 diabetes risk by cooking method, potatoes compared with whole grains, sweet potato versus white potato, and what toppings, portion and eating them with protein do to the glucose rise.",
+      "anahtar": [
+        "potatoes blood sugar",
+        "sweet potato vs white potato",
+        "potatoes and diabetes",
+        "baked potato glycemic index"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "yogurt-diabetes",
+      "soru": "Does eating yogurt lower your risk of type 2 diabetes?",
+      "aci": "The 2024 FDA qualified health claim on yogurt and type 2 diabetes: what the limited evidence behind it is, cohort studies versus the few trials, plain versus flavored yogurt and added sugar, Greek yogurt protein, and how much was eaten in the studies. Risk, not treatment.",
+      "anahtar": [
+        "yogurt and diabetes",
+        "yogurt blood sugar",
+        "best yogurt for diabetics",
+        "greek yogurt blood sugar"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "hibiscus-tea-blood-pressure",
+      "soru": "Can hibiscus tea lower blood pressure?",
+      "aci": "Hibiscus tea trials: the 2010 Tufts trial of three cups a day in adults with prehypertension and mild hypertension, later meta-analyses, how big the drop was, study quality, and cautions about blood pressure medicines and diuretics.",
+      "anahtar": [
+        "hibiscus tea blood pressure",
+        "hibiscus tea benefits",
+        "tea to lower blood pressure",
+        "hibiscus tea every day"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "magnesium-sleep",
+      "soru": "Does magnesium help you sleep after 60?",
+      "aci": "Magnesium and insomnia in older adults: the few small randomized trials and the systematic review that rated the evidence low quality, how many minutes it changed, foods rich in magnesium versus supplements, the supplement upper limit, and cautions with kidney disease and common medicines.",
+      "anahtar": [
+        "magnesium for sleep",
+        "magnesium glycinate sleep",
+        "magnesium seniors",
+        "best magnesium for sleep"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "apples-cholesterol",
+      "soru": "Does an apple a day do anything for your cholesterol?",
+      "aci": "Two apples a day: a randomized crossover trial in adults with mildly high cholesterol, apple pectin studies, whole apples versus juice, and the US survey study that asked whether apple eaters really see the doctor less.",
+      "anahtar": [
+        "apples cholesterol",
+        "apple a day benefits",
+        "apples lower ldl",
+        "apple pectin cholesterol"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "tart-cherry-gout",
+      "soru": "Do tart cherries help gout, or sleep?",
+      "aci": "Tart cherries: the study of recurrent gout attacks and cherry intake, small trials of tart cherry juice on uric acid, inflammation and sleep in older adults, the sugar in a glass of juice, and why it does not replace gout medicine.",
+      "anahtar": [
+        "tart cherry juice gout",
+        "cherries uric acid",
+        "tart cherry juice sleep",
+        "tart cherry juice benefits"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "coffee-blood-pressure",
+      "soru": "Does coffee raise your blood pressure?",
+      "aci": "Coffee and blood pressure: how much caffeine raises it for a few hours in people with hypertension, why habitual drinkers respond less, long-term cohort data, the Japanese study on severe hypertension, and when to measure blood pressure after a cup.",
+      "anahtar": [
+        "coffee blood pressure",
+        "does coffee raise blood pressure",
+        "caffeine hypertension",
+        "coffee and heart"
+      ],
+      "durum": "bekliyor"
+    },
+    {
       "slug": "tea-with-meals-iron",
       "soru": "Does drinking tea or coffee with meals block iron?",
       "aci": "Tea, coffee and iron: absorption studies showing tannins and polyphenols can cut non-heme iron absorption by more than half, why it matters most for people with low iron or anemia after 60, timing tips (an hour apart), vitamin C as a counterweight, and why most people with normal iron need not worry.",

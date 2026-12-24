@@ -21,8 +21,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 - Commit ve PR'lerde model adı yazma (sistemin verdiği imza satırları hariç). Dosyalarda JSON'u minimal düzenle.
 - Senaryo kurallarını ve Shorts planını, kullanıcı istemedikçe değiştirme. Kural değişikliği önermeden önce sor.
 - **Shorts takvimi (1 Aralık 2026):** uzun video ve Flow Shorts günlerinde otomatik Shorts yok; günde en çok bir Shorts.
-- **Üretim DURDURULMUŞ** (`uzun_en/marka.json` → `uretim_durdur: true`, 23 Kasım 2026'dan beri), `uretim_tek: "yeni"` ile
-  gerektiğinde tek video üretilir. Yeniden başlatma ancak kullanıcı "başlat" derse.
+- **Üretim AÇIK (24 Aralık 2026, kullanıcı "yeni videolar üretelim eski yapıdan" dedi):** eski senaryo yapısı, sıra 19 Şubat 2027'den devam.
+  **Shorts üretimi kapalı** (`marka.json` → `kisa_durdur: true`; sırada ~100 Shorts var). "Durdur" derse `uretim_durdur: true`.
 
 ## Nasıl çalışılır (bu ortamda)
 
@@ -56,6 +56,10 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   dark-chocolate-heart = soru ("GOOD FOR YOUR HEART?"), cooling-rice-resistant-starch = dev sayı ("–18% COOLED RICE?"). Elle yapılmış
   `kapak_yt.jpg` repo dosyaları (öncelikli). Değerlendirme: yayından ~10 gün sonra `kapak_etkisi.py --proje SLUG --ilk 7` ile üçünün ilk 7 gün
   tıklanma oranını kıyasla (referans: yeni videolar %1–2; protein %1,8). Örnek küçük, kesin hüküm verme.
+- **Konu seçimi (24 Aralık 2026):** 30 aday YouTube talebine göre puanlandı (`araclar/konu_puan.py`, `konu_aday.json` → `analiz/konu_puan.json`).
+  Zirve: 60 yaş sonrası kreatin (benzer videolarda ortanca 417 bin izlenme, küçük kanallar da tutuyor). İlk 11 yeni konu + bekleyen 2 konu
+  `konular.json`'da sırada. Havuz bitmeden yeni adayları aynı yolla puanla; bitince hat kendi 8 konu ekler (puanlamadan).
+- **3 boyutlu Shorts denemesi (Three.js):** kullanıcı "şimdi yapma, bekle" dedi. Kod `uzun_en/deneme_3d/`; yayınlanmadı. İstenmeden önerme.
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
