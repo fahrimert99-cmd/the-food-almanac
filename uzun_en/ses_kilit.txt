@@ -1,7 +1,7 @@
 # Seslendirme (Kokoro) ortamının sürüm kilidi: 24 Aralık 2026'da çalıştığı görülen sürümler (Python 3.12, Linux).
 # Neden: torch 2.16.0 çıkınca ses adımı kendiliğinden bozuldu. pip bu dosyayı kısıt olarak kullanır (-c); buradaki
-# (torch, kendi deposunda bu yardımcı sürümler bulunmadığından iş akışında ayrıca ==2.15.0 ile kurulur.)
 # hiçbir paket kendiliğinden kurulmaz, yalnızca sürümü sabitlenir. Yenilemek için önce ses_ornek.yml ile deneyin.
+# torch, kendi deposunda bu yardımcı sürümler bulunmadığından iş akışlarında ayrıca ==2.15.0 ile kurulur.
 addict==2.4.0
 annotated-doc==0.0.7
 annotated-types==0.8.0
