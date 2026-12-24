@@ -1,5 +1,5 @@
 {
-  "aktif": "peanut-butter-heart",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -321,7 +321,7 @@
     },
     "peanut-butter-heart": {
       "slot": "2027-02-19T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-24T10:48:37Z",
       "sahne_deneme": 0
     }
