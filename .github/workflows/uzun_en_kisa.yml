@@ -70,6 +70,7 @@ jobs:
           GIRDI: ${{ github.event.inputs.proje }}
           GIRDI_NO: ${{ github.event.inputs.sira }}
           OLAY: ${{ github.event_name }}
+          BASLATAN: ${{ github.actor }}
         run: |
           python3 - <<'PY'
           import glob, os, re, sys
@@ -81,6 +82,8 @@ jobs:
           if not istek and os.environ["OLAY"] == "push":
               istek, istek_no = str(k.get("proje") or "").strip(), str(k.get("no") or "").strip()
           sayi = int(O.marka().get("kisa_sayisi", 2))
+          if O.marka().get("kisa_durdur") and os.environ["OLAY"] == "workflow_dispatch" and os.environ.get("BASLATAN") == "github-actions[bot]":
+              istek = istek_no = ""             # hattın kendi başlattığı (uzun video yüklenince, zincir): açık istek sayılmaz
           if (O.marka().get("uretim_durdur") or O.marka().get("kisa_durdur")) and not istek:  # kanal sahibinin isteğiyle; açık istek (kisa_islem.json /
               # elle başlatma, ör. kisa_yenile ile silinen Shorts'un yeniden üretimi) yine çalışır
               print("Shorts üretimi durduruldu (marka.json uretim_durdur / kisa_durdur) -> iş yok")
