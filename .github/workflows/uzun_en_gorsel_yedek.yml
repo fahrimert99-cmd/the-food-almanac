@@ -1,0 +1,181 @@
+name: Uzun Video EN — acil görsel yedeği
+# YALNIZCA görsel kaynakları (Cloudflare, NVIDIA) durduğunda: aynı model (FLUX.2 klein 4B, Apache 2.0) GitHub makinesinde
+# işlemciyle çalışır (stable-diffusion.cpp). Kota ve kredi harcamaz ama yavaştır: görsel başına 17-24 dk, bir video ~2 saat.
+# uzun_en.yml, günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse başlatır (plan.py --gorsel-yedek);
+# yalnızca eksik ya da zayıf görseller üretilir, bitince hat yeniden başlatılır.
+# Deneme: claude/** dalında uzun_en/gorsel_yedek_deneme.json değişince seçilen görseller üretilir ve 'gorsel-deneme'
+# ön-sürümüne yüklenir; projeye ve hatta dokunmaz.
+on:
+  workflow_dispatch:
+    inputs:
+      proje:
+        description: "Eksik görselleri üretilecek proje (slug)"
+        required: true
+  push:
+    branches: ["claude/**"]
+    paths: [uzun_en/gorsel_yedek_deneme.json]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: uzun-en-gorsel-yedek-${{ github.event_name }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  DAL: ${{ github.event_name == 'workflow_dispatch' && 'main' || github.ref }}
+
+jobs:
+  liste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      proje: ${{ steps.s.outputs.proje }}
+      gruplar: ${{ steps.s.outputs.gruplar }}
+      w: ${{ steps.s.outputs.w }}
+      h: ${{ steps.s.outputs.h }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.DAL }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - id: s
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROJE: ${{ inputs.proje }}
+        run: |
+          pip install -q -r requirements.txt
+          python3 - <<'PY'
+          import json, os, subprocess, sys
+          sys.path.insert(0, "uzun_en/araclar")
+          import ortak as O, plan
+          slug, w, h = os.environ.get("PROJE", "").strip(), 1344, 768
+          if slug:                                                     # hattın başlattığı gerçek çalışma
+              if not plan.slug_gecerli(slug) or not O.proje(slug):
+                  raise SystemExit("geçersiz proje")
+              v = O.durum()["videolar"].get(slug, {})
+              if v.get("asama") != "varlik":
+                  print(f"{slug} görsel aşamasında değil ({v.get('asama')}) — iş yok")
+                  anahtarlar = []
+              else:
+                  subprocess.run([sys.executable, "uzun_en/araclar/varlik.py", "indir", "--proje", slug, "--tur", "gorsel"], check=True)
+                  anahtarlar = json.loads(subprocess.run([sys.executable, "uzun_en/araclar/gorsel.py", "--proje", slug, "--zayif"],
+                                                         check=True, capture_output=True, text=True).stdout.strip().splitlines()[-1])
+          else:                                                        # deneme
+              a = json.load(open("uzun_en/gorsel_yedek_deneme.json"))
+              slug, anahtarlar, (w, h) = a["proje"], a["anahtarlar"], a["boyut"]
+          anahtarlar.sort(key=lambda k: k != "kapak")                  # kapak önce: onsuz hat ilerlemez
+          n = min(12, len(anahtarlar))                                 # en çok 12 makine (hesap sınırı 20)
+          gruplar = [{"no": i + 1, "anahtarlar": " ".join(anahtarlar[i::n])} for i in range(n)]
+          print(f"{slug}: {len(anahtarlar)} görsel, {n} makine: {gruplar}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"proje={slug}\ngruplar={json.dumps(gruplar)}\nw={w}\nh={h}\n")
+          PY
+
+  uret:
+    needs: liste
+    if: needs.liste.outputs.gruplar != '[]'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 200
+    strategy:
+      fail-fast: false
+      matrix:
+        grup: ${{ fromJSON(needs.liste.outputs.gruplar) }}
+    env:
+      PROJE: ${{ needs.liste.outputs.proje }}
+      ANAHTARLAR: ${{ matrix.grup.anahtarlar }}
+      GEN: ${{ needs.liste.outputs.w }}
+      YUK: ${{ needs.liste.outputs.h }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.DAL }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Program (sürüm ve özet sabit)
+        run: |
+          pip install -q -r requirements.txt
+          mkdir -p /tmp/sd /tmp/m /tmp/y && cd /tmp/sd
+          curl -sfL --retry 5 --retry-all-errors -o sd.zip https://github.com/leejet/stable-diffusion.cpp/releases/download/master-1300-43c763e/sd-master-43c763e-bin-Linux-Ubuntu-24.04-x86_64.zip
+          echo "563bd9f8a4ee190fb132ae9b3db35e2690203b95af89be33671d952cdd7ac60e  sd.zip" | sha256sum -c
+          unzip -q sd.zip && chmod +x sd-cli
+      - name: Model (Hugging Face, açık erişim)
+        run: |
+          cd /tmp/m
+          al() { curl -sfL --retry 6 --retry-all-errors --retry-delay 15 -o "$1" "https://huggingface.co/$2"; }
+          al d.gguf leejet/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q8_0.gguf & D=$!
+          al l.gguf unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf & L=$!
+          al v.safetensors Comfy-Org/flux2-klein-4B/resolve/main/split_files/vae/flux2-vae.safetensors & V=$!
+          wait $D; wait $L; wait $V
+          ls -la
+      - name: Görseller
+        run: |
+          for K in $ANAHTARLAR; do
+            T=$(date +%s)
+            P=$(python3 uzun_en/araclar/gorsel.py --proje "$PROJE" --tarif "$K") || continue
+            (cd /tmp/sd && LD_LIBRARY_PATH=. ./sd-cli --diffusion-model /tmp/m/d.gguf --vae /tmp/m/v.safetensors --llm /tmp/m/l.gguf \
+              -p "$P" --cfg-scale 1.0 --steps 4 --diffusion-fa --vae-tiling -W "$GEN" -H "$YUK" --seed 7 -t "$(nproc)" \
+              -o "/tmp/y/$K.png" > /tmp/sd.txt 2>&1) || { echo "::warning::$K üretilemedi"; tail -5 /tmp/sd.txt; }
+            echo "$K: $(( $(date +%s) - T )) sn, $(stat -c %s "/tmp/y/$K.png" 2>/dev/null || echo yok) bayt"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: yerel-${{ matrix.grup.no }}
+          path: /tmp/y/*.png
+          if-no-files-found: ignore
+          retention-days: 3
+
+  yukle:
+    needs: [liste, uret]
+    if: always() && needs.liste.result == 'success' && needs.liste.outputs.gruplar != '[]' && needs.uret.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: write
+    env:
+      SLUG: ${{ needs.liste.outputs.proje }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ env.DAL }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt && mkdir -p /tmp/y
+      - uses: actions/download-artifact@v4
+        continue-on-error: true      # hiç görsel çıkmadıysa da bekleme kaldırılır
+        with:
+          path: /tmp/y
+          merge-multiple: true
+      - name: Deneme — görselleri projeye almadan göster
+        if: github.event_name == 'push'
+        run: |
+          python3 uzun_en/araclar/varlik.py indir --proje "$SLUG" --tur gorsel
+          echo "önce: $(python3 uzun_en/araclar/gorsel.py --proje "$SLUG" --zayif)"
+          python3 uzun_en/araclar/gorsel.py --proje "$SLUG" --yerel-al /tmp/y
+          echo "sonra: $(python3 uzun_en/araclar/gorsel.py --proje "$SLUG" --zayif)"
+          cat "uzun_en/projeler/$SLUG/images/uretim.json"
+          mkdir -p /tmp/d && for y in uzun_en/projeler/"$SLUG"/images/*.jpg; do cp "$y" "/tmp/d/yedek_$(basename "$y")"; done
+          gh release upload gorsel-deneme /tmp/d/*.jpg --clobber
+      - name: Görselleri projeye al ve hattı sürdür
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          A=$(python3 -c "import json,os;print(json.load(open('uzun_en/durum.json'))['videolar'].get(os.environ['SLUG'],{}).get('asama',''))")
+          [ "$A" = "varlik" ] || { echo "aşama artık $A — görseller alınmadı"; exit 0; }
+          python3 uzun_en/araclar/varlik.py indir --proje "$SLUG" --tur gorsel
+          python3 uzun_en/araclar/gorsel.py --proje "$SLUG" --yerel-al /tmp/y
+          python3 uzun_en/araclar/varlik.py yukle --proje "$SLUG" --tur gorsel --degisen
+          python3 uzun_en/araclar/plan.py --gorsel-devam "$SLUG"
+          bash uzun_en/araclar/kaydet.sh "uzun_en: $SLUG acil yedek görselleri alındı, hat sürüyor" uzun_en/durum.json
+          gh workflow run uzun_en.yml --repo "$GITHUB_REPOSITORY" --ref main || echo "::warning::hat başlatılamadı; saatlik zamanlayıcı yakalar"

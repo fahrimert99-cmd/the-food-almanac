@@ -41,7 +41,7 @@ KAPAK_STIL = ("Bright, vivid hand-painted editorial illustration with bold satur
               "soft shading, appetizing and glossy, high contrast, isolated on a plain pure white background, crisp "
               "high detail, 16:9 landscape.")
 GEMINI_MODEL = os.environ.get("UZUN_GEMINI_IMAGE_MODEL", "").strip() or "gemini-2.5-flash-image"
-PUAN = {"elle": 100, "nvidia": 90, "cloudflare": 90, "gemini": 90, "pollinations": 30, "yedek": 0}
+PUAN = {"elle": 100, "nvidia": 90, "cloudflare": 90, "gemini": 90, "yerel": 90, "pollinations": 30, "yedek": 0}
 KALITE_ESIK = 0.2      # görsellerin bundan fazlası eksik ya da yedek kaynaklıysa (NVIDIA/Gemini değil) kalite düşük
 _KAPALI = set()
 _NVIDIA_HATA = [0]
@@ -433,6 +433,22 @@ def aday(slug, proje, n, aciklama, tohum, kabul):
     O.log(f"aday: {os.path.relpath(ay, O.REPO)} ({kaynak}) — Read ile inceleyin; uygunsa --kabul")
 
 
+def yerel_al(slug, proje, klasor):
+    """Acil yedek (uzun_en_gorsel_yedek.yml): GitHub makinesinde üretilen görseller (klasor/<anahtar>.png), yalnızca eksik
+    ya da zayıf olanların yerine alınır; iyi görsellere dokunulmaz."""
+    img = os.path.join(O.proje_dir(slug), "images")
+    os.makedirs(img, exist_ok=True)
+    kay, alinan = Kayit(os.path.join(img, "uretim.json")), []
+    for k, pr, hedef in _hedefler(proje, img):
+        ham = os.path.join(klasor, f"{k}.png")
+        if not os.path.exists(ham) or _bos_mu(ham) or not _zayif(kay, k, hedef):
+            continue
+        _kapla(ham, hedef)
+        kay.yaz(k, {"hash": _hash(pr), "kaynak": "yerel:flux-2-klein-4b"})
+        alinan.append(k)
+    O.log(f"yerel görsel alındı: {len(alinan)} {alinan}")
+
+
 def kaynak_durumu():
     """Kaliteli kaynakların bu çalıştırmadaki durumu GORSEL_DURUM dosyasına yazılır (iş akışı okur): NVIDIA hata
     veriyor/kapalı ve Cloudflare günlük kotası bittiyse "kota_bitti" — proje kota yenilenene kadar ertelenir."""
@@ -456,9 +472,20 @@ def main():
     ap.add_argument("--kalite", action="store_true", help="görsel kalitesini denetle (çıkış 3: çoğu yedek/eksik)")
     ap.add_argument("--dikey", default="", help="Shorts için dikey görseller (ör. 1,29,32); --cikti klasörüne dikey_NN.jpg")
     ap.add_argument("--cikti", default="/tmp/dikey")
+    ap.add_argument("--zayif", action="store_true", help="eksik ya da yedek kaynaklı görsellerin anahtarları (JSON)")
+    ap.add_argument("--tarif", default="", help="bu görselin (kapak ya da sahne no) tam tarifini yazdır")
+    ap.add_argument("--yerel-al", default="", metavar="KLASOR", help="acil yedeğin ürettiği <anahtar>.png görsellerini al")
     a = ap.parse_args()
     slug = O.aktif_slug(a.proje)
     proje = O.proje(slug)
+    img = os.path.join(O.proje_dir(slug), "images")
+    if a.zayif:
+        kay = Kayit(os.path.join(img, "uretim.json"))
+        return print(json.dumps([str(k) for k, _, h in _hedefler(proje, img) if _zayif(kay, k, h)]))
+    if a.tarif:
+        return print(next(pr for k, pr, _ in _hedefler(proje, img) if str(k) == a.tarif))
+    if a.yerel_al:
+        return yerel_al(slug, proje, a.yerel_al)
     if a.kalite:
         return kalite(slug, proje)
     if a.dikey:

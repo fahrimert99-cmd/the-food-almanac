@@ -58,6 +58,19 @@ class TestPlan(unittest.TestCase):
         self.assertEqual((slug, asama), ("test-video", "varlik"))
         self.assertEqual(plan.uyandirma(d, simdi + dt.timedelta(hours=4)), "")
 
+    def test_acil_gorsel_yedegi_yalnizca_kaynak_durunca(self):
+        t = dt.datetime(2026, 12, 24, 12, 44, tzinfo=dt.timezone.utc)
+        v = {"slot": "2027-02-24T14:00:00Z", "asama": "varlik"}
+        self.assertFalse(plan.gorsel_yedek(v, t))                                  # ilk arıza: yalnızca zamanı yazılır
+        self.assertEqual(v["gorsel_ilk"], "2026-12-24T12:44:00Z")
+        self.assertNotIn("gorsel_bekle", v)
+        self.assertFalse(plan.gorsel_yedek(v, t + dt.timedelta(hours=11, minutes=30)))  # kota yenilenmesi: olağan bekleme
+        self.assertFalse(plan.gorsel_yedek(v, t + dt.timedelta(hours=25)))
+        self.assertTrue(plan.gorsel_yedek(v, t + dt.timedelta(hours=27)))          # kota yenilendi ama görsel gelmedi
+        self.assertEqual(v["gorsel_bekle"], "2026-12-25T23:44:00Z")                # yedek çalışırken hat bekler
+        self.assertFalse(plan.gorsel_yedek(v, t + dt.timedelta(hours=28)))         # yedek de başarısızsa hemen yeniden başlamaz
+        self.assertTrue(plan.gorsel_yedek(v, t + dt.timedelta(hours=36)))
+
     @patch("ortak.marka", return_value=MARKA)
     def test_kacan_slot_kaydirilir(self, _m):
         simdi = dt.datetime(2026, 10, 27, 15, 0, tzinfo=dt.timezone.utc)  # Salı 14:00 slotu kaçmış
