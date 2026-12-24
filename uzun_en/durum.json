@@ -1,5 +1,5 @@
 {
-  "aktif": "fruit-blood-sugar",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -327,7 +327,7 @@
     },
     "fruit-blood-sugar": {
       "slot": "2027-02-22T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-24T11:30:32Z",
       "sahne_deneme": 0
     }
