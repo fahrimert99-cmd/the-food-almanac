@@ -1,0 +1,107 @@
+name: Gorsel Yerel Deneme (The Food Almanac)
+# FLUX.2 klein 4B (açık kaynak, Apache 2.0) GitHub makinesinde, işlemciyle çalıştırılır (stable-diffusion.cpp): NVIDIA ya da
+# Cloudflare kotası kullanmaz. uzun_en/gorsel_yerel.json'daki sahnelerin görselleri 'gorsel-deneme' ön-sürümüne
+# yerel_NN.jpg olarak yüklenir. Üretim hattına ve projelere dokunmaz.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: [uzun_en/gorsel_yerel.json]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  liste:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      sahneler: ${{ steps.s.outputs.sahneler }}
+    steps:
+      - uses: actions/checkout@v5
+      - id: s
+        run: echo "sahneler=$(python3 -c "import json;print(json.dumps(json.load(open('uzun_en/gorsel_yerel.json'))['sahneler']))")" >> "$GITHUB_OUTPUT"
+  uret:
+    needs: liste
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix:
+        sahne: ${{ fromJSON(needs.liste.outputs.sahneler) }}
+    env:
+      SAHNE: ${{ matrix.sahne }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Tarif
+        run: |
+          pip install -q pillow
+          python3 - <<'PY'
+          import json, os, sys
+          sys.path.insert(0, "uzun_en/araclar")
+          import gorsel as G
+          a = json.load(open("uzun_en/gorsel_yerel.json"))
+          p = json.load(open(f"uzun_en/projeler/{a['proje']}/proje.json"))
+          s = next(x for x in p["sahneler"] if x["id"] == int(os.environ["SAHNE"]))
+          open("/tmp/tarif.txt", "w").write(G.sahne_prompt(s))
+          print(G.sahne_prompt(s))
+          PY
+      - name: Program
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nproc; free -g | head -2; lscpu | grep -E "Model name|avx512f|amx" | cut -c1-120
+          mkdir -p /tmp/sd && cd /tmp/sd
+          gh api repos/leejet/stable-diffusion.cpp/releases/latest --jq '.tag_name, .assets[].name'
+          AD=$(gh api repos/leejet/stable-diffusion.cpp/releases/latest --jq '[.assets[].name|select(test("Linux.*x86_64\\.zip$"))][0]')
+          gh release download -R leejet/stable-diffusion.cpp --pattern "$AD" --output sd.zip
+          unzip -q sd.zip && chmod +x sd-cli && ls && LD_LIBRARY_PATH=. ./sd-cli --help | head -3
+      - name: Model (Hugging Face, açık erişim)
+        run: |
+          mkdir -p /tmp/m && cd /tmp/m
+          sec() { curl -sf "https://huggingface.co/api/models/$1/tree/main?recursive=true" | python3 -c "
+          import json, re, sys
+          d = [x for x in json.load(sys.stdin) if x['type'] == 'file']
+          print(*[f\"{x['path']} {x['size']/1e9:.2f}GB\" for x in d if re.search(r'gguf|safetensors', x['path'])], sep='\n', file=sys.stderr)
+          print(next(x['path'] for x in d if re.search(sys.argv[1], x['path'], re.I)))" "$2"; }
+          D=$(sec leejet/FLUX.2-klein-4B-GGUF 'Q4_0\.gguf$|Q4.*\.gguf$'); L=$(sec unsloth/Qwen3-4B-GGUF 'Q4_K_M\.gguf$'); V=$(sec Comfy-Org/flux2-klein-4B 'vae/.*\.safetensors$')
+          al() { curl -sfL --retry 5 -o "$3" "https://huggingface.co/$1/resolve/main/$2" & }
+          al leejet/FLUX.2-klein-4B-GGUF "$D" d.gguf; al unsloth/Qwen3-4B-GGUF "$L" l.gguf; al Comfy-Org/flux2-klein-4B "$V" v.safetensors
+          wait; ls -la
+      - name: Görsel
+        run: |
+          cd /tmp/sd; T=$(date +%s)
+          LD_LIBRARY_PATH=. /usr/bin/time -v ./sd-cli --diffusion-model /tmp/m/d.gguf --vae /tmp/m/v.safetensors --llm /tmp/m/l.gguf \
+            -p "$(cat /tmp/tarif.txt)" --cfg-scale 1.0 --steps 4 --diffusion-fa --vae-tiling -W 1344 -H 768 --seed 7 -t "$(nproc)" -o /tmp/g.png 2>&1 \
+            | grep -vE "^\s*$|\|[=> -]*\|" | tail -60
+          echo "SÜRE sahne $SAHNE: $(( $(date +%s) - T )) sn"
+          python3 -c "
+          import os
+          from PIL import Image, ImageStat
+          g = Image.open('/tmp/g.png').convert('RGB'); print('GÖRSEL', g.size, ImageStat.Stat(g).mean)
+          g.save(f\"/tmp/yerel_{int(os.environ['SAHNE']):02d}.jpg\", quality=94)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: yerel-${{ matrix.sahne }}
+          path: /tmp/yerel_*.jpg
+          retention-days: 3
+  yukle:
+    needs: uret
+    if: always() && needs.uret.result != 'cancelled'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: /tmp/y
+          merge-multiple: true
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: ls -la /tmp/y && gh release upload gorsel-deneme /tmp/y/*.jpg --clobber -R "$GITHUB_REPOSITORY"
