@@ -48,6 +48,21 @@ def _iste(govde, model, timeout):
     return 200, ham, f"bitiş {sebep}" if ham else ozet[:300], time.time() - t
 
 
+def tarifler(model, ayar, cikti):
+    w, h = ayar["boyutlar"][0]
+
+    def dene(x):
+        ad, pr = x
+        kod, ham, not_, sn = iste(model, {"prompt": pr, "width": w, "height": h, "steps": ayar["adimlar"][0]})
+        if ham:
+            with open(os.path.join(cikti, f"tarif_{ad}.jpg"), "wb") as f:
+                f.write(ham)
+        print(f"{ad} ({len(pr)} karakter): HTTP {kod}, {sn:.1f} sn, {not_[:160]}")
+
+    with cf.ThreadPoolExecutor(max_workers=2) as ex:
+        list(ex.map(dene, ayar["tarifler"].items()))
+
+
 def main():
     ayar = O.json_oku(os.path.join(O.KOK, "gorsel_deneme.json"), {})
     cikti = sys.argv[1]
@@ -57,6 +72,8 @@ def main():
     proje = O.json_oku(os.path.join(O.proje_dir(ayar["proje"]), "proje.json"))
     hedefler = {str(k): pr for k, pr, _ in G._hedefler(proje, cikti)}
     sahneler = [str(x) for x in ayar["gorseller"]]
+    if ayar.get("tarifler"):                                  # yalnızca bu tarifler denenir (filtre/üslup ayıklaması)
+        return tarifler(model, ayar, cikti)
     rapor = {"model": model, "yoklama": [], "gorseller": []}
 
     # 1) Kabul edilen boyut ve adım
