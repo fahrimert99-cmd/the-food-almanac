@@ -1,9 +1,10 @@
 name: Gorsel Deneme (The Food Almanac)
 # NVIDIA görsel modeli denemesi: uzun_en/gorsel_deneme.json'daki modeli bir projenin sahne tarifleriyle dener, mevcut
 # görsellerle yan yana levha yapar ve 'gorsel-deneme' ön-sürümüne yükler. Üretim hattına ve projelere dokunmaz.
+# Tetik: claude/** dalında gorsel_deneme.json içindeki "tetik" artırılıp gönderilir (main'e gerek yok).
 on:
   push:
-    branches: [main, "claude/**"]
+    branches: ["claude/**"]
     paths: [uzun_en/gorsel_deneme.json]
   workflow_dispatch:
 

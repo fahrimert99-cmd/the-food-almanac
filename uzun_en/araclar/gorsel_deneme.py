@@ -4,7 +4,8 @@
 sahne tarifleriyle denenir; sürümdeki mevcut (Cloudflare) görsellerle yan yana levha yapılır.
 
 Önce modelin kabul ettiği boyut ve adım sayısı bulunur (hata gövdesi yazdırılır), sonra görseller hattaki gibi iki
-iş parçacığıyla üretilir. Kullanım: gorsel_deneme.py CIKTI_KLASORU [MEVCUT_GORSELLER_KLASORU]
+iş parçacığıyla üretilir. JSON'da "istekler": [[ad, model, istek gövdesi], ...] varsa yalnızca onlar gönderilir (başka
+model ya da ayar karşılaştırması). Model her tarifi filtreliyorsa görseller siyahtır ("boş True"). Kullanım: gorsel_deneme.py CIKTI_KLASORU [MEVCUT_GORSELLER_KLASORU]
 """
 import concurrent.futures as cf, hashlib, json, os, sys, time, urllib.error, urllib.request
 
