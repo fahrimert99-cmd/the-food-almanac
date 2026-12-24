@@ -1,6 +1,6 @@
 name: Uzun Video EN — acil görsel yedeği
 # YALNIZCA görsel kaynakları (Cloudflare, NVIDIA) durduğunda: aynı model (FLUX.2 klein 4B, Apache 2.0) GitHub makinesinde
-# işlemciyle çalışır (stable-diffusion.cpp). Kota ve kredi harcamaz ama yavaştır: görsel başına 17-24 dk, bir video ~2 saat.
+# işlemciyle çalışır (stable-diffusion.cpp). Kota ve kredi harcamaz ama yavaştır: görsel başına 17-30 dk, bir video 2-2,5 saat.
 # uzun_en.yml, günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse başlatır (plan.py --gorsel-yedek);
 # yalnızca eksik ya da zayıf görseller üretilir, bitince hat yeniden başlatılır.
 # Deneme: claude/** dalında uzun_en/gorsel_yedek_deneme.json değişince seçilen görseller üretilir ve 'gorsel-deneme'
@@ -71,7 +71,7 @@ jobs:
               a = json.load(open("uzun_en/gorsel_yedek_deneme.json"))
               slug, anahtarlar, (w, h) = a["proje"], a["anahtarlar"], a["boyut"]
           anahtarlar.sort(key=lambda k: k != "kapak")                  # kapak önce: onsuz hat ilerlemez
-          n = min(12, len(anahtarlar))                                 # en çok 12 makine (hesap sınırı 20)
+          n = min(14, len(anahtarlar))                                 # en çok 14 makine (hesap sınırı 20)
           gruplar = [{"no": i + 1, "anahtarlar": " ".join(anahtarlar[i::n])} for i in range(n)]
           print(f"{slug}: {len(anahtarlar)} görsel, {n} makine: {gruplar}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
@@ -82,7 +82,7 @@ jobs:
     needs: liste
     if: needs.liste.outputs.gruplar != '[]'
     runs-on: ubuntu-24.04
-    timeout-minutes: 200
+    timeout-minutes: 250
     strategy:
       fail-fast: false
       matrix:
@@ -117,7 +117,7 @@ jobs:
           wait $D; wait $L; wait $V
           ls -la
       - name: Görseller
-        timeout-minutes: 170            # iş süresinden kısa: yetişen görseller her durumda yüklenir
+        timeout-minutes: 230            # iş süresinden kısa: yetişen görseller her durumda yüklenir
         run: |
           for K in $ANAHTARLAR; do
             T=$(date +%s)
