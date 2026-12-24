@@ -1,5 +1,5 @@
 {
-  "aktif": "creatine-after-60",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -315,7 +315,7 @@
     },
     "creatine-after-60": {
       "slot": "2027-01-05T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-24T10:00:25Z",
       "sahne_deneme": 0
     }
