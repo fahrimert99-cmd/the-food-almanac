@@ -60,6 +60,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   Zirve: 60 yaş sonrası kreatin (benzer videolarda ortanca 417 bin izlenme, küçük kanallar da tutuyor). İlk 11 yeni konu + bekleyen 2 konu
   `konular.json`'da sırada. creatine-after-60 öne alındı: 5 Ocak 2027 Salı (ek gün, kullanıcı kararı). Havuz bitmeden yeni adayları aynı yolla puanla; bitince hat kendi 8 konu ekler (puanlamadan).
 - **3 boyutlu Shorts denemesi (Three.js):** kullanıcı "şimdi yapma, bekle" dedi. Kod `uzun_en/deneme_3d/`; yayınlanmadı. İstenmeden önerme.
+- **Ses ortamı kilitli (24 Aralık 2026):** torch 2.16.0 Kokoro'yu bozunca sürümler `uzun_en/ses_kilit.txt` (+ iş akışında `torch==2.15.0`) ile
+  sabitlendi. Yükseltmeden önce `ses_ornek.yml` ile dene. `kisa_durdur` hattın kendi başlattığı Shorts'ları da durdurur.
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
