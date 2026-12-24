@@ -1,0 +1,125 @@
+{
+ "not": "Aday konular. Dosya main'e gelince 'Konu Puanlama' çalışır, sonuç analiz/konu_puan.json. Arama başına 100 kota birimi.",
+ "adaylar": [
+  {
+   "slug": "tea-with-meals-iron",
+   "arama": "tea coffee iron absorption"
+  },
+  {
+   "slug": "tomatoes-prostate",
+   "arama": "tomatoes lycopene prostate"
+  },
+  {
+   "slug": "butter-vs-margarine",
+   "arama": "butter vs margarine heart health"
+  },
+  {
+   "slug": "avocado-cholesterol",
+   "arama": "avocado cholesterol heart"
+  },
+  {
+   "slug": "blueberries-memory",
+   "arama": "blueberries brain memory"
+  },
+  {
+   "slug": "milk-bones-fractures",
+   "arama": "milk bone density osteoporosis"
+  },
+  {
+   "slug": "cheese-heart",
+   "arama": "is cheese bad for your heart"
+  },
+  {
+   "slug": "coffee-blood-pressure",
+   "arama": "coffee and blood pressure"
+  },
+  {
+   "slug": "potatoes-blood-sugar",
+   "arama": "potatoes blood sugar"
+  },
+  {
+   "slug": "peanut-butter-heart",
+   "arama": "is peanut butter healthy"
+  },
+  {
+   "slug": "salt-substitutes-blood-pressure",
+   "arama": "salt substitute potassium blood pressure"
+  },
+  {
+   "slug": "yogurt-diabetes",
+   "arama": "yogurt blood sugar diabetes"
+  },
+  {
+   "slug": "magnesium-sleep",
+   "arama": "magnesium for sleep seniors"
+  },
+  {
+   "slug": "collagen-joints",
+   "arama": "collagen for joint pain does it work"
+  },
+  {
+   "slug": "tart-cherry-gout",
+   "arama": "tart cherry juice gout sleep"
+  },
+  {
+   "slug": "fruit-blood-sugar",
+   "arama": "best fruits for blood sugar"
+  },
+  {
+   "slug": "chia-seeds-heart",
+   "arama": "chia seeds benefits over 60"
+  },
+  {
+   "slug": "creatine-after-60",
+   "arama": "creatine over 60"
+  },
+  {
+   "slug": "kiwi-constipation",
+   "arama": "kiwi for constipation"
+  },
+  {
+   "slug": "bone-broth",
+   "arama": "bone broth benefits science"
+  },
+  {
+   "slug": "canned-tuna-mercury",
+   "arama": "canned tuna mercury how much is safe"
+  },
+  {
+   "slug": "red-meat-heart",
+   "arama": "red meat heart disease science"
+  },
+  {
+   "slug": "flaxseed-blood-pressure",
+   "arama": "flaxseed blood pressure"
+  },
+  {
+   "slug": "hibiscus-tea-blood-pressure",
+   "arama": "hibiscus tea blood pressure"
+  },
+  {
+   "slug": "eating-before-bed",
+   "arama": "eating before bed blood sugar"
+  },
+  {
+   "slug": "seed-oils",
+   "arama": "are seed oils bad for you"
+  },
+  {
+   "slug": "lemon-water",
+   "arama": "lemon water benefits science"
+  },
+  {
+   "slug": "white-vs-whole-wheat-bread",
+   "arama": "whole wheat bread vs white bread blood sugar"
+  },
+  {
+   "slug": "apple-a-day",
+   "arama": "apples cholesterol health benefits"
+  },
+  {
+   "slug": "popcorn-healthy",
+   "arama": "is popcorn healthy"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+name: Konu Puanlama (The Food Almanac)
+# uzun_en/konu_aday.json'daki aday konuları YouTube'daki gerçek talebe göre puanlar -> uzun_en/analiz/konu_puan.json.
+# Yalnızca okur (Data API, arama başına 100 kota birimi; günlük kota 10.000). konu_aday.json main'e gelince çalışır.
+on:
+  push:
+    branches: [main]
+    paths: [uzun_en/konu_aday.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uzun-en-konu-puan
+  cancel-in-progress: false
+
+jobs:
+  puan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Bağımlılıklar
+        run: pip install -q -r requirements.txt
+      - name: Puanla
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 uzun_en/araclar/konu_puan.py
+      - name: Kaydet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          bash uzun_en/araclar/kaydet.sh "uzun_en: konu puanları" uzun_en/analiz
