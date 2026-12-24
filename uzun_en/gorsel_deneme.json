@@ -1,0 +1,8 @@
+{
+  "model": "black-forest-labs/flux.2-klein-4b",
+  "proje": "fruit-blood-sugar",
+  "gorseller": [1, 5, 7, 8, 12, 14, 32, 40, "kapak"],
+  "boyutlar": [[1344, 768], [1360, 768], [1392, 752], [1024, 1024]],
+  "adimlar": [4, 0],
+  "tetik": 1
+}
