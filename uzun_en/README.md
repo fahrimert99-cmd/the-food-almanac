@@ -83,7 +83,7 @@ plan.py ─► (konu havuzu boşsa) KONU ajanı
 - **Üretimi durdurmak (yayın sürer):** `uzun_en/marka.json` → `"uretim_durdur": true`. Yeni uzun video ve Shorts
   üretilmez, boş günlere ek Shorts ayrılmaz; zamanlanmış videoların yayını, yorumlar, Reels/TikTok/X paylaşımı ve
   kota bekleyen yüklemeler sürer. Yarıda kalan video kaldığı aşamada bekler. Yeniden başlatmak: `false` yapın.
-  (23 Kasım 2026'dan beri `true`, kanal sahibinin isteğiyle; yeni talimata kadar.)
+  (24 Aralık 2026'da `false`: kanal sahibinin isteğiyle üretim eski senaryo yapısıyla yeniden başladı.)
   Durdurulmuşken tek bir yarım videoyu bitirtmek: `"uretim_tek": "slug"` (yalnızca o aktif proje ilerler; Shorts yine üretilmez).
   Durdurulmuşken tek bir yeni video: `"uretim_tek": "yeni"` (sıradaki konu baştan üretilir, bitince yine durur).
 - **Durdurmak:** Actions → Uzun Video EN → "..." → **Disable workflow**. (her şeyi, yayın denetimini de durdurur)
