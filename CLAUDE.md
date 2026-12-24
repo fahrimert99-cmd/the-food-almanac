@@ -58,7 +58,7 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   tıklanma oranını kıyasla (referans: yeni videolar %1–2; protein %1,8). Örnek küçük, kesin hüküm verme.
 - **Konu seçimi (24 Aralık 2026):** 30 aday YouTube talebine göre puanlandı (`araclar/konu_puan.py`, `konu_aday.json` → `analiz/konu_puan.json`).
   Zirve: 60 yaş sonrası kreatin (benzer videolarda ortanca 417 bin izlenme, küçük kanallar da tutuyor). İlk 11 yeni konu + bekleyen 2 konu
-  `konular.json`'da sırada. Havuz bitmeden yeni adayları aynı yolla puanla; bitince hat kendi 8 konu ekler (puanlamadan).
+  `konular.json`'da sırada. creatine-after-60 öne alındı: 5 Ocak 2027 Salı (ek gün, kullanıcı kararı). Havuz bitmeden yeni adayları aynı yolla puanla; bitince hat kendi 8 konu ekler (puanlamadan).
 - **3 boyutlu Shorts denemesi (Three.js):** kullanıcı "şimdi yapma, bekle" dedi. Kod `uzun_en/deneme_3d/`; yayınlanmadı. İstenmeden önerme.
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
