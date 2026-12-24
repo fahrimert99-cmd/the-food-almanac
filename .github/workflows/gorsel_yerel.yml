@@ -64,14 +64,18 @@ jobs:
       - name: Model (Hugging Face, açık erişim)
         run: |
           mkdir -p /tmp/m && cd /tmp/m
-          sec() { curl -sf "https://huggingface.co/api/models/$1/tree/main?recursive=true" | python3 -c "
+          sec() { curl -sfL --retry 3 "https://huggingface.co/api/models/$1/tree/main?recursive=true" | python3 -c "
           import json, re, sys
           d = [x for x in json.load(sys.stdin) if x['type'] == 'file']
           print(*[f\"{x['path']} {x['size']/1e9:.2f}GB\" for x in d if re.search(r'gguf|safetensors', x['path'])], sep='\n', file=sys.stderr)
           print(next(x['path'] for x in d if re.search(sys.argv[1], x['path'], re.I)))" "$2"; }
-          D=$(sec leejet/FLUX.2-klein-4B-GGUF 'Q4_0\.gguf$|Q4.*\.gguf$'); L=$(sec unsloth/Qwen3-4B-GGUF 'Q4_K_M\.gguf$'); V=$(sec Comfy-Org/flux2-klein-4B 'vae/.*\.safetensors$')
+          D=$(sec leejet/FLUX.2-klein-4B-GGUF 'Q8_0\.gguf$'); L=$(sec unsloth/Qwen3-4B-GGUF 'Q4_K_M\.gguf$');
+          for VR in Comfy-Org/flux2-klein-4B Comfy-Org/vae-text-encorder-for-flux-klein-4b black-forest-labs/FLUX.2-klein-4B black-forest-labs/FLUX.2-small-decoder; do
+            V=$(sec "$VR" '(vae/.*|^full_encoder.*|^diffusion_pytorch_model)\.safetensors$' 2>/dev/null) && [ -n "$V" ] && curl -sfLI -o /dev/null "https://huggingface.co/$VR/resolve/main/$V" && break; V=""
+          done
+          echo "VAE: $VR/$V"; [ -n "$V" ]
           al() { curl -sfL --retry 5 -o "$3" "https://huggingface.co/$1/resolve/main/$2" & }
-          al leejet/FLUX.2-klein-4B-GGUF "$D" d.gguf; al unsloth/Qwen3-4B-GGUF "$L" l.gguf; al Comfy-Org/flux2-klein-4B "$V" v.safetensors
+          al leejet/FLUX.2-klein-4B-GGUF "$D" d.gguf; al unsloth/Qwen3-4B-GGUF "$L" l.gguf; al "$VR" "$V" v.safetensors
           wait; ls -la
       - name: Görsel
         run: |
