@@ -40,7 +40,7 @@ plan.py ─► (konu havuzu boşsa) KONU ajanı
 |---|---|
 | Claude | Sırayla `CLAUDE_YEDEK2_TOKEN`, `CLAUDE_ANA_TOKEN`, `CLAUDE_CODE_OAUTH_TOKEN`; kota/yetki hatasında sıradakine geçilir (`araclar/claude_calistir.sh`). Üçü de abonelik kotası; `sk-ant-api...` API anahtarları kredi harcamamak için atlanır. |
 | Gemini | `GEMINI_API_KEY` ücretsiz katman (faturalandırma kapalı). Claude kotası bitince devralır. |
-| Görsel | NVIDIA ücretsiz API; çökerse Cloudflare Workers AI FLUX (günlük ücretsiz kota; ilk hesabın kotası bitince ikinci ücretsiz hesap `CLOUDFLARE_ACCOUNT_ID_2`/`CLOUDFLARE_API_TOKEN_2`) |
+| Görsel | NVIDIA ücretsiz API; çökerse Cloudflare Workers AI FLUX (günlük ücretsiz kota; ilk hesabın kotası bitince ikinci ücretsiz hesap `CLOUDFLARE_ACCOUNT_ID_2`/`CLOUDFLARE_API_TOKEN_2`); 26 saat hiç kaliteli görsel gelmezse acil yedek: aynı model GitHub makinesinde (`uzun_en_gorsel_yedek.yml`, yavaş, kotasız) |
 | Ses | Kokoro "Michael" (yerel, açık kaynak; ilk iki video Piper ile) |
 | Müzik | Kodla üretilir |
 | YouTube | Ücretsiz Data API kotası |

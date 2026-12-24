@@ -117,6 +117,7 @@ jobs:
           wait $D; wait $L; wait $V
           ls -la
       - name: Görseller
+        timeout-minutes: 170            # iş süresinden kısa: yetişen görseller her durumda yüklenir
         run: |
           for K in $ANAHTARLAR; do
             T=$(date +%s)
@@ -136,7 +137,7 @@ jobs:
 
   yukle:
     needs: [liste, uret]
-    if: always() && needs.liste.result == 'success' && needs.liste.outputs.gruplar != '[]' && needs.uret.result != 'cancelled'
+    if: ${{ !cancelled() && needs.liste.result == 'success' && needs.liste.outputs.gruplar != '[]' }}   # tek makine zaman aşımına uğrasa da diğerlerinin görselleri alınır
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     permissions:

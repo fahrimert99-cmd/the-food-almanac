@@ -67,8 +67,9 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   `flux.2-klein-4b` denendi: anahtar ve 1344x768 kabul ediliyor, 3–5 sn, ama 19 Aralık'tan beri herkeste her tarifi filtreleyip siyah görsel
   veriyor (NVIDIA arızası); hatta eklenmedi. Yeniden denemek için `uzun_en/gorsel_deneme.json` → `tetik` (claude/ dalında). Düzelirse
   `nvidia_gorsel.py`: `seed` gönderilmez, adım 4, tarif en çok 800 karakter (kapak ve dikey tarifler uzun, kısaltılmalı).
-- **Yerel görsel denemesi (24 Aralık 2026):** aynı model (FLUX.2 klein 4B, Apache 2.0) GitHub makinesinde işlemciyle çalışıyor (`gorsel_yerel.yml`,
-  stable-diffusion.cpp): kota yok, görsel başına 17–24 dk, 6,3 GB bellek, tarz kanalla aynı. 25 sn'lik kolajen örneği sohbette verildi. Hatta bağlı değil.
+- **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
+  `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 12 makinede, video başına ~2 saat, kota ve kredi yok.
+  Yalnızca eksik görseller üretilir. Olağan kota beklemesinde ÇALIŞMAZ; günlük üretim için kullanma. Elle deneme: `gorsel_yedek_deneme.json` (claude/ dalı).
 - **Kapak ve başlık (17 Kasım):** soru biçimi, en çok 4 kelime, lacivert stil. Etkisi 11 Aralık analizinde ölçülecek.
 - Asıl sorun: ilk izlenimde kayıp (düşük tıklanma %2–4, ilk dakikada çıkış), süre değil. Shorts izleyicisi uzun
   videoya geçmiyor (aboneler uzun videoların yalnızca %15'ini izliyor). Aramadan neredeyse hiç izleyici gelmiyor.
