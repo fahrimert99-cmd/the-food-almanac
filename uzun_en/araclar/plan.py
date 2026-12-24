@@ -28,6 +28,8 @@ SABLON_ESIK = 14          # saat: slota bundan az kaldıysa sahne tasarımı atl
 SAHNE_DENEME = 3          # sahne aşaması en çok bu kadar çalıştırma alır
 GORSEL_BEKLE = 30         # saat: görseller çoğunlukla yedek kaynaktan geldiyse slota bundan fazla varken beklenir
 KOTA_YOKLA = 3            # saat: kaliteli görsel kaynakları tükendiyse en geç bu kadar sonra yeniden yoklanır
+YEDEK_SONRA = 26          # saat: kota her gün yenilenir; bu kadar süredir kaliteli görsel gelmiyorsa Cloudflare durmuş demektir
+YEDEK_SURE = 8            # saat: acil yedek (uzun_en_gorsel_yedek.yml) görselleri üretirken hat en çok bu kadar bekler
 KOTA_SIFIR = (0, 5)       # UTC saat, dakika: Cloudflare günlük ücretsiz kotasının yenilenmesinden hemen sonra
 ASAMALAR = ["senaryo", "varlik", "sahne", "render", "yuklendi"]
 # YouTube kotası doluyken render edilen video: GitHub sürümünde arşivli, kota açılınca yukle.py --tamamla yükler.
@@ -209,6 +211,21 @@ def karar(d, t):
     return slug, "senaryo", iso(bos[0]), False, f"yeni proje: {slug}"
 
 
+def gorsel_yedek(v, t):
+    """Görsel aşaması yine kaliteli görselsiz bitti: acil yedek (GitHub makinesinde yerel FLUX) başlasın mı?
+
+    İlk arızanın zamanı "gorsel_ilk"te durur. Cloudflare kotası her gün yenilendiği için olağan kota beklemesi
+    YEDEK_SONRA saati geçmez; geçtiyse kaynak durmuştur. Başlarsa hat YEDEK_SURE saat bekletilir (yedek bitince kendisi açar);
+    yedek de başarısız olursa aynı süre dolmadan yeniden başlatılmaz (art arda başlatma döngüsü olmasın)."""
+    ilk = v.setdefault("gorsel_ilk", iso(t))
+    son = v.get("gorsel_yedek")
+    if t - tarih(ilk) < dt.timedelta(hours=YEDEK_SONRA) or (son and t - tarih(son) < dt.timedelta(hours=YEDEK_SURE)):
+        return False
+    v["gorsel_yedek"] = iso(t)
+    v["gorsel_bekle"] = iso(t + dt.timedelta(hours=YEDEK_SURE))
+    return True
+
+
 def uyandirma(d, t):
     """Aktif proje görsel kotası için bekliyorsa bekleme zamanı (uzun_en_uyandir.yml hattı o an başlatır); yoksa ""."""
     v = d["videolar"].get(d.get("aktif") or "", {})
@@ -225,8 +242,21 @@ def main():
                     help="görseller zayıfken beklenmeli mi? (çıkış 0: evet, slota GORSEL_BEKLE saatten fazla var)")
     ap.add_argument("--gorsel-ertele", metavar="SLUG",
                     help="görsel kotası bitti: proje kota yenilenene (en geç KOTA_YOKLA saat) kadar bekletilir")
+    ap.add_argument("--gorsel-yedek", metavar="SLUG",
+                    help="kaliteli görsel gelmedi: acil yedek başlasın mı? (çıkış 0: evet, YEDEK_SONRA saattir gelmiyor)")
+    ap.add_argument("--gorsel-devam", metavar="SLUG", help="acil yedek bitti: görsel beklemesini kaldır")
     a = ap.parse_args()
     d = O.durum()
+    if a.gorsel_yedek:
+        v = d["videolar"].setdefault(a.gorsel_yedek, {})
+        basla = gorsel_yedek(v, simdi())
+        O.durum_yaz(d)
+        O.log(f"{a.gorsel_yedek}: kaliteli görsel {v['gorsel_ilk']} tarihinden beri gelmiyor -> "
+              + ("acil yedek başlıyor" if basla else f"beklenir (acil yedek ilk arızadan {YEDEK_SONRA} saat sonra)"))
+        sys.exit(0 if basla else 1)
+    if a.gorsel_devam:
+        d["videolar"].get(a.gorsel_devam, {}).pop("gorsel_bekle", None)
+        return O.durum_yaz(d)
     if a.gorsel_bekle:
         v = d["videolar"].get(a.gorsel_bekle, {})
         kalan = (tarih(v["slot"]) - simdi()).total_seconds() / 3600 if v.get("slot") else 0
@@ -247,6 +277,8 @@ def main():
         v = d["videolar"].setdefault(slug, {})
         v["asama"] = asama
         v.pop("gorsel_bekle", None)
+        v.pop("gorsel_ilk", None)
+        v.pop("gorsel_yedek", None)
         if asama in BITTI and d.get("aktif") == slug:
             d["aktif"] = None
         if asama == "iptal":

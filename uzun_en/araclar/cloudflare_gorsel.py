@@ -14,6 +14,9 @@ MODELLER = [m.strip() for m in (os.environ.get("CLOUDFLARE_GORSEL_MODELLER") or
             "@cf/black-forest-labs/flux-2-klein-4b,@cf/black-forest-labs/flux-1-schnell").split(",") if m.strip()]
 EKLER = ("", "_2", "_3")                       # hesap sırası: ana hesap, sonra yedek ücretsiz hesaplar
 _KAPALI = set()                                 # (hesap_id, model)
+_ASILI = {}                                     # (hesap_id, model) -> art arda zaman aşımı/bağlantı hatası
+ASILI_SINIR = 3                                 # bu kadar art arda takılan model bu çalıştırmada kapanır (yoksa her görsel
+                                                # dakikalarca bekler, iş süresi dolar ve acil yedek hiç başlayamaz)
 
 
 _UYARILDI = set()
@@ -127,7 +130,12 @@ def uret(prompt, cikti, tohum=0, w=1344, h=768, timeout=180):
                 continue
             except Exception as e:
                 print(f"      (Cloudflare [{etiket}] atlandı: {str(e)[:120]})")
+                _ASILI[(hesap, model)] = _ASILI.get((hesap, model), 0) + 1
+                if _ASILI[(hesap, model)] >= ASILI_SINIR:
+                    _KAPALI.add((hesap, model))
+                    print(f"      (Cloudflare [{etiket}] bu çalıştırmada kapatıldı: art arda {ASILI_SINIR} kez yanıt vermedi)")
                 continue
+            _ASILI.pop((hesap, model), None)
             if not ham or len(ham) < 1000:
                 print(f"      (Cloudflare [{etiket}] boş yanıt)")
                 continue
