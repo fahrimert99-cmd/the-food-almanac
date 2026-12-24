@@ -92,6 +92,10 @@ plan.py ─► (konu havuzu boşsa) KONU ajanı
 - **Analiz:** Kanal Analizi iş akışı her pazartesi YouTube Analytics verisini `analiz/<tarih>.json` dosyasına
   yazar: ülke, trafik kaynağı, abone durumu, izleyici tutma. Gelir verisi alınmaz. Hemen çalıştırmak için
   `analiz/tetik.json` içindeki sayıyı artırın.
+- **Yalnızca Shorts üretimini durdurmak:** `uzun_en/marka.json` → `"kisa_durdur": true`. Uzun video üretimi ve zamanlanmış
+  Shorts yayınları sürer. (24 Aralık 2026'dan beri `true`: sırada ~100 Shorts var ve çok az gösteriliyor.)
+- **Konu puanlama:** `uzun_en/konu_aday.json`'a aday konu yazıp main'e gönderin; `uzun_en_konu_puan.yml` YouTube'daki gerçek
+  talebe göre puanlar (`analiz/konu_puan.json`). Seçilenleri `konular.json`'a sırayla ekleyin.
 - **Shorts takvimi:** Uzun video günlerinde (Pzt, Çar, Cuma ve takvimdeki ek günler) ve Flow Shorts günlerinde otomatik
   Shorts çıkmaz; günde en çok bir Shorts. Shorts'lar sırayla ilk boş güne yerleşir, sığmayanlar ileri kayar
   (`yukle.py` `kisa_takvim_plani`/`kisa_slot`; 1 Aralık 2026, kanal sahibinin isteği). Mevcut Shorts'ları yeniden
