@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import gorsel as G  # noqa: E402
 import nvidia_gorsel as NA  # noqa: E402
 import ortak as O  # noqa: E402
-from PIL import Image  # noqa: E402
+from PIL import Image, ImageStat  # noqa: E402
 
 
 YASAK_ALAN = set()      # modelin "Extra inputs are not permitted" dediği alanlar: sonraki isteklerde gönderilmez
@@ -48,19 +48,22 @@ def _iste(govde, model, timeout):
     return 200, ham, f"bitiş {sebep}" if ham else ozet[:300], time.time() - t
 
 
-def tarifler(model, ayar, cikti):
-    w, h = ayar["boyutlar"][0]
-
+def istekler(ayar, cikti):
+    """[ad, model, istek gövdesi] listesi: ayar ve model karşılaştırması. Filtre sonucu ve parlaklık yazdırılır."""
     def dene(x):
-        ad, pr = x
-        kod, ham, not_, sn = iste(model, {"prompt": pr, "width": w, "height": h, "steps": ayar["adimlar"][0]})
+        ad, model, govde = x
+        kod, ham, not_, sn = _iste(govde, model, 60)
+        im = ""
         if ham:
-            with open(os.path.join(cikti, f"tarif_{ad}.jpg"), "wb") as f:
+            yol = os.path.join(cikti, f"istek_{ad}.jpg")
+            with open(yol, "wb") as f:
                 f.write(ham)
-        print(f"{ad} ({len(pr)} karakter): HTTP {kod}, {sn:.1f} sn, {not_[:160]}")
+            g = Image.open(yol)
+            im = f"boyut {g.size}, ortalama parlaklık {ImageStat.Stat(g.convert('L')).mean[0]:.0f}, "
+        print(f"{ad} [{model}]: HTTP {kod}, {sn:.1f} sn, {im}{not_[:330]}")
 
-    with cf.ThreadPoolExecutor(max_workers=2) as ex:
-        list(ex.map(dene, ayar["tarifler"].items()))
+    with cf.ThreadPoolExecutor(max_workers=3) as ex:
+        list(ex.map(dene, ayar["istekler"]))
 
 
 def main():
@@ -72,8 +75,8 @@ def main():
     proje = O.json_oku(os.path.join(O.proje_dir(ayar["proje"]), "proje.json"))
     hedefler = {str(k): pr for k, pr, _ in G._hedefler(proje, cikti)}
     sahneler = [str(x) for x in ayar["gorseller"]]
-    if ayar.get("tarifler"):                                  # yalnızca bu tarifler denenir (filtre/üslup ayıklaması)
-        return tarifler(model, ayar, cikti)
+    if ayar.get("istekler"):                                  # yalnızca bu istekler denenir
+        return istekler(ayar, cikti)
     rapor = {"model": model, "yoklama": [], "gorseller": []}
 
     # 1) Kabul edilen boyut ve adım

@@ -1,51 +1,158 @@
 {
-  "model": "black-forest-labs/flux.2-klein-4b",
-  "proje": "fruit-blood-sugar",
-  "gorseller": [
-    1,
-    5,
-    7,
-    8,
-    12,
-    14,
-    32,
-    40,
-    "kapak"
+ "model": "black-forest-labs/flux.2-klein-4b",
+ "proje": "fruit-blood-sugar",
+ "gorseller": [
+  1,
+  5,
+  7,
+  8,
+  12,
+  14,
+  32,
+  40,
+  "kapak"
+ ],
+ "boyutlar": [
+  [
+   1344,
+   768
   ],
-  "boyutlar": [
-    [
-      1344,
-      768
-    ],
-    [
-      1360,
-      768
-    ],
-    [
-      1392,
-      752
-    ],
-    [
-      1024,
-      1024
-    ]
+  [
+   1360,
+   768
   ],
-  "adimlar": [
-    4,
-    0
+  [
+   1392,
+   752
   ],
-  "tetik": 3,
-  "tarifler": {
-    "a_yalniz": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl.",
-    "b_stil": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Vintage hand-colored engraving illustration in the style of an old science book: fine black pen-and-ink linework with cross-hatching and stippling, soft watercolor tints, clean off-white paper background, clean educational layout, crisp high detail, 16:9 landscape.",
-    "c_yasak": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Absolutely no text, no letters, no words, no numbers, no labels, no captions, no title, no watermark, no logo, no chemical formula letters, no photograph, no 3D render.",
-    "d_kisa_stil": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Vintage engraving illustration, fine black pen-and-ink linework with cross-hatching, soft watercolor tints, clean off-white paper background.",
-    "e_kisa_stil_yazisiz": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Vintage engraving illustration, fine black pen-and-ink linework with cross-hatching, soft watercolor tints, clean off-white paper background. No text, no letters, no numbers.",
-    "f_stil_yazisiz": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Vintage hand-colored engraving illustration in the style of an old science book: fine black pen-and-ink linework with cross-hatching and stippling, soft watercolor tints, clean off-white paper background, clean educational layout, crisp high detail, 16:9 landscape. No text, no letters, no numbers.",
-    "g_yasak_ilk": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. Absolutely no text, no letters, no words, no numbers, no labels, no captions, no title.",
-    "h_yasak_son": "a heaped white bowl of plump fresh blueberries on a sunny kitchen table, a small spoon resting beside the bowl. No watermark, no logo, no chemical formula letters, no photograph, no 3D render.",
-    "i_kedi": "a cat sitting on a wooden chair",
-    "j_elma": "a red apple on a white plate, watercolor painting",
-    "k_foto": "a photograph of a mountain lake at sunrise"
-  }
+  [
+   1024,
+   1024
+  ]
+ ],
+ "adimlar": [
+  4,
+  0
+ ],
+ "tetik": 4,
+ "istekler": [
+  [
+   "klein_yalniz_tarif",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair"
+   }
+  ],
+  [
+   "klein_1024",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  [
+   "klein_1024_4",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4
+   }
+  ],
+  [
+   "klein_1392",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1392,
+    "height": 752,
+    "steps": 4
+   }
+  ],
+  [
+   "klein_cfg",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "cfg_scale": 1
+   }
+  ],
+  [
+   "klein_mode",
+   "black-forest-labs/flux.2-klein-4b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024,
+    "mode": "base"
+   }
+  ],
+  [
+   "klein_9b",
+   "black-forest-labs/flux.2-klein-9b",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  [
+   "schnell",
+   "black-forest-labs/flux.1-schnell",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024,
+    "steps": 4,
+    "seed": 0
+   }
+  ],
+  [
+   "krea",
+   "black-forest-labs/flux.1-krea-dev",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  [
+   "flux2_dev",
+   "black-forest-labs/flux.2-dev",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  [
+   "qwen",
+   "qwen/qwen-image",
+   {
+    "prompt": "a cat sitting on a wooden chair",
+    "width": 1024,
+    "height": 1024
+   }
+  ],
+  [
+   "sd35",
+   "stabilityai/stable-diffusion-3.5-large",
+   {
+    "prompt": "a cat sitting on a wooden chair"
+   }
+  ],
+  [
+   "sd3m",
+   "stabilityai/stable-diffusion-3-medium",
+   {
+    "prompt": "a cat sitting on a wooden chair"
+   }
+  ]
+ ]
 }
