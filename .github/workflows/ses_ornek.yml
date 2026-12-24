@@ -28,8 +28,11 @@ jobs:
       - name: Bağımlılıklar
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
-          pip install -q torch==2.15.0 --index-url https://download.pytorch.org/whl/cpu
-          pip install -q -r requirements.txt piper-tts "kokoro>=0.9.4" soundfile
+          # uzun_en.yml'deki ses kurulumunun aynısı: yeni sürüm kilidi önce burada denenir
+          pip install -q -c uzun_en/ses_kilit.txt -r requirements.txt numpy piper-tts
+          pip install -q -c uzun_en/ses_kilit.txt torch --index-url https://download.pytorch.org/whl/cpu && pip install -q -c uzun_en/ses_kilit.txt kokoro soundfile
+          pip check || true
+          pip freeze | grep -iE "^(torch|kokoro|misaki|spacy|thinc|transformers|numpy|preshed|curated|piper)"
       - name: Örnekleri üret
         run: python3 uzun_en/araclar/ses_ornek.py /tmp/ornek
       - name: Üretimdeki Kokoro kurulum satırının sınaması
