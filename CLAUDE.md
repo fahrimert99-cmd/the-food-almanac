@@ -63,7 +63,7 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 - **Ses ortamı kilitli (24 Aralık 2026):** torch 2.16.0 Kokoro'yu bozunca sürümler `uzun_en/ses_kilit.txt` (+ iş akışında `torch==2.15.0`) ile
   sabitlendi. Yükseltmeden önce `ses_ornek.yml` ile dene. `kisa_durdur` hattın kendi başlattığı Shorts'ları da durdurur.
 - **Görsel kaynağı (24 Aralık 2026):** NVIDIA `flux.1-dev` 6 Aralık'ta kapandı (HTTP 410); görseller yalnızca 2 ücretsiz Cloudflare hesabından
-  geliyor, günde ~3 uzun videoya yetiyor (kota 03:00 TR'de yenilenir, hat kendisi bekleyip sürdürür). NVIDIA'nın yeni modeli
+  geliyor, günde ~3 uzun videoya yetiyor (kota kullanımdan ~24 saat sonra açılır, 03:00 TR'de değil; hat 3 saatte bir kendisi dener). NVIDIA'nın yeni modeli
   `flux.2-klein-4b` denendi: anahtar ve 1344x768 kabul ediliyor, 3–5 sn, ama 19 Aralık'tan beri herkeste her tarifi filtreleyip siyah görsel
   veriyor (NVIDIA arızası); hatta eklenmedi. Yeniden denemek için `uzun_en/gorsel_deneme.json` → `tetik` (claude/ dalında). Düzelirse
   `nvidia_gorsel.py`: `seed` gönderilmez, adım 4, tarif en çok 800 karakter (kapak ve dikey tarifler uzun, kısaltılmalı).
@@ -71,6 +71,9 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   Hugging Face hesabındaki özel `almanac-gorsel` sayfasından alınır (`araclar/hf_gorsel.py`, sayfanın kodu `uzun_en/hf_sayfa/`; aynı model, 54 görsel ~80 sn).
   Ücretsiz hak günde 5 dk ekran kartı (~3 video), ilk kullanımdan 24 saat sonra yenilenir; bitince ücret yazmaz. GitHub secret'ı: `HF_TOKEN`. Sıra: Cloudflare →
   Hugging Face → (26 saat hiçbiri vermezse) acil yedek. Sahne ajanlarının yeniden çizimi de aynı sırayı kullanır.
+- **Görselleri canlandırma denemesi (Wan 2.2, 25 Aralık 2026):** küçük model (5B Turbo) GitHub gücünde makinede klip başına 32–35 dk, 1,4 sn hareket;
+  kahve ve parkta yürüyen kadın iyi, ince detaylı kronometre 2 denemede de bozuk. Hatta eklenmedi. Büyük modelle (Hugging Face, günde 5–6 klip,
+  görsel hakkıyla aynı 5 dakikayı harcar) yalnızca açılış 15–20 saniyesi önerildi, karar kullanıcıda. Real-ESRGAN gravür taramasını bozuyor, kullanma.
 - **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
   `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 14 makinede, görsel başına 17–30 dk, video başına 2–2,5 saat, kota ve kredi yok.
   Yalnızca eksik görseller üretilir. Olağan kota beklemesinde ÇALIŞMAZ; günlük üretim için kullanma. Elle deneme: `gorsel_yedek_deneme.json` (claude/ dalı).

@@ -58,6 +58,12 @@ class TestPlan(unittest.TestCase):
         self.assertEqual((slug, asama), ("test-video", "varlik"))
         self.assertEqual(plan.uyandirma(d, simdi + dt.timedelta(hours=4)), "")
 
+    def test_gorsel_kotasi_bitince_uc_saatte_bir_denenir(self):
+        v = {"slot": "2027-02-24T14:00:00Z", "asama": "varlik"}
+        t = dt.datetime(2026, 12, 24, 22, 4, tzinfo=dt.timezone.utc)
+        self.assertEqual(plan.gorsel_ertele(v, t), "2026-12-25T01:04:00Z")         # gece yarısı özel bir an değildir
+        self.assertEqual(v["gorsel_bekle"], "2026-12-25T01:04:00Z")
+
     def test_acil_gorsel_yedegi_yalnizca_kaynak_durunca(self):
         t = dt.datetime(2026, 12, 24, 12, 44, tzinfo=dt.timezone.utc)
         v = {"slot": "2027-02-24T14:00:00Z", "asama": "varlik"}
