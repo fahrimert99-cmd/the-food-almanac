@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "yogurt-diabetes",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -341,6 +341,12 @@
       "slot": "2027-02-26T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-25T10:12:09Z",
+      "sahne_deneme": 0
+    },
+    "yogurt-diabetes": {
+      "slot": "2027-03-01T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-25T13:59:20Z",
       "sahne_deneme": 0
     }
   }
