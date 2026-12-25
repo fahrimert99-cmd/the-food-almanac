@@ -1,6 +1,6 @@
 name: Uzun Video EN — uyandırma
-# Görsel kotası bitince (NVIDIA hata veriyor, Cloudflare günlük kotası doldu) uzun video hattı kota yenilenene kadar
-# ertelenir (plan.py --gorsel-ertele: en geç 3 saat, ya da 00:05 UTC = 03:05 TR). GitHub'ın saatlik zamanlayıcısı
+# Görsel kotası bitince (Cloudflare ve Hugging Face günlük hakkı doldu) uzun video hattı 3 saat ertelenip yeniden dener
+# (plan.py --gorsel-ertele; Cloudflare kotası kullanımdan yaklaşık 24 saat sonra açılıyor). GitHub'ın saatlik zamanlayıcısı
 # yoğunlukta saatlerce atlayabildiği için bu iş akışı ertelenen zamana kadar bekler ve hattı tam vaktinde başlatır;
 # hat hazır görsel ve sesle kaldığı yerden devam eder. Hat (uzun_en.yml) ertelerken ve beklerken bunu kendisi başlatır.
 # Herkese açık depo: Actions dakikası ücretsiz, kredi harcanmaz.
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
     inputs:
       zaman:
-        description: "Uzun video hattının başlatılacağı zaman (ISO 8601, UTC; ör. 2026-10-31T00:05:00Z)"
+        description: "Uzun video hattının başlatılacağı zaman (ISO 8601, UTC; ör. 2026-10-31T13:30:00Z)"
         required: true
 
 permissions:
