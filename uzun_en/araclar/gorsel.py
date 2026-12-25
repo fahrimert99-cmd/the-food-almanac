@@ -41,8 +41,9 @@ KAPAK_STIL = ("Bright, vivid hand-painted editorial illustration with bold satur
               "soft shading, appetizing and glossy, high contrast, isolated on a plain pure white background, crisp "
               "high detail, 16:9 landscape.")
 GEMINI_MODEL = os.environ.get("UZUN_GEMINI_IMAGE_MODEL", "").strip() or "gemini-2.5-flash-image"
-PUAN = {"elle": 100, "nvidia": 90, "cloudflare": 90, "gemini": 90, "yerel": 90, "pollinations": 30, "yedek": 0}
+PUAN = {"elle": 100, "nvidia": 90, "cloudflare": 90, "huggingface": 90, "gemini": 90, "yerel": 90, "pollinations": 30, "yedek": 0}
 KALITE_ESIK = 0.2      # görsellerin bundan fazlası eksik ya da yedek kaynaklıysa (NVIDIA/Gemini değil) kalite düşük
+HF_KAYNAK = "huggingface:flux-2-klein-4b"
 _KAPALI = set()
 _NVIDIA_HATA = [0]
 _kilit = threading.Lock()
@@ -105,6 +106,36 @@ def _cloudflare(prompt, cikti, tohum=0, w=1344, h=768):
         O.log(f"      {kaynak} boş/siyah görsel (güvenlik filtresi)" + (" -> yumuşatılmış tarifle tekrar" if pr is prompt else ""))
         os.remove(cikti)
     return None
+
+
+def _huggingface(prompt, cikti, tohum=0, w=1344, h=768):
+    """Cloudflare kotası dolunca aynı model Hugging Face'te (hf_gorsel.py). Tek görsel: ajanların yeniden çizimi için."""
+    import hf_gorsel as HF
+    yol = HF.toplu([("tek", prompt, w, h, tohum)], os.path.dirname(cikti)).get("tek")
+    if not yol:
+        return None
+    os.replace(yol, cikti)
+    return HF_KAYNAK
+
+
+def _huggingface_toplu(isler, kay, klasor):
+    """isler: [(anahtar, tarif, hedef)]: eksik ya da zayıf görsellerin hepsi tek istekte. Alınan anahtarlar."""
+    import hf_gorsel as HF
+    if not isler or not HF.var_mi() or HF.tukendi():
+        return []
+    O.log(f"   {len(isler)} görsel Hugging Face'te üretiliyor")
+    alinan, dosya = [], HF.toplu([(k, pr, 1344, 768, 0) for k, pr, _ in isler], klasor)
+    for k, pr, hedef in isler:
+        ham = dosya.get(str(k))
+        if not ham:
+            continue
+        if not _bos_mu(ham):
+            _kapla(ham, hedef)
+            kay.yaz(k, {"hash": _hash(pr), "kaynak": HF_KAYNAK})
+            alinan.append(k)
+            O.log(f"   ✓ {k} ({HF_KAYNAK})")
+        os.remove(ham)
+    return alinan
 
 
 def _kapla(src, hedef, boyut=(W, H), kalite=92, alt_kirp=0.0):
@@ -266,6 +297,7 @@ def uret(prompt, hedef, min_puan=-1, tohum=0, sira=None):
         if PUAN.get(x, 0) <= min_puan:
             continue
         kaynak = (_nvidia(prompt, ham, tohum) if x == "nvidia" else _cloudflare(prompt, ham, tohum) if x == "cloudflare"
+                  else _huggingface(prompt, ham, tohum) if x == "huggingface"
                   else _gemini(prompt, ham) if x == "gemini"
                   else _pollinations(prompt, ham, tohum) if x == "pollinations" else None)
         if kaynak == "pollinations":
@@ -370,6 +402,10 @@ def hepsi(slug, proje, sadece=None):
     flux_var = nvidia_var or _cf_var()
     with cf.ThreadPoolExecutor(max_workers=2 if nvidia_var else 1) as ex:
         list(ex.map(is_, isler))
+    # Cloudflare kotası dolduysa kalanların hepsi tek istekte Hugging Face'ten istenir (beklemeden önce)
+    for k in _huggingface_toplu([(k, pr, h) for k, pr, h in hedefler if _zayif(kay, k, h)], kay, img):
+        if k in eksik:
+            eksik.remove(k)
     # İkinci tur: NVIDIA'nın geçici hatası (HTTP 500) ya da filtresi yüzünden yedek kaynağa düşen ya da hiç üretilemeyen
     # görseller bir beklemeden sonra yalnızca FLUX kaynaklarıyla (NVIDIA, Cloudflare), farklı tohumla yeniden denenir. İlk geçişte art arda hatalar
     # yüzünden kapatılan NVIDIA her turda yeniden açılır (16 Ekim'de kısa bir HTTP 500 dalgası tüm videoyu yedek
@@ -426,9 +462,9 @@ def aday(slug, proje, n, aciklama, tohum, kabul):
         pr = kapak_prompt(proje)
     else:
         pr = sahne_prompt(dict(sahne, gorsel=aciklama) if aciklama else sahne)
-    kaynak = uret(pr, ay, tohum=tohum, sira=["nvidia", "cloudflare"])
+    kaynak = uret(pr, ay, tohum=tohum, sira=["nvidia", "cloudflare", "huggingface"])
     if not kaynak:
-        raise SystemExit("NVIDIA/Cloudflare görsel üretemedi (filtre/hata) — tarifi yumuşatıp tekrar deneyin")
+        raise SystemExit("NVIDIA/Cloudflare/Hugging Face görsel üretemedi (filtre/hata) — tarifi yumuşatıp tekrar deneyin")
     O.json_yaz(aym, {"kaynak": kaynak, "aciklama": aciklama, "tohum": tohum})
     O.log(f"aday: {os.path.relpath(ay, O.REPO)} ({kaynak}) — Read ile inceleyin; uygunsa --kabul")
 
@@ -451,14 +487,17 @@ def yerel_al(slug, proje, klasor):
 
 def kaynak_durumu():
     """Kaliteli kaynakların bu çalıştırmadaki durumu GORSEL_DURUM dosyasına yazılır (iş akışı okur): NVIDIA hata
-    veriyor/kapalı ve Cloudflare günlük kotası bittiyse "kota_bitti" — proje kota yenilenene kadar ertelenir."""
+    veriyor/kapalı, Cloudflare ve Hugging Face günlük hakkı bittiyse "kota_bitti" — proje kota yenilenene kadar ertelenir."""
     yol = os.environ.get("GORSEL_DURUM")
     if not yol:
         return
     nv = "nvidia" in _KAPALI or not re.sub(r"\s", "", os.environ.get("NVIDIA_API_KEY") or "")
     cfk = "cloudflare" in _KAPALI or not _cf_var()
+    import hf_gorsel as HF
+    hfk = HF.tukendi() or not HF.var_mi()
     with open(yol, "w") as f:
-        json.dump({"kota_bitti": nv and cfk, "nvidia_kapali": nv, "cloudflare_kapali": cfk}, f)
+        json.dump({"kota_bitti": nv and cfk and hfk, "nvidia_kapali": nv, "cloudflare_kapali": cfk,
+                   "huggingface_kapali": hfk}, f)
 
 
 def main():

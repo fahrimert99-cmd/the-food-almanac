@@ -67,6 +67,10 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   `flux.2-klein-4b` denendi: anahtar ve 1344x768 kabul ediliyor, 3–5 sn, ama 19 Aralık'tan beri herkeste her tarifi filtreleyip siyah görsel
   veriyor (NVIDIA arızası); hatta eklenmedi. Yeniden denemek için `uzun_en/gorsel_deneme.json` → `tetik` (claude/ dalında). Düzelirse
   `nvidia_gorsel.py`: `seed` gönderilmez, adım 4, tarif en çok 800 karakter (kapak ve dikey tarifler uzun, kısaltılmalı).
+- **Hugging Face ikinci görsel kaynağı (25 Aralık 2026, kullanıcı onayladı):** Cloudflare kotası dolunca kalan görsellerin hepsi tek istekte kullanıcının
+  Hugging Face hesabındaki özel `almanac-gorsel` sayfasından alınır (`araclar/hf_gorsel.py`, sayfanın kodu `uzun_en/hf_sayfa/`; aynı model, 54 görsel ~80 sn).
+  Ücretsiz hak günde 5 dk ekran kartı (~3 video), ilk kullanımdan 24 saat sonra yenilenir; bitince ücret yazmaz. GitHub secret'ı: `HF_TOKEN`. Sıra: Cloudflare →
+  Hugging Face → (26 saat hiçbiri vermezse) acil yedek. Sahne ajanlarının yeniden çizimi de aynı sırayı kullanır.
 - **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
   `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 14 makinede, görsel başına 17–30 dk, video başına 2–2,5 saat, kota ve kredi yok.
   Yalnızca eksik görseller üretilir. Olağan kota beklemesinde ÇALIŞMAZ; günlük üretim için kullanma. Elle deneme: `gorsel_yedek_deneme.json` (claude/ dalı).
