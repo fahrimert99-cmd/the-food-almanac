@@ -91,12 +91,6 @@ def _calistir(adres, isler, sure):
     raise RuntimeError("yanıt yarıda kesildi")
 
 
-def _kalan_sure(hata):
-    """'... (110s requested vs. 45s left)' mesajındaki kalan saniye | None."""
-    m = re.search(r"(\d+)\s*s\s*left", hata)
-    return int(m.group(1)) if m else None
-
-
 def toplu(isler, klasor):
     """isler: [(ad, tarif, w, h, tohum)] -> {ad: dosya yolu}. Hak bitene kadar üretir; hata hattı durdurmaz."""
     alinan, kalan, sinir = {}, [(str(i[0]), *i[1:]) for i in isler], EN_COK
@@ -113,9 +107,10 @@ def toplu(isler, klasor):
         except Exception as e:
             govde = e.read().decode(errors="replace")[:300] if isinstance(e, urllib.error.HTTPError) else ""
             hata = f"{type(e).__name__}: {e} {govde}".strip()
-            sn = _kalan_sure(hata)
-            if sn and PAY + GORSEL_SN <= sn < sure:           # kalan hakka sığan kadarı üretilir
-                sinir = sn
+            # Hugging Face istenen sürenin 1,5 katını kalan haktan ayırır ve yetmezse nedenini bildirmeden ("null")
+            # reddeder: ret ekran kartı süresi harcamaz, bu yüzden kalan hakka sığana kadar daha kısa parça istenir.
+            if isinstance(e, RuntimeError) and _durum["sayfa"] and sure * 0.6 >= PAY + GORSEL_SN:
+                sinir = int(sure * 0.6)
                 continue
             _kapat(hata)
             break

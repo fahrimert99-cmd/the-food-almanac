@@ -64,10 +64,10 @@ class SahteSayfa:
         if veri is not None:
             isler, sure = json.loads(veri["data"][0]), veri["data"][1]
             self.istekler.append((len(isler), sure))
-            if sure > self.hak:
-                self.bekleyen = f'event: error\ndata: {{"error": "GPU quota ({sure}s requested vs. {self.hak}s left)"}}\n'
+            if sure * 1.5 > self.hak:
+                self.bekleyen = "event: error\ndata: null\n"     # gerçek sayfanın ret yanıtı (25 Aralık 2026)
             else:
-                self.hak -= sure
+                self.hak -= 1.45 * len(isler) + 3
                 d = [{"orig_name": f"{i['id']}.jpg", "url": "https://biri-almanac-gorsel.hf.space/x"} for i in isler[:self.en_cok]]
                 self.bekleyen = "event: heartbeat\ndata: null\n\nevent: complete\ndata: " + json.dumps([d, {}]) + "\n"
             return io.BytesIO(b'{"event_id": "1"}')
@@ -102,9 +102,16 @@ class TestHuggingFace(unittest.TestCase):
         self.assertEqual(len(self.uret(SahteSayfa(istekte_en_cok=6), 10)), 10)
 
     def test_kalan_hakka_sigan_kadar_uretilir(self):
-        s = SahteSayfa(hak=40)
-        self.assertEqual(len(self.uret(s, 54)), int((40 - HF.PAY) / HF.GORSEL_SN))
+        s = SahteSayfa(hak=63)
+        self.assertGreater(len(self.uret(s, 54)), 12)
         self.assertTrue(HF.tukendi())                            # hak bitti: bu çalıştırmada bir daha denenmez
+
+    def test_gunluk_hak_uc_videoya_yeter(self):
+        s, n = SahteSayfa(hak=300), 0
+        for _ in range(3):
+            HF._durum.update(kapali="")
+            n += len(self.uret(s, 54))
+        self.assertGreaterEqual(n, 3 * 54 * 0.95)
 
     def test_hata_hatti_durdurmaz(self):
         with patch.object(HF, "_ac", side_effect=TimeoutError("timed out")):
