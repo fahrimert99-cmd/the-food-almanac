@@ -339,11 +339,9 @@
     },
     "potatoes-blood-sugar": {
       "slot": "2027-02-26T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-25T10:12:09Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-25T10:27:57Z",
-      "gorsel_bekle": "2026-12-25T13:27:57Z"
+      "sahne_deneme": 0
     }
   }
 }
