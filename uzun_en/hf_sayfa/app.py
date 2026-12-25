@@ -42,4 +42,4 @@ with gr.Blocks() as demo:
     out_files, out_info = gr.File(file_count="multiple", label="images"), gr.JSON(label="info")
     button.click(render, [jobs, seconds], [out_files, out_info], api_name="render")
 
-demo.launch()
+demo.launch(show_error=True)
