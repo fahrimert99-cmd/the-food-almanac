@@ -1,0 +1,28 @@
+diff --git a/uzun_en/remotion/src/ortak.tsx b/uzun_en/remotion/src/ortak.tsx
+index 61534ba..554b837 100644
+--- a/uzun_en/remotion/src/ortak.tsx
++++ b/uzun_en/remotion/src/ortak.tsx
+@@ -1,3 +1,5 @@
++import ANIM from "./anim.json";
++import { useCurrentFrame } from "remotion";
+ // Ortak parçalar: kamera (Ken Burns), çizilen kesikli etiket çizgileri, kinetik başlıklar, altyazı.
+ import React from "react";
+ import { AbsoluteFill, Img, staticFile } from "remotion";
+@@ -22,6 +24,8 @@ export const pencereSinirla = ([x, y, w]: Pencere): Pencere => {
+ export const Kamera: React.FC<{
+   gorsel: string; pencere: Pencere; children?: React.ReactNode; filtre?: string; sinirla?: boolean;
+ }> = ({ gorsel, pencere, children, filtre, sinirla = true }) => {
++  const an = (ANIM as unknown as Record<string, { bas: number; n: number }>)[gorsel], f = useCurrentFrame();
++  const kare = an ? Math.max(0, Math.min(an.n - 1, f - an.bas)) : null;
+   const [x, y, w] = sinirla ? pencereSinirla(pencere) : pencere;
+   const s = 1920 / w;
+   return (
+@@ -30,7 +34,7 @@ export const Kamera: React.FC<{
+         position: "absolute", left: 0, top: 0, width: 1920, height: 1080,
+         transformOrigin: "0 0", transform: `scale(${s}) translate(${-x}px, ${-y}px)`,
+       }}>
+-        <Img src={staticFile(`img/${gorsel}.jpg`)} style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: filtre }} />
++        <Img src={staticFile(kare == null ? `img/${gorsel}.jpg` : `img/anim/${gorsel.slice(4)}/${String(kare).padStart(4, "0")}.jpg`)} style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: filtre }} />
+         {children}
+       </div>
+     </AbsoluteFill>
