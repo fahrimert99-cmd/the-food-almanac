@@ -1,0 +1,431 @@
+{
+  "slug": "magnesium-sleep",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Does Magnesium Help You Sleep After 60?",
+  "yorum": "Have you ever tried magnesium for sleep? Tell us which food or habit has made the biggest difference to your nights.",
+  "aciklama_giris": "Magnesium is one of the most talked about sleep supplements. In a pooled analysis of two small trials, older adults taking it fell asleep about 17 minutes faster than those on placebo, but the researchers rated that evidence low to very low quality, and a larger trial in the same review found no advantage for sleep.\n\nThis video walks through the trials, the glycinate study, magnesium-rich foods, the supplement upper limit, kidney and medicine cautions, and the insomnia treatment sleep specialists strongly recommend.",
+  "kaynaklar": [
+    "Mah J, Pitre T. Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis. BMC Complementary Medicine and Therapies. 2021;21:125. PMID 33865376. DOI 10.1186/s12906-021-03297-z.",
+    "Abbasi B, et al. The effect of magnesium supplementation on primary insomnia in elderly: A double-blind placebo-controlled clinical trial. Journal of Research in Medical Sciences. 2012;17(12):1161-1169. PMID 23853635.",
+    "Nielsen FH, Johnson LK, Zeng H. Magnesium supplementation improves indicators of low magnesium status and inflammatory stress in adults older than 51 years with poor quality sleep. Magnesium Research. 2010;23(4):158-168. PMID 21199787.",
+    "Held K, et al. Oral Mg(2+) supplementation reverses age-related neuroendocrine and sleep EEG changes in humans. Pharmacopsychiatry. 2002;35(4):135-143. PMID 12163983.",
+    "Schuster J, Cycelskij I, Lopresti A, Hahn A. Magnesium Bisglycinate Supplementation in Healthy Adults Reporting Poor Sleep: A Randomized, Placebo-Controlled Trial. Nature and Science of Sleep. 2025;17:2027-2040. DOI 10.2147/NSS.S524348.",
+    "National Center for Complementary and Integrative Health. Magnesium Supplements for Sleep Disorders. 2024.",
+    "NIH Office of Dietary Supplements. Magnesium: Fact Sheets for Consumers and Health Professionals.",
+    "Wallace TC, Costello RB, Rosanoff A. Magnesium. Advances in Nutrition. 2026;17(11):100747. DOI 10.1016/j.advnut.2026.100747.",
+    "MedlinePlus Medical Encyclopedia. Magnesium in diet. National Library of Medicine.",
+    "U.S. Food and Drug Administration. Drug Safety Communication: Low magnesium levels can be associated with long-term use of Proton Pump Inhibitor drugs. 2011.",
+    "Edinger JD, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine. 2021;17(2):255-262."
+  ],
+  "kapak": {
+    "satirlar": ["MAGNESIUM", "FOR SLEEP?"],
+    "vurgu": "–17",
+    "vurgu_alt": "minutes",
+    "gorsel": "a very large amber supplement bottle tipped with a few big white tablets spilling in front, a heap of green pumpkin seeds and almonds overlapping the bottle, a bright golden crescent moon tucked close behind, tightly grouped, vivid and appetizing"
+  },
+  "etiketler": [
+    "magnesium for sleep",
+    "magnesium glycinate",
+    "magnesium seniors",
+    "insomnia after 60",
+    "best magnesium for sleep",
+    "sleep older adults",
+    "magnesium rich foods",
+    "magnesium supplement safety",
+    "cbt-i",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "CBT-I": "C B T I",
+    "bisglycinate": "bis-glycinate"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Magnesium at bedtime",
+      "metin": "If you lie awake after sixty: across two small trials, people taking magnesium fell asleep about 17 minutes faster than on placebo.",
+      "gorsel": "a quiet bedside table at night with an amber bottle of white tablets, a glass of water and an antique alarm clock with a blank face, a crescent moon in the window",
+      "etiket": "Mah and Pitre · BMC Complement Med Ther · 2021",
+      "baslik": {"satirlar": ["FALLING", "ASLEEP"], "vurgu": "–17 MIN", "not": "2 small trials, older adults"}
+    },
+    {
+      "id": 2,
+      "metin": "But a bigger trial, not part of that number, found it did no better than a dummy pill.",
+      "gorsel": "two identical small white dishes side by side on a wooden table, each holding the same white tablets, a crescent moon above them"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know whether it's worth trying, how much is too much, and who shouldn't.",
+      "gorsel": "an open hand-bound notebook with blank pages beside an amber bottle of tablets, a small bowl of pumpkin seeds and a pair of round eyeglasses"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what magnesium actually does.",
+      "gorsel": "a warm vintage kitchen shelf with jars of pumpkin seeds, almonds, black beans and a bunch of fresh spinach, soft morning light"
+    },
+    {
+      "id": 5,
+      "bolum": "What magnesium does",
+      "tip": "kart",
+      "metin": "Magnesium is a mineral your body needs every day, and you have to get it from outside, mostly from food.",
+      "kart": {"ust": "THE BASICS", "baslik": "A mineral you eat", "alt": "Seeds, nuts, beans and greens"}
+    },
+    {
+      "id": 6,
+      "metin": "It's needed for more than 300 chemical reactions. It helps muscles and nerves work normally, supports the immune system, and helps keep your heartbeat steady.",
+      "gorsel": "a textbook engraving of a heart beside a muscle fiber bundle and a branching nerve cell, connected by fine dashed lines",
+      "etiket": "MedlinePlus · National Library of Medicine",
+      "baslik": {"satirlar": ["MUSCLES", "NERVES", "HEART"]}
+    },
+    {
+      "id": 7,
+      "metin": "For sleep, the theory is that magnesium helps quiet an excitatory signal in the brain and support a calming one. It's plausible, but a theory isn't proof that a tablet will help you.",
+      "gorsel": "a textbook engraving of a branching nerve cell with tiny round particles near its tips, a soft crescent moon and a few stars nearby",
+      "baslik": {"satirlar": ["CALMER", "SIGNALS?"], "not": "a theory, not proof"}
+    },
+    {
+      "id": 8,
+      "metin": "Many people do fall short. A national survey analysis found that about 48 percent of Americans got less magnesium from food and drinks than the estimated requirement.",
+      "gorsel": "a half empty plate with a single slice of white bread beside a full plate of spinach, black beans, brown rice and almonds",
+      "etiket": "NIH Office of Dietary Supplements · NHANES",
+      "baslik": {"satirlar": ["FALLING", "SHORT"], "vurgu": "48%", "not": "of Americans, from food and drinks"}
+    },
+    {
+      "id": 9,
+      "metin": "Older adults tend to eat less of it than younger adults, and some long-term illnesses and medicines can drain it further.",
+      "gorsel": "a simple weekly pill organizer with its lids open next to a small plate of toast and a cup of tea on a kitchen table"
+    },
+    {
+      "id": 10,
+      "bolum": "What the trials found",
+      "tip": "kart",
+      "metin": "So does taking magnesium help older people sleep? In 2021, two researchers, Jasmine Mah and Tyler Pitre, gathered the trials.",
+      "kart": {"ust": "THE EVIDENCE", "baslik": "Only three trials", "alt": "151 older adults in total"}
+    },
+    {
+      "id": 11,
+      "metin": "They found just three randomized, placebo-controlled trials in older adults, with 151 people altogether, in three countries. That's a very small pile of evidence.",
+      "gorsel": "three thin journals with blank covers stacked on an empty wide research desk, an oil lamp and a magnifying glass nearby",
+      "etiket": "Mah and Pitre · BMC Complement Med Ther · 2021",
+      "baslik": {"satirlar": ["ONLY 3", "TRIALS"], "not": "151 older adults"}
+    },
+    {
+      "id": 12,
+      "metin": "Placebo-controlled means some people got a lookalike with no magnesium. That matters a lot with sleep, because simply expecting to sleep better can change how a night feels.",
+      "gorsel": "two identical amber bottles with blank labels standing side by side on a clinic table, a folded blindfold lying between them",
+      "baslik": {"satirlar": ["WHY A", "PLACEBO?"]}
+    },
+    {
+      "id": 13,
+      "metin": "Pooling the two trials that timed it, people taking magnesium fell asleep about 17 minutes sooner than people on placebo. The plausible range ran from about 7 to 27 minutes.",
+      "gorsel": "an antique alarm clock with a blank face resting on a soft pillow, a crescent moon behind it",
+      "baslik": {"satirlar": ["ASLEEP", "SOONER"], "vurgu": "7–27 MIN", "not": "2 trials, 95% confidence range"}
+    },
+    {
+      "id": 14,
+      "metin": "Total sleep time went up by about 16 minutes, but that difference was not statistically significant, so it could easily be chance.",
+      "gorsel": "a neatly made bed seen from the side under a window with a crescent moon, an hourglass on the bedside table",
+      "baslik": {"satirlar": ["TOTAL SLEEP"], "vurgu": "+16 MIN", "not": "not statistically significant"}
+    },
+    {
+      "id": 15,
+      "metin": "The reviewers rated all three trials at moderate to high risk of bias, and the evidence as low to very low quality. They said it was too weak for doctors to make well informed recommendations.",
+      "gorsel": "a brass balance scale with a single small feather in one pan and the other pan empty, on a dark wooden desk",
+      "baslik": {"satirlar": ["LOW TO", "VERY LOW"], "not": "quality of the evidence"}
+    },
+    {
+      "id": 16,
+      "bolum": "Three small studies",
+      "tip": "kart",
+      "metin": "Let's open up those three studies, because they don't tell the same story. They used different doses and measured different things.",
+      "kart": {"ust": "THE EXPERIMENTS", "baslik": "Three different answers", "alt": "Iran · United States · Germany"}
+    },
+    {
+      "id": 17,
+      "metin": "The most encouraging one came from Iran. Researchers gave 46 people aged 60 to 75 with insomnia either magnesium or placebo for eight weeks.",
+      "gorsel": "two small amber bottles of white tablets on a clinic table, a stack of blank paper diaries and a wall calendar with blank squares",
+      "etiket": "Abbasi et al. · J Res Med Sci · 2012",
+      "baslik": {"satirlar": ["8 WEEKS"], "not": "46 adults aged 60 to 75"}
+    },
+    {
+      "id": 18,
+      "metin": "Compared with placebo, the magnesium group reported milder insomnia, fell asleep faster, and spent more of their time in bed actually asleep.",
+      "gorsel": "a peaceful bedroom at night with a turned down bed, a plump pillow and a crescent moon in the window, an amber bottle of tablets on the nightstand"
+    },
+    {
+      "id": 19,
+      "metin": "Not everything moved. Waking too early in the morning did not clearly improve, and one measure of total sleep time showed no significant difference between the groups. Keep in mind that 43 of the 46 people finished, they all came from one city, and the published paper has some internal inconsistencies. Treat it as a promising lead, not a settled answer.",
+      "gorsel": "an early dawn seen through a bedroom window, a rumpled bed and an antique clock with a blank face on the nightstand",
+      "baslik": {"satirlar": ["NOT ALL", "IMPROVED"]}
+    },
+    {
+      "id": 20,
+      "metin": "And the dose was 500 milligrams a day, more than the usual safety limit for supplements. The sleep results also relied on what people wrote in their own logs.",
+      "gorsel": "a small heap of large white tablets on a brass balance scale beside an open diary with blank lines and a pencil",
+      "baslik": {"satirlar": ["THE DOSE"], "vurgu": "500 MG", "not": "above the 350 mg supplement limit"}
+    },
+    {
+      "id": 21,
+      "metin": "The second study was larger, from the United States. One hundred adults aged 51 to 85 with poor sleep took 320 milligrams of magnesium citrate, or a placebo, for seven weeks.",
+      "gorsel": "a long wooden table with two rows of small cups holding white tablets, an amber bottle at each end and a crescent moon in a tall window",
+      "etiket": "Nielsen et al. · Magnes Res · 2010",
+      "baslik": {"satirlar": ["100 ADULTS"], "vurgu": "320 MG", "not": "magnesium citrate vs placebo"}
+    },
+    {
+      "id": 22,
+      "metin": "Sleep scores improved a lot, and they improved in both groups. People taking the dummy pill did just as well as people taking magnesium. On the questionnaire they used, a lower score means better sleep. The average fell from 10.4 to 6.6 in both groups, and 96 of the 100 people finished the study.",
+      "gorsel": "two identical beds side by side in a calm room, each with a small dish of white tablets on its nightstand, one crescent moon above"
+    },
+    {
+      "id": 23,
+      "metin": "That is a powerful reminder. When you start something new and pay attention to your sleep, you may sleep better for reasons that have nothing to do with the pill.",
+      "gorsel": "an open sleep diary with blank lines, a pencil and a cup of warm herbal tea beside a reading lamp at night",
+      "baslik": {"satirlar": ["THE PLACEBO", "EFFECT"]}
+    },
+    {
+      "id": 24,
+      "metin": "There was one interesting detail. More than half of these volunteers ate less magnesium than required, and in those who started with low blood levels, the supplement did raise them.",
+      "gorsel": "a row of small capped sample tubes in a wooden rack beside a plate with a few spinach leaves and almonds",
+      "baslik": {"satirlar": ["LOW LEVELS"], "vurgu": "58%", "not": "ate less than required"}
+    },
+    {
+      "id": 25,
+      "metin": "The third study was tiny: 12 people aged 60 to 80 in Germany. Their brain wave recordings showed a few more minutes of deep sleep on magnesium than on placebo. Each person tried both, for 20 days at a time. Deep sleep averaged about 16 and a half minutes on magnesium, compared with about 10 on placebo.",
+      "gorsel": "a vintage laboratory sleep room with a narrow bed, a brass recording machine drawing wavy lines on a blank paper roll",
+      "etiket": "Held et al. · Pharmacopsychiatry · 2002",
+      "baslik": {"satirlar": ["DEEP SLEEP"], "not": "12 people, 20 day periods"}
+    },
+    {
+      "id": 26,
+      "metin": "It used very high doses, up to roughly 730 milligrams a day, about twice the supplement limit. That is not something to copy at home.",
+      "gorsel": "a tall pile of white tablets spilling from a tipped amber bottle onto a dark table"
+    },
+    {
+      "id": 27,
+      "bolum": "What about glycinate",
+      "tip": "kart",
+      "metin": "You may have heard that magnesium glycinate is the one for sleep. Here's what has been tested.",
+      "kart": {"ust": "THE POPULAR FORM", "baslik": "Magnesium glycinate", "alt": "Also called bisglycinate"}
+    },
+    {
+      "id": 28,
+      "metin": "A 2025 trial in Germany gave 155 adults with poor sleep either 250 milligrams of magnesium as bisglycinate, or placebo, for four weeks.",
+      "gorsel": "an amber bottle of capsules and a second identical bottle on a kitchen table, a small calendar with blank squares and a crescent moon",
+      "etiket": "Schuster et al. · Nat Sci Sleep · 2025",
+      "baslik": {"satirlar": ["4 WEEKS"], "not": "155 adults aged 18 to 65"}
+    },
+    {
+      "id": 29,
+      "tip": "grafik",
+      "metin": "On an insomnia scale that runs to 28 points, the magnesium group improved by 3.9 points and the placebo group by 2.3. So the real extra benefit was about 1.6 points.",
+      "grafik": {
+        "baslik": "Insomnia score improvement",
+        "alt": "Points on a 0 to 28 scale, after 4 weeks",
+        "cubuklar": [
+          {"etiket": "Magnesium", "deger": 3.9, "metin": "3.9"},
+          {"etiket": "Placebo", "deger": 2.3, "metin": "2.3"}
+        ],
+        "kaynak": "Schuster et al., Nat Sci Sleep 2025 · 155 adults aged 18–65"
+      }
+    },
+    {
+      "id": 30,
+      "metin": "The researchers called the effect modest, and it only just reached statistical significance. It also studied adults no older than 65, with an average age of about 41, mostly women.",
+      "gorsel": "a single small white capsule under a large magnifying glass on a plain wooden table",
+      "baslik": {"satirlar": ["A SMALL", "EFFECT"], "not": "not a study of older seniors"}
+    },
+    {
+      "id": 31,
+      "metin": "People who said they ate little magnesium seemed to gain more. But that came from a single rough question, so the authors treated it as a clue to test, not a finding to rely on. It's also worth knowing who was involved. A university institute funded the study, and one of the authors runs a research company that is paid by supplement makers.",
+      "gorsel": "a nearly empty pantry shelf with one small jar of almonds, beside a pencil and a blank notepad"
+    },
+    {
+      "id": 32,
+      "metin": "We found no good trial showing that glycinate beats other forms for sleep in older adults. Paying more for a fancy label isn't backed by strong evidence.",
+      "gorsel": "a row of different shaped amber and green supplement bottles with blank labels on a shop shelf"
+    },
+    {
+      "id": 33,
+      "bolum": "The honest verdict",
+      "tip": "kart",
+      "metin": "So where does that leave us? Somewhere between a miracle cure and a waste of money.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "Maybe, a little", "alt": "For some people, on weak evidence"}
+    },
+    {
+      "id": 34,
+      "metin": "The National Center for Complementary and Integrative Health says there is very little research, and not enough rigorous evidence to say whether magnesium works for insomnia.",
+      "gorsel": "a grand library reading table with only a few thin journals on it under a green lamp, tall empty shelves behind",
+      "etiket": "NCCIH · 2024",
+      "baslik": {"satirlar": ["NOT ENOUGH", "EVIDENCE"]}
+    },
+    {
+      "id": 35,
+      "metin": "It may help some people fall asleep a bit sooner, especially if their diet is low in magnesium. That second point is still a hint, not an established fact.",
+      "gorsel": "a small bowl of pumpkin seeds and almonds on a bedside table beside a glowing lamp and a crescent moon in the window"
+    },
+    {
+      "id": 36,
+      "metin": "Later in this video, there's a treatment that sleep specialists strongly recommend, and it isn't a pill. First, the food route, which is worth taking either way.",
+      "gorsel": "a cozy armchair beside a window at dusk, a folded blanket, a small clock with a blank face and a bowl of almonds"
+    },
+    {
+      "id": 37,
+      "bolum": "Magnesium from food",
+      "tip": "kart",
+      "metin": "For adults over 30, the recommended intake is about 420 milligrams a day for men and 320 for women, counting everything you eat and drink.",
+      "kart": {"ust": "FOOD FIRST", "baslik": "420 mg men · 320 mg women", "alt": "Daily recommended intake"}
+    },
+    {
+      "id": 38,
+      "tip": "grafik",
+      "metin": "One ounce of roasted pumpkin seeds gives you 156 milligrams. An ounce of chia seeds gives 111, almonds 80, half a cup of cooked spinach 78, and half a cup of black beans 60.",
+      "grafik": {
+        "baslik": "Magnesium per serving",
+        "alt": "Milligrams in common US portions",
+        "cubuklar": [
+          {"etiket": "Pumpkin seeds 1 oz", "deger": 156, "metin": "156"},
+          {"etiket": "Chia seeds 1 oz", "deger": 111, "metin": "111"},
+          {"etiket": "Almonds 1 oz", "deger": 80, "metin": "80"},
+          {"etiket": "Spinach ½ cup", "deger": 78, "metin": "78"},
+          {"etiket": "Black beans ½ cup", "deger": 60, "metin": "60"}
+        ],
+        "kaynak": "Wallace et al., Advances in Nutrition 2026 · per serving"
+      }
+    },
+    {
+      "id": 39,
+      "metin": "A small handful of pumpkin seeds is roughly an ounce, about 28 grams. Sprinkle them on oatmeal, yogurt or a salad.",
+      "gorsel": "a hand-sized heap of green pumpkin seeds beside a bowl of oatmeal and a bowl of yogurt, a wooden spoon between them",
+      "baslik": {"satirlar": ["PUMPKIN", "SEEDS"], "vurgu": "156 MG", "not": "in one ounce"}
+    },
+    {
+      "id": 40,
+      "metin": "Here's how it adds up. An ounce of almonds, half a cup of spinach and half a cup of black beans come to about 218 milligrams, before anything else you eat that day.",
+      "gorsel": "three small white bowls on a wooden table holding almonds, cooked spinach and black beans, a fork and a glass of water",
+      "baslik": {"satirlar": ["THREE", "FOODS"], "vurgu": "218 MG", "not": "almonds, spinach, black beans"}
+    },
+    {
+      "id": 41,
+      "metin": "Black beans in a soup, spinach folded into eggs, or whole grain bread in place of white all help. Refining grains strips away much of their magnesium.",
+      "gorsel": "a bowl of black bean soup, a skillet of scrambled eggs with spinach and a sliced loaf of brown whole grain bread on a kitchen table"
+    },
+    {
+      "id": 42,
+      "metin": "Food magnesium doesn't count toward the safety limit, and these foods bring fiber and healthy fats along with them. If whole nuts or seeds are hard to chew, ground versions work too.",
+      "gorsel": "a mortar and pestle with ground pumpkin seeds beside whole almonds, chia seeds in a jar and fresh spinach leaves"
+    },
+    {
+      "id": 43,
+      "bolum": "Supplement safety",
+      "tip": "kart",
+      "metin": "If you're thinking about a supplement, this part matters most.",
+      "kart": {"ust": "SAFETY FIRST", "baslik": "The upper limit", "alt": "350 mg a day from supplements"}
+    },
+    {
+      "id": 44,
+      "metin": "For adults, the upper limit is 350 milligrams a day from supplements and medicines combined, unless your clinician advises otherwise. Some laxatives and antacids contain magnesium too.",
+      "gorsel": "an amber supplement bottle, a blue glass bottle and a small tin of chalky antacid tablets grouped on a bathroom shelf",
+      "baslik": {"satirlar": ["UPPER LIMIT"], "vurgu": "350 MG", "not": "supplements and medicines, not food"}
+    },
+    {
+      "id": 45,
+      "metin": "Check the label for the amount of elemental magnesium, which is the actual mineral, not the weight of the whole compound.",
+      "gorsel": "a magnifying glass held over the back of a plain amber supplement bottle with a blank label, a few white tablets beside it"
+    },
+    {
+      "id": 46,
+      "metin": "Too much often shows up first as diarrhea, nausea or cramping. For older adults, a rushed trip to the bathroom in the dark is also a fall risk. Serious side effects are uncommon when kidneys work well. Excess usually comes from high dose supplements or magnesium laxatives. Extremely high amounts can cause an irregular heartbeat or even cardiac arrest.",
+      "gorsel": "a dim hallway at night with a small night light, a pair of slippers on the floor and a half open door",
+      "baslik": {"satirlar": ["TOO MUCH"], "not": "diarrhea, nausea, cramps"}
+    },
+    {
+      "id": 47,
+      "metin": "Kidney disease is the big warning. Healthy kidneys flush out extra magnesium. Weakened kidneys may not, and it can build up to dangerous levels that disturb the heartbeat.",
+      "gorsel": "a textbook engraving of a pair of kidneys beside a glass of water and an amber bottle of tablets",
+      "baslik": {"satirlar": ["KIDNEY", "DISEASE?"], "not": "ask your doctor first"}
+    },
+    {
+      "id": 48,
+      "metin": "Some medicines need space from magnesium. Osteoporosis pills such as alendronate should be at least two hours apart from it.",
+      "gorsel": "a weekly pill organizer, a glass of water and an antique clock with a blank face on a breakfast table",
+      "baslik": {"satirlar": ["BONE PILLS"], "vurgu": "2 HOURS", "not": "apart from magnesium"}
+    },
+    {
+      "id": 49,
+      "metin": "Certain antibiotics, the tetracyclines and fluoroquinolones such as ciprofloxacin, should be taken at least two hours before magnesium, or four to six hours after it. Ask your pharmacist.",
+      "gorsel": "a pharmacy counter with a mortar and pestle, small capped medicine bottles with blank labels and a brass hourglass"
+    },
+    {
+      "id": 50,
+      "metin": "Water pills can raise or lower your magnesium, depending on the type. And long-term prescription acid reducers, called proton pump inhibitors, can lower it, usually after more than a year.",
+      "gorsel": "a kitchen table with several small pill bottles with blank labels, a glass of water and a pair of reading glasses",
+      "etiket": "FDA Drug Safety Communication · 2011"
+    },
+    {
+      "id": 51,
+      "metin": "So don't add a supplement, or stop any medicine, without talking it through with your doctor or pharmacist. Bring the bottle with you.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook and an amber supplement bottle standing in the middle",
+      "baslik": {"satirlar": ["BRING THE", "BOTTLE"]}
+    },
+    {
+      "id": 52,
+      "metin": "If you both agree to try it, change only one thing at a time, and jot down your sleep for a few weeks. If nothing changes, there's little reason to keep buying it.",
+      "gorsel": "an open diary with blank lines and a pencil on a nightstand beside an amber bottle and a calendar with blank squares",
+      "baslik": {"satirlar": ["KEEP A", "SLEEP LOG"]}
+    },
+    {
+      "id": 53,
+      "bolum": "What helps sleep more",
+      "tip": "kart",
+      "metin": "Now the treatment I mentioned. It's called cognitive behavioral therapy for insomnia, or CBT-I.",
+      "kart": {"ust": "STRONGEST ADVICE", "baslik": "CBT-I", "alt": "Therapy for insomnia, no pill"}
+    },
+    {
+      "id": 54,
+      "metin": "The American Academy of Sleep Medicine gives it a strong recommendation for long-lasting insomnia in adults. It usually takes about four to eight sessions.",
+      "gorsel": "two comfortable armchairs facing each other in a sunlit office with a potted plant and a small clock with a blank face",
+      "etiket": "Edinger et al. · J Clin Sleep Med · 2021",
+      "baslik": {"satirlar": ["4 TO 8", "SESSIONS"]}
+    },
+    {
+      "id": 55,
+      "metin": "It works on the habits and worries that keep insomnia going, such as limiting time awake in bed and using the bed mainly for sleep. A sleep tip sheet alone isn't enough.",
+      "gorsel": "a tidy bedroom with a reading chair beside the bed, a lamp turned low and a crescent moon outside",
+      "baslik": {"satirlar": ["BED IS", "FOR SLEEP"]}
+    },
+    {
+      "id": 56,
+      "metin": "And see a doctor if poor sleep lasts for months, if you snore loudly or wake up gasping, if your legs feel restless at night, or if you feel low. Magnesium won't fix those.",
+      "gorsel": "a doctor's desk with a stethoscope, a blank appointment book and a small lamp, evening light from a window"
+    },
+    {
+      "id": 57,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Maybe a little help", "alt": "Food first · check before pills"}
+    },
+    {
+      "id": 58,
+      "metin": "In two small trials, older adults on magnesium fell asleep about 17 minutes faster, but the evidence was low to very low quality, and a larger trial showed no edge over placebo.",
+      "gorsel": "three thin journals with blank covers beside an antique alarm clock with a blank face and a crescent moon"
+    },
+    {
+      "id": 59,
+      "metin": "Get magnesium from seeds, nuts, beans, greens and whole grains. If you try a supplement, stay within 350 milligrams unless your clinician says otherwise.",
+      "gorsel": "a generous spread of pumpkin seeds, almonds, black beans, spinach and whole grain bread on a wooden table"
+    },
+    {
+      "id": 60,
+      "metin": "Check first if you have kidney problems or take regular medicines. And for long-lasting insomnia, ask about CBT-I.",
+      "gorsel": "a calm bedside scene with a closed notebook, a glass of water, reading glasses and a crescent moon in the window"
+    },
+    {
+      "id": 61,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
