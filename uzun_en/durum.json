@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "magnesium-sleep",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -353,6 +353,12 @@
       "slot": "2027-03-03T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-25T14:37:54Z",
+      "sahne_deneme": 0
+    },
+    "magnesium-sleep": {
+      "slot": "2027-03-05T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-25T15:17:23Z",
       "sahne_deneme": 0
     }
   }
