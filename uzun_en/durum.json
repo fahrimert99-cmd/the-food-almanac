@@ -333,10 +333,9 @@
     },
     "collagen-joints": {
       "slot": "2027-02-24T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-24T12:24:39Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-24T15:50:44Z"
+      "sahne_deneme": 0
     }
   }
 }
