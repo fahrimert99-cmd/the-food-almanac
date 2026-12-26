@@ -1,0 +1,607 @@
+{
+  "slug": "seed-oils",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Are Seed Oils Bad for Your Heart?",
+  "yorum": "Which oil or fat do you reach for most often in your kitchen? Has anything you heard about seed oils made you change it?",
+  "aciklama_giris": "Canola, soybean, corn and sunflower oil have been blamed online for inflammation and chronic disease. We checked that claim against controlled trials, large long-term studies and heart health advice, and the answer is calmer than the headlines, though not perfectly tidy.\n\nIn this video: where the scare came from, what trials show about omega-6 and inflammation, what happens to LDL cholesterol when oils replace butter or lard, one old trial that did not fit, why fried and packaged foods muddy the picture, and what to cook with.",
+  "kaynaklar": [
+    "Sacks FM, Lichtenstein AH, Wu JHY, et al. Dietary Fats and Cardiovascular Disease: A Presidential Advisory From the American Heart Association. Circulation. 2017;136:e1-e23. doi:10.1161/CIR.0000000000000510",
+    "Johnson GH, Fritsche K. Effect of dietary linoleic acid on markers of inflammation in healthy persons: a systematic review of randomized controlled trials. J Acad Nutr Diet. 2012;112:1029-1041. PMID 22889633",
+    "Su H, Liu R, Chang M, Huang J, Wang X. Dietary linoleic acid intake and blood inflammatory markers: a meta-analysis of randomized controlled trials. Food Funct. 2017;8:3091-3103. PMID 28752873",
+    "Rett BS, Whelan J. Increasing dietary linoleic acid does not increase tissue arachidonic acid content in adults consuming Western-type diets: a systematic review. Nutr Metab (Lond). 2011;8:36. PMID 21663641",
+    "Marklund M, Wu JHY, Imamura F, et al. Biomarkers of Dietary Omega-6 Fatty Acids and Incident Cardiovascular Disease and Mortality. Circulation. 2019;139:2422-2436. PMID 30971107",
+    "Schwingshackl L, Bogensberger B, Benčič A, et al. Effects of oils and solid fats on blood lipids: a systematic review and network meta-analysis. J Lipid Res. 2018;59:1771-1782. PMID 30006369",
+    "Hooper L, Martin N, Jimoh OF, et al. Reduction in saturated fat intake for cardiovascular disease. Cochrane Database Syst Rev. 2020;CD011737. PMID 32827219",
+    "Ramsden CE, Zamora D, Majchrzak-Hong S, et al. Re-evaluation of the traditional diet-heart hypothesis: analysis of recovered data from Minnesota Coronary Experiment (1968-73). BMJ. 2016;353:i1246. PMID 27071971",
+    "Zhang Y, Chadaideh KS, Li Y, et al. Butter and Plant-Based Oils Intake and Mortality. JAMA Intern Med. 2025;185:549-560. PMID 40048719",
+    "Qin P, Zhang M, Han M, et al. Fried-food consumption and risk of cardiovascular disease and all-cause mortality: a meta-analysis of observational studies. Heart. 2021;107:1567-1575. PMID 33468573",
+    "American Heart Association. Statement on the 2025-2030 Dietary Guidelines for Americans (7 January 2026) and Saturated Fats guidance. heart.org",
+    "Harvard T.H. Chan School of Public Health. Scientists debunk seed oil health risks. 2022. hsph.harvard.edu",
+    "EUFIC. Is hexane in food a cause for concern? eufic.org",
+    "American College of Cardiology. How Do the 2025-2030 Dietary Guidelines for Americans Measure Up for Cardiovascular Health? 27 January 2026. acc.org",
+    "MedlinePlus. Butter, margarine, and cooking oils. medlineplus.gov"
+  ],
+  "kapak": {
+    "satirlar": [
+      "SEED OILS",
+      "BAD?"
+    ],
+    "vurgu": "–30%",
+    "vurgu_alt": "heart",
+    "gorsel": "a very large clear glass bottle of bright golden cooking oil seen close up, a big sunflower head overlapping behind it, a stick of butter tucked at its base and a red heart symbol leaning against the bottle, tightly grouped"
+  },
+  "kahraman": "oil",
+  "etiketler": [
+    "seed oils",
+    "are seed oils bad for you",
+    "seed oils inflammation",
+    "canola oil vs butter",
+    "healthiest cooking oil",
+    "omega 6",
+    "linoleic acid",
+    "ldl cholesterol",
+    "heart health after 60",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "LDL": "L D L"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "The seed oil question",
+      "metin": "If you cook with soybean oil, you may have heard it is harmful. Yet in trials reviewed by the American Heart Association, swapping saturated fat for oils like it lowered heart disease by about 30 percent.",
+      "gorsel": "a clear glass bottle of golden oil beside a black skillet on a kitchen stove, a small bowl of dried soybeans in front",
+      "etiket": "Sacks et al. · Circulation · 2017",
+      "baslik": {
+        "satirlar": [
+          "SEED OIL",
+          "AND YOUR HEART"
+        ],
+        "vurgu": "–30%",
+        "not": "in trials replacing saturated fat"
+      }
+    },
+    {
+      "id": 2,
+      "metin": "But one big old trial did not fit that pattern.",
+      "gorsel": "a dusty wooden archive box of old folders tied with string, a small bottle of corn oil standing beside it, an ear of corn"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know which fats to cook with.",
+      "gorsel": "a kitchen counter with three glass bottles of oil in different golden shades, a butter dish and a wooden spoon"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what people mean when they say seed oils.",
+      "gorsel": "a row of small wooden bowls filled with sunflower seeds, corn kernels, soybeans and rapeseed, a glass bottle of oil behind them"
+    },
+    {
+      "id": 5,
+      "metin": "The usual list has eight: canola, corn, cottonseed, grapeseed, rice bran, safflower, soybean, and sunflower oil. Online, they are often called the Hateful Eight.",
+      "gorsel": "eight small glass bottles of golden oil arranged in two neat rows on a wooden shelf, sunflower blooms and an ear of corn nearby",
+      "baslik": {
+        "satirlar": [
+          "THE SO-CALLED",
+          "HATEFUL EIGHT"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "metin": "The worry is about omega-6 fat, mainly one called linoleic acid. Critics say we eat too much of it compared with omega-3 fat, and that this fuels inflammation and chronic disease.",
+      "gorsel": "an old brass balance scale tipped to one side, a heavy glass bottle of oil on one pan and a small fish on the other",
+      "baslik": {
+        "satirlar": [
+          "OMEGA-6",
+          "THE CHARGE"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "metin": "That debate is not new. But it got much louder in late 2024, when Robert F. Kennedy Junior, then the nominee to lead the Health Department, wrote that Americans were being unknowingly poisoned by seed oils.",
+      "gorsel": "a smartphone lying face down beside a glass bottle of oil and a folded blank newspaper on a breakfast table"
+    },
+    {
+      "id": 8,
+      "metin": "That is a serious claim, so it deserves a serious check. We have two questions. Do these oils cause inflammation? And what do they do to your heart, compared with the fats people use instead?",
+      "gorsel": "a large magnifying glass held over a glass bottle of oil, a stick of butter and a jar of white lard beside it",
+      "baslik": {
+        "satirlar": [
+          "TWO",
+          "QUESTIONS"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "bolum": "Omega-6 and inflammation",
+      "tip": "kart",
+      "metin": "First, inflammation. It's your body's defense response, and when it smolders quietly for years, it is linked to disease. So this question matters, especially as we get older.",
+      "kart": {
+        "ust": "INSIDE YOUR BODY",
+        "baslik": "Does omega-6 inflame?",
+        "alt": "What human trials measured"
+      }
+    },
+    {
+      "id": 10,
+      "metin": "Linoleic acid is essential, which means your body cannot make it and you have to get it from food. You'll find it in seed oils, and also in nuts and seeds.",
+      "gorsel": "a handful of walnuts, sunflower seeds and pumpkin seeds on a wooden board beside a small glass bottle of oil",
+      "baslik": {
+        "satirlar": [
+          "AN ESSENTIAL",
+          "FAT"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "metin": "Here is the theory. Your body can turn linoleic acid into another fat, arachidonic acid, which it uses to make some inflammatory signals. So more oil should mean more arachidonic acid, and more inflammation.",
+      "gorsel": "simple chains of small spheres linked like beads changing shape step by step, flowing from a drop of golden oil, textbook engraving style"
+    },
+    {
+      "id": 12,
+      "metin": "It sounds logical. But a 2011 review of adult trials found that raising linoleic acid as much as six-fold did not significantly change arachidonic acid levels in the body's blood samples.",
+      "gorsel": "a laboratory bench with a neat rack of small capped sample tubes, an antique brass microscope and a small flask of golden oil",
+      "etiket": "Rett & Whelan · Nutr Metab · 2011",
+      "baslik": {
+        "satirlar": [
+          "UP TO 6×",
+          "MORE IN DIET"
+        ],
+        "not": "no significant change in arachidonic acid"
+      }
+    },
+    {
+      "id": 13,
+      "metin": "Then researchers looked at inflammation itself. A 2012 review of 15 randomized trials in healthy people found no significant rise in common markers, such as C-reactive protein, when people ate more linoleic acid.",
+      "gorsel": "a researcher's wooden desk with a row of sample tubes, round spectacles, an open notebook with blank pages and a small oil bottle",
+      "etiket": "Johnson & Fritsche · J Acad Nutr Diet · 2012",
+      "baslik": {
+        "satirlar": [
+          "15 TRIALS"
+        ],
+        "not": "no significant rise in inflammation markers"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "A larger 2017 analysis pooled 30 trials with 1,377 people and reached the same overall answer. There was one caveat: very large increases might nudge C-reactive protein up, though that signal was not firm.",
+      "gorsel": "a tall stack of bound research journals with blank covers beside a glass bottle of golden oil and an oil lamp",
+      "etiket": "Su et al. · Food Funct · 2017",
+      "baslik": {
+        "satirlar": [
+          "30 TRIALS",
+          "1,377 PEOPLE"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "metin": "What about real life over many years? A 2019 study combined blood measurements from 68,659 people in 13 countries. Those with more linoleic acid in their blood or body fat were less likely to die of heart disease.",
+      "gorsel": "an antique globe on a desk beside a rack of small sample tubes and a slender glass bottle of oil",
+      "etiket": "Marklund et al. · Circulation · 2019",
+      "baslik": {
+        "satirlar": [
+          "68,659",
+          "PEOPLE"
+        ],
+        "not": "more linoleic acid, fewer heart deaths"
+      }
+    },
+    {
+      "id": 16,
+      "metin": "That is a link, not proof. People with higher levels may differ in other ways too. Still, it is the opposite of what you'd expect if this fat were quietly harming hearts.",
+      "gorsel": "a quiet park path with a pair of walking shoes on a bench beside a basket holding vegetables and a bottle of oil"
+    },
+    {
+      "id": 17,
+      "bolum": "Butter, lard or oil?",
+      "tip": "kart",
+      "metin": "Now the heart. And the fair question is not whether an oil is perfect, but what you would use instead. If the oil leaves your kitchen, something else usually takes its place in the pan.",
+      "kart": {
+        "ust": "THE REAL COMPARISON",
+        "baslik": "Butter, lard or oil?",
+        "alt": "What happens to LDL cholesterol"
+      }
+    },
+    {
+      "id": 18,
+      "metin": "LDL is often called bad cholesterol, because it can build up in artery walls. Butter and lard are rich in saturated fat, which raises it. Most plant oils are rich in unsaturated fat.",
+      "gorsel": "a tube-shaped vessel with soft buildup along its wall and small red discs flowing, a stick of butter and a bottle of oil below",
+      "baslik": {
+        "satirlar": [
+          "LDL",
+          "CHOLESTEROL"
+        ],
+        "not": "it can build up in artery walls"
+      }
+    },
+    {
+      "id": 19,
+      "metin": "In 2018, researchers combined the results of 54 controlled feeding trials. They compared what happens to LDL when one fat takes the place of another, calorie for calorie.",
+      "gorsel": "two identical small ceramic dishes side by side, one holding a pat of butter and one holding golden oil, a brass scale behind",
+      "etiket": "Schwingshackl et al. · J Lipid Res · 2018",
+      "baslik": {
+        "satirlar": [
+          "54 TRIALS"
+        ],
+        "not": "one fat swapped for another"
+      }
+    },
+    {
+      "id": 20,
+      "tip": "grafik",
+      "metin": "Compared with butter, swapping in other fats for a tenth of daily calories lowered LDL by roughly 9 to 16 milligrams per deciliter. That range covered several plant oils and also beef fat.",
+      "grafik": {
+        "baslik": "LDL lowering versus butter",
+        "alt": "mg/dL, per 10% of daily calories swapped",
+        "cubuklar": [
+          {
+            "etiket": "Largest drop",
+            "deger": 16,
+            "metin": "−16"
+          },
+          {
+            "etiket": "Smallest drop",
+            "deger": 9,
+            "metin": "−9"
+          }
+        ],
+        "kaynak": "Schwingshackl et al., J Lipid Res 2018 · range across plant oils and beef fat"
+      }
+    },
+    {
+      "id": 21,
+      "metin": "Lard told a similar story. In the overall ranking, butter and lard were the worst choices for LDL. Seed oils such as safflower, canola, and sunflower came out among the best.",
+      "gorsel": "a jar of white lard beside a clear glass bottle of golden oil on a farmhouse table, a cast iron pan behind them",
+      "baslik": {
+        "satirlar": [
+          "OIL",
+          "VS LARD"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "metin": "Some of these trials lasted as little as 3 weeks, and the exact ranking among oils is uncertain. So don't fuss over safflower versus sunflower. The bigger step is from solid fat to liquid oil.",
+      "gorsel": "a pat of butter melting slowly at one side and a bottle of oil pouring a golden stream into a small bowl",
+      "baslik": {
+        "satirlar": [
+          "SOLID",
+          "TO LIQUID"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "metin": "Cholesterol is one thing. Heart attacks and strokes are another. A Cochrane review of 15 trials, with more than 56,000 adults, found that cutting down on saturated fat lowered combined heart and circulation events by 17 percent.",
+      "gorsel": "a stethoscope coiled around a red heart symbol beside a glass bottle of oil and a bowl of fresh vegetables",
+      "etiket": "Hooper et al. · Cochrane Review · 2020",
+      "baslik": {
+        "satirlar": [
+          "HEART",
+          "EVENTS"
+        ],
+        "vurgu": "–17%",
+        "not": "when saturated fat was cut down"
+      }
+    },
+    {
+      "id": 24,
+      "metin": "The same review found little or no difference in deaths. Replacing saturated fat with polyunsaturated oils looked useful, and so did replacing it with carbohydrates. So the benefit is real enough, but it is not magic.",
+      "gorsel": "a loaf of whole grain bread and a glass bottle of oil side by side on a cutting board, a red heart symbol between them",
+      "baslik": {
+        "satirlar": [
+          "EVENTS DOWN",
+          "DEATHS UNCLEAR"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "bolum": "The trial that didn't fit",
+      "tip": "kart",
+      "metin": "Now for the old trial I mentioned at the start. It complicates the story, and it deserves a fair hearing, even though most of what we've seen points the other way.",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "The Minnesota trial",
+        "alt": "Recovered data, published in 2016"
+      }
+    },
+    {
+      "id": 26,
+      "metin": "From 1968 to 1973, the Minnesota Coronary Experiment swapped saturated fat for corn oil and corn oil margarine. Decades later, researchers recovered unpublished data from it, covering about 9,400 women and men aged 20 to 97.",
+      "gorsel": "an old reel of magnetic tape and yellowed blank folders on a wooden table beside a vintage glass bottle of corn oil",
+      "etiket": "Ramsden et al. · BMJ · 2016",
+      "baslik": {
+        "satirlar": [
+          "1968 TO 1973"
+        ],
+        "not": "recovered data, published decades later"
+      }
+    },
+    {
+      "id": 27,
+      "metin": "The corn oil diet lowered total cholesterol by about 14 percent, compared with 1 percent in the control group. Yet it did not reduce deaths. In fact, people whose cholesterol fell more were more likely to die, though that is only a link.",
+      "gorsel": "a corn cob and a bottle of corn oil beside an antique hourglass with sand running through, on a plain table",
+      "baslik": {
+        "satirlar": [
+          "LOWER NUMBERS,",
+          "NO SURVIVAL GAIN"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "metin": "That is important, and it shouldn't be brushed aside. It also has real limits. Only about a quarter of those people stayed on the diets for a year or more, the data were incomplete, and it tested just one oil.",
+      "gorsel": "a half empty wooden file drawer with a few loose blank pages, a small bottle of oil standing on top",
+      "baslik": {
+        "satirlar": [
+          "THE LIMITS"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "metin": "The authors also pooled five similar trials and found no clear effect on deaths. So here is the fair reading. Lower cholesterol from oil has not been shown in these trials to guarantee a longer life.",
+      "gorsel": "five small glass bottles of oil of different shapes in a row beside a quiet antique clock with a blank face"
+    },
+    {
+      "id": 30,
+      "metin": "What about butter over the long haul? A 2025 Harvard-led study followed 221,054 American health professionals for up to 33 years. Those eating the most butter had a 15 percent higher death rate than those eating the least.",
+      "gorsel": "a butter dish with a knife beside a slice of toast, a tall bottle of oil behind, morning light through a window",
+      "etiket": "Zhang et al. · JAMA Intern Med · 2025",
+      "baslik": {
+        "satirlar": [
+          "33 YEARS",
+          "OF FOLLOW-UP"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "metin": "Those using the most plant oils, mainly olive, soybean, and canola, had a 16 percent lower death rate. And swapping 10 grams of butter a day, under a tablespoon, for oil was linked to a 17 percent lower rate.",
+      "gorsel": "a tablespoon filled with golden oil held above a small salad, bottles of olive and canola oil with sprigs of yellow flowers behind",
+      "baslik": {
+        "satirlar": [
+          "BUTTER TO OIL"
+        ],
+        "vurgu": "–17%",
+        "not": "death rate, an association"
+      }
+    },
+    {
+      "id": 32,
+      "metin": "Again, this is observation, not an experiment. The participants were mostly white, mostly women, and reported their own diets. People who pour oil may also live differently from people who spread butter.",
+      "gorsel": "walking shoes, a bowl of salad and a glass bottle of oil arranged on a bench in a garden"
+    },
+    {
+      "id": 33,
+      "bolum": "Fried and packaged food",
+      "tip": "kart",
+      "metin": "So why do so many people say they feel better after giving up seed oils? Look at where those oils often show up.",
+      "kart": {
+        "ust": "THE MUDDY PART",
+        "baslik": "Fries, chips and snacks",
+        "alt": "Is it the oil, or the food?"
+      }
+    },
+    {
+      "id": 34,
+      "metin": "Seed oils are common in chips, crackers, baked sweets, and fast food. Many of these are also high in refined starch, salt, or sugar. Cut them out, and you change far more than the oil.",
+      "gorsel": "a heap of potato chips, crackers, cookies and a paper cone of french fries on a table, a bottle of oil behind",
+      "baslik": {
+        "satirlar": [
+          "MORE THAN",
+          "THE OIL"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "metin": "Fried food has its own record. A 2021 analysis of observational studies found that people eating the most fried food had a 28 percent higher risk of major heart and circulation events than those eating the least.",
+      "gorsel": "a wire fryer basket full of golden french fries lifted from a deep pot of hot oil in a plain kitchen",
+      "etiket": "Qin et al. · Heart · 2021",
+      "baslik": {
+        "satirlar": [
+          "FRIED FOOD"
+        ],
+        "vurgu": "+28%",
+        "not": "major cardiovascular events, an association"
+      }
+    },
+    {
+      "id": 36,
+      "metin": "Those studies did not isolate the oil, their results varied widely, and deaths were not clearly higher. So they tell us about a fried food habit, not about the bottle in your pantry.",
+      "gorsel": "a plate of fried chicken and fries on one side of a table and a closed pantry shelf with a bottle of oil",
+      "baslik": {
+        "satirlar": [
+          "A FOOD HABIT,",
+          "NOT A BOTTLE TEST"
+        ]
+      }
+    },
+    {
+      "id": 37,
+      "metin": "One concern is oil heated again and again, as can happen in a busy restaurant fryer. That differs from using fresh oil in your pan, which one expert, quoted by Harvard's public health school, said is not an issue.",
+      "gorsel": "a dark heavy fryer pot of old brown oil beside a clean skillet with a fresh golden pool of oil",
+      "baslik": {
+        "satirlar": [
+          "REHEATED",
+          "FRYER OIL"
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "metin": "You may also hear about hexane, a solvent used to pull oil out of seeds. Europe limits leftover traces to 1 milligram per kilogram of oil. Data are limited, and Europe's food safety agency is taking another look.",
+      "gorsel": "old copper distilling vessels and pipes in a tidy oil mill, sacks of seeds and a bottle of finished oil",
+      "baslik": {
+        "satirlar": [
+          "WHAT ABOUT",
+          "HEXANE?"
+        ]
+      }
+    },
+    {
+      "id": 39,
+      "metin": "If that bothers you, extra virgin olive oil is simply pressed from the fruit, and it is a fine choice. But switching from a refined seed oil back to butter would be trading a small unknown for a known rise in LDL.",
+      "gorsel": "a traditional stone olive press with a bowl of olives and a bottle of olive oil beside it",
+      "baslik": {
+        "satirlar": [
+          "PRESSED",
+          "OLIVE OIL"
+        ]
+      }
+    },
+    {
+      "id": 40,
+      "bolum": "What to cook with",
+      "tip": "kart",
+      "metin": "So what should go in your kitchen? Start with what the guidance says, because lately it has sounded mixed.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "What to cook with",
+        "alt": "Guidance and simple swaps"
+      }
+    },
+    {
+      "id": 41,
+      "metin": "The federal Dietary Guidelines released in January 2026 mention olive oil, and also list butter or beef tallow as options. But they still say to keep saturated fat under 10 percent of daily calories.",
+      "gorsel": "a kitchen table with a bottle of olive oil, a butter dish and a jar of white tallow standing together",
+      "baslik": {
+        "satirlar": [
+          "US GUIDELINES",
+          "2026"
+        ],
+        "not": "saturated fat under 10 percent of calories"
+      }
+    },
+    {
+      "id": 42,
+      "metin": "The American Heart Association is more direct. It advises limiting butter, lard, and tallow, and using liquid oils such as canola, soybean, and olive oil. It suggests keeping saturated fat under 6 percent of calories.",
+      "gorsel": "three glass bottles of canola, soybean and olive oil beside a red heart symbol and fresh vegetables",
+      "etiket": "American Heart Association · 2026",
+      "baslik": {
+        "satirlar": [
+          "HEART GROUP",
+          "ADVICE"
+        ],
+        "vurgu": "<6%",
+        "not": "of calories from saturated fat"
+      }
+    },
+    {
+      "id": 43,
+      "metin": "On a 2,000 calorie day, that is about 13 grams. A single tablespoon of butter has about 7 grams, more than half of it. Small spoons add up quickly.",
+      "gorsel": "a tablespoon holding a pat of butter beside a slice of bread, a small bottle of oil in the background",
+      "baslik": {
+        "satirlar": [
+          "1 TBSP BUTTER"
+        ],
+        "vurgu": "7 g",
+        "not": "of about 13 grams of saturated fat"
+      }
+    },
+    {
+      "id": 44,
+      "metin": "Here is the simple swap. One, use a liquid oil where you now use butter or lard: for sautéing eggs, roasting vegetables, or browning chicken. You don't have to give up butter entirely to use less of it.",
+      "gorsel": "a skillet with sautéing vegetables and eggs while a bottle of oil pours a thin golden stream into the pan"
+    },
+    {
+      "id": 45,
+      "metin": "Two, dress salads and vegetables with olive or canola oil and a splash of vinegar or lemon. Use it in place of a creamy, buttery sauce.",
+      "gorsel": "a bright salad bowl being dressed with golden oil from a small jug, lemon halves and a vinegar bottle nearby",
+      "baslik": {
+        "satirlar": [
+          "DRESS WITH",
+          "OIL"
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "metin": "Three, swap, don't add. Every oil is dense in calories, so pouring it on top of the butter you already use does not help. Measure with a spoon if your waistline matters to you.",
+      "gorsel": "a measuring spoon of golden oil beside a coiled measuring tape and a small glass bottle on a kitchen counter",
+      "baslik": {
+        "satirlar": [
+          "SWAP,",
+          "DON'T ADD"
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "metin": "Four, treat fried and packaged foods as their own decision. Bake or roast more often at home, and use fresh oil instead of saving it for round after round of frying.",
+      "gorsel": "a baking tray of roasted potato wedges and carrots glistening with oil, fresh from the oven"
+    },
+    {
+      "id": 48,
+      "metin": "Is there one healthiest oil after 60? No trial has settled that. Canola, soybean, and olive oil are all sensible choices, so pick by taste and budget. Most of this research was not limited to older adults.",
+      "gorsel": "an older couple seen from behind choosing between glass bottles of oil on a grocery shelf",
+      "baslik": {
+        "satirlar": [
+          "NO SINGLE",
+          "BEST OIL"
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "metin": "A safety note. Changing your cooking fat is not a replacement for cholesterol or blood pressure medicine. Keep taking what you're prescribed, and ask your doctor or a dietitian before a big diet change, especially with other health conditions.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook, a weekly pill organizer and a small bottle of oil",
+      "baslik": {
+        "satirlar": [
+          "SAFETY",
+          "FIRST"
+        ]
+      }
+    },
+    {
+      "id": 50,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "The swap matters most",
+        "alt": "Liquid oil in place of solid fat"
+      }
+    },
+    {
+      "id": 51,
+      "metin": "So, are seed oils bad for your heart? Most of the evidence says no, not when they replace saturated fat. In controlled trials, more linoleic acid did not raise the usual markers of inflammation, apart from a weak hint at very large increases.",
+      "gorsel": "a glass bottle of golden oil beside a neat rack of small sample tubes on a clean bench"
+    },
+    {
+      "id": 52,
+      "metin": "Liquid plant oils lower LDL cholesterol compared with butter and lard. Heart events tend to fall too, though trials have not clearly shown that people live longer.",
+      "gorsel": "a red heart symbol between a bottle of golden oil and a small butter dish on a wooden table",
+      "baslik": {
+        "satirlar": [
+          "LOWER LDL"
+        ]
+      }
+    },
+    {
+      "id": 53,
+      "metin": "And the fries and snacks are a separate question from the bottle you cook with. Swap butter and lard for oil, and keep an eye on the whole plate.",
+      "gorsel": "a balanced dinner plate with fish, roasted vegetables and greens beside a small bottle of oil"
+    },
+    {
+      "id": 54,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
