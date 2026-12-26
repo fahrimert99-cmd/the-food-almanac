@@ -1,0 +1,385 @@
+{
+  "slug": "tea-with-meals-iron",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Does 1 Cup of Tea With a Meal Block Iron?",
+  "yorum": "Do you drink tea or coffee with your meals, or between them? Has a doctor ever told you your iron was low?",
+  "aciklama_giris": "In absorption studies, a cup of tea with a meal sharply reduced how much non-heme (plant-type) iron the body took in from that meal, and coffee did too. But one meal is not your whole diet, and long-term studies suggest most people with healthy iron stores have little to worry about.\n\nThis video covers what the studies measured, why timing matters and why coffee behaves differently from tea, what vitamin C can and cannot do, who should pay closer attention after 60, and when low iron needs a doctor rather than a kitchen fix.",
+  "kaynaklar": [
+    "Hallberg L, Rossander L. Effect of different drinks on the absorption of non-heme iron from composite meals. Hum Nutr Appl Nutr. 1982;36(2):116-123. PMID 6896705.",
+    "Morck TA, Lynch SR, Cook JD. Inhibition of food iron absorption by coffee. Am J Clin Nutr. 1983;37:416-420. doi:10.1093/ajcn/37.3.416",
+    "Hurrell RF, Reddy M, Cook JD. Inhibition of non-haem iron absorption in man by polyphenolic-containing beverages. Br J Nutr. 1999;81:289-295. doi:10.1017/s0007114599000537",
+    "Ahmad Fuzi SF, et al. A 1-h time interval between a meal containing iron and consumption of tea attenuates the inhibitory effects on iron absorption. Am J Clin Nutr. 2017;106:1413-1421. doi:10.3945/ajcn.117.161364",
+    "Temme EH, Van Hoydonck PG. Tea consumption and iron status. Eur J Clin Nutr. 2002;56:379-386. doi:10.1038/sj.ejcn.1601309",
+    "Delimont NM, Haub MD, Lindshield BL. The impact of tannin consumption on iron bioavailability and status: a narrative review. Curr Dev Nutr. 2017;1:1-12. doi:10.3945/cdn.116.000042",
+    "Fleming DJ, et al. Dietary determinants of iron stores in a free-living elderly population: the Framingham Heart Study. Am J Clin Nutr. 1998;67:722-733. doi:10.1093/ajcn/67.4.722",
+    "Fleming DJ, et al. Iron status of the free-living, elderly Framingham Heart Study cohort: an iron-replete population with a high prevalence of elevated iron stores. Am J Clin Nutr. 2001;73:638-646. doi:10.1093/ajcn/73.3.638",
+    "Levothyroxine sodium (Levoxyl) prescribing information, drug interactions. https://labeling.pfizer.com/ShowLabeling.aspx?id=688",
+    "Siegenberg D, et al. Ascorbic acid prevents the dose-dependent inhibitory effects of polyphenols and phytates on nonheme-iron absorption. Am J Clin Nutr. 1991;53(2). doi:10.1093/ajcn/53.2.537",
+    "Cook JD, Reddy MB. Effect of ascorbic acid intake on nonheme-iron absorption from a complete diet. Am J Clin Nutr. 2001;73:93-98. doi:10.1093/ajcn/73.1.93",
+    "Zijp IM, Korver O, Tijburg LB. Effect of tea and other dietary factors on iron absorption. Crit Rev Food Sci Nutr. 2000;40:371-398. doi:10.1080/10408690091189194",
+    "Guralnik JM, et al. Prevalence of anemia in persons 65 years and older in the United States. Blood. 2004;104. doi:10.1182/blood-2004-05-1812",
+    "Ko CW, et al. AGA clinical practice guidelines on the gastrointestinal evaluation of iron deficiency anemia. Gastroenterology. 2020. doi:10.1053/j.gastro.2020.06.046",
+    "National Institutes of Health, Office of Dietary Supplements. Iron: fact sheets for consumers and health professionals. https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+    "National Library of Medicine, MedlinePlus. Iron deficiency anemia. https://medlineplus.gov/ency/article/000584.htm"
+  ],
+  "kapak": {
+    "satirlar": ["TEA BLOCKS", "IRON?"],
+    "vurgu": "–62%",
+    "vurgu_alt": "absorbed",
+    "serit": "One meal, non-heme iron",
+    "gorsel": "a very large steaming cup of amber tea on a saucer, close up, overlapping a plate with a hearty hamburger patty, green beans and mashed potatoes tucked tightly behind it, bright and appetizing"
+  },
+  "kahraman": "tea",
+  "etiketler": [
+    "tea iron absorption",
+    "coffee with meals iron",
+    "drinking tea with food",
+    "iron deficiency after 60",
+    "anemia in older adults",
+    "low ferritin",
+    "tannins and iron",
+    "vitamin c and iron",
+    "nutrition science",
+    "healthy aging"
+  ],
+  "seslendirme_duzelt": {},
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Your cup and your plate",
+      "metin": "If you drink tea with lunch, know this. In one study, it cut the plant-type iron absorbed from a hamburger meal by 62 percent.",
+      "gorsel": "a steaming cup of amber tea beside a lunch plate with a hamburger patty, green beans and mashed potatoes on a wooden table",
+      "etiket": "Hallberg & Rossander · Hum Nutr Appl Nutr · 1982",
+      "baslik": {"satirlar": ["TEA WITH", "LUNCH"], "vurgu": "–62%", "not": "non-heme iron from that meal"}
+    },
+    {
+      "id": 2,
+      "metin": "Yet for many people, that barely matters. The catch is who you are, and when you drink it.",
+      "gorsel": "a china cup of tea and an antique pocket watch with a blank face resting side by side on a linen tablecloth"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know how to time your tea or coffee, and when low iron needs a doctor.",
+      "gorsel": "a teapot and cup of tea next to a closed notebook, a pair of round spectacles and a stethoscope on a desk"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with the two kinds of iron on your plate.",
+      "gorsel": "a kitchen table with a cup of tea, a small steak, a bowl of lentils and a bunch of fresh spinach"
+    },
+    {
+      "id": 5,
+      "bolum": "Two kinds of iron",
+      "tip": "kart",
+      "metin": "Your body needs iron to carry oxygen from your lungs to every other part of you. But not all the iron in food is handled the same way, and that difference explains this whole story.",
+      "kart": {"ust": "THE BASICS", "baslik": "Two kinds of iron", "alt": "Heme and non-heme"}
+    },
+    {
+      "id": 6,
+      "metin": "Meat, poultry and seafood contain some heme iron, which the body takes up fairly well. Plants, eggs and fortified foods provide non-heme iron, which is far more easily affected by what else is in the meal.",
+      "gorsel": "a grilled steak, a chicken leg and a fish fillet on the left, beans, spinach, eggs and a bowl of cereal on the right, a cup of tea between them",
+      "baslik": {"satirlar": ["HEME VS", "NON-HEME"]}
+    },
+    {
+      "id": 7,
+      "metin": "According to the National Institutes of Health, people absorb about 14 to 18 percent of the iron from mixed diets with meat, seafood and vitamin C. From vegetarian diets, it's closer to 5 to 12 percent.",
+      "gorsel": "two dinner plates, one with salmon, broccoli and orange slices, the other with lentils, rice and leafy greens, a cup of tea beside them",
+      "etiket": "NIH Office of Dietary Supplements",
+      "baslik": {"satirlar": ["IRON", "ABSORBED"], "not": "mixed diet 14–18% · vegetarian 5–12%"}
+    },
+    {
+      "id": 8,
+      "metin": "And adults 51 and older need about 8 milligrams a day, men and women alike. That is less than half of the 18 milligrams recommended for women before menopause.",
+      "gorsel": "a simple balance scale holding a small heap of dried beans and leafy greens, a cup of tea standing next to it",
+      "baslik": {"satirlar": ["AFTER 50"], "vurgu": "8 MG", "not": "daily iron for men and women"}
+    },
+    {
+      "id": 9,
+      "metin": "Tea and coffee contain polyphenols, plant compounds that include what many people call tannins. In the gut, they can latch onto non-heme iron and hold it, so less of it gets through the intestinal wall.",
+      "gorsel": "loose black tea leaves and roasted coffee beans around a cup of tea, small dark ring-shaped molecules gathering tiny rust-colored spheres",
+      "baslik": {"satirlar": ["POLYPHENOLS"], "not": "they bind iron in the gut"}
+    },
+    {
+      "id": 10,
+      "bolum": "What the meal studies found",
+      "tip": "kart",
+      "metin": "Scientists can track this precisely. They tag the iron in a test meal with a tiny tracer, then measure how much of it ends up in the body. That lets them compare one drink with another.",
+      "kart": {"ust": "THE EXPERIMENTS", "baslik": "Tagged iron, test meals", "alt": "Same person, different drinks"}
+    },
+    {
+      "id": 11,
+      "metin": "Researchers Hallberg and Rossander served people a meal of hamburger, string beans and mashed potatoes. Each person had it with water on one occasion, and with another drink on a different one. That way, every person served as their own comparison.",
+      "gorsel": "a plate with hamburger patty, string beans and mashed potatoes, with a glass of water on one side and a cup of tea on the other"
+    },
+    {
+      "id": 12,
+      "tip": "grafik",
+      "metin": "Compared with water, tea reduced iron absorption by about 62 percent, and coffee by about 35 percent. Orange juice went the other way, raising it by about 85 percent.",
+      "grafik": {
+        "baslik": "Drop in iron absorbed",
+        "alt": "Non-heme iron, same meal, vs water",
+        "cubuklar": [
+          {"etiket": "Tea", "deger": 62, "metin": "−62%"},
+          {"etiket": "Coffee", "deger": 35, "metin": "−35%"}
+        ],
+        "kaynak": "Hallberg & Rossander, Hum Nutr Appl Nutr 1982 · single test meals"
+      }
+    },
+    {
+      "id": 13,
+      "metin": "A year later, another team saw much the same in adults with healthy iron levels. A cup of coffee with a hamburger meal cut absorption by 39 percent, and tea by 64 percent.",
+      "gorsel": "a cup of black coffee and a cup of tea standing side by side behind a hamburger on a plate",
+      "etiket": "Morck et al. · Am J Clin Nutr · 1983"
+    },
+    {
+      "id": 14,
+      "metin": "Strength mattered too. The stronger the coffee, the less iron was absorbed. So a big dark mug may not behave like a small weak cup.",
+      "gorsel": "three cups in a row, pale weak coffee, medium coffee and very dark coffee, with a small cup of tea beside them",
+      "baslik": {"satirlar": ["STRONGER", "BREW"], "not": "less iron absorbed"}
+    },
+    {
+      "id": 15,
+      "metin": "In 1999, researchers tested several drinks with a bread meal. Black tea reduced iron absorption by 79 to 94 percent. The more polyphenols in the cup, the stronger the effect tended to be.",
+      "gorsel": "slices of crusty bread on a board beside a dark cup of black tea and a small teapot",
+      "etiket": "Hurrell et al. · Br J Nutr · 1999",
+      "baslik": {"satirlar": ["BLACK TEA"], "vurgu": "79–94%", "not": "less iron from a bread meal"}
+    },
+    {
+      "id": 16,
+      "tip": "grafik",
+      "metin": "Herbal drinks were not automatically off the hook. Peppermint tea cut absorption by 84 percent, cocoa by 71 percent, and chamomile by 47 percent.",
+      "grafik": {
+        "baslik": "Herbal tea and cocoa count too",
+        "alt": "Drop in iron absorbed from a bread meal",
+        "cubuklar": [
+          {"etiket": "Peppermint", "deger": 84, "metin": "−84%"},
+          {"etiket": "Cocoa", "deger": 71, "metin": "−71%"},
+          {"etiket": "Chamomile", "deger": 47, "metin": "−47%"}
+        ],
+        "kaynak": "Hurrell et al., British Journal of Nutrition 1999 · adults, test meals"
+      }
+    },
+    {
+      "id": 17,
+      "metin": "Many people assume that milk softens the effect. In that study, splashing milk into coffee or tea did little or nothing to change it. So a creamy cup should not be treated as an iron-friendly one.",
+      "gorsel": "a small jug pouring milk into a cup of tea on a saucer",
+      "baslik": {"satirlar": ["ADDING MILK"], "not": "little or no rescue"}
+    },
+    {
+      "id": 18,
+      "bolum": "Timing changes things",
+      "tip": "kart",
+      "metin": "So should you give up your cup? Not so fast. When you drink it can change the picture.",
+      "kart": {"ust": "TIMING", "baslik": "Wait an hour?", "alt": "Tea and coffee are not identical"}
+    },
+    {
+      "id": 19,
+      "metin": "In 2017, Ahmad Fuzi and colleagues gave porridge containing tagged iron to 12 women with healthy iron stores. Their average age was about 25.",
+      "gorsel": "a warm bowl of porridge with a spoon and a cup of tea on a breakfast table by a window",
+      "etiket": "Ahmad Fuzi et al. · Am J Clin Nutr · 2017"
+    },
+    {
+      "id": 20,
+      "metin": "Tea served with the porridge reduced iron absorption by about 37 percent. Tea served one hour later reduced it by about 18 percent. Waiting roughly halved the effect.",
+      "gorsel": "an antique clock with a blank face between a bowl of porridge and a cup of tea",
+      "baslik": {"satirlar": ["ONE HOUR", "LATER"], "vurgu": "37→18%", "not": "tea's effect on iron"}
+    },
+    {
+      "id": 21,
+      "metin": "It was a very small study, in young women, with one kind of meal. It is a useful clue, not a firm rule for someone who is 70. Still, the change costs nothing to try.",
+      "gorsel": "a single bowl of porridge and one cup of tea on a plain laboratory bench with an antique magnifying glass"
+    },
+    {
+      "id": 22,
+      "metin": "Coffee has its own twist. In the 1983 study, coffee drunk one hour before a meal did not lower iron absorption. Coffee drunk one hour after the meal blocked as much as coffee drunk with it.",
+      "gorsel": "a cup of coffee on the left, a plate of food in the middle and a cup of tea on the right, a sand hourglass between them",
+      "baslik": {"satirlar": ["COFFEE:", "BEFORE WINS"], "not": "an hour after did not help"}
+    },
+    {
+      "id": 23,
+      "metin": "So for coffee, the hour before looks safer than the hour after. For tea, waiting an hour afterward helped, though it did not erase the effect. Later, we'll come to something more important than timing, which is what low iron can be hiding.",
+      "gorsel": "a morning table with a coffee pot, a cup of tea, a slice of toast and a small round timer with a blank face"
+    },
+    {
+      "id": 24,
+      "bolum": "One meal is not your life",
+      "tip": "kart",
+      "metin": "Here is the honest part. A single test meal is not the same as months of real eating. What matters for your health is whether your iron stores actually fall over time.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "Does it lower your iron?", "alt": "What long-term studies show"}
+    },
+    {
+      "id": 25,
+      "metin": "A 2002 review of 16 studies by Temme and Van Hoydonck found that in Western populations with adequate iron stores, tea did not appear to affect iron status. Iron status here means how much iron the body has in reserve and in use.",
+      "gorsel": "a neat stack of research journals with blank covers beside a cup of tea and reading spectacles",
+      "etiket": "Temme & Van Hoydonck · Eur J Clin Nutr · 2002"
+    },
+    {
+      "id": 26,
+      "metin": "The link with lower iron stores showed up mainly in groups where iron deficiency was already common, and it often faded once the rest of the diet was taken into account.",
+      "gorsel": "a sparse plate with a little bread and a few vegetables beside a large pot of tea"
+    },
+    {
+      "id": 27,
+      "metin": "A 2017 review of tannins reached a similar puzzle. Single meals show less absorption, but longer studies generally do not show changes in iron status. The body may adapt, although that is not proven.",
+      "gorsel": "a kitchen calendar page left completely blank, with a cup of tea and a bowl of fresh greens in front of it",
+      "etiket": "Delimont et al. · Curr Dev Nutr · 2017"
+    },
+    {
+      "id": 28,
+      "metin": "One study in older Americans adds a note of caution. In 634 Framingham Heart Study participants, aged 67 to 93, people who drank more coffee tended to have lower iron stores.",
+      "gorsel": "an older couple seen from behind at a kitchen table with coffee cups, a teapot of tea and breakfast plates",
+      "etiket": "Fleming et al. · Am J Clin Nutr · 1998",
+      "baslik": {"satirlar": ["AGES", "67 TO 93"], "not": "more coffee, lower iron stores"}
+    },
+    {
+      "id": 29,
+      "metin": "That is an association, not proof that coffee caused it. And lower stores are not the same thing as a deficiency. Some older adults actually have high iron stores.",
+      "gorsel": "a balance scale with coffee beans on one pan and tea leaves on the other, perfectly level"
+    },
+    {
+      "id": 30,
+      "bolum": "Who should pay attention",
+      "tip": "kart",
+      "metin": "So who has a real reason to move that cup away from the meal? The answer depends less on the drink than on how much iron you have to spare.",
+      "kart": {"ust": "WHO IT MATTERS FOR", "baslik": "Low iron or anemia", "alt": "And a few other groups"}
+    },
+    {
+      "id": 31,
+      "metin": "People with low iron or iron deficiency anemia come first. Also worth a thought are those who eat little or no meat or fish, because more of their iron is the sensitive non-heme kind.",
+      "gorsel": "a vegetarian dinner of lentil stew, greens and bread with a cup of tea set a little apart"
+    },
+    {
+      "id": 32,
+      "metin": "Stomach acid helps with absorbing non-heme iron. So acid-reducing medicines called proton pump inhibitors, such as omeprazole, might lower how much you take in. Don't stop one on your own. Ask your doctor.",
+      "gorsel": "a plain unmarked pill bottle and a few capsules beside a glass of water and a cup of tea"
+    },
+    {
+      "id": 33,
+      "metin": "Anemia is not rare later in life. A national survey from 1988 to 1994 found it in about 11 percent of men and 10 percent of women aged 65 and older.",
+      "gorsel": "a row of simple wooden chairs in a quiet sunny waiting room, a side table holding a cup of tea",
+      "etiket": "Guralnik et al. · Blood · 2004",
+      "baslik": {"satirlar": ["ANEMIA", "AFTER 65"], "vurgu": "~1 IN 10"}
+    },
+    {
+      "id": 34,
+      "metin": "But anemia has many causes. Only about a third of cases were linked to missing nutrients, and iron is just one of those. Kidney disease, inflammation and unexplained cases made up the rest.",
+      "gorsel": "three small glass jars holding different amounts of dried beans beside a cup of tea on a shelf"
+    },
+    {
+      "id": 35,
+      "metin": "This is the most important point in this video. In older adults, low iron can be a sign of slow bleeding in the digestive tract, not just a diet problem.",
+      "gorsel": "a doctor's desk with a stethoscope, a closed folder and an untouched cup of tea by a bright window",
+      "baslik": {"satirlar": ["NOT JUST", "YOUR TEA"]}
+    },
+    {
+      "id": 36,
+      "metin": "Possible causes include ulcers, cancers of the digestive tract, and regular use of aspirin, ibuprofen or blood thinners. Don't stop a prescribed medicine, but do tell your doctor what you take.",
+      "gorsel": "several plain pill bottles without markings on a kitchen counter, a cup of tea and a small notebook beside them"
+    },
+    {
+      "id": 37,
+      "metin": "For men, and for women after menopause, with iron deficiency anemia, the American Gastroenterological Association recommends looking inside both the stomach and the colon with a scope, even without symptoms.",
+      "gorsel": "a quiet examination room with a neatly made bed, a rolling cart and a cup of tea waiting on a side table",
+      "etiket": "Ko et al. · Gastroenterology · 2020"
+    },
+    {
+      "id": 38,
+      "metin": "Warning signs can include unusual tiredness, shortness of breath, pale skin or feeling lightheaded. Simple tests ordered by your doctor can check your iron, often including ferritin, a measure of your iron reserves.",
+      "gorsel": "an older person seen from behind resting in an armchair with a blanket and a cup of tea on a side table"
+    },
+    {
+      "id": 39,
+      "bolum": "How to use this",
+      "tip": "kart",
+      "metin": "Now the practical part. Here are five simple steps, mostly for people who need more iron. None of them asks you to give up a drink you love.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Five simple steps", "alt": "Keep your cup, move it"}
+    },
+    {
+      "id": 40,
+      "metin": "One. Move tea away from your most iron-rich meal. Have it between meals, or at least an hour afterward. With coffee, try having it an hour before you eat.",
+      "gorsel": "a cup of tea on an afternoon tray by itself in a sunny garden window, with a small sand hourglass",
+      "baslik": {"satirlar": ["BETWEEN", "MEALS"], "not": "or at least an hour after"}
+    },
+    {
+      "id": 41,
+      "metin": "Two. Add a vitamin C food to the meal, such as orange slices, strawberries, bell pepper, tomatoes or broccoli. Put it on the same plate as your beans, greens or fortified cereal, because it works in the gut alongside that iron.",
+      "gorsel": "orange slices, strawberries, red bell pepper strips, tomatoes and broccoli arranged around a bowl of beans, a cup of tea behind"
+    },
+    {
+      "id": 42,
+      "metin": "In one bread-meal study, vitamin C countered much of what blocks iron. The researchers estimated that meals with a lot of added tannic acid would need at least 50 milligrams.",
+      "gorsel": "a halved orange with juice droplets beside a strong cup of tea and a slice of white bread",
+      "etiket": "Siegenberg et al. · Am J Clin Nutr · 1991",
+      "baslik": {"satirlar": ["VITAMIN C"], "not": "a counterweight at the meal"}
+    },
+    {
+      "id": 43,
+      "metin": "But don't expect miracles. In a 2001 study of 12 people eating a full diet for several days at a time, changing vitamin C intake made no significant difference. The boost was far weaker than single meals had suggested.",
+      "gorsel": "a full day of meals on a long table, breakfast, lunch and dinner plates with oranges and a cup of tea",
+      "etiket": "Cook & Reddy · Am J Clin Nutr · 2001"
+    },
+    {
+      "id": 44,
+      "metin": "Three. Include some meat, fish or poultry if they suit you. Their heme iron is much less affected, and they also help the body absorb the plant iron in the same meal.",
+      "gorsel": "a plate with roast chicken, a piece of fish, beans and greens, a cup of tea placed at the far edge"
+    },
+    {
+      "id": 45,
+      "metin": "Four. Don't take iron pills just in case. The safe upper limit for adults is 45 milligrams a day from all sources, unless a doctor prescribes more. People with hemochromatosis, an inherited iron overload, should avoid them.",
+      "gorsel": "a closed unmarked supplement bottle set aside, next to a bowl of lentils and a cup of tea",
+      "baslik": {"satirlar": ["PILLS?", "ASK FIRST"], "vurgu": "45 MG", "not": "upper limit per day for adults"}
+    },
+    {
+      "id": 46,
+      "metin": "Five. If you do take iron, ask your pharmacist about timing. Iron can weaken the effect of the thyroid medicine levothyroxine, and some product labels advise keeping them at least four hours apart. It can also weaken levodopa, used for Parkinson's disease.",
+      "gorsel": "a weekly pill organizer with plain lids, a glass of water and a cup of tea on a bedside table"
+    },
+    {
+      "id": 47,
+      "metin": "If your iron is normal and your meals are varied, the research gives little reason to give up your cup with dinner. Enjoy it. You can always check your iron with your doctor if something changes.",
+      "gorsel": "a relaxed family supper table with roasted vegetables, fish and a steaming cup of tea",
+      "baslik": {"satirlar": ["NORMAL IRON?"], "not": "little reason to worry"}
+    },
+    {
+      "id": 48,
+      "metin": "A review of tea and iron made a similar distinction. Its model suggested that enough vitamin C, meat, fish or poultry could offset even a lot of tea. The concern was for people already at risk, who get little of those helpers.",
+      "gorsel": "a teapot and two cups of tea surrounded by oranges, fish and leafy greens",
+      "etiket": "Zijp et al. · Crit Rev Food Sci Nutr · 2000"
+    },
+    {
+      "id": 49,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Your cup, your timing", "alt": "Matters most when iron is low"}
+    },
+    {
+      "id": 50,
+      "metin": "Tea and coffee with a meal can sharply reduce the plant-type iron you absorb from it. Milk does not fix that, and some herbal teas do it too.",
+      "gorsel": "a cup of tea, a cup of coffee and a mug of herbal tea with mint leaves around a plate of food"
+    },
+    {
+      "id": 51,
+      "metin": "Over the long term, people with healthy iron stores generally seem fine. If yours run low, drink tea between meals, try coffee an hour before eating, and add vitamin C.",
+      "gorsel": "a sand hourglass between a cup of tea and a plate with beans, greens and orange slices",
+      "baslik": {"satirlar": ["TIMING", "PLUS VITAMIN C"]}
+    },
+    {
+      "id": 52,
+      "metin": "And if a test shows low iron after 60, don't just change your drinks. Ask your doctor why it is low.",
+      "gorsel": "a cup of tea beside a stethoscope and a closed notebook on a wooden desk"
+    },
+    {
+      "id": 53,
+      "metin": "One last thought. A cup of tea or coffee can be a real pleasure of the day. For most people the question is not whether to drink it, but simply when.",
+      "gorsel": "a quiet evening armchair side table with a warm cup of tea, a folded blanket and soft lamp light"
+    },
+    {
+      "id": 54,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
