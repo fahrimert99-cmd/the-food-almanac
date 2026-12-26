@@ -1,0 +1,394 @@
+{
+  "slug": "coffee-blood-pressure",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Do 2 Cups of Coffee Raise Your Blood Pressure?",
+  "yorum": "How many cups of coffee do you drink on a typical day? Have you ever checked your blood pressure before and after one?",
+  "aciklama_giris": "In people with high blood pressure, a dose of caffeine similar to two or three cups of coffee raised the top number by about eight points for a few hours in pooled trials. Yet large long-term studies mostly find that coffee drinkers are no more likely to develop hypertension. So which matters for you?\n\nThis video covers the short-term rise, why regular drinkers may respond less, what trials in older adults found, a Japanese study of people with severe hypertension, and how to time your home readings around your morning cup.",
+  "kaynaklar": [
+    "Mesas AE, Leon-Muñoz LM, Rodriguez-Artalejo F, Lopez-Garcia E. The effect of coffee on blood pressure and cardiovascular disease in hypertensive individuals: a systematic review and meta-analysis. Am J Clin Nutr. 2011;94(4):1113-1126. doi:10.3945/ajcn.111.016667",
+    "Noordzij M, Uiterwaal CS, Arends LR, Kok FJ, Grobbee DE, Geleijnse JM. Blood pressure response to chronic intake of coffee and caffeine: a meta-analysis of randomized controlled trials. J Hypertens. 2005;23(5):921-928. doi:10.1097/01.hjh.0000166828.94699.1d",
+    "Lovallo WR, Wilson MF, Vincent AS, Sung BH, McKey BS, Whitsett TL. Blood pressure response to caffeine shows incomplete tolerance after short-term regular consumption. Hypertension. 2004;43(4):760-765. doi:10.1161/01.hyp.0000120965.63962.93",
+    "Corti R, Binggeli C, Sudano I, et al. Coffee acutely increases sympathetic nerve activity and blood pressure independently of caffeine content. Circulation. 2002;106(23):2935-2940. doi:10.1161/01.cir.0000046228.97025.3a",
+    "Rakic V, Burke V, Beilin LJ. Effects of coffee on ambulatory blood pressure in older men and women: a randomized controlled trial. Hypertension. 1999;33(3):869-873. doi:10.1161/01.hyp.33.3.869",
+    "Lopez-Garcia E, Orozco-Arbeláez E, Leon-Muñoz LM, et al. Habitual coffee consumption and 24-h blood pressure control in older adults with hypertension. Clin Nutr. 2016;35(6):1457-1463. doi:10.1016/j.clnu.2016.03.021",
+    "Winkelmayer WC, Stampfer MJ, Willett WC, Curhan GC. Habitual caffeine intake and the risk of hypertension in women. JAMA. 2005;294(18):2330-2335. doi:10.1001/jama.294.18.2330",
+    "Rhee JJ, Qin F, Hedlin HK, et al. Coffee and caffeine consumption and the risk of hypertension in postmenopausal women. Am J Clin Nutr. 2016;103(1):210-217. doi:10.3945/ajcn.115.120147",
+    "Xie C, Cui L, Zhu J, Wang K, Sun N, Sun C. Coffee consumption and risk of hypertension: a systematic review and dose-response meta-analysis of cohort studies. J Hum Hypertens. 2018;32(2):83-93. doi:10.1038/s41371-017-0007-0",
+    "Han M, Oh Y, Myung SK. Coffee intake and risk of hypertension: a meta-analysis of cohort studies. J Korean Med Sci. 2022;37(45):e332. doi:10.3346/jkms.2022.37.e332",
+    "Teramoto M, Yamagishi K, Muraki I, Tamakoshi A, Iso H. Coffee and green tea consumption and cardiovascular disease mortality among people with and without hypertension. J Am Heart Assoc. 2023;12(2):e026477. doi:10.1161/JAHA.122.026477",
+    "American Heart Association. Home Blood Pressure Monitoring. heart.org.",
+    "American Heart Association and American College of Cardiology. 2025 High Blood Pressure Guideline, Top Things to Know. professional.heart.org.",
+    "American Heart Association News. People with very high blood pressure may want to go easy on the coffee. heart.org. December 21, 2022.",
+    "US Food and Drug Administration. Spilling the Beans: How Much Caffeine is Too Much? Consumer Update."
+  ],
+  "kapak": {
+    "satirlar": ["2 CUPS", "BP?"],
+    "vurgu": "+8",
+    "vurgu_alt": "mmHg",
+    "serit": "IF YOU HAVE HIGH BP",
+    "gorsel": "a very large steaming white mug of coffee seen close up, a second full mug overlapping behind it, a sphygmomanometer cuff with rubber bulb wrapped around the base, tightly grouped, rich and appetizing"
+  },
+  "kahraman": "coffee",
+  "etiketler": [
+    "coffee blood pressure",
+    "does coffee raise blood pressure",
+    "caffeine hypertension",
+    "coffee and heart",
+    "high blood pressure",
+    "home blood pressure monitoring",
+    "coffee after 60",
+    "heart health",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "FDA": "F D A"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Your morning cup",
+      "metin": "If you have high blood pressure, the caffeine in two or three cups of coffee may raise your top number about eight points.",
+      "gorsel": "a large steaming mug of coffee on a kitchen table beside a sphygmomanometer cuff, soft morning window light, close and warm",
+      "etiket": "Mesas et al. · Am J Clin Nutr · 2011",
+      "baslik": {"satirlar": ["TOP NUMBER"], "vurgu": "+8", "not": "mm Hg, people with hypertension"}
+    },
+    {
+      "id": 2,
+      "metin": "Yet over years, coffee drinkers mostly don't develop more hypertension. One group, though, stands out.",
+      "gorsel": "a long row of coffee cups of different shapes stretching along a wooden shelf into the distance, one cup set apart"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know who should be careful, and when to take your reading.",
+      "gorsel": "an antique alarm clock with a blank face beside a cup of coffee and a sphygmomanometer cuff on a bedside table"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what happens in the first few hours after you drink your coffee.",
+      "gorsel": "a hand pouring hot coffee from a glass carafe into a ceramic cup on a kitchen counter, rising steam"
+    },
+    {
+      "id": 5,
+      "tip": "kart",
+      "metin": "Blood pressure has two numbers. The top one is the pressure as the heart beats. The bottom one is the pressure between beats. Current American heart guidelines count 130 on top, or 80 on the bottom, or higher as high blood pressure.",
+      "kart": {"ust": "THE BASICS", "baslik": "Two numbers, one cup", "alt": "What caffeine does in a few hours"}
+    },
+    {
+      "id": 6,
+      "metin": "Caffeine is a mild stimulant. After you swallow a cup of coffee, it moves into your circulation and reaches the nervous system, the heart and the vessels within the hour.",
+      "gorsel": "a cup of coffee beside an engraving of a heart and a branching tube-shaped vessel, fine textbook lines, calm composition",
+      "baslik": {"satirlar": ["CAFFEINE", "ARRIVES"]}
+    },
+    {
+      "id": 7,
+      "metin": "Researchers in Madrid pooled trials in people who already had high blood pressure. The studies gave 200 to 300 milligrams of caffeine, then watched what happened.",
+      "gorsel": "a researcher's desk with a small glass dish of coffee beans, a brass balance scale and a sphygmomanometer cuff, tall window behind",
+      "etiket": "Mesas et al. · Am J Clin Nutr · 2011"
+    },
+    {
+      "id": 8,
+      "metin": "The American Heart Association puts an eight ounce cup of coffee at roughly 80 to 100 milligrams. So that dose is about two to three small cups.",
+      "gorsel": "three identical small cups of coffee lined up on a saucer tray beside a measuring cup, seen slightly from above",
+      "baslik": {"satirlar": ["ABOUT 2–3", "SMALL CUPS"], "not": "200 to 300 mg caffeine"}
+    },
+    {
+      "id": 9,
+      "metin": "On average, the top number rose by about eight points, and the bottom number by almost six. The rise started in the first hour and lasted at least three hours. So a usual reading of 142 could sit near 150 for part of your morning.",
+      "gorsel": "a cup of coffee next to an antique brass mantel clock with a blank face and a coiled upper arm cuff",
+      "baslik": {"satirlar": ["AT LEAST", "3 HOURS"], "vurgu": "+8 / +6", "not": "top and bottom numbers, mm Hg"}
+    },
+    {
+      "id": 10,
+      "metin": "That is a meaningful bump. But these were a handful of small trials, and they tested a set dose of caffeine, not your particular mug. Still, the pattern was clear enough that anyone with high blood pressure has a good reason to notice it.",
+      "gorsel": "an assortment of coffee mugs of very different sizes, from tiny to oversized, on a rustic wooden table"
+    },
+    {
+      "id": 11,
+      "bolum": "Coffee is not just caffeine",
+      "tip": "kart",
+      "metin": "Here's where it gets interesting. A cup of coffee and a caffeine pill don't seem to act in quite the same way.",
+      "kart": {"ust": "INSIDE YOUR CUP", "baslik": "Coffee versus caffeine", "alt": "Why the drink matters"}
+    },
+    {
+      "id": 12,
+      "metin": "A Dutch team combined 16 randomized trials lasting a week or more, with about one thousand adults. They looked separately at trials of coffee and trials of caffeine.",
+      "gorsel": "a cup of black coffee on the left and a small plain glass bottle of white tablets on the right, on a laboratory bench",
+      "etiket": "Noordzij et al. · J Hypertens · 2005"
+    },
+    {
+      "id": 13,
+      "tip": "grafik",
+      "metin": "With caffeine alone, the top number went up about four points. With coffee, it went up only about one point, despite a large daily amount of roughly three cups. These were mixed adults, and the two weren't tested head to head.",
+      "grafik": {
+        "baslik": "Rise in the top number over weeks",
+        "alt": "Randomized trials of 7 days or more, mm Hg",
+        "cubuklar": [
+          {"etiket": "Caffeine", "deger": 4.16, "metin": "+4.2"},
+          {"etiket": "Coffee", "deger": 1.22, "metin": "+1.2"}
+        ],
+        "kaynak": "Noordzij et al., J Hypertens 2005 · 16 trials, 1,010 adults"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "Why would coffee be gentler? It carries hundreds of other plant compounds, and some may offset part of caffeine's effect. That idea is still a theory, not a settled fact.",
+      "gorsel": "roasted coffee beans, a coffee branch with berries and a full cup, arranged as a botanical study plate",
+      "baslik": {"satirlar": ["MORE THAN", "CAFFEINE"]}
+    },
+    {
+      "id": 15,
+      "metin": "The picture isn't simple, either. In a tiny Swiss study, even decaf coffee raised pressure in people who didn't usually drink coffee.",
+      "gorsel": "two cups of coffee side by side on a clinical table, one with a small saucer of pale beans beside it, a sphygmomanometer cuff",
+      "etiket": "Corti et al. · Circulation · 2002"
+    },
+    {
+      "id": 16,
+      "metin": "That study included only 15 young, healthy volunteers, so treat it as a clue. It suggests your habit may matter as much as what's in the cup.",
+      "gorsel": "a simple wooden chair at a small table with one cup of coffee, a quiet empty clinic room with a tall window"
+    },
+    {
+      "id": 17,
+      "bolum": "Do regular drinkers adapt?",
+      "metin": "In that same study, people who drank coffee every day showed no rise from a cup, while the occasional drinkers did. Yet when caffeine went straight into a vein, both groups reacted in a similar way. The researchers suspected other ingredients in coffee play a part.",
+      "gorsel": "a well-worn favorite coffee mug with a chipped handle on a sunny windowsill beside a folded blank newspaper",
+      "baslik": {"satirlar": ["REGULAR", "DRINKERS"]}
+    },
+    {
+      "id": 18,
+      "metin": "So does your body simply get used to caffeine? A larger experiment from the University of Oklahoma put that to the test.",
+      "gorsel": "a coffee cup surrounded by a circle of small identical cups, like days in a week, on a plain table"
+    },
+    {
+      "id": 19,
+      "metin": "97 healthy adults took caffeine capsules or placebo for five days at a time, then got a fresh dose in the lab. On average, their pressure still went up, even after several days of heavy intake.",
+      "gorsel": "a laboratory tray with small capsules, a glass of water, a cup of coffee and a sphygmomanometer cuff, neatly arranged",
+      "etiket": "Lovallo et al. · Hypertension · 2004"
+    },
+    {
+      "id": 20,
+      "metin": "The individual results split roughly in half. About half lost the blood pressure response. The other half showed no sign of adapting at all, even after five days of about 600 milligrams a day. Men and women adapted to a similar degree.",
+      "gorsel": "two equal groups of small coffee cups on either side of a brass balance scale, perfectly level",
+      "baslik": {"satirlar": ["ABOUT HALF", "STILL REACT"], "not": "after days of regular caffeine"}
+    },
+    {
+      "id": 21,
+      "metin": "So a daily habit may blunt the effect for you, or it may not. In the practical part, there's a simple way to find out which group you're more like.",
+      "gorsel": "a cup of coffee beside a small notebook with blank lined pages, a pencil and a sphygmomanometer cuff"
+    },
+    {
+      "id": 22,
+      "bolum": "Older adults",
+      "tip": "kart",
+      "metin": "Most of that work involved younger people. So what happens when researchers study coffee in older adults? This matters, because high blood pressure becomes more common as we age.",
+      "kart": {"ust": "AFTER 60", "baslik": "What about older adults?", "alt": "One trial, one large snapshot"}
+    },
+    {
+      "id": 23,
+      "metin": "In Perth, Australia, researchers enrolled 48 older men and women, average age 72. Some had high blood pressure and some did not. Everyone first went two weeks without caffeine.",
+      "gorsel": "a cup of coffee turned upside down on its saucer on a kitchen table by a window overlooking a calm coastline",
+      "etiket": "Rakic et al. · Hypertension · 1999"
+    },
+    {
+      "id": 24,
+      "metin": "Then, for two more weeks, one group drank five cups of instant coffee a day, about 300 milligrams of caffeine, while the others stayed off it.",
+      "gorsel": "a plain jar of instant coffee granules with a spoon, five small cups of coffee arranged in an arc",
+      "baslik": {"satirlar": ["5 CUPS", "A DAY"], "not": "instant coffee, 2 weeks"}
+    },
+    {
+      "id": 25,
+      "metin": "Among those with high blood pressure, the coffee drinkers' 24 hour readings rose about five points on top and three on the bottom, compared with abstainers. People with normal pressure showed no clear change.",
+      "gorsel": "an upper arm wearing a portable sphygmomanometer cuff connected to a small box, a cup of coffee on the table nearby",
+      "baslik": {"satirlar": ["WITH HIGH BP"], "vurgu": "+5 / +3", "not": "24-hour average, mm Hg"}
+    },
+    {
+      "id": 26,
+      "metin": "A Spanish study looked at 715 adults aged 63 and older with hypertension, wearing monitors for a full day. Those drinking three or more cups were more likely to have poorly controlled pressure than those drinking none.",
+      "gorsel": "three cups of coffee on a sunny cafe table in a Spanish town square, two empty chairs and a fountain behind",
+      "etiket": "Lopez-Garcia et al. · Clin Nutr · 2016"
+    },
+    {
+      "id": 27,
+      "metin": "That was a single snapshot, so it can't prove coffee caused it. And a few short trials in people with hypertension found no lasting rise. The evidence here is mixed. Studies differ in who took part, how long they drank coffee, and how pressure was measured.",
+      "gorsel": "a brass balance scale with a coffee cup on one side and a stack of plain closed journals on the other",
+      "baslik": {"satirlar": ["MIXED", "EVIDENCE"]}
+    },
+    {
+      "id": 28,
+      "bolum": "Over the years",
+      "tip": "kart",
+      "metin": "A short bump is one thing. The bigger question is whether coffee leads to high blood pressure over many years.",
+      "kart": {"ust": "THE LONG VIEW", "baslik": "Years of coffee drinking", "alt": "What large follow-up studies found"}
+    },
+    {
+      "id": 29,
+      "metin": "Harvard researchers followed about 155,000 American women, all nurses, for twelve years. Habitual coffee was not linked with a higher risk of developing hypertension.",
+      "gorsel": "a nurse's cap resting beside a cup of coffee and a stethoscope on a hospital break room table",
+      "etiket": "Winkelmayer et al. · JAMA · 2005",
+      "baslik": {"satirlar": ["12 YEARS"], "not": "about 155,000 women"}
+    },
+    {
+      "id": 30,
+      "metin": "Interestingly, cola drinks, both sugared and diet, were linked with higher risk in that study. That hints that caffeine alone may not explain the cola link. It also shows why it helps to look at a whole drink, not just one ingredient.",
+      "gorsel": "a plain glass bottle of dark cola with ice beside a much smaller cup of coffee on a counter"
+    },
+    {
+      "id": 31,
+      "metin": "The Women's Health Initiative followed about 30,000 postmenopausal women. Again, neither coffee, decaf, nor total caffeine predicted new cases of high blood pressure.",
+      "gorsel": "an older woman seen from behind holding a cup of coffee on a porch overlooking a garden",
+      "etiket": "Rhee et al. · Am J Clin Nutr · 2016"
+    },
+    {
+      "id": 32,
+      "metin": "When Korean researchers pooled 13 long-term studies with more than 300,000 people, coffee drinkers had about the same risk as everyone else.",
+      "gorsel": "hundreds of small coffee cups arranged in neat rows filling a large table, seen from above",
+      "etiket": "Han et al. · J Korean Med Sci · 2022",
+      "baslik": {"satirlar": ["13 STUDIES"], "vurgu": "NO LINK", "not": "coffee and new hypertension"}
+    },
+    {
+      "id": 33,
+      "metin": "An earlier pooled analysis even found a slightly lower risk among coffee drinkers. These are associations, though, so they can't show that coffee protects anyone. People who notice that coffee bothers them may simply drink less, which can make regular drinkers look healthier.",
+      "gorsel": "a cup of coffee on a balcony table at sunrise with a small potted plant and a distant skyline"
+    },
+    {
+      "id": 34,
+      "bolum": "The severe hypertension study",
+      "tip": "kart",
+      "metin": "Now for the group that stands out. A large study from Japan asked what coffee means for people whose pressure is very high.",
+      "kart": {"ust": "THE EXCEPTION", "baslik": "Very high blood pressure", "alt": "A Japanese study of 18,609 adults"}
+    },
+    {
+      "id": 35,
+      "metin": "It followed more than 18,000 adults aged 40 to 79 for about 19 years. People with earlier heart disease or stroke were left out.",
+      "gorsel": "a traditional Japanese breakfast tray with miso soup, rice and fish, a cup of coffee set beside it",
+      "etiket": "Teramoto et al. · J Am Heart Assoc · 2023"
+    },
+    {
+      "id": 36,
+      "metin": "The team grouped people by their readings. The highest group had 160 over 100 or more, which included about 1,800 people.",
+      "gorsel": "a sphygmomanometer cuff and rubber bulb beside a cup of coffee on a plain wooden clinic desk",
+      "baslik": {"satirlar": ["160 / 100", "OR HIGHER"]}
+    },
+    {
+      "id": 37,
+      "tip": "grafik",
+      "metin": "In that group, drinking two or more cups a day was linked with about twice the risk of dying from heart and circulation disease, compared with rarely or never drinking coffee. One cup showed no increase.",
+      "grafik": {
+        "baslik": "Heart-related death risk",
+        "alt": "Very high blood pressure; rarely or none = 1.0",
+        "cubuklar": [
+          {"etiket": "Rarely/none", "deger": 1.0, "metin": "1.0"},
+          {"etiket": "Under 1 cup", "deger": 0.98, "metin": "0.98"},
+          {"etiket": "1 cup", "deger": 0.74, "metin": "0.74"},
+          {"etiket": "2+ cups", "deger": 2.05, "metin": "2.05"}
+        ],
+        "kaynak": "Teramoto et al., J Am Heart Assoc 2023 · 1,808 adults, 160/100 or higher"
+      }
+    },
+    {
+      "id": 38,
+      "metin": "No such link appeared in people with normal or only mildly raised pressure. And green tea, which also contains caffeine, showed no link at any level.",
+      "gorsel": "a small ceramic cup of green tea beside a cup of coffee on a low Japanese table with a teapot"
+    },
+    {
+      "id": 39,
+      "metin": "Before anyone panics, the two cup group had only 19 such deaths. Coffee habits and pressure were recorded just once, and other differences between people could explain part of it.",
+      "gorsel": "a magnifying glass resting beside a cup of coffee on a plain research desk with a closed journal",
+      "baslik": {"satirlar": ["ONE STUDY"], "vurgu": "19", "not": "deaths in the 2+ cup group"}
+    },
+    {
+      "id": 40,
+      "metin": "Still, the senior researcher said the findings may support avoiding too much coffee if your blood pressure is severely high. That's a reasonable, cautious reading. Keep in mind that a Japanese cup may not match a large American mug.",
+      "gorsel": "a single small cup of coffee on a saucer with a half-filled coffee pot pushed to the side of the table"
+    },
+    {
+      "id": 41,
+      "bolum": "Measuring it right",
+      "tip": "kart",
+      "metin": "So how do you use all of this? Start with your home monitor, because a badly timed cup of coffee can skew the reading.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Time your reading", "alt": "Home monitoring and your morning cup"}
+    },
+    {
+      "id": 42,
+      "metin": "The American Heart Association says no caffeine, smoking or exercise for at least 30 minutes before you measure. Since the rise can last about three hours, measuring before your first cup is simplest.",
+      "gorsel": "an upper arm sphygmomanometer cuff on a kitchen table next to an empty coffee cup waiting to be filled, morning light",
+      "baslik": {"satirlar": ["MEASURE", "BEFORE COFFEE"]}
+    },
+    {
+      "id": 43,
+      "metin": "Empty your bladder, then sit quietly for five minutes. Use an automatic upper arm cuff, and take two readings one minute apart. The American Heart Association advises against wrist and finger monitors, because they are less reliable.",
+      "gorsel": "a comfortable armchair beside a small table holding an upper arm cuff monitor with a blank screen and a glass of water",
+      "baslik": {"satirlar": ["5 QUIET", "MINUTES"], "not": "two readings, one minute apart"}
+    },
+    {
+      "id": 44,
+      "metin": "To see how you respond, try this. Measure before your coffee, then again about an hour after. Repeat on a few different days, and show your notes to your doctor. It isn't a scientific test, but it can start a useful conversation.",
+      "gorsel": "a notebook with blank ruled columns, a pencil, a cup of coffee and an upper arm cuff on a kitchen table",
+      "baslik": {"satirlar": ["BEFORE AND", "AFTER"]}
+    },
+    {
+      "id": 45,
+      "metin": "If a reading is suddenly above 180 over 120, wait a minute and test again. If it stays that high, contact your doctor right away. With chest pain, trouble breathing, weakness or trouble speaking, call 911.",
+      "gorsel": "a telephone handset on a side table beside an upper arm cuff and a lamp, calm evening room",
+      "baslik": {"satirlar": ["SAFETY", "FIRST"], "not": "above 180/120, retest and call"}
+    },
+    {
+      "id": 46,
+      "bolum": "How much is sensible",
+      "metin": "The F D A says up to 400 milligrams of caffeine a day isn't generally linked with harmful effects in most adults. That's not a personal target, especially with high blood pressure.",
+      "gorsel": "a row of coffee cups beside a glass measuring jug on a clean kitchen counter",
+      "etiket": "US Food and Drug Administration",
+      "baslik": {"satirlar": ["UP TO", "400 MG"], "not": "most healthy adults, per day"}
+    },
+    {
+      "id": 47,
+      "metin": "Watch the size. A 12 ounce brewed coffee can hold anywhere from about 110 to 250 milligrams. One large coffee may deliver as much caffeine as the trials used.",
+      "gorsel": "a tall large takeaway cup of coffee next to a small porcelain cup of coffee, showing the difference in size"
+    },
+    {
+      "id": 48,
+      "metin": "Don't forget other sources. Black tea, colas, energy drinks and some supplements add to your total. A 12 ounce black tea has about 70 milligrams, and energy drinks that size can range from about 40 to nearly 250.",
+      "gorsel": "a cup of coffee, a glass of iced black tea, a glass of dark soda and a plain can grouped together on a table"
+    },
+    {
+      "id": 49,
+      "metin": "If you want to cut back, try decaf, which has only a few milligrams per cup. Or mix half regular with half decaf, and step down gradually. You keep the morning ritual while taking in noticeably less caffeine.",
+      "gorsel": "two coffee pots side by side pouring into one shared cup of coffee on a wooden counter",
+      "baslik": {"satirlar": ["HALF CAF"], "not": "an easy first step"}
+    },
+    {
+      "id": 50,
+      "metin": "Some medicines and health conditions make people more sensitive to caffeine. Ask your doctor or pharmacist about yours, and never stop a blood pressure medicine because of what you hear about coffee. If you are pregnant or breastfeeding, ask your provider how much caffeine is right.",
+      "gorsel": "a pharmacy counter with plain amber pill bottles, a mortar and pestle and a cup of coffee"
+    },
+    {
+      "id": 51,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Short bump, mostly calm", "alt": "With one important exception"}
+    },
+    {
+      "id": 52,
+      "metin": "In people with hypertension, a dose of caffeine like two or three cups of coffee raised pressure for at least three hours. Over weeks, in mixed groups of adults, coffee's average effect was much smaller.",
+      "gorsel": "a steaming cup of coffee beside an antique clock with a blank face and a sphygmomanometer cuff"
+    },
+    {
+      "id": 53,
+      "metin": "Over years, large studies mostly found no higher risk of developing high blood pressure. Older adults who already have it may respond more, though the evidence is mixed.",
+      "gorsel": "an older couple seen from behind sharing coffee on a garden bench under a large tree"
+    },
+    {
+      "id": 54,
+      "metin": "If your readings are 160 over 100 or higher, keeping to about one cup is a cautious choice. Talk it over with your doctor, and measure before you pour.",
+      "gorsel": "a single cup of coffee on a saucer next to an upper arm cuff with a blank screen, bright kitchen table",
+      "baslik": {"satirlar": ["160 / 100+", "GO EASY"]}
+    },
+    {
+      "id": 55,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
