@@ -1,0 +1,507 @@
+{
+  "slug": "tart-cherry-gout",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Does Tart Cherry Juice Help With Gout?",
+  "yorum": "Have you tried cherries or tart cherry juice for your joints or your sleep? What did you notice, if anything?",
+  "aciklama_giris": "Tart cherry juice has a big reputation for gout and for sleep. One study of 633 people with gout linked eating cherries with fewer attacks, but a later trial of tart cherry concentrate did not lower uric acid. In this video we look at what each study really tested, and why the difference matters.\n\nWe also cover two small sleep trials, a 12-week study in adults aged 65 to 80, the sugar in a glass of juice, gout medicines, and practical, safe ways to enjoy cherries if you want to.",
+  "kaynaklar": [
+    "Zhang Y, Neogi T, Chen C, Chaisson C, Hunter DJ, Choi HK. Cherry consumption and decreased risk of recurrent gout attacks. Arthritis & Rheumatism. 2012;64(12):4004-4011. doi:10.1002/art.34677",
+    "Stamp LK, Chapman P, Frampton C, et al. Lack of effect of tart cherry concentrate dose on serum urate in people with gout. Rheumatology. 2020;59(9):2374-2380. doi:10.1093/rheumatology/kez606",
+    "Jacob RA, Spinozzi GM, Simon VA, et al. Consumption of cherries lowers plasma urate in healthy women. Journal of Nutrition. 2003;133(6):1826-1829. doi:10.1093/jn/133.6.1826",
+    "Hillman AR, Uhranowsky K. Acute ingestion of Montmorency tart cherry reduces serum uric acid but has no impact on high sensitivity C-reactive protein or oxidative capacity. Plant Foods for Human Nutrition. 2021;76(1):83-89. doi:10.1007/s11130-021-00879-7",
+    "Zhang Z, Feng Z, Yan W, et al. Tart cherry intake and serum uric acid: meta-analysis of randomized controlled trials and evidence from network pharmacology. Asia Pacific Journal of Clinical Nutrition. 2026;35(3):451-462. doi:10.6133/apjcn.202606_35(3).0008",
+    "MedlinePlus Medical Encyclopedia. Gout. US National Library of Medicine. https://medlineplus.gov/ency/article/000422.htm",
+    "FitzGerald JD, Dalbeth N, Mikuls T, et al. 2020 American College of Rheumatology Guideline for the Management of Gout. Arthritis Care & Research. 2020;72(6):744-760. doi:10.1002/acr.24180",
+    "Choi HK, Curhan G. Soft drinks, fructose consumption, and the risk of gout in men: prospective cohort study. BMJ. 2008;336(7639):309-312. doi:10.1136/bmj.39449.819271.BE",
+    "Pigeon WR, Carr M, Gorman C, Perlis ML. Effects of a tart cherry juice beverage on the sleep of older adults with insomnia: a pilot study. Journal of Medicinal Food. 2010;13(3):579-583. doi:10.1089/jmf.2009.0096",
+    "Losso JN, Finley JW, Karki N, et al. Pilot study of the tart cherry juice for the treatment of insomnia and investigation of mechanisms. American Journal of Therapeutics. 2018. doi:10.1097/MJT.0000000000000584",
+    "Edinger JD, Arnedt JT, Bertisch SM, et al. Behavioral and psychological treatments for chronic insomnia disorder in adults: an American Academy of Sleep Medicine clinical practice guideline. Journal of Clinical Sleep Medicine. 2021;17(2):255-262. doi:10.5664/jcsm.8986",
+    "Chai SC, Davis K, Wright RS, Kuczmarski MF, Zhang Z. Impact of tart cherry juice on systolic blood pressure and low-density lipoprotein cholesterol in older adults: a randomized controlled trial. Food & Function. 2018;9(6):3185-3194. doi:10.1039/c8fo00468d",
+    "Chai SC, Davis K, Zhang Z, Zha L, Kirschner KF. Effects of tart cherry juice on biomarkers of inflammation and oxidative stress in older adults. Nutrients. 2019;11(2):228. doi:10.3390/nu11020228"
+  ],
+  "kapak": {
+    "satirlar": [
+      "CHERRIES",
+      "FOR GOUT?"
+    ],
+    "vurgu": "–35%",
+    "vurgu_alt": "flares",
+    "gorsel": "a very large heap of glossy deep red cherries with stems, overlapping a tall glass of dark ruby cherry juice behind them, tightly grouped close up, bright and appetizing"
+  },
+  "kahraman": "cherries",
+  "etiketler": [
+    "tart cherry juice gout",
+    "cherries for gout",
+    "cherries uric acid",
+    "tart cherry juice sleep",
+    "tart cherry juice benefits",
+    "gout diet",
+    "uric acid",
+    "gout after 60",
+    "insomnia older adults",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "CBT-I": "C B T I",
+    "LDL": "L D L"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Cherries and gout attacks",
+      "metin": "If you take cherry juice for gout, here is a key number. In 633 people with gout, eating cherries was linked with 35 percent lower risk of attacks.",
+      "gorsel": "a tall glass of dark cherry juice beside a small white bowl heaped with glossy red cherries on a kitchen table",
+      "etiket": "Zhang et al. · Arthritis Rheum · 2012",
+      "baslik": {
+        "satirlar": ["633 PEOPLE", "WITH GOUT"],
+        "vurgu": "–35%",
+        "not": "lower risk of attacks, linked with cherries"
+      }
+    },
+    {
+      "id": 2,
+      "metin": "But that was mostly fresh fruit, and a trial of the juice concentrate found no drop in uric acid.",
+      "gorsel": "fresh whole cherries with stems on the left and a small dark bottle of thick syrup with a spoon on the right",
+      "baslik": {
+        "satirlar": ["FRUIT IS NOT", "CONCENTRATE"]
+      }
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what's worth trying, and what to keep taking.",
+      "gorsel": "a bowl of red cherries next to a weekly pill organizer and a glass of water on a sunny windowsill"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what gout actually is, because that explains why anyone thought of cherries.",
+      "gorsel": "an open wooden crate of dark red cherries with leaves on a farmhouse table, soft morning light"
+    },
+    {
+      "id": 5,
+      "bolum": "What gout is",
+      "tip": "kart",
+      "metin": "Gout is a form of arthritis, and it can be intensely painful. A single attack can make walking, sleeping, or even wearing a sock feel like a real challenge.",
+      "kart": {
+        "ust": "THE BASICS",
+        "baslik": "What gout is",
+        "alt": "Uric acid, crystals and sudden pain"
+      }
+    },
+    {
+      "id": 6,
+      "metin": "It happens when uric acid builds up in the body and forms tiny sharp crystals inside a joint. The body reacts to those crystals with heat, swelling and pain. The joint can look red and feel warm and very tender to the touch.",
+      "gorsel": "textbook engraving of a foot joint with tiny sharp needle shaped crystals gathered between two smooth bone ends",
+      "baslik": {
+        "satirlar": ["URIC ACID", "CRYSTALS"]
+      }
+    },
+    {
+      "id": 7,
+      "metin": "Attacks often start at night. The big toe is a common target, and so are the knee and ankle. They often come back, and many people have another one within six to twelve months.",
+      "gorsel": "a bare foot resting on top of a soft blanket in a dim bedroom, a crescent moon seen through the window"
+    },
+    {
+      "id": 8,
+      "metin": "Uric acid comes from breaking down purines, which are natural compounds in your own cells and in foods like red meat and some seafood. Usually the kidneys clear it. Gout can develop when the body makes too much, or has trouble getting rid of it.",
+      "gorsel": "a butcher board with a raw steak, shrimp, mussels and small silver sardines arranged close together",
+      "baslik": {
+        "satirlar": ["PURINES"],
+        "not": "broken down into uric acid"
+      }
+    },
+    {
+      "id": 9,
+      "metin": "Gout becomes more common with age, and in women after menopause. Kidney disease, extra weight, alcohol and some water pills can raise the risk. If you take one, ask your doctor about it, but don't stop it on your own.",
+      "gorsel": "an older couple seen from behind walking arm in arm along a quiet garden path with tall hedges"
+    },
+    {
+      "id": 10,
+      "metin": "So the question for cherries is simple. Can a fruit lower uric acid, calm the flare, or both? Those are different questions, and the studies answer them differently. So we will take them one at a time.",
+      "gorsel": "two bunches of red cherries resting in the two pans of an antique brass balance scale",
+      "baslik": {
+        "satirlar": ["LOWER IT?", "OR CALM IT?"]
+      }
+    },
+    {
+      "id": 11,
+      "bolum": "Where the idea came from",
+      "tip": "kart",
+      "metin": "The idea is not new, and one early experiment helped give it a scientific footing.",
+      "kart": {
+        "ust": "THE EXPERIMENT",
+        "baslik": "A bowl of cherries",
+        "alt": "Healthy women, one sitting, five hours"
+      }
+    },
+    {
+      "id": 12,
+      "metin": "In 2003, researchers gave 10 healthy women, aged 22 to 40, about 10 ounces of sweet cherries in one sitting.",
+      "gorsel": "a large white bowl filled with dark sweet cherries on a laboratory bench beside an antique kitchen scale",
+      "etiket": "Jacob et al. · J Nutr · 2003",
+      "baslik": {
+        "satirlar": ["10 WOMEN", "ONE SITTING"]
+      }
+    },
+    {
+      "id": 13,
+      "metin": "Five hours later, the uric acid in their blood had fallen by about 15 percent. More uric acid also showed up in their urine, a hint that the body was clearing it. That is where much of the excitement began.",
+      "gorsel": "an antique pocket watch lying beside a row of small capped laboratory tubes and a few red cherries",
+      "baslik": {
+        "satirlar": ["5 HOURS", "LATER"],
+        "vurgu": "–15%",
+        "not": "uric acid, healthy young women"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "But notice the limits. These were young women without gout, after a single sitting, with no comparison food. A dip for a few hours is not the same as fewer attacks. And these were sweet cherries, not tart cherry juice.",
+      "gorsel": "a magnifying glass held over a small cluster of cherries on a plain wooden desk"
+    },
+    {
+      "id": 15,
+      "bolum": "The study of 633 people",
+      "tip": "kart",
+      "metin": "The bigger clue came in 2012, from a study that followed people who already had gout.",
+      "kart": {
+        "ust": "THE KEY STUDY",
+        "baslik": "633 people with gout",
+        "alt": "Followed online for one year"
+      }
+    },
+    {
+      "id": 16,
+      "metin": "The researchers followed 633 people with gout online for a year. Their average age was 54, and nearly four in five were men.",
+      "gorsel": "a tidy study desk with stacked journals with blank covers, round eyeglasses and a small dish of cherries",
+      "etiket": "Zhang et al. · Arthritis Rheum · 2012"
+    },
+    {
+      "id": 17,
+      "metin": "When an attack struck, they reported what they had eaten in the two days before. They reported the same for calm stretches, so each person was compared with themselves. That helps, because age, body size and family history stay the same from one period to the next.",
+      "gorsel": "a small calendar page with blank squares beside a bowl of cherries and a pencil on a kitchen table",
+      "baslik": {
+        "satirlar": ["SAME PERSON,", "TWO DAYS"]
+      }
+    },
+    {
+      "id": 18,
+      "metin": "One serving meant half a cup, or ten to twelve cherries. The risk fell as intake rose, up to three servings over two days. Eating more added nothing.",
+      "gorsel": "three small white cups each filled with red cherries, standing in a neat row on a linen cloth",
+      "baslik": {
+        "satirlar": ["ONE SERVING"],
+        "vurgu": "½ CUP",
+        "not": "about ten to twelve cherries"
+      }
+    },
+    {
+      "id": 19,
+      "tip": "grafik",
+      "metin": "Compared with periods without them, cherry intake was linked with 35 percent lower risk. Cherries together with allopurinol, a common gout medicine, were linked with 75 percent lower risk than neither one.",
+      "grafik": {
+        "baslik": "Lower risk of a gout attack",
+        "alt": "Observational links, not proof of cause",
+        "cubuklar": [
+          {"etiket": "Cherries", "deger": 35, "metin": "−35%"},
+          {"etiket": "Cherries + allopurinol", "deger": 75, "metin": "−75%"}
+        ],
+        "kaynak": "Zhang et al., Arthritis Rheum 2012 · 633 adults with gout"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "Look at that second bar. Much of that bigger number likely reflects the medicine. The cherries do not replace it. Think of them, at most, as something that might sit alongside a treatment plan.",
+      "gorsel": "a plain brown pill bottle with a few white tablets standing tall beside three small cherries",
+      "baslik": {
+        "satirlar": ["MEDICINE", "MATTERS"]
+      }
+    },
+    {
+      "id": 21,
+      "metin": "And this was an observational study. People chose when to eat cherries and relied on memory. It shows a link, so it cannot prove that cherries caused the difference. The researchers themselves said that randomized trials were needed.",
+      "gorsel": "an open notebook with blank ruled lines, a fountain pen and scattered cherry stems on a desk",
+      "baslik": {
+        "satirlar": ["A LINK,", "NOT PROOF"]
+      }
+    },
+    {
+      "id": 22,
+      "bolum": "Testing the concentrate",
+      "tip": "kart",
+      "metin": "To find cause, you need a trial. In the practical part, we'll also count what a glass of juice adds to your day.",
+      "kart": {
+        "ust": "THE TRIAL",
+        "baslik": "Does the juice work?",
+        "alt": "A randomized test in people with gout"
+      }
+    },
+    {
+      "id": 23,
+      "metin": "In 2020, a team in New Zealand randomly gave 50 people with gout either a placebo or tart cherry concentrate, twice a day, for 28 days.",
+      "gorsel": "five small glass measuring cups holding rising amounts of dark cherry syrup, lined up on a laboratory bench with cherries",
+      "etiket": "Stamp et al. · Rheumatology · 2020",
+      "baslik": {
+        "satirlar": ["50 PEOPLE", "28 DAYS"]
+      }
+    },
+    {
+      "id": 24,
+      "metin": "The highest dose matched roughly 180 cherries a day. Half of the volunteers also took allopurinol, and half took no uric acid medicine. So the team could look at the concentrate with and without it.",
+      "gorsel": "an enormous mound of glossy red cherries spilling across a wide wooden table",
+      "baslik": {
+        "satirlar": ["TOP DOSE"],
+        "vurgu": "≈180",
+        "not": "cherries a day"
+      }
+    },
+    {
+      "id": 25,
+      "metin": "The result was clear for this study. At every dose, uric acid did not meaningfully change, and neither did the amount passed in urine. Taking more concentrate did not help. That is a very different picture from the quick dip seen in healthy young women.",
+      "gorsel": "a row of identical laboratory tubes filled to the same level in a wooden rack with a few cherries",
+      "baslik": {
+        "satirlar": ["NO DROP IN", "URIC ACID"]
+      }
+    },
+    {
+      "id": 26,
+      "metin": "Flares did not clearly differ either. But the trial was small and short, and it was not designed to measure attacks. An effect over many months is still possible, but probably not through lowering uric acid.",
+      "gorsel": "an hourglass with sand nearly run out standing next to a small dish of cherries"
+    },
+    {
+      "id": 27,
+      "metin": "Other work is mixed. A 2021 study found a brief drop in uric acid that did not last with continued use.",
+      "gorsel": "a small glass of cherry juice with a gentle wave of light and an antique wall clock with a blank face",
+      "etiket": "Hillman and Uhranowsky · Plant Foods Hum Nutr · 2021"
+    },
+    {
+      "id": 28,
+      "metin": "A 2026 analysis pooling four trials, with 392 people, found a small average drop, with results that varied a lot between studies. The authors called the evidence limited.",
+      "gorsel": "four neat stacks of papers with blank pages on a library table beside a few dark cherries",
+      "etiket": "Zhang Z et al. · Asia Pac J Clin Nutr · 2026",
+      "baslik": {
+        "satirlar": ["SMALL, AND", "UNCERTAIN"]
+      }
+    },
+    {
+      "id": 29,
+      "bolum": "What treats gout",
+      "tip": "kart",
+      "metin": "So what does work against gout? Here the evidence is much stronger.",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "What treats gout",
+        "alt": "Medicine, a target number and a plan"
+      }
+    },
+    {
+      "id": 30,
+      "metin": "The American College of Rheumatology advises lowering uric acid with medicine to below 6 milligrams per deciliter in people treated for gout, with allopurinol as the first choice. The dose usually starts low and is adjusted using blood tests until you reach that target.",
+      "gorsel": "a doctor's desk with a stethoscope, a closed folder and a small amber pill bottle in soft light",
+      "etiket": "FitzGerald et al. · ACR Guideline · 2020",
+      "baslik": {
+        "satirlar": ["THE TARGET"],
+        "vurgu": "<6",
+        "not": "mg/dL uric acid"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "During a flare, doctors may use anti-inflammatory drugs, colchicine or a steroid. These work best when started early, so agree on a plan before the next attack. Not every one of these drugs suits every person, so ask which is right for you.",
+      "gorsel": "a bedside table at night with a glass of water, a closed pill case and a small lamp"
+    },
+    {
+      "id": 32,
+      "metin": "Never stop or cut a gout medicine because you started drinking juice. Feeling fine can simply mean the medicine is doing its job.",
+      "gorsel": "a weekly pill organizer with all compartments filled, a few cherries resting beside it",
+      "baslik": {
+        "satirlar": ["KEEP TAKING", "YOUR MEDICINE"]
+      }
+    },
+    {
+      "id": 33,
+      "metin": "And if a joint turns suddenly hot, red and swollen, especially with a fever, call your doctor promptly. Other conditions, including infection, can look similar.",
+      "gorsel": "a glass thermometer and an old rotary telephone on a small wooden side table"
+    },
+    {
+      "id": 34,
+      "bolum": "Sleep and older adults",
+      "tip": "kart",
+      "metin": "Tart cherry juice has a second reputation, as a bedtime drink.",
+      "kart": {
+        "ust": "BEDTIME",
+        "baslik": "What about sleep?",
+        "alt": "Two small trials in older adults"
+      }
+    },
+    {
+      "id": 35,
+      "metin": "In a 2010 pilot, 15 older adults with insomnia drank a tart cherry and apple juice blend or a placebo drink, morning and evening, for two weeks each. Everyone tried both, and neither they nor the researchers knew which was which.",
+      "gorsel": "two tall glasses of red juice on a bedside table with cherries and an apple under a crescent moon",
+      "etiket": "Pigeon et al. · J Med Food · 2010"
+    },
+    {
+      "id": 36,
+      "metin": "With the cherry blend, they spent about 17 fewer minutes awake during the night. But total sleep time did not clearly improve, and the effect was modest.",
+      "gorsel": "a cozy bedroom at night, a soft pillow, a crescent moon in the window and a small dish of cherries",
+      "baslik": {
+        "satirlar": ["AWAKE AT", "NIGHT"],
+        "vurgu": "–17 MIN",
+        "not": "15 older adults, two weeks"
+      }
+    },
+    {
+      "id": 37,
+      "metin": "A 2018 pilot in adults over 50 reported about 84 more minutes of sleep measured in a lab. Only eight people finished it, so treat that figure with great caution. Most of the sleep questionnaires in that study showed no clear difference.",
+      "gorsel": "a quiet sleep study room with a neatly made bed, a small lamp and a glass of dark cherry juice",
+      "etiket": "Losso et al. · Am J Ther · 2018",
+      "baslik": {
+        "satirlar": ["ONLY 8", "FINISHED"]
+      }
+    },
+    {
+      "id": 38,
+      "metin": "For lasting insomnia, the American Academy of Sleep Medicine strongly recommends a structured program called cognitive behavioral therapy for insomnia, or CBT-I. It usually takes about four to eight sessions, and it teaches habits and thinking patterns that help you sleep.",
+      "gorsel": "a comfortable armchair beside a window at dusk with a closed journal and a reading lamp",
+      "etiket": "Edinger et al. · J Clin Sleep Med · 2021"
+    },
+    {
+      "id": 39,
+      "metin": "There was also a 12-week trial in 37 adults aged 65 to 80, who drank about two cups of tart cherry juice or a matched drink each day.",
+      "gorsel": "two full cups of deep red cherry juice on a breakfast table with a bowl of cherries",
+      "etiket": "Chai et al. · Food Funct · 2018",
+      "baslik": {
+        "satirlar": ["AGES 65–80", "12 WEEKS"]
+      }
+    },
+    {
+      "id": 40,
+      "metin": "Top blood pressure in the cherry group went from about 141 to 137, and LDL cholesterol ended lower than with the comparison drink. The bottom blood pressure number did not clearly change. This was a small group, so it is an early signal, not a settled fact.",
+      "gorsel": "a blood pressure cuff with its rubber bulb lying beside a glass of cherry juice and fresh cherries",
+      "baslik": {
+        "satirlar": ["TOP PRESSURE"],
+        "vurgu": "141→137",
+        "not": "mmHg over 12 weeks"
+      }
+    },
+    {
+      "id": 41,
+      "metin": "A marker of inflammation also looked better. However, the groups started far apart on that marker, so it is hard to read.",
+      "gorsel": "two uneven stacks of smooth river stones on a table with a few cherries between them"
+    },
+    {
+      "id": 42,
+      "metin": "The same trial found higher blood sugar, triglycerides and body mass index in the juice group than in the comparison group. And the cherry industry paid for it. Funding does not make a result wrong, but it is a reason to wait for independent studies.",
+      "gorsel": "a glucose meter with a blank screen beside a tall glass of cherry juice and a measuring tape",
+      "baslik": {
+        "satirlar": ["MIXED", "RESULTS"]
+      }
+    },
+    {
+      "id": 43,
+      "bolum": "Sugar in the glass",
+      "tip": "kart",
+      "metin": "Now that glass of juice. What does it add to your day?",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Count the glass",
+        "alt": "Sugar, portions and safe habits"
+      }
+    },
+    {
+      "id": 44,
+      "metin": "One cup of 100 percent tart cherry juice commonly carries about 25 to 35 grams of natural sugar, depending on the brand. Check the Nutrition Facts panel on your bottle. Two cups a day, the amount in that older adult trial, can add up quickly, especially if you watch your blood sugar.",
+      "gorsel": "a glass of cherry juice beside small white bowls heaped with sugar cubes and a few cherries",
+      "baslik": {
+        "satirlar": ["ONE CUP"],
+        "vurgu": "25–35 g",
+        "not": "natural sugar, varies by brand"
+      }
+    },
+    {
+      "id": 45,
+      "metin": "Sweet drinks matter for gout. In a study of 46,393 men, sugary soft drinks were linked with more new cases, and the researchers noted that fruit juice may raise risk too.",
+      "gorsel": "several glass bottles of dark soda standing beside a tall glass of orange juice on a counter",
+      "etiket": "Choi and Curhan · BMJ · 2008",
+      "baslik": {
+        "satirlar": ["SWEET DRINKS", "AND GOUT"]
+      }
+    },
+    {
+      "id": 46,
+      "metin": "One practical tip. Whole cherries give you the fruit with its fiber, and they are closer to what the 633-person study looked at. Half a cup, about ten to twelve cherries, was one serving there.",
+      "gorsel": "a small white bowl holding a half cup of fresh red cherries with stems on a wooden table"
+    },
+    {
+      "id": 47,
+      "metin": "Two. If fresh ones are out of season, frozen unsweetened cherries are an easy stand-in. Watch for dried cherries, which often have added sugar.",
+      "gorsel": "frosty frozen cherries in a glass bowl beside a small pile of wrinkled dried cherries",
+      "baslik": {
+        "satirlar": ["FROZEN IS", "FINE"]
+      }
+    },
+    {
+      "id": 48,
+      "metin": "Three. If you like the juice, keep the portion small, add water, and count it as part of your day's sugar.",
+      "gorsel": "a small glass of cherry juice being topped up with water from a clear pitcher, a few cherries nearby"
+    },
+    {
+      "id": 49,
+      "metin": "Four. If you have diabetes or kidney disease, or take daily medicines, ask your doctor or pharmacist before making juice a habit.",
+      "gorsel": "a pharmacy counter with a mortar and pestle, small bottles and a dish of cherries",
+      "baslik": {
+        "satirlar": ["ASK FIRST"]
+      }
+    },
+    {
+      "id": 50,
+      "metin": "Five. Put your effort where the guidelines do. Limit alcohol, high fructose corn syrup and very high purine foods, and keep your checkups. The American College of Rheumatology suggests these limits, while noting that the evidence for diet changes is weak.",
+      "gorsel": "a kitchen counter with a corked bottle pushed aside, fresh vegetables, yogurt and a bowl of cherries"
+    },
+    {
+      "id": 51,
+      "metin": "Ask for your uric acid number, too. Knowing whether you are at your target tells you far more than any juice can. Write it down, and bring it to your next visit with a note of any flares.",
+      "gorsel": "a single laboratory tube in a small stand beside a closed notebook and a pair of reading glasses",
+      "baslik": {
+        "satirlar": ["KNOW YOUR", "NUMBER"]
+      }
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "Enjoy cherries, keep care",
+        "alt": "A food, not a gout treatment"
+      }
+    },
+    {
+      "id": 53,
+      "metin": "In one study of people with gout, eating cherries was linked with fewer attacks. It was not a trial, and it mostly involved fresh fruit.",
+      "gorsel": "a generous bowl of fresh red cherries with green stems on a sunny kitchen table"
+    },
+    {
+      "id": 54,
+      "metin": "A trial of tart cherry concentrate did not lower uric acid. Sleep results are hopeful but tiny, and juice brings real sugar.",
+      "gorsel": "a glass of cherry juice and a crescent moon above a few cherries on a quiet table",
+      "baslik": {
+        "satirlar": ["HOPEFUL,", "NOT PROVEN"]
+      }
+    },
+    {
+      "id": 55,
+      "metin": "So enjoy cherries if you like them. Keep your medicine, know your number, and talk with your care team.",
+      "gorsel": "a bowl of cherries beside a weekly pill organizer and a cup of tea on a wooden table"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
