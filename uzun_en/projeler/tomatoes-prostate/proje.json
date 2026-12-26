@@ -1,0 +1,405 @@
+{
+  "slug": "tomatoes-prostate",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Tomato Sauce Twice a Week: Less Prostate Cancer?",
+  "yorum": "How often do tomato sauce, tomato soup or canned tomatoes show up on your table in a typical week? Do you have a favorite way to cook them?",
+  "aciklama_giris": "In a large study of male health professionals, eating tomato sauce at least twice a week was linked with a lower risk of prostate cancer. That sounds simple, but the full picture is more cautious: the evidence is observational, some studies found no clear link, the FDA rated it very limited, and lycopene pills have not been shown to prevent it.\n\nThis video covers what lycopene is, what the key studies found, why cooking and a little fat matter, and how to enjoy tomatoes sensibly.",
+  "kaynaklar": [
+    "Giovannucci E, Rimm EB, Liu Y, Stampfer MJ, Willett WC. A prospective study of tomato products, lycopene, and prostate cancer risk. Journal of the National Cancer Institute. 2002;94(5):391-398. doi:10.1093/jnci/94.5.391",
+    "Zu K, Mucci L, Rosner BA, et al. Dietary lycopene, angiogenesis, and prostate cancer: a prospective study in the prostate-specific antigen era. Journal of the National Cancer Institute. 2014;106(2):djt430. doi:10.1093/jnci/djt430",
+    "Rowles JL, Ranard KM, Applegate CC, et al. Processed and raw tomato consumption and risk of prostate cancer: a systematic review and dose-response meta-analysis. Prostate Cancer and Prostatic Diseases. 2018;21(3):319-336. doi:10.1038/s41391-017-0005-x",
+    "Rowles JL, Ranard KM, Smith JW, An R, Erdman JW. Increased dietary and circulating lycopene are associated with reduced prostate cancer risk: a systematic review and meta-analysis. Prostate Cancer and Prostatic Diseases. 2017;20(4):361-377. doi:10.1038/pcan.2017.25",
+    "Luo J, Ke D, He Q. Dietary tomato consumption and the risk of prostate cancer: a meta-analysis. Frontiers in Nutrition. 2021;8:625185. doi:10.3389/fnut.2021.625185",
+    "Kristal AR, Till C, Platz EA, et al. Serum lycopene concentration and prostate cancer risk: results from the Prostate Cancer Prevention Trial. Cancer Epidemiology, Biomarkers & Prevention. 2011;20(4):638-646. doi:10.1158/1055-9965.EPI-10-1221",
+    "Gärtner C, Stahl W, Sies H. Lycopene is more bioavailable from tomato paste than from fresh tomatoes. American Journal of Clinical Nutrition. 1997;66(1):116-122. doi:10.1093/ajcn/66.1.116",
+    "Fielding JM, Rowley KG, Cooper P, O'Dea K. Increases in plasma lycopene concentration after consumption of tomatoes cooked with olive oil. Asia Pacific Journal of Clinical Nutrition. 2005;14(2):131-136. PMID 15927929",
+    "Kavanaugh CJ, Trumbo PR, Ellwood KC. The U.S. Food and Drug Administration's evidence-based review for qualified health claims: tomatoes, lycopene, and cancer. Journal of the National Cancer Institute. 2007;99(14):1074-1085. doi:10.1093/jnci/djm037",
+    "Ilic D, Forbes KM, Hassed C. Lycopene for the prevention of prostate cancer. Cochrane Database of Systematic Reviews. 2011;CD008007. doi:10.1002/14651858.CD008007.pub2",
+    "Gann PH, Deaton RJ, Rueter EE, et al. A phase II randomized trial of lycopene-rich tomato extract among men with high-grade prostatic intraepithelial neoplasia. Nutrition and Cancer. 2015;67(7):1104-1112. doi:10.1080/01635581.2015.1075560",
+    "National Cancer Institute. Prostate Cancer, Nutrition, and Dietary Supplements (PDQ) and Prostate Cancer Treatment (PDQ), patient versions. cancer.gov",
+    "US Preventive Services Task Force. Prostate Cancer: Screening. Recommendation statement, 2018 (update in progress).",
+    "NIH NIDDK, Eating, Diet, and Nutrition for GER and GERD; NIH MedlinePlus, Potassium in diet; US Food and Drug Administration, Sodium in Your Diet."
+  ],
+  "kapak": {
+    "satirlar": ["TOMATO", "SAUCE", "PROSTATE?"],
+    "vurgu": "–23%",
+    "vurgu_alt": "risk",
+    "serit": "LINKED, NOT PROVEN",
+    "gorsel": "a very large close-up of a rustic bowl brimming with rich red tomato sauce, a wooden spoon lifting a glossy spoonful, two whole ripe red tomatoes overlapping the front of the bowl, tightly grouped, bright and appetizing"
+  },
+  "kahraman": "tomato",
+  "etiketler": [
+    "tomatoes",
+    "lycopene",
+    "prostate cancer",
+    "prostate health",
+    "cooked tomatoes",
+    "tomato sauce",
+    "nutrition after 60",
+    "cancer prevention research",
+    "olive oil",
+    "food science"
+  ],
+  "seslendirme_duzelt": {
+    "PSA": "P S A",
+    "FDA": "F D A"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "The tomato sauce finding",
+      "metin": "Eat tomato sauce twice a week? In a study of 47,365 male health professionals, that habit was linked with 23 percent lower prostate cancer risk than almost never eating it.",
+      "gorsel": "a warm bowl of red tomato sauce with a wooden spoon on a kitchen table, ripe whole tomatoes and a garlic bulb beside it",
+      "etiket": "Giovannucci et al. · J Natl Cancer Inst · 2002",
+      "baslik": {"satirlar": ["TOMATO SAUCE", "TWICE A WEEK"], "vurgu": "–23%", "not": "linked risk, not proof of cause"}
+    },
+    {
+      "id": 2,
+      "metin": "But government reviewers called the evidence very limited, and lycopene pills are another story.",
+      "gorsel": "a small brown supplement bottle with plain sides and a few red capsules beside one whole ripe tomato on a wooden table",
+      "baslik": {"satirlar": ["BUT THERE'S", "A CATCH"]}
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know how to cook tomatoes well, and how much to trust them.",
+      "gorsel": "a cast iron skillet of simmering chopped tomatoes with a swirl of olive oil, steam rising gently in a cozy kitchen"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what makes a tomato red.",
+      "gorsel": "a basket of ripe red tomatoes on the vine resting on a farmhouse windowsill in soft morning light"
+    },
+    {
+      "id": 5,
+      "metin": "The red color comes largely from lycopene, a plant pigment in the carotenoid family. It also shows up in watermelon, guava and apricots, but in the United States, tomato products are the main source.",
+      "gorsel": "a halved ripe tomato showing its juicy red interior, beside a wedge of watermelon, a halved guava and two apricots",
+      "baslik": {"satirlar": ["LYCOPENE"], "not": "the red plant pigment in tomatoes"}
+    },
+    {
+      "id": 6,
+      "metin": "Lycopene dissolves in fat, not in water. Keep that in mind, because it becomes important when we get to the kitchen.",
+      "gorsel": "a glass cruet of golden olive oil next to a sliced tomato on a ceramic plate, a single drop of oil falling"
+    },
+    {
+      "id": 7,
+      "metin": "The prostate is a gland about the size of a walnut, just below the bladder, and part of the male reproductive system. Cancer there is most common in older men.",
+      "gorsel": "a single walnut in its shell and a halved walnut beside a small ripe tomato on an old wooden desk",
+      "baslik": {"satirlar": ["THE PROSTATE"], "not": "about the size of a walnut"}
+    },
+    {
+      "id": 8,
+      "metin": "So if this matters to you, or to someone you cook for, it's worth knowing exactly what the research found. In the practical part, there's also a label check that matters if you watch your salt.",
+      "gorsel": "a dinner table set for two with bowls of tomato soup, crusty bread and folded napkins near a bright window"
+    },
+    {
+      "id": 9,
+      "bolum": "Following 47,000 men",
+      "tip": "kart",
+      "metin": "The best known evidence comes from Harvard researchers and the Health Professionals Follow-up Study.",
+      "kart": {"ust": "THE BIG STUDY", "baslik": "Following 47,000 men", "alt": "Health Professionals Follow-up Study"}
+    },
+    {
+      "id": 10,
+      "metin": "The men filled out detailed food questionnaires in 1986, 1990 and 1994. The researchers then tracked who developed prostate cancer through early 1998. Following people forward like this helps, because researchers don't have to rely on memories formed after an illness.",
+      "gorsel": "an open ledger with blank pages, a fountain pen, round spectacles and a ripe tomato resting on a study desk",
+      "baslik": {"satirlar": ["12 YEARS", "OF FOLLOW-UP"]}
+    },
+    {
+      "id": 11,
+      "metin": "Over that time, 2,481 men were diagnosed. Men with the highest lycopene intake had about 16 percent lower risk than men with the lowest. That is a relative difference between two groups, not a promise about any one person.",
+      "gorsel": "a long wooden market stall piled with ripe tomatoes, jars of tomato puree stacked behind them",
+      "etiket": "Giovannucci et al. · J Natl Cancer Inst · 2002",
+      "baslik": {"satirlar": ["MOST LYCOPENE"], "vurgu": "–16%", "not": "vs the lowest intake"}
+    },
+    {
+      "id": 12,
+      "metin": "Tomato sauce stood out. Two or more servings a week, compared with less than one a month, went along with that 23 percent lower risk. The overall pattern held even after accounting for fruit and vegetable intake and olive oil.",
+      "gorsel": "a plate of spaghetti generously topped with chunky red tomato sauce and a fork twirling a few strands",
+      "baslik": {"satirlar": ["SAUCE", "STOOD OUT"]}
+    },
+    {
+      "id": 13,
+      "metin": "For cancers that had already spread beyond the gland when found, that much tomato sauce was linked with about 35 percent lower risk. That estimate was less precise.",
+      "gorsel": "a brass balance scale weighing ripe tomatoes on one side against small iron weights on the other",
+      "baslik": {"satirlar": ["SPREADING", "CANCERS"], "vurgu": "–35%", "not": "less precise estimate"}
+    },
+    {
+      "id": 14,
+      "metin": "The same team looked again in 2014, now with nearly 50,000 men and data through 2010. For prostate cancer overall, the lycopene link was weak, about 9 percent, and barely distinguishable from chance.",
+      "gorsel": "a stack of old weathered journals with plain covers, an hourglass and one ripe tomato on a library table",
+      "etiket": "Zu et al. · J Natl Cancer Inst · 2014",
+      "baslik": {"satirlar": ["ALL CANCERS"], "vurgu": "–9%", "not": "a weak, borderline link"}
+    },
+    {
+      "id": 15,
+      "metin": "For lethal cancer, though, men who ate the most lycopene had about 28 percent lower risk. These are patterns in what people ate, so they can't show that tomatoes caused the difference. Still, lethal disease matters most, so researchers took note.",
+      "gorsel": "a quiet garden bench at dusk with a wicker basket of ripe tomatoes resting on the seat",
+      "baslik": {"satirlar": ["LETHAL CANCER"], "vurgu": "–28%", "not": "an association, not proof"}
+    },
+    {
+      "id": 16,
+      "metin": "Tomato sauce eaters may differ in other ways too, from their whole diet to their health habits. Researchers can adjust for some of that, but never all of it. So think of these results as a clue worth following, not a settled answer.",
+      "gorsel": "a pair of walking shoes beside a kitchen table holding a salad bowl with tomato wedges and a glass of water"
+    },
+    {
+      "id": 17,
+      "bolum": "When studies are pooled",
+      "tip": "kart",
+      "metin": "One study is never the whole story. So what happens when researchers pool many of them together?",
+      "kart": {"ust": "THE BIGGER PICTURE", "baslik": "When studies are pooled", "alt": "Tomatoes across many populations"}
+    },
+    {
+      "id": 18,
+      "metin": "In 2018, researchers at the University of Illinois combined 30 studies, with more than 260,000 participants and about 24,000 cases of prostate cancer. Combining studies like this can reveal patterns that a single study might miss.",
+      "gorsel": "many small wooden crates of ripe tomatoes arranged in neat rows inside a large old warehouse",
+      "etiket": "Rowles et al. · Prostate Cancer Prostatic Dis · 2018",
+      "baslik": {"satirlar": ["30 STUDIES"], "not": "more than 260,000 participants"}
+    },
+    {
+      "id": 19,
+      "tip": "grafik",
+      "metin": "People who ate the most tomatoes overall had about 19 percent lower risk, and for cooked tomatoes and sauces it was 16 percent. Raw tomatoes showed no clear difference. All of these compare people who ate more with people who ate less.",
+      "grafik": {
+        "baslik": "Lower prostate cancer risk",
+        "alt": "Higher vs lower intake, observational studies",
+        "cubuklar": [
+          {"etiket": "All tomatoes", "deger": 19, "metin": "−19%"},
+          {"etiket": "Cooked and sauces", "deger": 16, "metin": "−16%"},
+          {"etiket": "Raw (unclear)", "deger": 4, "metin": "−4%"}
+        ],
+        "kaynak": "Rowles et al., Prostate Cancer Prostatic Dis 2018 · 30 studies"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "The same group also pooled 42 studies on lycopene itself. Higher intake, and higher levels in the body, were each linked with about 12 percent lower risk. That analysis found no link with advanced cancer, though.",
+      "gorsel": "a mortar filled with deep red tomato pulp beside whole tomatoes and a small brass magnifying glass",
+      "etiket": "Rowles et al. · Prostate Cancer Prostatic Dis · 2017",
+      "baslik": {"satirlar": ["LYCOPENE", "POOLED"], "vurgu": "–12%", "not": "observational evidence"}
+    },
+    {
+      "id": 21,
+      "metin": "Now the other side. A 2021 analysis that included only 10 forward-looking studies, which follow people over time, found no statistically clear link for tomatoes. Its estimate leaned slightly toward benefit, but chance could easily explain that.",
+      "gorsel": "two wooden bowls on a table, one heaped with ripe tomatoes and the other completely empty",
+      "etiket": "Luo et al. · Front Nutr · 2021",
+      "baslik": {"satirlar": ["NOT ALL", "AGREE"]}
+    },
+    {
+      "id": 22,
+      "metin": "And in a large American prevention trial, researchers measured lycopene in stored samples from about 3,400 men. They found no overall link with prostate cancer. They concluded that their results did not support a role for lycopene in prevention.",
+      "gorsel": "rows of small capped glass vials in a cold storage rack with a single tomato on the bench beside them",
+      "etiket": "Kristal et al. · Cancer Epidemiol Biomarkers Prev · 2011",
+      "baslik": {"satirlar": ["NO OVERALL", "LINK"]}
+    },
+    {
+      "id": 23,
+      "metin": "So the signal is real in some studies and missing in others. Later, we'll see how the Food and Drug Administration weighed it.",
+      "gorsel": "an old brass weighing scale tilted only slightly, holding ripe tomatoes in one pan and plain stones in the other"
+    },
+    {
+      "id": 24,
+      "bolum": "Cooking and a little fat",
+      "tip": "kart",
+      "metin": "First, a kitchen question. Why did cooked tomatoes get so much attention?",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "Cooked, with a little fat", "alt": "How lycopene gets absorbed"}
+    },
+    {
+      "id": 25,
+      "metin": "In a raw tomato, lycopene is locked inside the plant's cell structures. Heating and processing break those down, so your gut can reach more of it. That helps explain why paste, puree and sauce often deliver more than a fresh slice.",
+      "gorsel": "a ripe tomato split open beside a pot of bubbling tomato sauce, soft steam curling upward",
+      "baslik": {"satirlar": ["HEAT OPENS", "THE DOOR"]}
+    },
+    {
+      "id": 26,
+      "metin": "In a 1997 study, five people took the same dose of lycopene from fresh tomatoes or from tomato paste, both eaten with corn oil. The paste portion weighed only about a tenth as much as the fresh tomatoes.",
+      "gorsel": "a heap of fresh whole tomatoes on the left and a small dish of thick tomato paste on the right of a table",
+      "etiket": "Gärtner et al. · Am J Clin Nutr · 1997"
+    },
+    {
+      "id": 27,
+      "tip": "grafik",
+      "metin": "Measured over the hours after the meal, about 3.8 times more lycopene was absorbed from the paste than from the fresh tomatoes.",
+      "grafik": {
+        "baslik": "Lycopene absorbed after one meal",
+        "alt": "Same lycopene dose, both with corn oil",
+        "cubuklar": [
+          {"etiket": "Fresh tomatoes", "deger": 1, "metin": "1×"},
+          {"etiket": "Tomato paste", "deger": 3.8, "metin": "3.8×"}
+        ],
+        "kaynak": "Gärtner et al., Am J Clin Nutr 1997 · single dose, 5 people"
+      }
+    },
+    {
+      "id": 28,
+      "metin": "Fat helps too. In a small Australian study, 23 healthy adults ate cooked diced tomatoes every day for five days, some with olive oil and some without. Beforehand, everyone spent five days eating very little lycopene.",
+      "gorsel": "a saucepan of diced tomatoes on a stove next to a bottle of olive oil and a measuring spoon",
+      "etiket": "Fielding et al. · Asia Pac J Clin Nutr · 2005"
+    },
+    {
+      "id": 29,
+      "metin": "With the oil, the form of lycopene most common in tomatoes rose 82 percent in their blood. Without it, that form barely changed. The recipe used 25 milliliters, a bit under two tablespoons.",
+      "gorsel": "a tablespoon pouring golden olive oil into a pan of softened red tomatoes, rich and glossy",
+      "baslik": {"satirlar": ["ADD A LITTLE", "OIL"], "vurgu": "+82%", "not": "one form of lycopene, small study"}
+    },
+    {
+      "id": 30,
+      "metin": "These studies measured absorption, not cancer. They tell us how to get more lycopene from a tomato, not whether that changes anyone's health. Still, it's a useful kitchen fact if tomatoes are already on your menu.",
+      "gorsel": "a simple wooden cutting board with a cooked tomato half and a small dish of olive oil, plain and calm",
+      "baslik": {"satirlar": ["ABSORPTION", "IS NOT PROOF"]}
+    },
+    {
+      "id": 31,
+      "bolum": "The FDA and the pills",
+      "tip": "kart",
+      "metin": "Now to the government's verdict, and to the pills.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "What the FDA decided", "alt": "Tomatoes, lycopene and supplements"}
+    },
+    {
+      "id": 32,
+      "metin": "In 2005, the Food and Drug Administration reviewed requests to put cancer claims on labels. It turned down the lycopene claim for prostate cancer. The agency weighs how strong the science is before a food label can mention a disease.",
+      "gorsel": "a stately government reading room with tall windows, a long table holding folders with blank covers and one tomato",
+      "etiket": "Kavanaugh et al. · J Natl Cancer Inst · 2007",
+      "baslik": {"satirlar": ["LYCOPENE CLAIM", "DENIED"]}
+    },
+    {
+      "id": 33,
+      "metin": "For tomatoes and tomato sauce, it allowed only a heavily hedged statement: very limited and preliminary research suggests that half a cup to one cup a week may reduce the risk.",
+      "gorsel": "a glass measuring cup filled with red tomato sauce to the halfway point on a kitchen counter",
+      "baslik": {"satirlar": ["½ TO 1 CUP", "A WEEK"], "not": "very limited, preliminary research"}
+    },
+    {
+      "id": 34,
+      "metin": "And the agency added that there is little scientific evidence supporting that claim. That is about as cautious as a permitted claim can get. So if an advertisement sounds far more confident than that, be skeptical.",
+      "gorsel": "a single small ripe tomato sitting alone in the middle of a large empty wooden table"
+    },
+    {
+      "id": 35,
+      "metin": "What about capsules? A Cochrane review in 2011 found just three small randomized trials of lycopene, with 154 people in total, and two had a high risk of bias.",
+      "gorsel": "three small glass dishes holding a few red capsules each, arranged beside a whole tomato",
+      "etiket": "Ilic et al. · Cochrane Database Syst Rev · 2011",
+      "baslik": {"satirlar": ["ONLY 3 SMALL", "TRIALS"]}
+    },
+    {
+      "id": 36,
+      "metin": "Its conclusion was that there isn't enough evidence to say whether lycopene prevents prostate cancer or not. None of those trials looked at whether men died of the disease.",
+      "gorsel": "an antique brass compass and a few red capsules on a plain desk with a tomato nearby"
+    },
+    {
+      "id": 37,
+      "metin": "A later American trial gave men with precancerous changes 30 milligrams a day of lycopene from tomato extract, or a dummy capsule, for six months. Fifty-eight finished.",
+      "gorsel": "a clinic table with two identical small dishes of capsules, a calendar with blank squares and a tomato",
+      "etiket": "Gann et al. · Nutr Cancer · 2015"
+    },
+    {
+      "id": 38,
+      "metin": "Lycopene levels rose, but there was no meaningful difference in PSA, the common prostate blood test, or in how often cancer turned up. Some tissue changes need more study.",
+      "gorsel": "a brass microscope with glass slides on a quiet laboratory bench, a small tomato at the edge",
+      "baslik": {"satirlar": ["PILLS:", "NO CLEAR GAIN"]}
+    },
+    {
+      "id": 39,
+      "metin": "The National Cancer Institute puts it plainly: there is not enough evidence to know whether lycopene can prevent or treat prostate cancer. The Institute also notes that the FDA has not approved lycopene as a cancer treatment.",
+      "gorsel": "an open book with blank pages on a reading stand beside a bowl of ripe tomatoes"
+    },
+    {
+      "id": 40,
+      "metin": "Why might food and pills differ? A tomato brings many compounds along with lycopene, and people who eat more of it may live differently. We don't know which explains the pattern.",
+      "gorsel": "a ripe tomato surrounded by garlic, onion, basil and a small cruet of olive oil on a rustic board",
+      "baslik": {"satirlar": ["WHOLE FOOD", "OR HABITS?"]}
+    },
+    {
+      "id": 41,
+      "bolum": "Tomatoes on your table",
+      "tip": "kart",
+      "metin": "So how can you enjoy tomatoes sensibly? Here are five practical ideas.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Five tomato habits", "alt": "Simple, tasty and safe"}
+    },
+    {
+      "id": 42,
+      "metin": "One. Lean on cooked tomatoes a couple of times a week. Marinara, tomato soup, stewed tomatoes or paste in a stew are all easy ways, and half a cup of marinara over beans is a fine start.",
+      "gorsel": "a bowl of tomato soup, a jar of marinara and a pot of tomato stew arranged closely on a kitchen table",
+      "baslik": {"satirlar": ["COOK YOUR", "TOMATOES"]}
+    },
+    {
+      "id": 43,
+      "metin": "Two. Cook them with a little healthy fat, such as a tablespoon of olive oil in the pan. A little goes a long way, so there's no need to drench the dish.",
+      "gorsel": "a spoon of olive oil hovering over a skillet of sizzling cherry tomatoes and sliced garlic"
+    },
+    {
+      "id": 44,
+      "metin": "Three. Check the sodium on jars and cans. On the label, 5 percent of the Daily Value or less is low, and 20 percent or more is high. Look for no salt added versions.",
+      "gorsel": "a row of plain tomato cans and glass jars of tomato sauce on a pantry shelf, no printing on them",
+      "baslik": {"satirlar": ["CHECK THE", "SODIUM"], "vurgu": "20% DV", "not": "or more per serving is high"}
+    },
+    {
+      "id": 45,
+      "metin": "Four. Keep raw tomatoes if you love them. They weren't clearly linked with prostate cancer risk in the pooled analysis, but they're still a fine vegetable choice. They add color, moisture and flavor to sandwiches and salads.",
+      "gorsel": "a fresh salad of sliced heirloom tomatoes with basil leaves on a white plate in summer light"
+    },
+    {
+      "id": 46,
+      "metin": "Five. Think food first. If you're considering a lycopene supplement, ask your doctor or pharmacist. Some people get stomach upset, and supplements aren't checked the way medicines are.",
+      "gorsel": "a pharmacy counter with a plain supplement bottle next to a crate of ripe tomatoes",
+      "baslik": {"satirlar": ["FOOD FIRST"]}
+    },
+    {
+      "id": 47,
+      "metin": "A few people should be careful. Tomatoes commonly trigger heartburn in people with acid reflux. If that's you, go by how you feel, and ask your doctor which foods to limit.",
+      "gorsel": "a cup of herbal tea beside a small plate with tomato slices on a quiet bedside table",
+      "baslik": {"satirlar": ["ACID REFLUX?"]}
+    },
+    {
+      "id": 48,
+      "metin": "Tomatoes are also a good source of potassium. If you have kidney disease, especially if you're on dialysis, ask your care team how much fits your plan.",
+      "gorsel": "a small measured portion of chopped tomato in a ceramic ramekin beside a notebook with blank pages",
+      "baslik": {"satirlar": ["KIDNEY DISEASE?"], "not": "ask about potassium"}
+    },
+    {
+      "id": 49,
+      "metin": "And no food replaces screening or treatment. If you have prostate cancer, keep following your treatment plan and talk with your team before changing your diet or adding supplements.",
+      "gorsel": "a doctor's desk with a stethoscope, a closed folder and a small bowl of ripe tomatoes",
+      "baslik": {"satirlar": ["KEEP YOUR", "CARE PLAN"]}
+    },
+    {
+      "id": 50,
+      "metin": "About screening, the US Preventive Services Task Force says men aged 55 to 69 should decide individually with their clinician, and advises against routine PSA testing at 70 and older.",
+      "gorsel": "two comfortable chairs facing each other in a calm consulting room with a small table between them",
+      "baslik": {"satirlar": ["PSA TESTING"], "not": "2018 advice, now being updated"}
+    },
+    {
+      "id": 51,
+      "metin": "That advice is from 2018 and is being updated, and your own history matters, so ask your doctor what makes sense for you.",
+      "gorsel": "a desk with a fountain pen, a blank notepad, reading glasses and a warm cup of coffee"
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Enjoy them, don't rely on them", "alt": "What the tomato evidence shows"}
+    },
+    {
+      "id": 53,
+      "metin": "In several large observational studies, people who ate more tomato products, especially sauce, had somewhat lower prostate cancer risk. Other studies found no clear link. In newer Harvard data, lycopene's link with prostate cancer overall was weak.",
+      "gorsel": "a generous bowl of red tomato sauce surrounded by whole tomatoes on a farmhouse table",
+      "baslik": {"satirlar": ["A HINT,", "NOT PROOF"]}
+    },
+    {
+      "id": 54,
+      "metin": "The FDA judged the evidence very limited, and lycopene pills have not been shown to prevent it.",
+      "gorsel": "a few red capsules pushed aside while a whole ripe tomato sits in the center of a plate"
+    },
+    {
+      "id": 55,
+      "metin": "Cooking tomatoes with a little oil helps you absorb more lycopene. It's a tasty habit that can fit an everyday kitchen, as long as you watch the salt.",
+      "gorsel": "a family-style skillet of tomatoes simmered with olive oil and herbs, a wooden spoon resting inside"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
