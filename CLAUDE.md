@@ -72,9 +72,10 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   Ücretsiz hak günde 5 dk ekran kartı (~3 video), ilk kullanımdan 24 saat sonra yenilenir; bitince ücret yazmaz. GitHub secret'ı: `HF_TOKEN`. Sıra: Cloudflare →
   Hugging Face → (26 saat hiçbiri vermezse) acil yedek. Sahne ajanlarının yeniden çizimi de aynı sırayı kullanır.
 - **Görselleri canlandırma denemesi (Wan 2.2, 25 Aralık 2026):** küçük model (5B Turbo) GitHub gücünde makinede klip başına 32–35 dk, 1,4 sn hareket;
-  kahve ve parkta yürüyen kadın iyi, ince detaylı kronometre 2 denemede de bozuk. Hatta eklenmedi. **Büyük model (14B) deneniyor, kullanıcı onayladı:**
-  özel `almanac-animasyon` sayfası kuruldu, minik test çok temiz çıktı; araçlar ve notlar `uzun_en/deneme_animasyon/`. 26 Aralık 12:20 TR'de kolajen
-  videosunun ilk 3 sahnesi (19 sn) canlandırılıp sohbette gösterilecek (YouTube'a yüklenmez). Görsel hakkıyla aynı günlük 5 dakikayı harcar. Real-ESRGAN gravür taramasını bozuyor, kullanma.
+  kahve ve parkta yürüyen kadın iyi, ince detaylı kronometre 2 denemede de bozuk. Hatta eklenmedi. **Büyük model (14B, özel `almanac-animasyon` sayfası) 26 Aralık'ta
+  kolajen açılışında (3 sahne, 19 sn) denendi, sonuç çok temiz;** kullanıcıya gösterildi, hatta ekleme kararı onda. Ölçüm: 5 sn'lik klip ~38 sn kart süresi, günde en çok
+  6–7 klip (görsel hakkıyla aynı 5 dk), bir açılış 3 klip. 5 klipten 2'si yeniden üretildi (takvimde uydurma yazı, fazla salınım): çıktı kontrolü şart, boş kâğıt/takvim olan
+  sahnede "yazı yok" yetmez, bölge sınırla. Araçlar: `uzun_en/deneme_animasyon/`. Real-ESRGAN gravür taramasını bozuyor, kullanma.
 - **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
   `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 14 makinede, görsel başına 17–30 dk, video başına 2–2,5 saat, kota ve kredi yok.
   Yalnızca eksik görseller üretilir. Olağan kota beklemesinde ÇALIŞMAZ; günlük üretim için kullanma. Elle deneme: `gorsel_yedek_deneme.json` (claude/ dalı).
