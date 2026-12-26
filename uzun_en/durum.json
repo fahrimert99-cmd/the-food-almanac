@@ -371,7 +371,9 @@
       "slot": "2027-03-10T14:00:00Z",
       "asama": "varlik",
       "baslangic": "2026-12-26T11:27:03Z",
-      "sahne_deneme": 0
+      "sahne_deneme": 0,
+      "gorsel_ilk": "2026-12-26T11:46:31Z",
+      "gorsel_bekle": "2026-12-26T14:46:31Z"
     }
   }
 }
