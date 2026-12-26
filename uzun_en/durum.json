@@ -1,5 +1,5 @@
 {
-  "aktif": "tea-with-meals-iron",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -381,7 +381,7 @@
     },
     "tea-with-meals-iron": {
       "slot": "2027-03-15T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-26T18:37:49Z",
       "sahne_deneme": 0
     }
