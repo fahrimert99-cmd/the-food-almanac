@@ -754,6 +754,102 @@
         "cooked tomatoes lycopene"
       ],
       "durum": "yayinda"
+    },
+    {
+      "slug": "seed-oils",
+      "soru": "Are seed oils really bad for you?",
+      "aci": "Where the seed oil scare came from, what controlled trials show about linoleic acid and inflammation markers, what happens to LDL cholesterol when butter or lard is swapped for liquid plant oils, the American Heart Association advice, and why fried and packaged foods muddy the picture.",
+      "anahtar": [
+        "are seed oils bad for you",
+        "seed oils inflammation",
+        "canola oil vs butter",
+        "healthiest cooking oil after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "avocado-cholesterol",
+      "soru": "What does an avocado a day really do to your cholesterol?",
+      "aci": "The six-month HAT randomized trial of one avocado a day (only a small drop in LDL, no loss of belly fat), the earlier controlled feeding trial with a larger effect, why it matters what the avocado replaces, calories per fruit, and the potassium caution with kidney disease.",
+      "anahtar": [
+        "avocado cholesterol",
+        "avocado a day benefits",
+        "are avocados good for your heart",
+        "avocado after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "eating-before-bed",
+      "soru": "Is eating before bed bad for your blood sugar and sleep?",
+      "aci": "Crossover trials of late versus early dinner or a glucose load near bedtime, the role of melatonin in blunting insulin, the link between late meals and acid reflux, when a bedtime snack is reasonable, and the caution for people whose diabetes medicine can cause low blood sugar.",
+      "anahtar": [
+        "eating before bed blood sugar",
+        "is it bad to eat before bed",
+        "best time to eat dinner after 60",
+        "late night eating acid reflux"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "milk-bones-fractures",
+      "soru": "Does drinking milk really protect your bones after 60?",
+      "aci": "Large cohort studies that found little fracture protection from milk, the two-year trial in Australian aged-care residents (average age 86) where extra milk, yogurt and cheese cut fractures and falls, why the two can both be true (low calcium and protein at the start), and options for people who do not digest lactose.",
+      "anahtar": [
+        "is milk good for your bones",
+        "milk and osteoporosis",
+        "dairy and fractures older adults",
+        "does milk prevent fractures"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "lemon-water",
+      "soru": "Does lemon water in the morning actually do anything?",
+      "aci": "Popular morning claims (detox, liver, weight, digestion) against the evidence, what is real: fluid after the night, a little vitamin C, citrate and calcium kidney stones, and the downsides for tooth enamel and reflux, with simple ways to protect teeth.",
+      "anahtar": [
+        "lemon water benefits",
+        "lemon water in the morning",
+        "lemon water kidney stones",
+        "lemon water teeth enamel"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "red-meat-heart",
+      "soru": "Is red meat really bad for your heart?",
+      "aci": "Unprocessed red meat versus processed meat in meta-analyses (a clearer link for bacon, deli meat and sausage), controlled trials on LDL cholesterol depending on what replaces the meat, saturated fat and portion size, and how to keep enough protein after 60.",
+      "anahtar": [
+        "is red meat bad for your heart",
+        "red meat and heart disease",
+        "processed meat risk",
+        "how much red meat after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "salt-substitutes-blood-pressure",
+      "soru": "Should you swap your salt for a potassium salt substitute?",
+      "aci": "The Salt Substitute and Stroke Study in rural China (adults with prior stroke, or 60+ with high blood pressure) showing fewer strokes, how much blood pressure fell, what 'lite salt' labels contain, taste, and who must not use it without a doctor: kidney disease, potassium-sparing diuretics and some blood pressure pills.",
+      "anahtar": [
+        "salt substitute blood pressure",
+        "potassium chloride salt",
+        "is lite salt safe",
+        "salt substitute side effects"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "blueberries-memory",
+      "soru": "Can blueberries really help your memory after 60?",
+      "aci": "Small randomized trials of blueberry powder and juice in older adults, the pooled finding of at most a modest memory benefit, observational data from the Nurses' Health Study on berries and slower cognitive decline, fresh versus frozen, and why it is not proven to prevent dementia.",
+      "anahtar": [
+        "blueberries memory",
+        "blueberries brain health",
+        "best berries for memory",
+        "foods for memory after 60"
+      ],
+      "durum": "bekliyor"
     }
   ]
 }
