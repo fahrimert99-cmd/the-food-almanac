@@ -1,10 +1,8 @@
-# Sahne raporu, grup 2 (sahne 8–14)
+# Sahne raporu, grup 2 (26–29)
 
-- **S08:** AHA kaynağı → "80–100 MG" rozeti → "ABOUT 2–3 SMALL CUPS" → fincanlarda 1, 2, 3. Kusur yok.
-- **S09:** "+8 / +6" → saat kadranında 3 saate ilerleyen dilim → "AT LEAST 3 HOURS" → 142 → ≈150. Görseldeki bozuk Roma rakamlı kadran, çizilen temiz kadranla örtüldü.
-- **S10:** "A MEANINGFUL BUMP" → küçük çalışma / sabit doz hapları → "YOUR MUG?" → "WORTH NOTICING". Kusur yok.
-- **S11:** bölüm kartı, sahne 12'den iki kırpım (fincan, hap şişesi) ve "COFFEE ≠ CAFFEINE PILL".
-- **S12:** kaynak, "16" ve "≈ 1,000" rozetleri, "A WEEK OR MORE", kahve / kafein etiketleri.
-- **S13:** meta grafiği (+4.2 / +1.2), "≈ 3 CUPS A DAY", "MIXED ADULTS", "NOT TESTED HEAD TO HEAD".
-- **S14:** "MORE THAN CAFFEINE" → "HUNDREDS" rozeti ve parçacıklar → "STILL A THEORY".
-- Görsel yeniden üretilmedi. Açık sorun yok.
+- **S26:** İspanya çalışması. Vuruşlar: 715 → 63+ → tam gün takip → 3+ fincan → "MORE LIKELY" → "VS. NONE". Kamera görselin kâğıt kenarlarını dışarıda bırakıyor.
+- **S27:** Terazi. Vuruşlar: tek anlık görüntü / kanıt değil → kısa denemeler, kalıcı yükselme yok → "MIXED EVIDENCE" → üç fark listesi. Görünür kusur yok.
+- **S28:** PART 4 bölüm kartı (29, 31, 32 görselleri). Vuruşlar: "SHORT BUMP" → "MANY YEARS".
+- **S29:** Harvard hemşireleri. Vuruşlar: Harvard → ≈155.000 → hemşireler → 12 yıl → alışkanlık kahvesi → "NO HIGHER RISK". Görünür kusur yok.
+
+Yeniden üretilen görsel yok. Açık kalan sorun yok.
