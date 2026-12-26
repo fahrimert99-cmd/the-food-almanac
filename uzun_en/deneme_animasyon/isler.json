@@ -14,5 +14,15 @@
  "s4": {
   "gorsel": "04",
   "tarif": "Vintage hand-colored engraving illustration with fine pen linework and cross-hatching on cream paper. The water in a tall glass ripples softly and light glints move through it, a few grains of powder trickle down from the heap in the wooden scoop. Fixed camera, no zoom. Slow, smooth, natural motion. The drawing style, linework and blank paper background stay exactly the same."
+ },
+ "s2b": {
+  "gorsel": "02",
+  "tohum": 21,
+  "tarif": "Vintage hand-colored engraving illustration with fine pen linework and cross-hatching on cream paper. An antique brass balance scale stands almost still. Its two pans tremble only a tiny bit on their chains, barely moving, and the beam stays nearly level. A soft glint of light slides slowly across the polished brass. Fixed camera, no zoom. The drawing style, linework and blank paper background stay exactly the same."
+ },
+ "s3b": {
+  "gorsel": "03",
+  "tohum": 21,
+  "tarif": "Vintage hand-colored engraving illustration with fine pen linework and cross-hatching on cream paper. On a wooden desk, a pencil rolls slowly a short distance across the table and comes to rest. Soft warm window light drifts gently over the desk and the glass jar. The desk calendar does not move at all: its page stays flat, closed and completely blank, with no writing. Fixed camera, no zoom. The drawing style, linework and blank paper background stay exactly the same."
  }
 }
