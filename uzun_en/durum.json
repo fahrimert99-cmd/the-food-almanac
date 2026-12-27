@@ -1,5 +1,5 @@
 {
-  "aktif": "blueberries-memory",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -435,7 +435,7 @@
     },
     "blueberries-memory": {
       "slot": "2027-04-05T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-27T21:25:50Z",
       "sahne_deneme": 0
     }
