@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "avocado-cholesterol",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -395,6 +395,12 @@
       "slot": "2027-03-19T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-26T21:59:33Z",
+      "sahne_deneme": 0
+    },
+    "avocado-cholesterol": {
+      "slot": "2027-03-22T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-27T11:08:33Z",
       "sahne_deneme": 0
     }
   }
