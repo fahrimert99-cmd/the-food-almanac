@@ -429,11 +429,9 @@
     },
     "salt-substitutes-blood-pressure": {
       "slot": "2027-04-02T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-27T17:39:53Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-27T17:58:30Z",
-      "gorsel_bekle": "2026-12-27T20:58:31Z"
+      "sahne_deneme": 0
     }
   }
 }
