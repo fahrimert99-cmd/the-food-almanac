@@ -1,0 +1,418 @@
+{
+  "slug": "eating-before-bed",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is Eating Before Bed Bad for Your Blood Sugar?",
+  "yorum": "What time do you usually finish dinner, and do you have anything before bed? Have you noticed a difference in your sleep, heartburn, or morning readings?",
+  "aciklama_giris": "The same dinner can raise blood sugar more when it is eaten late. In small crossover trials, a later dinner led to higher glucose after the meal, including in a tiny study of adults around age 70 with type 2 diabetes. But going to bed without food is not right for everyone.\n\nIn this video we cover what the late dinner trials found, the role of melatonin, heartburn and night waking, when a bedtime snack makes sense, and the warning for people whose diabetes medicine can cause low blood sugar.",
+  "kaynaklar": [
+    "Gu C, Brereton N, Schweitzer A, et al. Metabolic Effects of Late Dinner in Healthy Volunteers: A Randomized Crossover Clinical Trial. Journal of Clinical Endocrinology and Metabolism. 2020. doi:10.1210/clinem/dgaa354",
+    "Imai S, Saito Y, Kajiyama S, et al. Late-night-dinner deteriorates postprandial glucose and insulin whereas consuming dinner dividedly ameliorates them in patients with type 2 diabetes. Asia Pacific Journal of Clinical Nutrition. 2020. doi:10.6133/apjcn.202003_29(1).0010",
+    "Sato M, Nakamura K, Ogata H, et al. Acute effect of late evening meal on diurnal variation of blood glucose and energy metabolism. Obesity Research and Clinical Practice. 2011. doi:10.1016/j.orcp.2011.02.001",
+    "Garaulet M, Lopez-Minguez J, Dashti HS, et al. Interplay of Dinner Timing and MTNR1B Type 2 Diabetes Risk Variant on Glucose Tolerance and Insulin Secretion. Diabetes Care. 2022. doi:10.2337/dc21-1314",
+    "Katz PO, Dunbar KB, Schnoll-Sussman FH, et al. ACG Clinical Guideline for the Diagnosis and Management of Gastroesophageal Reflux Disease. American Journal of Gastroenterology. 2022. doi:10.14309/ajg.0000000000001538",
+    "Fujiwara Y, Machida A, Watanabe Y, et al. Association between dinner-to-bed time and gastro-esophageal reflux disease. American Journal of Gastroenterology. 2005. doi:10.1111/j.1572-0241.2005.00354.x",
+    "National Institute of Diabetes and Digestive and Kidney Diseases. Eating, Diet, and Nutrition for GER and GERD. NIDDK health information page.",
+    "National Institute of Diabetes and Digestive and Kidney Diseases. Symptoms and Causes of GER and GERD. NIDDK health information page.",
+    "Iao SI, Jansen E, Shedden K, et al. Associations between bedtime eating or drinking, sleep duration and wake after sleep onset: findings from the American Time Use Survey. British Journal of Nutrition. 2022. doi:10.1017/S0007114521003597",
+    "National Institute of Diabetes and Digestive and Kidney Diseases. Low Blood Glucose (Hypoglycemia). NIDDK health information page.",
+    "Centers for Disease Control and Prevention. Low Blood Sugar (Hypoglycemia). CDC diabetes information page.",
+    "Kouw IWK, Holwerda AM, Trommelen J, et al. Protein Ingestion before Sleep Increases Overnight Muscle Protein Synthesis Rates in Healthy Older Men. Journal of Nutrition. 2017. doi:10.3945/jn.117.254532"
+  ],
+  "kapak": {
+    "satirlar": ["LATE", "DINNER?"],
+    "vurgu": "+18%",
+    "vurgu_alt": "sugar",
+    "gorsel": "a very large close-up dinner plate with roast chicken, mashed potatoes and green beans, a glucose meter with a blank screen leaning against it and a golden crescent moon tucked behind, tightly grouped, bright and appetizing"
+  },
+  "etiketler": [
+    "eating before bed",
+    "late dinner blood sugar",
+    "blood sugar after 60",
+    "best time to eat dinner",
+    "bedtime snack diabetes",
+    "acid reflux at night",
+    "heartburn at night",
+    "melatonin and insulin",
+    "type 2 diabetes",
+    "sleep and food"
+  ],
+  "seslendirme_duzelt": {
+    "MTNR1B": "M T N R one B",
+    "A1C": "A 1 C"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Same dinner, later hour",
+      "metin": "If you eat dinner late, your blood sugar may notice. In a trial of 20 young adults, a ten o'clock dinner peaked 18 percent higher than the same meal at six.",
+      "gorsel": "a warm dinner plate with roast chicken, mashed potatoes and green beans on a wooden table, an antique clock with a blank face and a crescent moon in the window behind",
+      "etiket": "Gu et al. · J Clin Endocrinol Metab · 2020",
+      "baslik": {"satirlar": ["SAME DINNER,", "LATER HOUR"], "vurgu": "+18%", "not": "higher glucose peak"}
+    },
+    {
+      "id": 2,
+      "metin": "But for some people, skipping food at bedtime is the bigger danger.",
+      "gorsel": "a bedside table at night with a small bowl of crackers and a glass of milk, a glucose meter with a blank screen beside them, a softly glowing lamp"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know when to finish dinner and when a snack is wise.",
+      "gorsel": "a tidy evening kitchen with a cleared dinner plate, a small covered snack bowl on the counter and an antique clock with a blank face on the wall"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's begin in a sleep laboratory, where researchers served one dinner at two different times.",
+      "gorsel": "a quiet research sleep room with a neatly made bed, a small table holding a covered dinner tray, and a tall window showing an evening sky"
+    },
+    {
+      "id": 5,
+      "bolum": "The lab trials",
+      "tip": "kart",
+      "metin": "First, the experiment, because it kept almost everything the same except the clock. If you have ever eaten supper late and wondered whether it mattered, this is a clean place to start.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "Six o'clock or ten o'clock", "alt": "Same meal · same bedtime"}
+    },
+    {
+      "id": 6,
+      "metin": "The team, linked to Johns Hopkins, studied 20 healthy volunteers, ten men and ten women, with an average age of 26. They slept in the laboratory, so meals, lights and bedtime could be controlled.",
+      "gorsel": "a long laboratory table with a row of simple covered meal trays, an open notebook with blank pages and a pair of round eyeglasses"
+    },
+    {
+      "id": 7,
+      "metin": "On one visit, they ate dinner at six in the evening. On another, the same dinner arrived at ten. Both times, lights went out at eleven.",
+      "gorsel": "two identical dinner plates with chicken, potatoes and green beans, one in golden evening light and one under a crescent moon, an antique clock with a blank face between them"
+    },
+    {
+      "id": 8,
+      "tip": "grafik",
+      "metin": "After the early dinner, blood sugar peaked at about 127 milligrams per deciliter. After the late one, it reached about 150.",
+      "grafik": {
+        "baslik": "Glucose peak after dinner",
+        "alt": "Same meal, eaten at two different times",
+        "cubuklar": [
+          {"etiket": "6 pm dinner", "deger": 127, "metin": "127 mg/dL"},
+          {"etiket": "10 pm dinner", "deger": 150.3, "metin": "150 mg/dL"}
+        ],
+        "kaynak": "Gu et al., J Clin Endocrinol Metab 2020 · 20 healthy young adults"
+      }
+    },
+    {
+      "id": 9,
+      "metin": "The total glucose rise over the next four hours was also about 18 percent larger. And by morning, the body had burned less of the fat from that dinner.",
+      "gorsel": "a dinner plate beside a small lamp flame burning low, a crescent moon and a rising sun on either side of the table",
+      "baslik": {"satirlar": ["4 HOURS", "AFTER DINNER"], "vurgu": "+18%", "not": "larger glucose rise"}
+    },
+    {
+      "id": 10,
+      "metin": "A smaller Japanese study of ten young adults saw something similar. A late evening meal raised blood sugar that night, and again after breakfast the next morning.",
+      "gorsel": "a breakfast table in morning light with a bowl of rice, a cup of tea and a dinner plate from the night before pushed to the side",
+      "etiket": "Sato et al. · Obes Res Clin Pract · 2011"
+    },
+    {
+      "id": 11,
+      "metin": "Those were young people. So what about someone closer to 70, who already has type 2 diabetes? Results from people in their twenties may not carry over, so it helps to look at a study closer to home.",
+      "gorsel": "two pairs of reading glasses and a folded newspaper with blank pages beside a dinner plate and a glucose meter with a blank screen"
+    },
+    {
+      "id": 12,
+      "bolum": "Older adults with diabetes",
+      "tip": "kart",
+      "metin": "Researchers in Kyoto asked exactly that question.",
+      "kart": {"ust": "THE OLDER ADULTS", "baslik": "Dinner at six or at nine", "alt": "Type 2 diabetes · average age 71"}
+    },
+    {
+      "id": 13,
+      "metin": "The study was tiny, just eight patients. Their average age was 71, their average A 1 C was 7.6 percent, and none of them used insulin.",
+      "gorsel": "eight small identical teacups arranged in two rows on a wooden table beside a glucose meter with a blank screen"
+    },
+    {
+      "id": 14,
+      "metin": "They ate an identical dinner, with plenty of white rice, at six in the evening on one day, and at nine on another. The food and the portions stayed the same for each person.",
+      "gorsel": "a Japanese dinner tray with a large bowl of white rice, a small dish of spinach, tomato slices and a main dish, chopsticks on a rest",
+      "etiket": "Imai et al. · Asia Pac J Clin Nutr · 2020"
+    },
+    {
+      "id": 15,
+      "tip": "grafik",
+      "metin": "Two hours after the early dinner, their blood sugar had risen by about 60 milligrams per deciliter. After the late dinner, it had risen by about 120.",
+      "grafik": {
+        "baslik": "Rise in glucose two hours after dinner",
+        "alt": "Adults with type 2 diabetes, same meal",
+        "cubuklar": [
+          {"etiket": "6 pm dinner", "deger": 60, "metin": "+60 mg/dL"},
+          {"etiket": "9 pm dinner", "deger": 122, "metin": "+122 mg/dL"}
+        ],
+        "kaynak": "Imai et al., Asia Pac J Clin Nutr 2020 · 8 adults with type 2 diabetes"
+      }
+    },
+    {
+      "id": 16,
+      "metin": "That is about double. But be careful with that number. The late dinner followed a longer fast and started from a lower level, so the final readings were closer than the rises suggest.",
+      "gorsel": "an antique balance scale holding a small bowl of rice on each side, one side only slightly lower than the other",
+      "baslik": {"satirlar": ["READ WITH", "CARE"], "not": "a small study, different starting levels"}
+    },
+    {
+      "id": 17,
+      "metin": "The six o'clock dinner also always came first, not in random order. So treat this as a strong hint, not a final answer.",
+      "gorsel": "a small stack of research journals with blank covers beside a magnifying glass resting on a dinner plate"
+    },
+    {
+      "id": 18,
+      "bolum": "Why the night is different",
+      "tip": "kart",
+      "metin": "So why would the same food behave differently a few hours later? One suspect is a hormone you know from sleep.",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "Melatonin and insulin", "alt": "Why the evening changes things"}
+    },
+    {
+      "id": 19,
+      "metin": "Melatonin rises in the evening to tell your body that night has arrived. Insulin, the hormone that helps move sugar out of your bloodstream, has to work alongside it. Researchers have wondered whether eating while melatonin is high makes that job harder.",
+      "gorsel": "a sleeping town under a large crescent moon and stars, with one kitchen window still lit showing a dinner plate on the table",
+      "baslik": {"satirlar": ["MELATONIN", "RISES"]}
+    },
+    {
+      "id": 20,
+      "metin": "A large trial in Spain tested this in 845 adults who tended to eat late. Each drank a standard sugar solution on two different evenings.",
+      "gorsel": "a row of clear glasses filled with sweet golden liquid on a long table under warm evening lamps",
+      "etiket": "Garaulet et al. · Diabetes Care · 2022"
+    },
+    {
+      "id": 21,
+      "metin": "One drink came four hours before their usual bedtime. The other came just one hour before it.",
+      "gorsel": "two glasses of golden sweet drink, one beside a setting sun and one beside a pillow and crescent moon, an antique clock with a blank face",
+      "baslik": {"satirlar": ["4 HOURS", "VS 1 HOUR"], "not": "before bedtime"}
+    },
+    {
+      "id": 22,
+      "metin": "Close to bedtime, melatonin levels were three and a half times higher. Insulin output was about 7 percent lower, and glucose was about 8 percent higher.",
+      "gorsel": "textbook engraving of a pancreas releasing a few small green particles beneath a large crescent moon",
+      "baslik": {"satirlar": ["CLOSE TO", "BEDTIME"], "vurgu": "+8%", "not": "higher glucose after the drink"}
+    },
+    {
+      "id": 23,
+      "metin": "The effect was stronger in people who carry a common variation in a melatonin receptor gene, called MTNR1B. That was about half of the group.",
+      "gorsel": "an engraving of a twisted ladder-shaped molecule beside a crescent moon and a single glass of golden drink"
+    },
+    {
+      "id": 24,
+      "metin": "Most of us don't know which version we carry. And this was a sugar drink rather than a real dinner, in people without diabetes.",
+      "gorsel": "a glass of golden sweet drink standing next to a full dinner plate of chicken, potatoes and green beans for comparison",
+      "baslik": {"satirlar": ["A DRINK,", "NOT A MEAL"]}
+    },
+    {
+      "id": 25,
+      "metin": "Still, the direction matches the dinner trials. The nearer to sleep the sugar arrived, the harder the body found it to handle.",
+      "gorsel": "a winding garden path leading from a sunlit kitchen table toward a moonlit bedroom window"
+    },
+    {
+      "id": 26,
+      "metin": "What none of these trials show is whether years of late dinners change your A 1 C or your risk of diabetes. They measured hours, not years. So nobody can honestly promise that an earlier supper will fix your numbers.",
+      "gorsel": "an old wall calendar with blank pages beside an hourglass and a dinner plate on a wooden shelf",
+      "baslik": {"satirlar": ["HOURS,", "NOT YEARS"]}
+    },
+    {
+      "id": 27,
+      "metin": "Blood sugar is only part of the story. In the practical part, we'll see how one kind of bedtime protein drink may help older muscles build protein.",
+      "gorsel": "a small bowl of cottage cheese with a spoon on a bedside tray next to a folded blanket"
+    },
+    {
+      "id": 28,
+      "bolum": "Heartburn and night waking",
+      "tip": "kart",
+      "metin": "But first, what many people notice long before any blood test: heartburn when they lie down.",
+      "kart": {"ust": "LYING DOWN", "baslik": "Late meals and reflux", "alt": "What the guidelines suggest"}
+    },
+    {
+      "id": 29,
+      "metin": "When your stomach is still full and you lie flat, its acid can more easily travel back up toward your throat. Gravity is no longer helping to keep things where they belong.",
+      "gorsel": "textbook engraving of a full stomach tilted on its side with a thin stream of liquid moving up a narrow tube",
+      "baslik": {"satirlar": ["ACID", "REFLUX"]}
+    },
+    {
+      "id": 30,
+      "metin": "In a Japanese study, researchers compared 147 people with reflux disease to 294 people of the same age and sex without symptoms.",
+      "gorsel": "two groups of empty wooden chairs facing each other across a table with a teapot and cups",
+      "etiket": "Fujiwara et al. · Am J Gastroenterol · 2005"
+    },
+    {
+      "id": 31,
+      "metin": "Going to bed less than three hours after dinner, compared with four hours or more, went along with about seven times higher odds of reflux disease.",
+      "gorsel": "a dinner plate and a turned-down bed with a plump pillow close together, an antique clock with a blank face between them",
+      "baslik": {"satirlar": ["UNDER", "3 HOURS"], "vurgu": "7x", "not": "higher odds of reflux disease"}
+    },
+    {
+      "id": 32,
+      "metin": "That is a link, not proof of cause, and it relied on people's memory of their habits. Even so, it points the same way as medical advice. Your own evenings are worth watching too, since your nights are the ones that count.",
+      "gorsel": "an open diary with blank pages, a fountain pen and a cup of herbal tea on a small desk"
+    },
+    {
+      "id": 33,
+      "metin": "The American College of Gastroenterology suggests that people with reflux avoid meals within two to three hours of bedtime. The group rates that evidence as low quality.",
+      "gorsel": "a doctor's consulting desk with a stethoscope, a closed leather book and a simple wooden model of a stomach",
+      "etiket": "Katz et al. · Am J Gastroenterol · 2022"
+    },
+    {
+      "id": 34,
+      "metin": "For nighttime symptoms, the same guideline also suggests raising the head of your bed. Blocks under the bed legs are one common way.",
+      "gorsel": "a wooden bed with the head end raised on two sturdy wooden blocks under its legs, a soft pillow and a bedside lamp",
+      "baslik": {"satirlar": ["RAISE THE", "HEAD OF BED"]}
+    },
+    {
+      "id": 35,
+      "metin": "Some people also find that certain things set them off, such as alcohol, coffee, chocolate, mint, spicy food, fatty food, tomatoes or citrus. Your own list may be shorter.",
+      "gorsel": "an arrangement of tomatoes, oranges, a square of chocolate, fresh mint, chili peppers, a cup of coffee and a glass of wine"
+    },
+    {
+      "id": 36,
+      "metin": "Now sleep itself. Researchers analyzed daily time diaries from more than 124 thousand Americans, aged 15 to 85.",
+      "gorsel": "a tall stack of small diaries with blank covers beside an oil lamp and an alarm clock with a blank face",
+      "etiket": "Iao et al. · Br J Nutr · 2022"
+    },
+    {
+      "id": 37,
+      "metin": "People who ate or drank within an hour of bed had about twice the odds of being awake for half an hour or more during the night.",
+      "gorsel": "a moonlit bedroom with a rumpled blanket, an empty plate and a glass on the bedside table",
+      "baslik": {"satirlar": ["AWAKE AT", "NIGHT"], "vurgu": "2x", "not": "within one hour of bed"}
+    },
+    {
+      "id": 38,
+      "metin": "Curiously, they also slept about 30 minutes longer on weekdays. And a diary survey can't tell which came first, or what was in the glass. Perhaps some people were snacking because they already couldn't sleep.",
+      "gorsel": "a tall glass of unknown drink and a small snack plate on a nightstand beside an alarm clock with a blank face"
+    },
+    {
+      "id": 39,
+      "metin": "The small laboratory dinner trial, which recorded brain waves overnight, found no real change in sleep stages. So the sleep evidence is mixed.",
+      "gorsel": "a neatly made laboratory bed with soft gentle wavy lines floating above the pillow under a crescent moon",
+      "baslik": {"satirlar": ["SLEEP:", "MIXED"]}
+    },
+    {
+      "id": 40,
+      "bolum": "When a snack is wise",
+      "tip": "kart",
+      "metin": "Now the most important exception. For some people, going to bed without food can be risky.",
+      "kart": {"ust": "IMPORTANT SAFETY", "baslik": "Low blood sugar at night", "alt": "Insulin and some diabetes pills"}
+    },
+    {
+      "id": 41,
+      "metin": "Insulin, and diabetes pills called sulfonylureas or meglitinides, can push blood sugar too low. If you are not sure which kind you take, your pharmacist can tell you in a minute.",
+      "gorsel": "a consultation desk with an insulin pen, a few plain white pills in a small dish and a glucose meter with a blank screen",
+      "baslik": {"satirlar": ["KNOW YOUR", "MEDICINE"]}
+    },
+    {
+      "id": 42,
+      "metin": "For many people, low means below 70 milligrams per deciliter. During sleep, it can show up as nightmares, or pajamas and sheets damp with sweat.",
+      "gorsel": "a moonlit bedroom with tangled damp sheets, a glass of water and a glucose meter with a blank screen on the nightstand",
+      "baslik": {"satirlar": ["NIGHT LOWS"], "vurgu": "<70", "not": "mg/dL for many people"}
+    },
+    {
+      "id": 43,
+      "metin": "Some people sleep right through a low.A continuous glucose monitor can sound an alarm, so ask your doctor whether one makes sense for you. If you have had night lows before, mention them at your next visit, even if they passed quickly.",
+      "gorsel": "a small round glucose sensor patch beside a face-down smartphone on a nightstand, a lamp glowing softly"
+    },
+    {
+      "id": 44,
+      "metin": "The Centers for Disease Control and Prevention says that if you think you're at risk of going low overnight, have a snack before bed.",
+      "gorsel": "a small bedtime plate with whole grain crackers, a few apple slices and a little peanut butter next to a glass of milk"
+    },
+    {
+      "id": 45,
+      "metin": "If you take these medicines, don't move your dinner or drop your snack without talking with your doctor or pharmacist first. Your doses may be timed around your food.",
+      "gorsel": "a pharmacy counter with a mortar and pestle, a weekly pill organizer with plain lids and a small paper bag",
+      "baslik": {"satirlar": ["ASK FIRST"]}
+    },
+    {
+      "id": 46,
+      "metin": "If you do wake up low, the usual first step is 15 to 20 grams of fast sugar, then a recheck after 15 minutes, repeating if needed. Follow your own care plan, and if someone can't be woken or can't swallow safely, call 911.",
+      "gorsel": "a small glass of fruit juice and a few glucose tablets on a nightstand beside a glucose meter with a blank screen"
+    },
+    {
+      "id": 47,
+      "metin": "And what about muscle? In a trial of 48 men with an average age of 72, some drank 40 grams of casein, a milk protein, before sleep.",
+      "gorsel": "a tall glass of creamy milk drink and a bowl of cottage cheese on a bedside tray under a crescent moon",
+      "etiket": "Kouw et al. · J Nutr · 2017"
+    },
+    {
+      "id": 48,
+      "metin": "Their muscles built new protein faster overnight than with a placebo. Twenty grams did not clearly do so. It was one night, so it doesn't prove stronger muscles.",
+      "gorsel": "textbook engraving of a sturdy arm muscle beside a glass of milk and a small crescent moon",
+      "baslik": {"satirlar": ["PROTEIN AT", "BEDTIME"], "not": "one night, older men"}
+    },
+    {
+      "id": 49,
+      "metin": "That is a lot of protein. If you have kidney disease, reflux, or diabetes, check with your doctor before adding it.",
+      "gorsel": "a wooden table with cottage cheese, a glass of milk, a boiled egg and a doctor's stethoscope"
+    },
+    {
+      "id": 50,
+      "bolum": "What to do tonight",
+      "tip": "kart",
+      "metin": "So how do you put all this together? Here are five practical steps.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Your evening plan", "alt": "Five practical steps"}
+    },
+    {
+      "id": 51,
+      "metin": "One. Count backward from your own bedtime, not from the clock on the wall. Aim to finish dinner about three hours before you lie down.",
+      "gorsel": "an antique clock with a blank face beside a finished dinner plate and a turned-down bed with a pillow",
+      "baslik": {"satirlar": ["FINISH", "DINNER"], "vurgu": "3 HRS", "not": "before you lie down"}
+    },
+    {
+      "id": 52,
+      "metin": "Two. If dinner has to be late, make it lighter, especially in bread, rice, pasta, potatoes and dessert. If your medicine can cause low blood sugar, ask your care team before cutting back.",
+      "gorsel": "a light supper plate with grilled fish, a green salad and only a very small spoonful of rice"
+    },
+    {
+      "id": 53,
+      "metin": "Or split it. The Kyoto team tried rice early and vegetables and the main dish later. Blood sugar tended to be lower than with one late dinner, but the result wasn't statistically firm.",
+      "gorsel": "a small bowl of rice and tomato in evening sunlight, and a separate plate of vegetables and fish under lamplight",
+      "baslik": {"satirlar": ["SPLIT", "DINNER"], "not": "promising, not proven"}
+    },
+    {
+      "id": 54,
+      "metin": "Three. If you want a snack out of habit rather than hunger, try swapping it for a cup of water or a caffeine-free tea. Give it ten minutes, and see whether the urge passes.",
+      "gorsel": "a steaming cup of herbal tea with a small teapot on a side table beside a closed cookie jar"
+    },
+    {
+      "id": 55,
+      "metin": "Four. If you truly need a snack, for hunger or on your doctor's advice, keep it small and plan it. Plain yogurt or a few nuts are simple choices.",
+      "gorsel": "a small bowl of plain yogurt and a small handful of almonds and walnuts on a neat tray"
+    },
+    {
+      "id": 56,
+      "metin": "Five. If you check your blood sugar, compare a few early dinners with a few late ones, and bring the readings to your next visit.",
+      "gorsel": "a glucose meter with a blank screen, an open notebook with blank lines and a pencil beside a dinner plate"
+    },
+    {
+      "id": 57,
+      "metin": "And if heartburn still wakes you often, or you have trouble swallowing or are losing weight without trying, see a doctor promptly. Chest pain needs checking too, and sudden or crushing chest pain means calling 911.",
+      "gorsel": "a doctor's office with a stethoscope on a desk, two comfortable chairs and a window with morning light"
+    },
+    {
+      "id": 58,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Earlier dinner, with care", "alt": "Leave a gap · know your medicine"}
+    },
+    {
+      "id": 59,
+      "metin": "In small trials, the same dinner raised blood sugar more when eaten late, including in a tiny study of adults around 71 with type 2 diabetes. The long-term effects are still unknown.",
+      "gorsel": "two identical dinner plates, one in golden evening sunlight and one under a crescent moon"
+    },
+    {
+      "id": 60,
+      "metin": "A gap of about three hours before bed is a sensible goal, especially if you have reflux. The evidence for sleep is weaker.",
+      "gorsel": "a finished dinner plate on a table and, across a quiet room, a bed with its head end slightly raised",
+      "baslik": {"satirlar": ["LEAVE A", "GAP"]}
+    },
+    {
+      "id": 61,
+      "metin": "And if your medicine can cause low blood sugar, a planned snack may protect you. Make that decision with your care team.",
+      "gorsel": "a bedside tray with crackers, a glass of milk and a glucose meter with a blank screen in warm lamplight"
+    },
+    {
+      "id": 62,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
