@@ -1,0 +1,398 @@
+{
+  "slug": "salt-substitutes-blood-pressure",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Can Swapping Your Salt Lower Stroke Risk After 60?",
+  "yorum": "Have you ever tried a lite salt or a salt substitute? How did it taste to you, and did you check with your doctor or pharmacist first?",
+  "aciklama_giris": "A large trial in rural China found that swapping regular salt for a potassium salt blend meant fewer strokes in high-risk adults, most of whom had already had one. But the same swap can be risky for people with kidney disease or on certain medicines, including some common blood pressure pills.\n\nThis video covers what the trials found, how far blood pressure fell, why results may differ in the United States, what lite salt labels contain, how it tastes, and who should ask a doctor before switching.",
+  "kaynaklar": [
+    "Neal B, Wu Y, Feng X, et al. Effect of Salt Substitution on Cardiovascular Events and Death. New England Journal of Medicine. 2021;385:1067-1077. doi:10.1056/NEJMoa2105675",
+    "Ding X, Zhang X, Huang L, et al. Salt Substitution and Recurrent Stroke and Death: A Randomized Clinical Trial. JAMA Cardiology. 2025;10(4):343-350 (jamanetwork.com/journals/jamacardiology/fullarticle/2829790)",
+    "Yuan Y, Jin A, Neal B, et al. Salt substitution and salt-supply restriction for lowering blood pressure in elderly care facilities: a cluster-randomized trial. Nature Medicine. 2023;29:973-981. doi:10.1038/s41591-023-02286-8",
+    "Brand A, Visser ME, Schoonees A, Naude CE. Replacing salt with low-sodium salt substitutes for cardiovascular health in adults, children and pregnant women. Cochrane Database of Systematic Reviews. 2022;CD015207. doi:10.1002/14651858.CD015207",
+    "Anderson CAM, et al. Dietary sources of sodium in China, Japan, the United Kingdom, and the United States (INTERMAP). Journal of the American Dietetic Association. 2010. PMID 20430135",
+    "Harnack LJ, et al. Sources of Sodium in US Adults From 3 Geographic Regions. Circulation. 2017. PMID 28483828",
+    "Jones DW, et al. 2025 AHA/ACC Guideline for the Prevention, Detection, Evaluation and Management of High Blood Pressure in Adults (summary by the American Medical Association). 2025",
+    "MedlinePlus, National Library of Medicine. Potassium in diet; Lisinopril; Losartan; High potassium level (medlineplus.gov)",
+    "American Heart Association. How Potassium Can Help Prevent or Treat High Blood Pressure (heart.org); U.S. survey finds salt substitutes rarely used (newsroom.heart.org, 2025 conference abstract)",
+    "National Kidney Foundation. Low-salt flavor enhancers (kidney.org/low-salt-flavor-enhancers)",
+    "Saavedra-Garcia L, et al. Applying the Triangle Taste Test to Assess Differences between Low Sodium Salts and Common Salt: Evidence from Peru. PLoS One. 2015. doi:10.1371/journal.pone.0134700",
+    "U.S. Food and Drug Administration. Sodium in Your Diet; Use of an Alternate Name for Potassium Chloride in Food Labeling (guidance, 2020)",
+    "Morton Salt product information: Morton Lite Salt Mixture and Morton Salt Substitute (mortonsalt.com)"
+  ],
+  "kapak": {
+    "satirlar": ["SWAP YOUR", "SALT?"],
+    "vurgu": "–14%",
+    "vurgu_alt": "stroke",
+    "gorsel": "a very large glass salt shaker seen close up, tipped over a generous mound of bright white salt crystals, a sphygmomanometer cuff coiled tightly behind the shaker, a red heart symbol overlapping in front, tightly grouped, bright and crisp"
+  },
+  "kahraman": "salt",
+  "etiketler": [
+    "salt substitute",
+    "potassium salt",
+    "lite salt",
+    "potassium chloride",
+    "salt substitute blood pressure",
+    "high blood pressure",
+    "stroke prevention",
+    "sodium",
+    "healthy aging",
+    "kidney disease diet"
+  ],
+  "seslendirme_duzelt": {
+    "ACE": "ace",
+    "ARBs": "A R Bs"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "One shaker, fewer strokes",
+      "metin": "In a trial of about 21,000 high risk people in rural China, swapping regular salt for a potassium blend meant 14 percent fewer strokes.",
+      "gorsel": "two glass salt shakers standing side by side on a rustic kitchen table, a small spill of white salt crystals between them",
+      "etiket": "Neal et al. · N Engl J Med · 2021",
+      "baslik": {"satirlar": ["FEWER", "STROKES"], "vurgu": "–14%"}
+    },
+    {
+      "id": 2,
+      "metin": "But for some people that same swap can be risky, even with very common blood pressure pills.",
+      "gorsel": "a glass salt shaker next to an open amber pill bottle with a few small tablets spilled beside a sphygmomanometer cuff",
+      "baslik": {"satirlar": ["THE CATCH"]}
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know who should not switch, how to read the label, and what to ask your pharmacist.",
+      "gorsel": "a large magnifying glass held over a round salt canister with a plain blank wrapper, a few salt crystals on the table"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what is actually inside that other shaker. It pours the same way, but the contents differ.",
+      "gorsel": "an open salt canister with a wooden spoon lifting a heap of white crystals, a kitchen shelf with jars behind"
+    },
+    {
+      "id": 5,
+      "bolum": "What a salt substitute is",
+      "tip": "kart",
+      "metin": "Regular table salt is sodium chloride. A salt substitute trades some or all of it for a close cousin, potassium chloride.",
+      "kart": {"ust": "THE BASICS", "baslik": "Sodium out, potassium in", "alt": "What changes inside the shaker"}
+    },
+    {
+      "id": 6,
+      "metin": "Potassium chloride also tastes salty. So the food still gets seasoned, but with less sodium, the mineral that pushes blood pressure up when we get too much of it.",
+      "gorsel": "two small ceramic bowls of white salt crystals on a wooden board, one fine and one coarse, a wooden spoon between them",
+      "baslik": {"satirlar": ["LESS", "SODIUM"]}
+    },
+    {
+      "id": 7,
+      "metin": "Americans eat about 3,400 milligrams of sodium a day, according to the Food and Drug Administration. The recommended limit is under 2,300, roughly one teaspoon of table salt.",
+      "gorsel": "a single level teaspoon heaped with white salt resting on a dark wooden table, a salt cellar behind it",
+      "baslik": {"satirlar": ["DAILY LIMIT"], "vurgu": "2,300", "not": "milligrams of sodium, about one teaspoon"}
+    },
+    {
+      "id": 8,
+      "metin": "Most products in this family are blends. They are often sold as lite salt, and they still contain real sodium. Others are sodium free and are mostly potassium chloride. To know which one you're holding, read the back.",
+      "gorsel": "three round salt canisters with plain blank wrappers standing in a row, each with a small pile of crystals in front"
+    },
+    {
+      "id": 9,
+      "metin": "They are surprisingly rare in American kitchens. A preliminary national survey analysis found only about 2 and a half percent of adults using them in the years up to 2020.",
+      "gorsel": "a pantry shelf crowded with jars and tins, one lonely salt substitute shaker tucked at the far end"
+    },
+    {
+      "id": 10,
+      "bolum": "The China trial",
+      "tip": "kart",
+      "metin": "The biggest test of this idea is called the Salt Substitute and Stroke Study, led by Bruce Neal and colleagues.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "600 villages, two salts", "alt": "Salt Substitute and Stroke Study · 2021"}
+    },
+    {
+      "id": 11,
+      "metin": "It included 20,995 adults. Each had either already had a stroke, or was 60 or older with high blood pressure. About three in four had a past stroke.",
+      "gorsel": "a quiet village lane with low brick houses and tiled roofs, a basket of vegetables and a small salt jar on a doorstep",
+      "etiket": "Neal et al. · N Engl J Med · 2021"
+    },
+    {
+      "id": 12,
+      "metin": "Whole villages were assigned by chance. Some cooked with a blend of 75 percent sodium chloride and 25 percent potassium chloride. The others kept using ordinary salt.",
+      "gorsel": "a traditional village kitchen with a large wok on a stove, a ceramic salt jar and a wooden ladle beside it",
+      "baslik": {"satirlar": ["THE BLEND"], "vurgu": "75/25", "not": "sodium chloride to potassium chloride"}
+    },
+    {
+      "id": 13,
+      "metin": "Then the researchers waited, for almost five years on average. The main thing they counted was stroke. They also tracked major heart and circulation events, and deaths.",
+      "gorsel": "a round antique wall clock with a blank face above a shelf holding a salt jar, garlic and dried peppers"
+    },
+    {
+      "id": 14,
+      "tip": "grafik",
+      "metin": "With the blend, strokes were 14 percent lower, major heart and circulation events 13 percent lower, and deaths from any cause 12 percent lower.",
+      "grafik": {
+        "baslik": "How much lower the rates were",
+        "alt": "Potassium salt blend compared with regular salt",
+        "cubuklar": [
+          {"etiket": "Stroke", "deger": 14, "metin": "−14%"},
+          {"etiket": "Heart events", "deger": 13, "metin": "−13%"},
+          {"etiket": "Deaths", "deger": 12, "metin": "−12%"}
+        ],
+        "kaynak": "Neal et al., N Engl J Med 2021 · 20,995 adults in rural China"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "In plain numbers, about 34 of every 1,000 people had a stroke each year on regular salt, compared with about 29 on the blend. That is four or five fewer strokes per 1,000 people, every year.",
+      "gorsel": "two shallow wooden trays of dried beans side by side, one holding a slightly smaller cluster, a salt shaker between them",
+      "baslik": {"satirlar": ["PER 1,000", "PER YEAR"], "vurgu": "34 → 29", "not": "strokes"}
+    },
+    {
+      "id": 16,
+      "metin": "Blood pressure moved less than you might guess. The top number was only about 3 points lower on average than with regular salt. That top number, called systolic pressure, is the pressure in your arteries when your heart beats.",
+      "gorsel": "a sphygmomanometer cuff and rubber bulb laid on a doctor's desk beside a small dish of salt",
+      "baslik": {"satirlar": ["TOP NUMBER"], "vurgu": "–3.3", "not": "mmHg, systolic"}
+    },
+    {
+      "id": 17,
+      "metin": "That sounds small. But across thousands of high risk people and several years, a small steady drop went along with real differences in strokes.",
+      "gorsel": "a slow line of water droplets filling a stone basin, a small salt cellar resting on its rim"
+    },
+    {
+      "id": 18,
+      "metin": "A follow up analysis of 15,249 participants who had already had a stroke found 14 percent fewer repeat strokes with the blend. Their deaths were lower too, although the top number fell by only about 2 points.",
+      "gorsel": "a walking cane leaning against a kitchen chair beside a table set with a bowl of soup and a salt shaker",
+      "etiket": "Ding et al. · JAMA Cardiol · 2025"
+    },
+    {
+      "id": 19,
+      "bolum": "A second trial and the big review",
+      "tip": "kart",
+      "metin": "One trial is rarely enough. So it helps to see what other studies found.",
+      "kart": {"ust": "MORE EVIDENCE", "baslik": "Does it hold up?", "alt": "Care homes and a Cochrane review"}
+    },
+    {
+      "id": 20,
+      "metin": "A second trial took place in 48 elderly care homes in China, with 1,612 residents aged 55 and older. Their kitchens cooked with either a salt substitute or usual salt for two years. So these were older people eating from shared kitchens.",
+      "gorsel": "a large communal kitchen with big steaming pots and a broad ceramic salt crock on the counter",
+      "etiket": "Yuan et al. · Nat Med · 2023"
+    },
+    {
+      "id": 21,
+      "metin": "The top blood pressure number ended up about 7 points lower with the substitute, and heart and circulation events were about 40 percent lower.",
+      "gorsel": "a sphygmomanometer cuff beside a steaming bowl of vegetable soup and a small salt dish on a dining table",
+      "baslik": {"satirlar": ["CARE HOMES"], "vurgu": "–7", "not": "mmHg, systolic"}
+    },
+    {
+      "id": 22,
+      "metin": "Deaths overall were not clearly different, and in this much smaller study, the range of possible results for heart events was wide. Blood tests also showed high potassium more often with the substitute.",
+      "gorsel": "a small stack of research journals with blank covers next to a salt shaker and a pair of round eyeglasses"
+    },
+    {
+      "id": 23,
+      "metin": "Then a Cochrane review pooled 26 randomized trials. In adults, lower sodium substitutes probably reduced the top number by about 5 points, and the bottom number by about 2 and a half.",
+      "gorsel": "a tall neat stack of bound journals with blank spines on a library desk, an oil lamp and a salt cellar",
+      "etiket": "Brand et al. · Cochrane · 2022",
+      "baslik": {"satirlar": ["26 TRIALS"], "vurgu": "–4.8", "not": "mmHg systolic in adults"}
+    },
+    {
+      "id": 24,
+      "metin": "It also found they probably lower the risk of some strokes and heart outcomes slightly. Much of that event data comes from the large China study. The trials ran from two months to nearly five years.",
+      "gorsel": "a large brass balance scale with a mound of salt crystals in one pan and a small red heart in the other"
+    },
+    {
+      "id": 25,
+      "bolum": "Why potassium matters",
+      "tip": "kart",
+      "metin": "So why would changing one white crystal for another do anything? There are two likely reasons.",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "Two changes at once", "alt": "Less sodium · More potassium"}
+    },
+    {
+      "id": 26,
+      "metin": "First, you take in less sodium. When there's too much sodium, the body tends to hold on to more water, and that can raise the pressure inside your arteries.",
+      "gorsel": "a tube-shaped vessel drawn as a textbook engraving with small red discs inside, a few salt crystals floating beside it"
+    },
+    {
+      "id": 27,
+      "metin": "Second, you take in more potassium. Potassium helps your kidneys pass sodium into the urine, and helps the walls of blood vessels relax.",
+      "gorsel": "a textbook engraving of a pair of kidneys beside a banana, spinach leaves and a small dish of salt",
+      "baslik": {"satirlar": ["KIDNEYS", "DO THE WORK"]}
+    },
+    {
+      "id": 28,
+      "metin": "That second part is the key to this whole story. Healthy kidneys clear extra potassium easily. Weak kidneys may not, and then it can build up.",
+      "gorsel": "a textbook engraving of a single kidney beside a glass of water and a salt shaker on a plain table"
+    },
+    {
+      "id": 29,
+      "metin": "Hold that thought, because one label detail later shows that two similar looking products can differ by nearly double in potassium.",
+      "gorsel": "two nearly identical round salt canisters with plain blank wrappers, a magnifying glass resting between them"
+    },
+    {
+      "id": 30,
+      "bolum": "Will it work for you?",
+      "tip": "kart",
+      "metin": "Now the honest part. A result from rural China may not carry over fully to an American kitchen. The question to ask is simple. Where does most of your salt actually come from?",
+      "kart": {"ust": "THE HONEST PART", "baslik": "China is not your kitchen", "alt": "Where your sodium really comes from"}
+    },
+    {
+      "id": 31,
+      "metin": "In an older Chinese diet study of adults aged 40 to 59, about three quarters of sodium came from salt added during home cooking. Change that salt, and you change most of the sodium.",
+      "gorsel": "a hand-sized pinch of salt falling into a sizzling wok full of green vegetables",
+      "etiket": "Anderson et al. · J Am Diet Assoc · 2010"
+    },
+    {
+      "id": 32,
+      "metin": "In a study of 450 American adults, only about 11 percent came from salt added at the table or in home cooking. About 71 percent came from packaged and restaurant food.",
+      "gorsel": "a loaf of sliced bread, deli meat, a can of soup and a slice of pizza grouped around a small salt shaker",
+      "etiket": "Harnack et al. · Circulation · 2017",
+      "baslik": {"satirlar": ["FROM YOUR", "SHAKER"], "vurgu": "11%", "not": "table and home cooking combined"}
+    },
+    {
+      "id": 33,
+      "metin": "So if you mostly eat prepared food, swapping your shaker changes only a small slice of your sodium. The American Heart Association notes substitutes help especially when most salt comes from home cooking.",
+      "gorsel": "a home cooking scene with a simmering pot, chopped onions and carrots on a board and a salt jar"
+    },
+    {
+      "id": 34,
+      "metin": "There are other limits. People in the big trial knew which salt they had. And all were at high risk, so we know less about people with normal blood pressure. The blend was also only one quarter potassium chloride, less than some products sold here.",
+      "gorsel": "an open notebook with blank pages, a pencil and a salt shaker on a quiet wooden desk"
+    },
+    {
+      "id": 35,
+      "bolum": "Who should not swap on their own",
+      "tip": "kart",
+      "metin": "This next part matters more than anything else in the video.",
+      "kart": {"ust": "SAFETY FIRST", "baslik": "Ask before you switch", "alt": "Kidneys and certain medicines"}
+    },
+    {
+      "id": 36,
+      "metin": "Too much potassium in the blood can disturb your heart rhythm. The big trial left out people with known serious kidney disease, those on potassium sparing water pills, and those taking potassium supplements.",
+      "gorsel": "a red heart symbol beside a wavy rhythm line drawn in ink, a small dish of salt and a stethoscope",
+      "baslik": {"satirlar": ["LEFT OUT", "OF THE TRIAL"]}
+    },
+    {
+      "id": 37,
+      "metin": "So although it saw no rise in serious high potassium problems, that does not cover them. The National Kidney Foundation advises people with chronic kidney disease to avoid substitutes made with potassium chloride. Many carry little or no sodium but a lot of potassium, which can do them more harm than salt.",
+      "gorsel": "a textbook engraving of a pair of kidneys next to a salt substitute shaker pushed firmly away on a table",
+      "baslik": {"satirlar": ["KIDNEY", "DISEASE"]}
+    },
+    {
+      "id": 38,
+      "metin": "Next, medicines. Water pills such as spironolactone, amiloride and triamterene are designed to hold on to potassium.",
+      "gorsel": "an orderly weekly pill organizer and two amber pill bottles with blank wrappers beside a salt shaker",
+      "baslik": {"satirlar": ["WATER PILLS"], "not": "spironolactone · amiloride · triamterene"}
+    },
+    {
+      "id": 39,
+      "metin": "Some very common blood pressure drugs can raise potassium too. These are ACE inhibitors, like lisinopril, and ARBs, like losartan. If you take a daily blood pressure pill, check its name on the bottle.",
+      "gorsel": "a sphygmomanometer cuff, a small heap of white tablets and a salt shaker on a pharmacy counter",
+      "baslik": {"satirlar": ["ACE AND ARBs"], "not": "lisinopril · losartan"}
+    },
+    {
+      "id": 40,
+      "metin": "The National Library of Medicine's guidance for both of those drugs says to talk with your doctor before using potassium salt substitutes. Please do not stop or change any medicine on your own.",
+      "gorsel": "a pharmacy counter with a mortar and pestle, a row of stoppered glass bottles and a small salt cellar"
+    },
+    {
+      "id": 41,
+      "metin": "Also ask first if you have diabetes or heart failure, or if you have been told to limit potassium. The 2025 heart guideline supports these substitutes, but not automatically for kidney disease or potassium retaining drugs.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook, a glucose meter with a blank screen and a salt shaker",
+      "etiket": "AHA/ACC blood pressure guideline · 2025"
+    },
+    {
+      "id": 42,
+      "metin": "High potassium often causes no symptoms at all. Chest pain, trouble breathing, weakness or a pounding or irregular heartbeat need medical attention right away. Feeling fine is no guarantee, so ask whether you need a blood test.",
+      "gorsel": "a red heart symbol beside an antique telephone and an overturned salt shaker on a side table",
+      "baslik": {"satirlar": ["GET HELP", "RIGHT AWAY"]}
+    },
+    {
+      "id": 43,
+      "bolum": "Labels, taste and how to try it",
+      "tip": "kart",
+      "metin": "If your doctor or pharmacist says it's fine, here is how to choose and use it. Start by turning the container around.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Read the back first", "alt": "Sodium · Potassium · Iodine"}
+    },
+    {
+      "id": 44,
+      "tip": "grafik",
+      "metin": "Here is that label detail. A quarter teaspoon of Morton Lite Salt lists 350 milligrams of potassium. Morton's sodium free Salt Substitute lists 690.",
+      "grafik": {
+        "baslik": "Potassium per quarter teaspoon",
+        "alt": "Two products from the same company",
+        "cubuklar": [
+          {"etiket": "Lite Salt", "deger": 350, "metin": "350 mg"},
+          {"etiket": "Salt Substitute", "deger": 690, "metin": "690 mg"}
+        ],
+        "kaynak": "Morton Salt product information · per 1/4 teaspoon"
+      }
+    },
+    {
+      "id": 45,
+      "metin": "Lite salt is not sodium free. That quarter teaspoon still has 290 milligrams of sodium, compared with about 590 in ordinary table salt. Using twice as much would undo the savings.",
+      "gorsel": "two measuring spoons of white salt side by side on a marble board, a plain salt canister behind",
+      "baslik": {"satirlar": ["STILL HAS", "SODIUM"], "vurgu": "290", "not": "mg per quarter teaspoon"}
+    },
+    {
+      "id": 46,
+      "metin": "Check iodine too. That lite blend lists potassium iodide, which adds iodine. The sodium free substitute lists no iodine ingredient.",
+      "gorsel": "a round salt canister with a plain blank wrapper beside a fresh fish fillet, an egg and a small jug of milk"
+    },
+    {
+      "id": 47,
+      "metin": "And watch ingredient lists on packaged food. Potassium chloride may appear under the name potassium salt, which the Food and Drug Administration allows.",
+      "gorsel": "a shopper's hand turning over a plain soup can in a grocery aisle, a salt shaker shelf behind",
+      "baslik": {"satirlar": ["LOOK FOR", "POTASSIUM SALT"]}
+    },
+    {
+      "id": 48,
+      "metin": "What about taste? In a study of 156 adults in Peru, people could not tell rice made with a 25 percent potassium blend from rice made with regular salt.",
+      "gorsel": "three small bowls of steamed white rice in a row, a pinch bowl of salt and a pair of spoons",
+      "etiket": "Saavedra-Garcia et al. · PLoS One · 2015"
+    },
+    {
+      "id": 49,
+      "metin": "At 33 and 50 percent, they could tell a difference, though fewer than one in ten blamed bitterness or a metallic taste. The volunteers averaged about 41 years old, so your tongue may differ.",
+      "gorsel": "a tasting table with a spoonful of rice, a glass of water and a small dish of coarse salt"
+    },
+    {
+      "id": 50,
+      "metin": "Try it in soups, stews and vegetables first, and add it in your usual small amounts. Lemon, garlic, pepper and herbs can help you use less of any salt.",
+      "gorsel": "a halved lemon, garlic cloves, black peppercorns and fresh herbs around a small salt dish and a soup pot",
+      "baslik": {"satirlar": ["ADD FLAVOR"], "not": "lemon · garlic · pepper · herbs"}
+    },
+    {
+      "id": 51,
+      "metin": "And look beyond the shaker. Comparing the sodium on bread, soup, deli meat and frozen meals may make a bigger difference for many Americans. The Food and Drug Administration says over 70 percent of our sodium comes from packaged and prepared food.",
+      "gorsel": "a grocery basket holding bread, canned soup, sliced deli meat and a frozen meal tray beside a salt shaker"
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "A useful swap, not for all", "alt": "Check your kidneys and medicines first"}
+    },
+    {
+      "id": 53,
+      "metin": "In high risk adults in rural China, a potassium salt blend meant 14 percent fewer strokes and a top blood pressure number about 3 points lower. A care home trial and a review of 26 trials also saw pressure fall.",
+      "gorsel": "a salt shaker and a sphygmomanometer cuff on a wooden table with a red heart symbol beside them"
+    },
+    {
+      "id": 54,
+      "metin": "The benefit may well be smaller in the United States, where most sodium is already in the food before it reaches your kitchen.",
+      "gorsel": "a packaged bread loaf, a soup can and a frozen dinner tray with a tiny salt shaker in front"
+    },
+    {
+      "id": 55,
+      "metin": "And if you have kidney disease, diabetes or heart failure, or take medicines that raise potassium, ask your doctor or pharmacist before you switch. The same goes if you've been told to limit potassium.",
+      "gorsel": "an open pharmacy consultation window with pill bottles, a stethoscope and a salt canister on the counter"
+    },
+    {
+      "id": 56,
+      "metin": "Bring the container with you. It's a two minute question that can tell you whether this small change is right for you.",
+      "gorsel": "a canvas shopping bag with a salt canister peeking out, set on a chair beside a front door"
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
