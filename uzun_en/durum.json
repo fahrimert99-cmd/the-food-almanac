@@ -1,5 +1,5 @@
 {
-  "aktif": "seed-oils",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -393,7 +393,7 @@
     },
     "seed-oils": {
       "slot": "2027-03-19T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-26T21:59:33Z",
       "sahne_deneme": 0
     }
