@@ -850,6 +850,102 @@
         "foods for memory after 60"
       ],
       "durum": "yayinda"
+    },
+    {
+      "slug": "thyroid-pill-coffee-breakfast",
+      "soru": "How long should you wait to have coffee or breakfast after your thyroid pill?",
+      "aci": "Levothyroxine absorption: studies of coffee, calcium, iron, fiber and acid-reducing drugs, the usual 30 to 60 minute wait and the 4-hour gap for calcium and iron, the bedtime-dosing trial, why a consistent routine matters, and checking with a pharmacist or doctor before changing timing.",
+      "anahtar": [
+        "levothyroxine and coffee",
+        "how long after thyroid medicine can i eat",
+        "foods to avoid with levothyroxine",
+        "levothyroxine and calcium"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "kiwi-constipation",
+      "soru": "Can two kiwis a day really keep you regular?",
+      "aci": "Kiwifruit and constipation: randomized trials of green kiwifruit against prunes and psyllium, the 2025 British Dietetic Association guideline, the small trial in adults over 60, fiber and water-holding effects, how sure the evidence is, and cautions for kiwi allergy and kidney disease.",
+      "anahtar": [
+        "kiwi for constipation",
+        "how many kiwis a day to poop",
+        "best fruit for constipation seniors",
+        "kiwi benefits after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "air-fryer-acrylamide",
+      "soru": "Is air frying really healthier, or does it make harmful compounds?",
+      "aci": "Air fryers: how much less oil and fat than deep frying, mixed lab results on acrylamide in potatoes, what is and is not known about acrylamide and cancer in people, simple fixes (soak potatoes, cook to golden rather than brown), and safe internal temperatures for meat.",
+      "anahtar": [
+        "are air fryers healthy",
+        "air fryer acrylamide",
+        "do air fryers cause cancer",
+        "air fryer vs deep fryer"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "flaxseed-blood-pressure",
+      "soru": "What does ground flaxseed really do to your blood pressure?",
+      "aci": "Flaxseed and blood pressure: meta-analyses showing a drop of about 2 to 3 mm Hg with wide variation between trials, the six-month FlaxPAD trial with its much larger result, ground versus whole seed versus oil, how much was eaten, constipation and water, and timing around medicines.",
+      "anahtar": [
+        "flaxseed blood pressure",
+        "ground flaxseed benefits",
+        "how much flaxseed a day",
+        "flaxseed after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "intermittent-fasting-muscle",
+      "soru": "Does intermittent fasting cost you muscle after 60?",
+      "aci": "Time-restricted and alternate-day eating in older adults: what the few randomized trials show for lean mass and blood pressure, why protein intake and strength exercise matter, how short the studies are, and who should not fast without a doctor (diabetes medicines that can cause low blood sugar, frailty).",
+      "anahtar": [
+        "intermittent fasting after 60",
+        "intermittent fasting muscle loss",
+        "16 8 fasting seniors",
+        "is fasting safe for older adults"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "cheese-heart",
+      "soru": "Is cheese really bad for your cholesterol and heart?",
+      "aci": "Cheese versus butter at equal saturated fat in randomized trials (the 'food matrix'), large cohort links with heart disease, what the cheese replaces, sodium and portion size, calcium and protein after 60, and what the American Heart Association still advises.",
+      "anahtar": [
+        "is cheese bad for cholesterol",
+        "cheese and heart disease",
+        "healthiest cheese for seniors",
+        "can i eat cheese every day"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "uncured-deli-meat-labels",
+      "soru": "Is 'uncured' deli meat with no added nitrates actually better?",
+      "aci": "The 'uncured' and 'no nitrates added' label claims: how celery powder supplies the same nitrite, what USDA labeling rules require and what has been proposed, the cancer classification of processed meat, sodium per slice, Listeria risk after 60, and easy swaps.",
+      "anahtar": [
+        "uncured meat vs cured",
+        "nitrate free deli meat",
+        "is celery powder a nitrate",
+        "healthiest lunch meat for seniors"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "bone-broth-joints-bones",
+      "soru": "Does bone broth really help your joints and bones?",
+      "aci": "Bone broth: how much collagen building blocks and calcium it actually contains compared with trial doses, why batches vary so much, the lack of human trials on broth itself, the lead findings in both directions, the sodium in store-bought cartons, and what does support bones.",
+      "anahtar": [
+        "bone broth benefits",
+        "bone broth for joints",
+        "is bone broth good for seniors",
+        "bone broth collagen"
+      ],
+      "durum": "bekliyor"
     }
   ]
 }
