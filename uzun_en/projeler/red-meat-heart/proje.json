@@ -1,0 +1,431 @@
+{
+  "slug": "red-meat-heart",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is Red Meat Every Day Bad for Your Heart?",
+  "yorum": "How often is red meat on your plate in a typical week, and has your doctor ever talked with you about it?",
+  "aciklama_giris": "Steak and bacon are often blamed together, but the research treats them differently. Processed meat such as bacon, deli meat and sausage has the clearer link with heart disease. For fresh, unprocessed red meat, the link ranges from none to small, and much depends on what you eat instead.\n\nThis video covers the large reviews, the controlled cholesterol trials, saturated fat and portion size, what heart guidelines say, and how to keep enough protein after 60.",
+  "kaynaklar": [
+    "Micha R, Wallace SK, Mozaffarian D. Red and processed meat consumption and risk of incident coronary heart disease, stroke, and diabetes mellitus. Circulation. 2010. doi:10.1161/CIRCULATIONAHA.109.924977",
+    "Papier K, Knuppel A, Syam N, Jebb SA, Key TJ. Meat consumption and risk of ischemic heart disease: a systematic review and meta-analysis. Critical Reviews in Food Science and Nutrition. 2023. doi:10.1080/10408398.2021.1949575",
+    "Shi W, Huang X, Schooling CM, Zhao JV. Red meat consumption, cardiovascular diseases, and diabetes: a systematic review and meta-analysis. European Heart Journal. 2023. doi:10.1093/eurheartj/ehad336",
+    "Lescinsky H, et al. Health effects associated with consumption of unprocessed red meat: a Burden of Proof study. Nature Medicine. 2022. doi:10.1038/s41591-022-01968-z",
+    "Johnston BC, et al. Unprocessed red meat and processed meat consumption: dietary guideline recommendations from the NutriRECS Consortium. Annals of Internal Medicine. 2019. doi:10.7326/M19-1621",
+    "Al-Shaar L, et al. Red meat intake and risk of coronary heart disease among US men: prospective cohort study. BMJ. 2020. doi:10.1136/bmj.m4141",
+    "Guasch-Ferré M, et al. Meta-analysis of randomized controlled trials of red meat consumption in comparison with various comparison diets on cardiovascular risk factors. Circulation. 2019. doi:10.1161/CIRCULATIONAHA.118.035225",
+    "Bergeron N, Chiu S, Williams PT, King SM, Krauss RM. Effects of red meat, white meat, and nonmeat protein sources on atherogenic lipoprotein measures. American Journal of Clinical Nutrition. 2019. doi:10.1093/ajcn/nqz035",
+    "Roussell MA, et al. Beef in an Optimal Lean Diet study: effects on lipids, lipoproteins, and apolipoproteins. American Journal of Clinical Nutrition. 2012. doi:10.3945/ajcn.111.016261",
+    "Lichtenstein AH, et al. 2026 Dietary Guidance to Improve Cardiovascular Health: a scientific statement from the American Heart Association. Circulation. 2026. doi:10.1161/CIR.0000000000001435",
+    "U.S. Department of Agriculture and U.S. Department of Health and Human Services. Dietary Guidelines for Americans, 2025-2030. 2026.",
+    "Harvard T.H. Chan School of Public Health, The Nutrition Source. Dietary Guidelines for Americans 2025-2030: progress on added sugar, protein hype, saturated fat contradictions. 2026.",
+    "Bauer J, et al. Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. Journal of the American Medical Directors Association. 2013. doi:10.1016/j.jamda.2013.05.021",
+    "U.S. Food and Drug Administration. Daily Value on the Nutrition and Supplement Facts Labels (official agency page).",
+    "U.S. Department of Agriculture, Agricultural Research Service. Food composition data for cooked lentils and cooked ground beef."
+  ],
+  "kapak": {
+    "satirlar": ["RED MEAT", "HEART?"],
+    "vurgu": "+42%",
+    "vurgu_alt": "processed",
+    "gorsel": "a thick juicy grilled beef steak seen very close up, crisp bacon strips overlapping it, a bright red heart symbol tucked behind, tightly grouped, rich and appetizing"
+  },
+  "kahraman": "beef",
+  "etiketler": [
+    "red meat",
+    "red meat and heart disease",
+    "is red meat bad for you",
+    "processed meat",
+    "bacon and heart health",
+    "ldl cholesterol",
+    "saturated fat",
+    "protein after 60",
+    "heart health seniors",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "LDL": "L D L",
+    "DASH": "dash"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Two kinds of meat",
+      "metin": "If you eat red meat most days, note this. In a Harvard review, each daily hot dog's worth of processed meat was linked with 42 percent higher heart disease risk. Fresh meat showed no clear link.",
+      "gorsel": "a grilled beef steak on a white plate beside a hot dog and a few folded slices of deli ham, fork and knife, warm kitchen table",
+      "etiket": "Micha et al. · Circulation · 2010"
+    },
+    {
+      "id": 2,
+      "metin": "But newer reviews see a small risk there too.",
+      "gorsel": "a raw beef steak on butcher paper with a large brass magnifying glass held over it, a sprig of rosemary nearby",
+      "baslik": {"satirlar": ["THE CATCH"]}
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know which swaps help cholesterol and protect your protein.",
+      "gorsel": "a kitchen table with a small beef patty, a bowl of lentils, a grilled fish fillet and a handful of walnuts arranged together"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. First, we need to be clear about what counts as red meat, and what counts as processed.",
+      "gorsel": "a wooden butcher counter with a fresh beef roast, pork chops and lamb chops on one side and sausages and bacon on the other"
+    },
+    {
+      "id": 5,
+      "metin": "Red meat means beef, pork and lamb. When it is simply cut or ground and then cooked, researchers call it unprocessed. A steak, a pork chop or plain ground beef all fit.",
+      "gorsel": "a fresh beef steak, a mound of ground beef, a pork chop and a lamb chop laid out neatly on a wooden board",
+      "baslik": {"satirlar": ["UNPROCESSED"], "not": "beef, pork and lamb, fresh or ground"}
+    },
+    {
+      "id": 6,
+      "metin": "Processed meat has been preserved, usually by salting, curing or smoking. Think bacon, ham, hot dogs, sausage, salami and most deli slices.",
+      "gorsel": "a rustic pantry shelf with hanging salami, a smoked ham, a string of sausages and a plate of bacon strips",
+      "baslik": {"satirlar": ["PROCESSED"], "not": "cured, salted or smoked"}
+    },
+    {
+      "id": 7,
+      "metin": "The two can carry similar amounts of saturated fat. But in the Harvard analysis, processed meat carried about four times more sodium, and about half again as much nitrate preservative.",
+      "gorsel": "a glass salt cellar spilling coarse salt beside a plate of sliced deli meat, with a plain beef steak set apart",
+      "etiket": "Micha et al. · Circulation · 2010",
+      "baslik": {"satirlar": ["SODIUM"], "vurgu": "4×", "not": "more in processed meat"}
+    },
+    {
+      "id": 8,
+      "bolum": "What the big reviews found",
+      "tip": "kart",
+      "metin": "So what happens to people who eat more of each? Large reviews have followed that question across millions of adults.",
+      "kart": {"ust": "THE EVIDENCE", "baslik": "Fresh meat or processed meat", "alt": "What long-term studies show"}
+    },
+    {
+      "id": 9,
+      "metin": "Start with that Harvard review from 2010. It combined twenty studies with more than a million people. For unprocessed red meat, about three and a half ounces a day showed no higher risk of heart disease.",
+      "gorsel": "a tall stack of bound research journals with blank covers beside a plate holding a small cooked beef steak, a brass desk lamp",
+      "etiket": "Micha et al. · Circulation · 2010"
+    },
+    {
+      "id": 10,
+      "metin": "A later analysis pooled about one point four million people. Here, both kinds of meat were linked with more ischemic heart disease, the kind caused by narrowed heart arteries. Poultry was not.",
+      "gorsel": "an old stone university library desk with open ledgers of blank pages, a small roast chicken on a side dish, a slice of roast beef on a plate",
+      "etiket": "Papier et al. · Crit Rev Food Sci Nutr · 2023"
+    },
+    {
+      "id": 11,
+      "tip": "grafik",
+      "metin": "For each 50 grams a day, a little under two ounces, the risk was about 9 percent higher with unprocessed red meat, and about 18 percent higher with processed meat.",
+      "grafik": {
+        "baslik": "Higher heart disease risk",
+        "alt": "For each 50 grams (1.8 ounces) eaten per day",
+        "cubuklar": [
+          {"etiket": "Unprocessed red meat", "deger": 9, "metin": "+9%"},
+          {"etiket": "Processed meat", "deger": 18, "metin": "+18%"}
+        ],
+        "kaynak": "Papier et al., Crit Rev Food Sci Nutr 2023 · 1.4 million adults · observational"
+      }
+    },
+    {
+      "id": 12,
+      "metin": "A 2023 review in the European Heart Journal agreed on the direction. Each three and a half ounces a day of fresh red meat went with 11 percent higher cardiovascular risk. Processed meat went with 26 percent, from half that amount.",
+      "gorsel": "a balance scale with a large beef steak in one pan and two small sausages in the other, the sausage pan hanging lower",
+      "etiket": "Shi et al. · Eur Heart J · 2023",
+      "baslik": {"satirlar": ["HALF AS MUCH,", "MORE RISK"]}
+    },
+    {
+      "id": 13,
+      "metin": "These are links, not proof of cause. People who eat a lot of meat may also smoke more, move less or eat fewer vegetables. Researchers adjust for this, but no adjustment is perfect.",
+      "gorsel": "a cluttered table with a beef burger, a pipe resting in an ashtray, an armchair cushion and a neglected bowl of vegetables",
+      "baslik": {"satirlar": ["LINKED,", "NOT PROVEN"]}
+    },
+    {
+      "id": 14,
+      "metin": "And some scientists are more cautious still. A 2022 study in Nature Medicine scored the strength of evidence. For unprocessed red meat and heart disease, it rated the link as weak.",
+      "gorsel": "a scientist's desk with a plain beef chop on a plate, a pair of round spectacles and two small brass weights",
+      "etiket": "Lescinsky et al. · Nat Med · 2022",
+      "baslik": {"satirlar": ["WEAK", "EVIDENCE"]}
+    },
+    {
+      "id": 15,
+      "metin": "In 2019, an international panel went further and suggested adults could keep eating their usual amounts, processed meat included. It called that a weak recommendation based on low-certainty evidence, and many nutrition experts objected strongly.",
+      "gorsel": "a long wooden meeting table with empty chairs around it, one platter of sliced roast beef in the middle, papers with blank pages",
+      "etiket": "Johnston et al. · Ann Intern Med · 2019"
+    },
+    {
+      "id": 16,
+      "metin": "Still, one pattern keeps showing up. The warning sign is clearer and larger for processed meat than for fresh meat. Later, we'll see why the food that replaces the meat matters so much.",
+      "gorsel": "crisp bacon and sliced salami in the foreground with a modest beef steak behind them on a dark wooden board",
+      "baslik": {"satirlar": ["THE CLEARER", "SIGNAL"]}
+    },
+    {
+      "id": 17,
+      "bolum": "Inside your arteries",
+      "tip": "kart",
+      "metin": "Why might meat affect the heart at all? The best understood route runs through LDL, often called bad cholesterol.",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "Fat, salt and cholesterol", "alt": "How meat may affect the heart"}
+    },
+    {
+      "id": 18,
+      "metin": "LDL particles carry cholesterol through your circulation. Over many years, some can lodge in artery walls and help build plaque. That is why doctors track your LDL number.",
+      "gorsel": "textbook engraving of a tube-shaped vessel opened lengthwise, small yellow particles collecting into a soft mound along the inner wall",
+      "baslik": {"satirlar": ["LDL"], "not": "the cholesterol doctors watch"}
+    },
+    {
+      "id": 19,
+      "metin": "Saturated fat, found in fattier cuts, butter and cheese, tends to raise LDL. Controlled feeding trials show this much more directly than the long-term meat studies can.",
+      "gorsel": "a marbled beef ribeye with a thick white rim of fat beside a block of butter and a wedge of cheese",
+      "baslik": {"satirlar": ["SATURATED", "FAT"]}
+    },
+    {
+      "id": 20,
+      "metin": "Processed meat adds a second problem, which is sodium. Too much sodium can raise blood pressure, another major cause of heart disease and stroke.",
+      "gorsel": "a sandwich piled with sliced ham beside a sphygmomanometer cuff and a small wooden salt box",
+      "baslik": {"satirlar": ["SALT AND", "PRESSURE"]}
+    },
+    {
+      "id": 21,
+      "metin": "Scientists are also studying other suspects, such as the iron in red meat and a compound called TMAO, made with help from gut bacteria. These ideas are still being tested.",
+      "gorsel": "a raw beef slice beside a glass laboratory flask and a coiled textbook engraving of intestines with tiny rod-shaped bacteria",
+      "baslik": {"satirlar": ["STILL BEING", "TESTED"]}
+    },
+    {
+      "id": 22,
+      "bolum": "What the meal trials show",
+      "tip": "kart",
+      "metin": "Long-term studies only watch people. Feeding trials change what people actually eat, then measure the result. Here the story gets more interesting.",
+      "kart": {"ust": "THE EXPERIMENTS", "baslik": "What replaces the meat?", "alt": "Controlled trials on LDL cholesterol"}
+    },
+    {
+      "id": 23,
+      "metin": "A Harvard-led team pooled 36 randomized trials with about 1,800 people. Compared with all other diets lumped together, red meat made no clear difference to LDL or blood pressure.",
+      "gorsel": "rows of covered meal trays on a long research kitchen counter, one tray open showing a sliced beef portion with green beans",
+      "etiket": "Guasch-Ferré et al. · Circulation · 2019",
+      "baslik": {"satirlar": ["36 TRIALS"], "not": "about 1,800 people"}
+    },
+    {
+      "id": 24,
+      "metin": "Then the team split up the comparison foods. When beans, soy and nuts took the place of red meat, total and LDL cholesterol came out lower.",
+      "gorsel": "bowls of kidney beans, chickpeas, tofu cubes and almonds pushing forward in front of a single small beef steak",
+      "baslik": {"satirlar": ["BEANS, SOY,", "NUTS"], "not": "lower LDL than red meat"}
+    },
+    {
+      "id": 25,
+      "metin": "Swapping red meat for fish, or for refined carbohydrates such as white bread, did not give the same cholesterol advantage. So what goes on the plate instead really counts.",
+      "gorsel": "a plate split between a beef cutlet, a slice of white bread and a plain fish fillet, viewed from above",
+      "baslik": {"satirlar": ["IT DEPENDS", "ON THE SWAP"]}
+    },
+    {
+      "id": 26,
+      "metin": "A California trial looked closely at this. It was called APPROACH, and 113 healthy adults completed it. They ate lean red meat, lean poultry, or plant protein, for four weeks each.",
+      "gorsel": "three research meal plates in a row, one with lean sliced beef, one with chicken breast, one with lentils and nuts",
+      "etiket": "Bergeron et al. · Am J Clin Nutr · 2019"
+    },
+    {
+      "id": 27,
+      "metin": "One group did all this on a diet high in saturated fat, mostly from butter and full-fat dairy. The other group ate a diet low in saturated fat.",
+      "gorsel": "a tray with butter, cream and cheese on the left and a bottle of olive oil with avocado on the right, a lean beef slice between",
+      "baslik": {"satirlar": ["HIGH FAT OR", "LOW FAT"]}
+    },
+    {
+      "id": 28,
+      "tip": "grafik",
+      "metin": "On the low saturated fat diet, average LDL was 91 with red meat and 86 with plant protein. On the high saturated fat diet, it was 102 and 95, in milligrams per deciliter.",
+      "grafik": {
+        "baslik": "Average LDL cholesterol (mg/dL)",
+        "alt": "Lean red meat or plant protein, low or high saturated fat",
+        "cubuklar": [
+          {"etiket": "Plant, low sat fat", "deger": 86, "metin": "86"},
+          {"etiket": "Meat, low sat fat", "deger": 91, "metin": "91"},
+          {"etiket": "Plant, high sat fat", "deger": 95, "metin": "95"},
+          {"etiket": "Meat, high sat fat", "deger": 102, "metin": "102"}
+        ],
+        "kaynak": "Bergeron et al., Am J Clin Nutr 2019 · 113 healthy adults · 4 weeks per diet"
+      }
+    },
+    {
+      "id": 29,
+      "metin": "Here is the surprise. Lean white meat raised LDL about as much as lean red meat did. Switching from lean beef to chicken, by itself, made no meaningful difference.",
+      "gorsel": "a lean beef steak and a grilled chicken breast side by side on identical white plates, evenly matched",
+      "baslik": {"satirlar": ["BEEF AND", "CHICKEN TIED"]}
+    },
+    {
+      "id": 30,
+      "metin": "The volunteers averaged only in their forties, ate lean cuts and no processed meat, and were followed for weeks, not years. The extra LDL was mostly in larger particles, but apo B, a marker of artery-clogging particles, rose too.",
+      "gorsel": "a paper wall calendar with blank squares beside a plate of lean beef strips and a laboratory rack of capped sample tubes",
+      "baslik": {"satirlar": ["SHORT TRIAL,", "YOUNGER ADULTS"]}
+    },
+    {
+      "id": 31,
+      "metin": "Another feeding trial, at Penn State, tested 36 adults with high LDL. On a heart-healthy diet with about four ounces of lean beef a day, LDL fell about 14 points from where it started.",
+      "gorsel": "a plate with a lean grilled beef strip steak, a large colorful salad, carrots and a small whole grain roll",
+      "etiket": "Roussell et al. · Am J Clin Nutr · 2012",
+      "baslik": {"satirlar": ["LEAN BEEF,", "LOW SAT FAT"]}
+    },
+    {
+      "id": 32,
+      "metin": "That was about the same as the well-known DASH eating plan with much less beef. The catch is that both diets were low in saturated fat, and beef industry funding helped pay for the study.",
+      "gorsel": "two dinner plates rich in vegetables and fruit, one with a larger lean beef portion and one with only a few thin beef slices",
+      "baslik": {"satirlar": ["READ THE", "FUNDING"]}
+    },
+    {
+      "id": 33,
+      "bolum": "The swap over many years",
+      "metin": "Trials measure cholesterol, not heart attacks. For that, we go back to long-term research, including a Harvard study of 43,000 male health professionals followed for 30 years.",
+      "gorsel": "a long winding country road through four seasons, a picnic table in the foreground with a beef sandwich on a plate",
+      "etiket": "Al-Shaar et al. · BMJ · 2020",
+      "baslik": {"satirlar": ["30 YEARS"], "not": "43,000 men"}
+    },
+    {
+      "id": 34,
+      "metin": "Each daily serving of unprocessed red meat went with 11 percent higher coronary risk, and each serving of processed meat with 15 percent.",
+      "gorsel": "a single cooked beef patty on a small plate beside two strips of bacon on another small plate, one fork between"
+    },
+    {
+      "id": 35,
+      "metin": "Replacing one daily serving of red meat with nuts, beans or soy was linked with 14 percent lower risk. These were mostly white men, so the numbers may not apply to everyone.",
+      "gorsel": "a hand-thrown bowl of mixed nuts and a pot of bean stew moving into the spot where a beef plate had been",
+      "etiket": "Al-Shaar et al. · BMJ · 2020",
+      "baslik": {"satirlar": ["THE PLANT", "SWAP"], "vurgu": "–14%", "not": "coronary risk, per daily serving"}
+    },
+    {
+      "id": 36,
+      "bolum": "What heart experts advise",
+      "tip": "kart",
+      "metin": "So what do the official voices say? They don't fully agree, so here are both.",
+      "kart": {"ust": "THE GUIDELINES", "baslik": "Two views from the US", "alt": "American Heart Association and federal advice"}
+    },
+    {
+      "id": 37,
+      "metin": "In 2026, the American Heart Association advised shifting from meat toward beans, lentils, nuts and fish. If you want red meat, choose lean cuts, avoid processed forms and limit the portion.",
+      "gorsel": "a heart-shaped wooden bowl surrounded by lentils, walnuts, a whole fish and one small lean beef cut",
+      "etiket": "Lichtenstein et al. · Circulation · 2026"
+    },
+    {
+      "id": 38,
+      "metin": "The federal Dietary Guidelines released in 2026 are friendlier to red meat and list it among the protein foods. Harvard nutrition experts have criticized that message as mixed.",
+      "gorsel": "a full grocery basket holding a package of beef, eggs, a milk bottle, vegetables and fruit on a kitchen counter",
+      "baslik": {"satirlar": ["FEDERAL", "ADVICE"]}
+    },
+    {
+      "id": 39,
+      "metin": "Both keep one firm limit. Saturated fat should stay at or below 10 percent of daily calories. On a 2,000 calorie day, that is about 22 grams.",
+      "gorsel": "a kitchen balance weighing a small cube of white fat next to a trimmed beef steak on a wooden board",
+      "baslik": {"satirlar": ["SATURATED FAT"], "vurgu": "10%", "not": "of daily calories, at most"}
+    },
+    {
+      "id": 40,
+      "metin": "Three ounces of cooked ground beef that is 85 percent lean has about 5 grams of saturated fat. The label Daily Value is 20 grams, so that is a quarter of it.",
+      "gorsel": "a small cooked ground beef patty, about the size of a deck of playing cards, beside a closed deck of cards on a plate",
+      "baslik": {"satirlar": ["3 OUNCES"], "vurgu": "5 g", "not": "saturated fat, about"}
+    },
+    {
+      "id": 41,
+      "metin": "The bun toppings, the butter on the potato and the cheese can easily add more than the meat itself. So look at the whole plate, not only the beef.",
+      "gorsel": "a beef cheeseburger with melting cheese beside a baked potato topped with a large pat of butter and sour cream"
+    },
+    {
+      "id": 42,
+      "bolum": "Keeping protein after 60",
+      "tip": "kart",
+      "metin": "Now, a concern many older adults share. If I eat less red meat, will I lose muscle? Not if you replace the protein.",
+      "kart": {"ust": "AFTER 60", "baslik": "Protect your muscle", "alt": "Enough protein from several foods"}
+    },
+    {
+      "id": 43,
+      "metin": "An international expert group advises people over 65 to get at least 1 to 1.2 grams of protein per kilogram of body weight each day. For a 150 pound adult, that's roughly 70 to 80 grams.",
+      "gorsel": "an older couple seen from behind preparing lunch together at a sunny kitchen counter with beans, fish and vegetables",
+      "etiket": "Bauer et al. · J Am Med Dir Assoc · 2013",
+      "baslik": {"satirlar": ["150 POUNDS"], "vurgu": "70–80 g", "not": "protein per day, roughly"}
+    },
+    {
+      "id": 44,
+      "metin": "People who exercise or live with a long-term illness may need more. But severe kidney disease, without dialysis, can call for less protein. Ask your doctor or a dietitian for your own number.",
+      "gorsel": "a doctor's consulting desk with a stethoscope, a closed notebook, a plate with a small beef portion and beans",
+      "baslik": {"satirlar": ["KIDNEYS?", "ASK FIRST"]}
+    },
+    {
+      "id": 45,
+      "metin": "Three ounces of that cooked ground beef gives about 23 grams of protein. A cup of cooked lentils gives about 18 grams, with fiber and almost no saturated fat.",
+      "gorsel": "a cooked beef patty on one plate and a generous bowl of cooked lentils with a spoon beside it",
+      "baslik": {"satirlar": ["BEEF OR", "LENTILS"], "not": "about 23 g and 18 g of protein"}
+    },
+    {
+      "id": 46,
+      "metin": "Fish, poultry, eggs, yogurt, cottage cheese, tofu and beans can all share the job. Spreading protein across breakfast, lunch and dinner makes the daily total easier to reach.",
+      "gorsel": "three small meals side by side, eggs with yogurt, a bean and chicken salad, and a fish fillet with vegetables"
+    },
+    {
+      "id": 47,
+      "bolum": "Five practical steps",
+      "tip": "kart",
+      "metin": "Here is how to put all of this to work, without giving up food you enjoy.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "A heart-smart meat plan", "alt": "Five practical steps"}
+    },
+    {
+      "id": 48,
+      "metin": "One. Start with processed meat. Make bacon, sausage and deli slices an occasional food. The Harvard researchers suggested that one serving a week or less would carry relatively little risk.",
+      "gorsel": "a single strip of bacon on a small saucer beside a calendar page with blank squares, a fresh beef slice sandwich nearby",
+      "baslik": {"satirlar": ["1. PROCESSED:", "NOW AND THEN"]}
+    },
+    {
+      "id": 49,
+      "metin": "For lunch, try leftover roast chicken, canned salmon, egg salad or bean spread in place of deli meat. Even home-roasted beef, sliced thin, skips the curing and much of the salt.",
+      "gorsel": "a sandwich board with thin slices of home-roasted beef, a bowl of egg salad, canned salmon and whole grain bread"
+    },
+    {
+      "id": 50,
+      "metin": "Two. Keep fresh red meat portions modest, about three ounces cooked, roughly a deck of cards. Choose lean cuts, and trim the fat you can see.",
+      "gorsel": "a lean trimmed beef sirloin portion on a plate beside a deck of cards, a small knife cutting away a strip of fat",
+      "baslik": {"satirlar": ["2. SMALLER,", "LEANER"]}
+    },
+    {
+      "id": 51,
+      "metin": "Three. Trade a few meat dinners each week for beans, lentils, tofu or fish. Or go halfway, and replace half the ground beef in chili with beans.",
+      "gorsel": "a large iron pot of chili with kidney beans and crumbled beef, a ladle resting on the rim, peppers and onions nearby",
+      "baslik": {"satirlar": ["3. HALF BEEF,", "HALF BEANS"]}
+    },
+    {
+      "id": 52,
+      "metin": "Four. Check the label. Five percent of the Daily Value or less is low, and 20 percent or more is high. Look at both sodium and saturated fat.",
+      "gorsel": "an older person's hand holding a plain wrapped package of beef under a magnifying glass at a grocery meat counter",
+      "baslik": {"satirlar": ["4. CHECK", "THE PACKAGE"], "not": "5% is low, 20% is high"}
+    },
+    {
+      "id": 53,
+      "metin": "Five. Fill the rest of the plate with vegetables, fruit and whole grains. They add fiber, and they leave less room for a giant cut of meat.",
+      "gorsel": "a dinner plate mostly filled with roasted vegetables and brown rice, with a small portion of sliced beef on one side",
+      "baslik": {"satirlar": ["5. CROWD IN", "THE PLANTS"]}
+    },
+    {
+      "id": 54,
+      "metin": "A safety note. If you have kidney disease, check before adding lots of beans or protein. And never stop a cholesterol or blood pressure medicine because your diet has improved.",
+      "gorsel": "a pill organizer with compartments, a glass of water and a plate with a small beef portion and green beans",
+      "baslik": {"satirlar": ["SAFETY", "FIRST"]}
+    },
+    {
+      "id": 55,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Not all meat is equal", "alt": "Watch processed meat and the swap"}
+    },
+    {
+      "id": 56,
+      "metin": "Processed meat has the clearest link with heart disease. Fresh red meat shows anywhere from no link to a small one, and that evidence is less certain.",
+      "gorsel": "bacon and sausages on the left of a wooden board and a fresh beef steak on the right, a clear gap between them"
+    },
+    {
+      "id": 57,
+      "metin": "What replaces the meat matters. Beans, soy and nuts tend to lower LDL, while lean chicken performed much like lean beef in one careful trial.",
+      "gorsel": "a bowl of beans, tofu and nuts beside a grilled chicken breast and a lean beef slice on a kitchen table"
+    },
+    {
+      "id": 58,
+      "metin": "You don't have to choose between your heart and your muscles. Keep portions modest, watch saturated fat and salt, and get your protein from several foods.",
+      "gorsel": "a cheerful older couple in their sixties sharing a colorful dinner with a small beef portion, beans and vegetables",
+      "baslik": {"satirlar": ["HEART AND", "MUSCLE"]}
+    },
+    {
+      "id": 59,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
