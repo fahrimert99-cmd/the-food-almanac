@@ -1,5 +1,5 @@
 {
-  "aktif": "milk-bones-fractures",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -411,7 +411,7 @@
     },
     "milk-bones-fractures": {
       "slot": "2027-03-26T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-27T12:25:29Z",
       "sahne_deneme": 0
     }
