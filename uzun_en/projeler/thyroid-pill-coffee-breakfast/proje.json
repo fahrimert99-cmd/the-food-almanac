@@ -1,0 +1,415 @@
+{
+  "slug": "thyroid-pill-coffee-breakfast",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Thyroid Pill and Coffee: How Long Should You Wait?",
+  "yorum": "How long do you usually wait between your thyroid pill and your first cup of coffee? Has a pharmacist or doctor ever talked with you about the timing?",
+  "aciklama_giris": "Coffee, breakfast, calcium and iron can all change how much of a thyroid pill your body takes in. In one small study, coffee swallowed with levothyroxine lowered absorption by about a quarter to a third, while coffee an hour later looked much like water.\n\nThis video covers the usual 30 to 60 minute wait, the 4 hour gap for calcium and iron, acid-reducing medicines, fiber, the bedtime option, where studies disagree, and why a steady routine matters. Ask your doctor or pharmacist before changing how you take your medicine.",
+  "kaynaklar": [
+    "Benvenga S, Bartolone L, Pappalardo MA, et al. Altered intestinal absorption of L-thyroxine caused by coffee. Thyroid. 2008;18(3):293-301. doi:10.1089/thy.2007.0222",
+    "Bach-Huynh TG, Nayak B, Loh J, Soldin S, Jonklaas J. Timing of levothyroxine administration affects serum thyrotropin concentration. J Clin Endocrinol Metab. 2009;94(10):3905-3912. doi:10.1210/jc.2009-0860",
+    "Bolk N, Visser TJ, Nijman J, et al. Effects of evening vs morning levothyroxine intake: a randomized double-blind crossover trial. Arch Intern Med. 2010;170(22):1996-2003. doi:10.1001/archinternmed.2010.436",
+    "Perez CL, Araki FS, Graf H, de Carvalho GA. Serum thyrotropin levels following levothyroxine administration at breakfast. Thyroid. 2013;23(7):779-784. doi:10.1089/thy.2012.0435",
+    "Singh N, Singh PN, Hershman JM. Effect of calcium carbonate on the absorption of levothyroxine. JAMA. 2000;283(21):2822-2825. doi:10.1001/jama.283.21.2822",
+    "Zamfirescu I, Carlson HE. Absorption of levothyroxine when coadministered with various calcium formulations. Thyroid. 2011;21(5):483-486. doi:10.1089/thy.2010.0296",
+    "Campbell NR, Hasinoff BB, Stalts H, Rao B, Wong NC. Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism. Ann Intern Med. 1992;117(12):1010-1013. doi:10.7326/0003-4819-117-12-1010",
+    "Centanni M, Gargano L, Canettieri G, et al. Thyroxine in goiter, Helicobacter pylori infection, and chronic gastritis. N Engl J Med. 2006;354(17):1787-1795. doi:10.1056/NEJMoa043903",
+    "Liel Y, Harman-Boehm I, Shany S. Evidence for a clinically important adverse effect of fiber-enriched diet on the bioavailability of levothyroxine in adult hypothyroid patients. J Clin Endocrinol Metab. 1996;81(2):857-859. doi:10.1210/jcem.81.2.8636317",
+    "Wiesner A, Gajewska D, Paśko P. Levothyroxine interactions with food and dietary supplements: a systematic review. Pharmaceuticals. 2021;14(3):206. doi:10.3390/ph14030206",
+    "Synthroid (levothyroxine sodium) prescribing information. DailyMed, US National Library of Medicine.",
+    "American Thyroid Association. Thyroid Hormone Treatment, patient information. thyroid.org.",
+    "Jonklaas J, Bianco AC, Bauer AJ, et al. Guidelines for the treatment of hypothyroidism. Thyroid. 2014;24(12):1670-1751. doi:10.1089/thy.2014.0028",
+    "MedlinePlus. Levothyroxine, drug information. US National Library of Medicine.",
+    "Garufi LC, Jabbour K, Hansen SE, Stello B, Petre KA. Morning vs. evening administration of levothyroxine. Am Fam Physician. 2018;98(8):532-534."
+  ],
+  "kapak": {
+    "satirlar": ["THYROID PILL", "COFFEE?"],
+    "vurgu": "60 MIN",
+    "vurgu_alt": "wait",
+    "gorsel": "a very large steaming blue ceramic coffee mug seen close up, a small round white pill resting in front of it beside a clear glass of water, an antique alarm clock with a blank face overlapping behind, tightly grouped, bright and appetizing"
+  },
+  "etiketler": [
+    "levothyroxine and coffee",
+    "thyroid medication timing",
+    "levothyroxine",
+    "hypothyroidism",
+    "levothyroxine and calcium",
+    "levothyroxine and iron",
+    "foods to avoid with levothyroxine",
+    "thyroid pill breakfast",
+    "tsh levels",
+    "medication safety after 60"
+  ],
+  "seslendirme_duzelt": {
+    "TSH": "T S H",
+    "Tums": "Tums"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Coffee and your thyroid pill",
+      "metin": "If you drink coffee with your thyroid pill, listen to this. In a small study, coffee cut the amount of medicine absorbed by about a quarter to a third.",
+      "gorsel": "a steaming blue ceramic coffee mug next to a small round white pill on a wooden kitchen table, soft morning light through a window",
+      "etiket": "Benvenga et al. · Thyroid · 2008",
+      "baslik": {"satirlar": ["PILL PLUS", "COFFEE"]}
+    },
+    {
+      "id": 2,
+      "metin": "But when coffee came later, the result looked much like plain water. The question is how much later.",
+      "gorsel": "a clear glass of water and a blue ceramic coffee mug standing apart, an antique alarm clock with a blank face between them"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll have a simple timing plan for coffee, breakfast, calcium and iron.",
+      "gorsel": "a bright breakfast table with a blue coffee mug, a bowl of oatmeal, a glass of milk and a small white pill on a saucer"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what that small pill has to get through.",
+      "gorsel": "a single small round white pill on a ceramic saucer beside a tall glass of water, plenty of soft light around it"
+    },
+    {
+      "id": 5,
+      "metin": "The medicine is usually levothyroxine, sold under names such as Synthroid. It is a copy of a hormone your thyroid gland makes, and it replaces what your body is missing. It is prescribed for an underactive thyroid, called hypothyroidism.",
+      "gorsel": "a textbook engraving of the butterfly shaped thyroid gland resting on the windpipe, a small white pill drawn beside it",
+      "baslik": {"satirlar": ["LEVOTHYROXINE"]}
+    },
+    {
+      "id": 6,
+      "metin": "The pill has to pass from your gut into your bloodstream. According to the drug's official prescribing information, only about 40 to 80 percent of a dose gets absorbed.",
+      "gorsel": "a textbook engraving of the small intestine with finger shaped folds, tiny white spheres passing through the wall",
+      "etiket": "DailyMed · Synthroid prescribing information",
+      "baslik": {"satirlar": ["ABSORBED"], "vurgu": "40–80%", "not": "of a swallowed dose"}
+    },
+    {
+      "id": 7,
+      "metin": "That wide range is why the details matter. Fasting raises absorption. Some foods and medicines lower it, and absorption may also decline with age.",
+      "gorsel": "a balance scale on a kitchen table with a small white pill on one pan and a slice of bread on the other"
+    },
+    {
+      "id": 8,
+      "metin": "Doctors check the result with a blood test called TSH. It is a signal from the brain that asks the thyroid for more. When too little medicine gets in, that signal tends to rise. Later, we'll see why calcium and iron need a much longer gap than coffee.",
+      "gorsel": "a textbook engraving of a head in profile with a small gland at the base of the brain, a dotted path leading down to the thyroid",
+      "baslik": {"satirlar": ["THE TSH TEST"], "not": "higher often means too little hormone"}
+    },
+    {
+      "id": 9,
+      "tip": "kart",
+      "bolum": "What coffee did",
+      "metin": "So what did coffee actually do? Researchers in Italy took a close look.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "Coffee with the pill", "alt": "Messina, Italy · 2008"}
+    },
+    {
+      "id": 10,
+      "metin": "The team noticed women whose TSH stayed high while they washed the pill down with coffee or espresso. Six of those patients, and nine volunteers, agreed to absorption tests.",
+      "gorsel": "a small Italian espresso cup and a moka pot on a marble counter next to a small white pill",
+      "etiket": "Benvenga et al. · Thyroid · 2008"
+    },
+    {
+      "id": 11,
+      "metin": "They took the tablets three ways on separate occasions. With water. With coffee. Or with water first, and coffee one hour later. Then the hormone in their blood was tracked for four hours.",
+      "gorsel": "three cups in a row on a wooden table, a glass of water, an espresso cup, and a second espresso cup beside an antique hourglass",
+      "baslik": {"satirlar": ["THREE WAYS"]}
+    },
+    {
+      "id": 12,
+      "tip": "grafik",
+      "metin": "Compared with water, coffee lowered the total absorbed by about 36 percent in the patients, and 27 percent in the volunteers. It also delayed the peak by more than half an hour.",
+      "grafik": {
+        "baslik": "Less medicine absorbed with coffee",
+        "alt": "Total absorbed over 4 hours, coffee compared with water",
+        "cubuklar": [
+          {"etiket": "Patients", "deger": 36, "metin": "−36%"},
+          {"etiket": "Volunteers", "deger": 27, "metin": "−27%"}
+        ],
+        "kaynak": "Benvenga et al., Thyroid 2008 · 6 patients and 9 volunteers"
+      }
+    },
+    {
+      "id": 13,
+      "metin": "Here is the useful part. When coffee waited one hour, the results looked similar to taking the pill with water alone.",
+      "gorsel": "a clear glass of water in front, a blue ceramic coffee mug waiting behind it beside an antique hourglass",
+      "baslik": {"satirlar": ["ONE HOUR", "LATER"], "not": "similar to water"}
+    },
+    {
+      "id": 14,
+      "metin": "This was a tiny study of single doses, using tablets. It tested a one hour wait, not thirty minutes. So it cannot tell us that half an hour is enough for coffee. The patients were also people already having trouble, so others may react differently.",
+      "gorsel": "a magnifying glass lying over an open notebook with blank pages next to a small espresso cup",
+      "baslik": {"satirlar": ["SMALL STUDY"]}
+    },
+    {
+      "id": 15,
+      "metin": "Some newer forms, such as liquids and soft gel capsules, seemed less bothered by coffee in small studies. Please don't switch forms on your own. That is a conversation for your prescriber.",
+      "gorsel": "a small amber medicine bottle with a dropper, two clear soft gel capsules and a blue coffee mug",
+      "etiket": "Wiesner et al. · Pharmaceuticals · 2021"
+    },
+    {
+      "id": 16,
+      "tip": "kart",
+      "bolum": "Breakfast or bedtime?",
+      "metin": "Now, breakfast. Do you really need to sit there hungry, and is there another time of day that works?",
+      "kart": {"ust": "THE TIMING QUESTION", "baslik": "Breakfast or bedtime?", "alt": "What the trials found"}
+    },
+    {
+      "id": 17,
+      "metin": "The official label says to take it on an empty stomach, 30 to 60 minutes before breakfast. American Thyroid Association guidelines suggest a steady routine, either 60 minutes before breakfast or at bedtime.",
+      "gorsel": "a small white pill and a glass of water on a bedside table, an antique clock with a blank face and morning sun",
+      "etiket": "DailyMed label · American Thyroid Association",
+      "baslik": {"satirlar": ["BEFORE", "BREAKFAST"], "vurgu": "30–60", "not": "minutes"}
+    },
+    {
+      "id": 18,
+      "metin": "Researchers at Georgetown University tested this directly. Sixty five adults with hypothyroidism or a history of thyroid cancer each tried three schedules, for eight weeks apiece.",
+      "gorsel": "three small ceramic saucers in a row, each with one white pill, beside a breakfast plate, a clock and a crescent moon",
+      "etiket": "Bach-Huynh et al. · JCEM · 2009"
+    },
+    {
+      "id": 19,
+      "tip": "grafik",
+      "metin": "Average TSH was about 1.1 when the pill was taken fasting before breakfast. It was about 2.2 at bedtime, and about 2.9 when taken with breakfast.",
+      "grafik": {
+        "baslik": "Average TSH by schedule",
+        "alt": "Lower usually means more hormone got in",
+        "cubuklar": [
+          {"etiket": "Fasting", "deger": 1.06, "metin": "1.06"},
+          {"etiket": "Bedtime", "deger": 2.19, "metin": "2.19"},
+          {"etiket": "With food", "deger": 2.93, "metin": "2.93"}
+        ],
+        "kaynak": "Bach-Huynh et al., JCEM 2009 · 65 adults aged 18 to 75"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "The results also swung more from person to person when the pill was not taken fasting. So fasting gave the most predictable numbers in this trial. TSH is a lab number, though, and the trial did not measure quality of life.",
+      "gorsel": "a calm still pond reflecting a morning sky beside a breakfast tray with a glass of water and one white pill"
+    },
+    {
+      "id": 21,
+      "metin": "A later trial, with 42 patients, also found higher TSH with breakfast than while fasting. The authors said breakfast could still be an option for people who struggle to wait, with closer checkups.",
+      "gorsel": "a simple breakfast of bread rolls, fruit and a cup of coffee with milk, a small white pill beside the plate",
+      "etiket": "Perez et al. · Thyroid · 2013",
+      "baslik": {"satirlar": ["WITH FOOD"], "not": "may need closer follow-up"}
+    },
+    {
+      "id": 22,
+      "metin": "Bedtime has its own evidence. In a Dutch trial of 90 patients, taking the pill at bedtime lowered TSH more than taking it in the morning.",
+      "gorsel": "a bedside table at night with a small white pill, a glass of water, a small lamp and a crescent moon in the window",
+      "etiket": "Bolk et al. · Arch Intern Med · 2010",
+      "baslik": {"satirlar": ["AT BEDTIME"], "not": "a Dutch crossover trial"}
+    },
+    {
+      "id": 23,
+      "metin": "But the same trial found no clear change in quality of life or symptoms. And it points the opposite way from the Georgetown results. The trials simply don't agree on which time is best. Either way, a schedule you can keep every day may matter most.",
+      "gorsel": "two identical glasses of water, one under a rising sun and one under a crescent moon, a small white pill beside each",
+      "baslik": {"satirlar": ["MIXED", "RESULTS"]}
+    },
+    {
+      "id": 24,
+      "metin": "Bedtime usually means at least three hours after your evening meal. If you snack late, or take calcium at night, it may not suit you.",
+      "gorsel": "an empty dinner plate with cutlery set aside, an antique clock with a blank face and a crescent moon",
+      "baslik": {"satirlar": ["3 HOURS", "AFTER DINNER"]}
+    },
+    {
+      "id": 25,
+      "tip": "kart",
+      "bolum": "Calcium, iron and other blockers",
+      "metin": "Coffee gets the attention, but some pills may matter just as much. Let's look at calcium and iron.",
+      "kart": {"ust": "HIDDEN BLOCKERS", "baslik": "Calcium, iron and more", "alt": "Pills that compete with your pill"}
+    },
+    {
+      "id": 26,
+      "metin": "In one study, 20 people on a steady thyroid dose added calcium carbonate, 1,200 milligrams of calcium a day, taken together with their pill, for three months. They ranged from 27 to 78 years old, and there was no separate comparison group.",
+      "gorsel": "a bottle of chalky white calcium tablets spilled beside a small round white pill and a glass of water",
+      "etiket": "Singh et al. · JAMA · 2000"
+    },
+    {
+      "id": 27,
+      "metin": "Average TSH rose from 1.6 to 2.7, and one in five went above the normal range. After the calcium stopped, it fell back to 1.4. Their free thyroid hormone level dipped during the calcium months too.",
+      "gorsel": "a gently rising and falling hill landscape with a winding golden river, calm and simple engraving style",
+      "baslik": {"satirlar": ["TSH ROSE"], "vurgu": "1.6→2.7", "not": "with calcium carbonate"}
+    },
+    {
+      "id": 28,
+      "metin": "Switching the type of calcium may not solve it. In eight healthy adults, carbonate, citrate and acetate each lowered absorption by about 20 to 25 percent.",
+      "gorsel": "three small glass dishes holding different white calcium tablets, a small white thyroid pill in front",
+      "etiket": "Zamfirescu and Carlson · Thyroid · 2011",
+      "baslik": {"satirlar": ["ALL 3 FORMS"], "vurgu": "20–25%", "not": "less absorbed"}
+    },
+    {
+      "id": 29,
+      "metin": "Iron can do something similar. In a study of 14 patients, taking an iron sulfate tablet with the thyroid pill for 12 weeks raised average TSH from 1.6 to 5.4. There was no comparison group here either.",
+      "gorsel": "a few dark red iron tablets on a saucer beside a small white pill and an antique apothecary bottle",
+      "etiket": "Campbell et al. · Ann Intern Med · 1992",
+      "baslik": {"satirlar": ["IRON"], "vurgu": "1.6→5.4", "not": "average TSH"}
+    },
+    {
+      "id": 30,
+      "metin": "Nine of those patients also felt more symptoms of low thyroid. The likely reason is that iron binds to the hormone and forms a compound that is hard to absorb.",
+      "gorsel": "a textbook engraving of small metal spheres clinging to a larger molecule drawn as linked hexagon rings"
+    },
+    {
+      "id": 31,
+      "metin": "So the official advice is to keep levothyroxine at least 4 hours apart from iron and calcium, including calcium antacids such as Tums. Check your multivitamin too, since many contain these minerals.",
+      "gorsel": "a morning pill and a midday multivitamin tablet separated by an antique clock with a blank face",
+      "etiket": "DailyMed label · MedlinePlus",
+      "baslik": {"satirlar": ["KEEP APART"], "vurgu": "4 HOURS", "not": "calcium and iron"}
+    },
+    {
+      "id": 32,
+      "metin": "Stomach acid matters as well. The pill seems to need an acidic stomach to be absorbed well. That is where common heartburn medicines come in.",
+      "gorsel": "a textbook engraving of the stomach with small bubbles inside, a small white pill above it",
+      "baslik": {"satirlar": ["STOMACH ACID"]}
+    },
+    {
+      "id": 33,
+      "metin": "In a small part of an Italian study, all ten patients taking omeprazole saw their TSH rise. Raising their thyroid dose by about 37 percent reversed it. Omeprazole is also sold without a prescription, so it's easy to forget to mention it.",
+      "gorsel": "a small pharmacy bottle of capsules beside a white pill and a glass of water on a counter",
+      "etiket": "Centanni et al. · N Engl J Med · 2006",
+      "baslik": {"satirlar": ["OMEPRAZOLE"], "not": "a study of 10 patients"}
+    },
+    {
+      "id": 34,
+      "metin": "The label also lists antacids and sucralfate. For acid reducers, it advises monitoring rather than a simple gap. Don't stop a heartburn medicine on your own. Tell your doctor you take it, so your levels can be checked.",
+      "gorsel": "a doctor's desk with a stethoscope, a closed notebook and two small medicine bottles"
+    },
+    {
+      "id": 35,
+      "metin": "Food can get in the way too. The label names soybean flour, walnuts and dietary fiber. Grapefruit juice may also delay and reduce absorption.",
+      "gorsel": "a rustic table with soybeans, walnuts, a bowl of bran flakes and a halved grapefruit",
+      "etiket": "DailyMed · Synthroid prescribing information"
+    },
+    {
+      "id": 36,
+      "metin": "In a small 1996 report, some patients who needed unusually high doses needed less after they stopped their fiber supplements. Wheat bran also bound the medicine in lab tests. Fiber is still good for you, so the goal is a steady amount, not none.",
+      "gorsel": "a jar of wheat bran and a wooden spoon beside sheaves of wheat and a small white pill",
+      "etiket": "Liel et al. · JCEM · 1996"
+    },
+    {
+      "id": 37,
+      "metin": "Milk counts as well. In ten healthy adults, a 12 ounce glass of 2 percent milk taken with the medicine lowered absorption by about 8 percent. A smaller effect, but still real.",
+      "gorsel": "a tall glass of milk next to a small white pill and a glass pitcher of milk",
+      "etiket": "Wiesner et al. · Pharmaceuticals · 2021"
+    },
+    {
+      "id": 38,
+      "tip": "kart",
+      "bolum": "The honest part",
+      "metin": "Before you rearrange your whole morning, here is what this evidence can and cannot tell you.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "How sure are we?", "alt": "Small studies and lab numbers"}
+    },
+    {
+      "id": 39,
+      "metin": "Many of these studies had only a handful of people. Several were not blinded or had no comparison group. And most did not focus on adults over 60.",
+      "gorsel": "a few thin research journals with blank covers beside a pair of reading glasses and a blue coffee mug",
+      "baslik": {"satirlar": ["SMALL", "STUDIES"]}
+    },
+    {
+      "id": 40,
+      "metin": "They also mostly measured blood levels, not how people felt over years. A review from 2021 called the evidence limited, while finding that these items can lower absorption.",
+      "gorsel": "an open notebook with blank pages, a fountain pen and a magnifying glass on a quiet desk",
+      "etiket": "Wiesner et al. · Pharmaceuticals · 2021"
+    },
+    {
+      "id": 41,
+      "metin": "Still, small changes can matter with this medicine, especially for older adults. Too little leaves you undertreated. Too much can trigger an irregular heartbeat called atrial fibrillation.",
+      "gorsel": "a balance scale holding small white pills on each pan beside a simple red heart symbol",
+      "etiket": "DailyMed · Synthroid prescribing information",
+      "baslik": {"satirlar": ["BALANCE", "MATTERS"]}
+    },
+    {
+      "id": 42,
+      "metin": "That is why the most important word here is consistent. If you take it the same way every day, your doctor can set a dose that fits your real routine.",
+      "gorsel": "a weekly pill organizer with seven open compartments, a glass of water and a blue coffee mug in the morning light",
+      "etiket": "American Thyroid Association",
+      "baslik": {"satirlar": ["BE", "CONSISTENT"]}
+    },
+    {
+      "id": 43,
+      "metin": "If you have been taking it with coffee for years and suddenly wait an hour, you may absorb more than before. So tell your doctor before you change anything. A blood test some weeks later can show whether your dose still fits.",
+      "gorsel": "a telephone on a kitchen counter beside a small white pill bottle and a blue coffee mug"
+    },
+    {
+      "id": 44,
+      "tip": "kart",
+      "bolum": "Your daily plan",
+      "metin": "Here is a simple way to put it together. Think of it as five steps.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "A simple timing plan", "alt": "Five steps"}
+    },
+    {
+      "id": 45,
+      "metin": "One. Take the pill with plain water on an empty stomach when you wake up. Keeping it by your bed, away from moisture and out of reach of children, can help you remember.",
+      "gorsel": "a glass of water and a small white pill on a bedside table as morning light comes through a curtain",
+      "baslik": {"satirlar": ["PLAIN WATER"]}
+    },
+    {
+      "id": 46,
+      "metin": "Two. Wait before breakfast and coffee. The label allows 30 to 60 minutes. Closer to 60 is a sensible choice for coffee, since that is the gap the coffee study tested.",
+      "gorsel": "a blue coffee mug and a bowl of oatmeal waiting beside an antique alarm clock with a blank face",
+      "baslik": {"satirlar": ["THEN WAIT"], "vurgu": "60 MIN", "not": "for coffee"}
+    },
+    {
+      "id": 47,
+      "metin": "Three. Move calcium, iron and multivitamins with minerals to at least 4 hours away. Lunch or dinner often works well. For example, your pill at seven in the morning, and calcium with lunch.",
+      "gorsel": "a lunch plate with salad and a sandwich, two different supplement tablets beside it",
+      "baslik": {"satirlar": ["LATER IN", "THE DAY"]}
+    },
+    {
+      "id": 48,
+      "metin": "Four. Keep your breakfast habits fairly steady, especially fiber, soy and walnuts. You don't need to give them up.",
+      "gorsel": "a bowl of oatmeal topped with walnuts and berries next to a small jug of soy milk",
+      "baslik": {"satirlar": ["KEEP IT", "STEADY"]}
+    },
+    {
+      "id": 49,
+      "metin": "Five. Ask your pharmacist to look over every medicine and supplement you take, including heartburn remedies. They can spot conflicts and help you plan the day.",
+      "gorsel": "a pharmacy counter with several small medicine bottles, a mortar and pestle and a closed notebook",
+      "baslik": {"satirlar": ["ASK YOUR", "PHARMACIST"]}
+    },
+    {
+      "id": 50,
+      "metin": "If mornings are just too hard, ask about bedtime dosing. It can work for some people, as long as it is done the same way every night. In the Dutch trial, each bedtime schedule lasted three months.",
+      "gorsel": "a bedside table with a small lamp, a closed book, a glass of water and one white pill under a crescent moon"
+    },
+    {
+      "id": 51,
+      "metin": "After a change in timing, dose or pill maker, your doctor may want to recheck TSH. After a dose change, that is usually in six to eight weeks. Try to stay with the same pill maker, and tell your doctor if your pharmacy switches it.",
+      "gorsel": "a wall calendar with blank squares beside a small rack of capped sample tubes",
+      "etiket": "DailyMed · Synthroid prescribing information",
+      "baslik": {"satirlar": ["RECHECK"], "vurgu": "6–8", "not": "weeks after a dose change"}
+    },
+    {
+      "id": 52,
+      "metin": "And one extra tip. High dose biotin, often sold for hair and nails, can distort thyroid test results. The label advises stopping it at least two days before the test, so tell your doctor you take it.",
+      "gorsel": "a small bottle of supplement capsules beside a comb, a hand mirror and a capped sample tube",
+      "baslik": {"satirlar": ["BIOTIN"], "not": "can skew thyroid tests"}
+    },
+    {
+      "id": 53,
+      "tip": "kart",
+      "bolum": "Recap",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Water, wait, stay steady", "alt": "Calcium and iron four hours apart"}
+    },
+    {
+      "id": 54,
+      "metin": "Coffee taken with the pill lowered absorption in a small study, while coffee an hour later looked much like water. The usual advice is 30 to 60 minutes before breakfast.",
+      "gorsel": "a glass of water in front and a blue coffee mug behind it, an antique hourglass between them"
+    },
+    {
+      "id": 55,
+      "metin": "Keep calcium and iron at least four hours away. Mention heartburn medicines, fiber supplements and new pills to your doctor or pharmacist.",
+      "gorsel": "a morning white pill and an evening supplement tablet on two saucers under a sun and a crescent moon"
+    },
+    {
+      "id": 56,
+      "metin": "Above all, take it the same way every day, and never change or stop your dose on your own.",
+      "gorsel": "a weekly pill organizer beside a glass of water and a blue coffee mug on a sunny windowsill"
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
