@@ -1,4 +1,8 @@
 [
-  {"sahne": 2, "klip": "02.mp4", "hiz": 1.0, "arasiz": true},
-  {"sahne": 3, "klip": "03.mp4", "hiz": 1.0, "arasiz": true}
+  {"sahne": 2, "klip": "02.mp4", "hiz": 0.75, "arasiz": true},
+  {"sahne": 3, "klip": "03.mp4", "hiz": 0.72, "arasiz": true},
+  {"sahne": 23, "gorsel": "23.jpg"},
+  {"sahne": 42, "gorsel": "42.jpg"},
+  {"sahne": 46, "gorsel": "46.jpg"},
+  {"sahne": 56, "gorsel": "56.jpg"}
 ]

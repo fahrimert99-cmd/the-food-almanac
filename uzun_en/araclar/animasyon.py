@@ -6,7 +6,10 @@ tam çözünürlüklü karelerine çevirir. Klasörü olmayan projelerde hiçbir
 animasyon/ayar.json: [{"sahne": 1, "klip": "01.mp4", "hiz": 0.48, "arasiz": false, "bolge": [[x0, y0, x1, y1]]}]
 - hiz: 1 doğal hız, 0.5 yarı hız (ara kareler üretilir). Klip sahneden kısaysa son karede durur.
 - arasiz: ara kare üretilmez (ince ayrıntılı kliplerde ara kare leke bırakıyor) ve hareket maskesi genişler.
+- gorsel: (isteğe bağlı) bu sahnede sürümdeki NN.jpg yerine animasyon/ klasöründeki bu çizim kullanılır; "klip" yoksa sahne
+  hareketsiz kalır, yalnızca çizimi değişir (1920x1080 JPG).
 - bolge: hareket yalnızca bu kutularda (1920x1080 piksel, yumuşak kenar); gerisi orijinal çizim kalır.
+Klibin ilk karesi her zaman sabit çizimin kendisi olmalı (hareket ona göre ölçülür); bozuk kareler klipten çıkarılır.
 Duran yerlerde orijinal keskin çizim korunur, yalnızca gerçekten hareket eden yerler klipten alınır.
 """
 import json, multiprocessing, os, shutil, subprocess, sys
@@ -115,7 +118,13 @@ def uret(slug, sahneler, gecis, gorsel_dir, public):
     cikti, bul = {}, {s["id"]: s for s in sahneler}
     for a in O.json_oku(os.path.join(klasor, "ayar.json"), []) or []:
         s = bul.get(a["sahne"])
-        gorsel, klip = os.path.join(gorsel_dir, f"{a['sahne']:02d}.jpg"), os.path.join(klasor, a["klip"])
+        gorsel = os.path.join(klasor, a["gorsel"]) if a.get("gorsel") else os.path.join(gorsel_dir, f"{a['sahne']:02d}.jpg")
+        if a.get("gorsel") and os.path.exists(gorsel):              # düzeltilmiş çizim, klip olmasa da kullanılır
+            shutil.copyfile(gorsel, os.path.join(public, "img", "tam", f"{a['sahne']:02d}.jpg"))
+        if not a.get("klip"):
+            O.log(f"✓ animasyon: sahne {a['sahne']} düzeltilmiş çizimle (hareketsiz)")
+            continue
+        klip = os.path.join(klasor, a["klip"])
         if not s or not os.path.exists(gorsel) or not os.path.exists(klip):
             O.log(f"! animasyon: sahne {a['sahne']} atlandı (sahne, görsel ya da klip yok) — sabit görsel kullanılır")
             continue

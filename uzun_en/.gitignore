@@ -18,3 +18,4 @@ calisma/
 !projeler/*/tohum/ses/*
 # Canlandırılmış açılış klipleri (küçük; render bunları karelere çevirir)
 !projeler/*/animasyon/*.mp4
+!projeler/*/animasyon/*.jpg
