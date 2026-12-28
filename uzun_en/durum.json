@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "air-fryer-acrylamide",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -449,6 +449,12 @@
       "slot": "2027-04-09T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-28T17:40:04Z",
+      "sahne_deneme": 0
+    },
+    "air-fryer-acrylamide": {
+      "slot": "2027-04-12T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-28T18:23:36Z",
       "sahne_deneme": 0
     }
   }
