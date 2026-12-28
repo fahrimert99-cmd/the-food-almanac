@@ -29,5 +29,6 @@ export type KapakVeri = {
 };
 export const TAM = veri as unknown as {
   fps: number; toplam: number; gecis: number; slug: string; sahneler: SahneTam[]; altyazi: Parca[]; kapak: KapakVeri;
+  animasyon?: Record<string, { bas: number; n: number }>;   // araclar/animasyon.py
 };
 export const sahneBul = (id: number) => TAM.sahneler.find((s) => s.id === id)!;
