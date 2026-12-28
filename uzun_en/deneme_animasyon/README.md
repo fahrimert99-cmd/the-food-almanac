@@ -12,3 +12,6 @@
 - 26 Aralık 2026 ayarları (kolajen): `kareler.py a01 k/s1.mp4 g/01.jpg 10.44 0.48 bolge=0,0,985,640`, `a02 k/s2b.mp4 g/02.jpg 5.08 1.0 arasiz`,
   `a03 k/s3b.mp4 g/03.jpg 3.85 1.0 arasiz bolge=0,690,1920,1080`. Etiketler sabit durduğu için nesne az hareket etmeli.
 - `ortak.patch` + `render.sh CIKTI SON_KARE "1:klasor 2:klasor"`: canlı sahneleri gerçek videonun (etiket, altyazı, ses) içine koyar.
+- `colab/`: aynı işin kullanıcının Colab Pro hesabındaki A100 sürümü (kullanıcı onayladı, 28 Aralık 2026; aylık işlem biriminden harcar, saatte ~12).
+  Sıra: `kur.py` (paketler, model indirme) → `cizim.py` (FLUX.2 klein, `cizim.json`) → `wan.py` (`canlandir(...)`). `aktar.py` dosya indirir/yükler.
+  Kullanıcının kendi Colab makinelerine ve oturumlarına dokunma; yalnızca kendi açtığını kapat.
