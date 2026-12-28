@@ -282,7 +282,7 @@ def main():
         v.pop("gorsel_ilk", None)
         v.pop("gorsel_yedek", None)
         if asama in BITTI and d.get("aktif") == slug:
-            d["aktif"] = None
+            d["aktif"] = d.pop("sonraki", None)      # araya giren video bitti: yarım kalan proje sürer (yukle.degistir_istegi)
         if asama == "iptal":
             d["aktif"] = None
         O.durum_yaz(d)

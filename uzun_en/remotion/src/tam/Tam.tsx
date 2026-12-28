@@ -2,6 +2,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, staticFile, useCurrentFrame } from "remotion";
 import "../fontlar";
+import { AnimasyonCtx } from "../ortak";
 import { RENK, kis } from "../zaman";
 import { UstKatman } from "./Katmanlar";
 import { KAYIT } from "./kayit";
@@ -14,6 +15,7 @@ export const Tam: React.FC = () => {
   const S = TAM.sahneler;
   const son = S[S.length - 1].bas + S[S.length - 1].sure;
   return (
+    <AnimasyonCtx.Provider value={TAM.animasyon ?? {}}>
     <AbsoluteFill style={{ backgroundColor: RENK.kagit }}>
       {S.map((s, i) => {
         const yerel = t - s.bas;
@@ -31,5 +33,6 @@ export const Tam: React.FC = () => {
       <AbsoluteFill style={{ backgroundColor: RENK.kagit, opacity: kis((t - son + 0.2) / 0.8) }} />
       <Audio src={staticFile("tam_karisim.wav")} />
     </AbsoluteFill>
+    </AnimasyonCtx.Provider>
   );
 };

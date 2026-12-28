@@ -16,3 +16,5 @@ projeler/*/.indirilen.json
 calisma/
 !projeler/*/tohum/images/*.jpg
 !projeler/*/tohum/ses/*
+# Canlandırılmış açılış klipleri (küçük; render bunları karelere çevirir)
+!projeler/*/animasyon/*.mp4

@@ -1,6 +1,6 @@
 // Ortak parçalar: kamera (Ken Burns), çizilen kesikli etiket çizgileri, kinetik başlıklar, altyazı.
 import React from "react";
-import { AbsoluteFill, Img, staticFile } from "remotion";
+import { AbsoluteFill, Img, staticFile, useCurrentFrame } from "remotion";
 import { ANTON, INTER } from "./fontlar";
 import marka from "./marka.gen.json";
 import { Parca, RENK, eout, ilerle, pop, sol } from "./zaman";
@@ -19,9 +19,17 @@ export const pencereSinirla = ([x, y, w]: Pencere): Pencere => {
   return [Math.min(Math.max(0, x), 1920 - g), Math.min(Math.max(0, y), 1080 - (g * 9) / 16), g];
 };
 
+/** Canlandırılmış sahneler (araclar/animasyon.py): görsel -> başlangıç karesi ve kare sayısı. Yalnızca Tam.tsx doldurur. */
+export type Animasyon = Record<string, { bas: number; n: number }>;
+export const AnimasyonCtx = React.createContext<Animasyon>({});
+
 export const Kamera: React.FC<{
   gorsel: string; pencere: Pencere; children?: React.ReactNode; filtre?: string; sinirla?: boolean;
 }> = ({ gorsel, pencere, children, filtre, sinirla = true }) => {
+  const an = React.useContext(AnimasyonCtx)[gorsel];
+  const kare = useCurrentFrame() - (an?.bas ?? 0);
+  const canli = an && kare >= -2 && kare <= an.n + 2;        // aynı görseli kullanan başka sahneler sabit kalır
+  const dosya = canli ? `anim/${gorsel.slice(4)}/${String(Math.max(0, Math.min(an.n - 1, kare))).padStart(4, "0")}` : gorsel;
   const [x, y, w] = sinirla ? pencereSinirla(pencere) : pencere;
   const s = 1920 / w;
   return (
@@ -30,7 +38,7 @@ export const Kamera: React.FC<{
         position: "absolute", left: 0, top: 0, width: 1920, height: 1080,
         transformOrigin: "0 0", transform: `scale(${s}) translate(${-x}px, ${-y}px)`,
       }}>
-        <Img src={staticFile(`img/${gorsel}.jpg`)} style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: filtre }} />
+        <Img src={staticFile(`img/${dosya}.jpg`)} style={{ position: "absolute", left: 0, top: 0, width: 1920, height: 1080, filter: filtre }} />
         {children}
       </div>
     </AbsoluteFill>

@@ -423,6 +423,61 @@ def kisa_yenile_istegi(yt):
         O.json_yaz(cyol, c)
 
 
+def degistir_istegi(yt, simdi):
+    """calistir.json "degistir": ["slug"]: yayınlanmamış videoyu SİLMEDEN yenisiyle değiştirir (tek seferlik).
+    Eski video gizli kalır: yayın zamanı kaldırılır, başlığının başına OLD VERSION yazılır (aynı başlıklı yükleme koruması
+    yenisini engellemesin), oynatma listesinden çıkar. Kaydı eski_yayin.json olur; proje aynı slotla render aşamasına döner
+    ve aynı çalıştırmada yeniden render edilip yüklenir. O sırada yarım kalan proje "sonraki"ye yazılır, ardından sürer.
+    Yayın saatine 24 saatten az kalan ya da herkese açık videoya dokunulmaz. Hata olursa istek korunur."""
+    cyol = os.path.join(O.KOK, "calistir.json")
+    c = O.json_oku(cyol, {}) or {}
+    for slug in list(c.get("degistir") or []):
+        yol = os.path.join(O.proje_dir(slug), "yayin.json")
+        y = O.json_oku(yol, {}) or {}
+        if y.get("video_id") and y.get("slot"):
+            vid, slot = y["video_id"], dt.datetime.fromisoformat(y["slot"].replace("Z", "+00:00"))
+            it = yt.videos().list(part="status,snippet", id=vid).execute().get("items", [])
+            if slot - simdi < dt.timedelta(hours=24) or not it or it[0]["status"].get("privacyStatus") != "private":
+                O.log(f"! {slug}: {vid} değiştirilemez (yayına 24 saatten az var, kanalda yok ya da özel değil)")
+            else:
+                st = it[0]["status"]
+                govde = {k: st[k] for k in ("privacyStatus", "selfDeclaredMadeForKids", "embeddable", "license",
+                                            "publicStatsViewable", "containsSyntheticMedia") if k in st}
+                yt.videos().update(part="status", body={"id": vid, "status": govde}).execute()   # publishAt yok: zamanlama kalkar
+                st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+                if st.get("publishAt") or st.get("privacyStatus") != "private":
+                    return O.log(f"! {slug}: {vid} zamanlaması kaldırılamadı — istek korunur, sonraki çalıştırmada tekrar")
+                if not it[0]["snippet"]["title"].startswith("OLD VERSION"):
+                    baslik_guncelle(yt, vid, f"OLD VERSION - {it[0]['snippet']['title']}")
+                listeden_cikar(yt, vid)
+                O.json_yaz(os.path.join(O.proje_dir(slug), "eski_yayin.json"), y)
+                os.remove(yol)
+                d = O.durum()
+                aktif = d.get("aktif")
+                if aktif and aktif != slug:
+                    d["sonraki"] = aktif
+                d["videolar"].setdefault(slug, {}).update(asama="render", slot=y["slot"])
+                d["aktif"] = slug
+                O.durum_yaz(d)
+                O.log(f"• {slug}: {vid} gizlide kaldı (zamanlaması kaldırıldı), yeni sürüm render edilip yüklenecek (slot {y['slot']})")
+        c["degistir"] = [s_ for s_ in c["degistir"] if s_ != slug]
+        if not c["degistir"]:
+            c.pop("degistir")
+        O.json_yaz(cyol, c)
+
+
+def listeden_cikar(yt, vid):
+    """Videoyu kanalın oynatma listesinden çıkarır (gizli video izleyiciye "kullanılamıyor" diye görünmesin)."""
+    import youtube_api as YY
+    m = O.marka()
+    try:
+        pid = YY._oynatma_listesi_bul_veya_olustur(yt, m["oynatma_listesi"], m.get("oynatma_listesi_aciklama", ""))
+        for o in yt.playlistItems().list(part="id", playlistId=pid, videoId=vid).execute().get("items", []):
+            yt.playlistItems().delete(id=o["id"]).execute()
+    except Exception as e:
+        O.log(f"! {vid} oynatma listesinden çıkarılamadı: {str(e)[:120]}")
+
+
 def yenile_istegi(yt, adaylar):
     """calistir.json'daki "yenile": ["slug"] isteği: henüz yayınlanmamış (private, slotu gelmemiş) videoyu YouTube'dan
     siler. Ardından tamamla() onu 'silinmiş' görüp aynı çalıştırmada yeniden render ettirir ve yükletir.
@@ -551,6 +606,11 @@ def tamamla():
         kisa_takvim_istegi(build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False))
     m = O.marka()
     simdi = dt_.datetime.now(dt_.timezone.utc)
+    if (O.json_oku(os.path.join(O.KOK, "calistir.json"), {}) or {}).get("degistir"):
+        try:
+            degistir_istegi(build("youtube", "v3", credentials=YY._kimlik(), cache_discovery=False), simdi)
+        except Exception as e:
+            O.log(f"! değiştirme yarıda kaldı ({str(e)[:160]}) — istek korunur, sonraki çalıştırmada tekrar")
     adaylar = []
     for slug in O.durum()["videolar"]:
         yol = os.path.join(O.proje_dir(slug), "yayin.json")
@@ -855,7 +915,9 @@ def uzun_yukle(slug, slot_str, kuru=False):
     yayin = {"video_id": vid, "url": f"https://youtu.be/{vid}", "slot": slot_str if zamanli else None,
              "baslik": meta["baslik"], "yuklenme": simdi.strftime("%Y-%m-%dT%H:%M:%SZ")}
     O.json_yaz(yayin_yol, yayin)
-    kapak = os.path.join(cikti, "kapak_yt.jpg")
+    kapak = os.path.join(pdir, "kapak_yt.jpg")            # repoya elle konan kapak önceliklidir (tamamla ile aynı kural)
+    if not os.path.exists(kapak):
+        kapak = os.path.join(cikti, "kapak_yt.jpg")
     if os.path.exists(kapak):
         if YY._kapak_bas(yt, vid, kapak, deneme=2):
             O.log("✓ kapak")

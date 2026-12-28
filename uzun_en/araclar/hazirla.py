@@ -16,6 +16,7 @@ import argparse, glob, json, os, re, shutil, subprocess, sys, tempfile
 import numpy as np
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import animasyon  # noqa: E402
 import ortak as O  # noqa: E402
 from hizalama import harita_dp  # noqa: E402
 from ortak import TASLAK, taslak_mi  # noqa: E402,F401  (eski içe aktarımlar için)
@@ -364,6 +365,10 @@ def main():
                     kapak_kesik(os.path.join(gdir, ad), os.path.join(pub, "img", "tam", "kapak_kesik.png"))
     for yol in font_yollari():
         shutil.copyfile(yol, os.path.join(pub, "fonts", os.path.basename(yol)))
+    # Canlandırılmış sahneler (projeler/SLUG/animasyon/): yalnızca tam render'da; sahne tasarımı sabit görselle yapılır
+    if not a.sessiz:
+        veri["animasyon"] = animasyon.uret(slug, sahneler, GECIS, gdir, pub)
+        O.json_yaz(os.path.join(src, "tam", "tam.gen.json"), veri)
 
     if not a.sessiz:
         ses_dir = os.path.join(pdir, "ses")
