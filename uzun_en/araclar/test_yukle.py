@@ -22,7 +22,8 @@ class Istek:
 
 class SahteYT:
     """videos().list/update; delete yok: çağrılırsa test AttributeError ile düşer."""
-    def __init__(self, durum="private", zaman_kalkar=True):
+    def __init__(self, durum="private", zaman_kalkar=True, gec=0):
+        self.gec, self.eski = gec, None      # gec: güncellemeden sonra kaç okumada eski durum görünür
         self.v = {"status": {"privacyStatus": durum, "publishAt": SLOT, "embeddable": True},
                   "snippet": {"title": "Creatine?", "description": "d", "categoryId": "27"}}
         self.zaman_kalkar, self.guncelleme = zaman_kalkar, []
@@ -31,12 +32,15 @@ class SahteYT:
         return self
 
     def list(self, part, id):
+        if self.eski and self.gec > 0:
+            self.gec -= 1
+            return Istek({"items": [{**self.v, "status": self.eski}]})
         return Istek({"items": [json.loads(json.dumps(self.v))]})
 
     def update(self, part, body):
         self.guncelleme.append(part)
         if part == "status":
-            eski = self.v["status"].get("publishAt")
+            eski, self.eski = self.v["status"].get("publishAt"), dict(self.v["status"])
             self.v["status"] = dict(body["status"])
             if not self.zaman_kalkar:
                 self.v["status"]["publishAt"] = eski
@@ -55,7 +59,7 @@ class Degistir(unittest.TestCase):
                                                        "tiroid": {"slot": "2027-04-07T14:00:00Z", "asama": "varlik"}}}
         for y in (patch.object(O, "KOK", self.kok), patch.object(O, "proje_dir", lambda s: os.path.join(self.kok, "projeler", s)),
                   patch.object(O, "durum", lambda: self.durum), patch.object(O, "durum_yaz", lambda d: None),
-                  patch.object(yukle, "listeden_cikar", lambda yt, vid: None)):
+                  patch.object(yukle, "listeden_cikar", lambda yt, vid: None), patch.object(yukle.time, "sleep", lambda sn: None)):
             y.start()
             self.addCleanup(y.stop)
 
@@ -84,6 +88,12 @@ class Degistir(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(self.pdir, "yayin.json")))
         self.assertEqual(self.durum["aktif"], "tiroid")
         self.assertEqual(self.istek(), ["kreatin"])
+
+    def test_youtube_gec_gosterirse_beklenir(self):
+        yt = SahteYT(gec=3)
+        yukle.degistir_istegi(yt, SIMDI)
+        self.assertEqual(self.durum["aktif"], "kreatin")
+        self.assertIsNone(self.istek())
 
     def test_yayindaki_ya_da_saati_yakin_videoya_dokunulmaz(self):
         for yt, simdi in ((SahteYT("public"), SIMDI), (SahteYT(), dt.datetime(2027, 1, 5, 3, 0, tzinfo=dt.timezone.utc))):
