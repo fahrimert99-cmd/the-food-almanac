@@ -1,5 +1,5 @@
 {
-  "aktif": "thyroid-pill-coffee-breakfast",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -441,7 +441,7 @@
     },
     "thyroid-pill-coffee-breakfast": {
       "slot": "2027-04-07T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-28T01:18:25Z",
       "sahne_deneme": 0
     }
