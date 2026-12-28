@@ -77,8 +77,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   6–7 klip (görsel hakkıyla aynı 5 dk), bir açılış 3 klip. 5 klipten 2'si yeniden üretildi (takvimde uydurma yazı, fazla salınım): çıktı kontrolü şart, boş kâğıt/takvim olan
   sahnede "yazı yok" yetmez, bölge sınırla. Araçlar: `uzun_en/deneme_animasyon/`.
   **Kreatin denemesi (28 Aralık, kullanıcı "Kreatini canlandır" dedi):** klipler `projeler/creatine-after-60/animasyon/` (3 sahne, hepsi hazır; 1, 6, 34 ve 40. sahnenin çizimi de yenilendi, 28 Aralık'ta kullanıcının Colab L4 makinesinde). Kullanıcı: "3 sahne yeter ama görsel hata olmasın": klibin BÜTÜN karelerine bak, bozukları kes, hatalı sabit çizimi de değiştir;
-  sonra `calistir.json` → `"degistir": ["creatine-after-60"]` ile eski video silinmeden (gizli kalır) yenisi 5 Ocak'a yüklenir. Ölçüm: yayından ~10 gün sonra ilk 30 sn'de kalan oranı.
-  **Colab (Pro, kullanıcı onayladı):** L4'te klip başına ~4 dk; kod ve sıra `deneme_animasyon/README.md`. A100 28 Aralık'ta hiç açılmadı. Makinede kullanıcının başka işi varsa durdurmadan önce sor.
+  **28 Aralık'ta yüklendi** (`b_mv9Beh5f0`, 5 Ocak 17:00 TR; eskisi `gFY_2FbzysE` gizli, `calistir.json` → `"degistir"` ile silinmeden değişti). Ölçüm: yayından ~10 gün sonra ilk 30 sn'de kalan oranı.
+  **Colab (Pro, kullanıcı onayladı):** L4'te klip başına ~4 dk; kod ve sıra `deneme_animasyon/README.md`. A100 28 Aralık'ta hiç açılmadı. Makinede kullanıcının başka işi varsa durdurmadan önce sor. Makine haber vermeden kapanabiliyor (28 Aralık'ta Yediyi Unutma 43/55 klipte böyle kayboldu): uzun işte her adımın çıktısını hemen indir.
   İstek sırasında bağlantıyı kesme (hak yine harcanır, klipler kaybolur). Real-ESRGAN gravür taramasını bozuyor, kullanma.
 - **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
   `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 14 makinede, görsel başına 17–30 dk, video başına 2–2,5 saat, kota ve kredi yok.
