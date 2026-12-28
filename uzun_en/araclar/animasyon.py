@@ -56,10 +56,15 @@ def _hazirla(gorsel, klip, ayar, hedef):
     F, fps = _klip_oku(klip, ara)
     h, w = F.shape[1:3]
     s = max(w / W, h / H)
-    ox, oy = (W * s - w) / 2, (H * s - h) / 2
+    # Klip 16'nın katı boyutta olduğu için görselin kenarından birkaç piksel dışarıda kalır: kenar uzatılır (yoksa kenara
+    # değen hareketli nesnenin altında orijinalden ince bir çizgi kalıyor)
+    pay = 8
+    F = np.pad(F, ((0, 0), (pay, pay), (pay, pay), (0, 0)), mode="edge")
+    ox, oy = (W * s - w) / 2 - pay, (H * s - h) / 2 - pay
+    h, w = F.shape[1:3]
     _is.update(F=F, geo=(s, ox, oy), ara=ara, adim=fps * float(ayar.get("hiz", 1)) / FPS, hedef=hedef)
     asil = np.asarray(Image.open(gorsel).convert("RGB").resize((W, H), Image.LANCZOS), np.float32)
-    x, y = np.arange(W) * s - ox, np.arange(H) * s - oy                    # klibin dışında kalan ince kenar: orijinal
+    x, y = np.arange(W) * s - ox, np.arange(H) * s - oy                    # klibin (ve payın) dışı: orijinal
     ic = np.clip(np.minimum(np.minimum(x, w - 1 - x)[None], np.minimum(y, h - 1 - y)[:, None]) / 6, 0, 1).astype(np.float32)
     ilk = _buyut(F[0])
     # Klibin genel renk kayması: yalnızca klibin içinden ölçülür (kenar dahil edilirse parlak hale kalıyor)
