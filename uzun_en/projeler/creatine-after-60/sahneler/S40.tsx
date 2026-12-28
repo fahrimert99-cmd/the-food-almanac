@@ -9,9 +9,9 @@ const S40: React.FC<SP> = ({ t, s }) => {
   return (
     <>
       <Kamera gorsel="tam/40" pencere={kameraYolu(t, s.sure, [0, 0, 1920], [60, 34, 1800])}>
-        <Etiket t={t} bas={K(1, "short")} bitis={cikis} capa={[1262, 700]} konum={[1665, 440]} metin="SHORT STUDIES" renk={RENK.altin} />
-        <Etiket t={t} bas={K(1, "without kidney disease")} bitis={cikis} capa={[610, 620]} konum={[260, 790]} metin="NO KIDNEY DISEASE" renk={RENK.yesil} boyut={26} />
-        <Etiket t={t} bas={K(2, "existing kidney problems")} capa={[640, 500]} konum={[265, 420]} metin="KIDNEY PROBLEMS" renk={RENK.mercan} boyut={27} />
+        <Etiket t={t} bas={K(1, "short")} bitis={cikis} capa={[1330, 330]} konum={[1000, 125]} metin="SHORT STUDIES" renk={RENK.altin} />
+        <Etiket t={t} bas={K(1, "without kidney disease")} bitis={cikis} capa={[560, 700]} konum={[275, 860]} metin="NO KIDNEY DISEASE" renk={RENK.yesil} boyut={26} />
+        <Etiket t={t} bas={K(2, "existing kidney problems")} capa={[610, 370]} konum={[330, 270]} metin="KIDNEY PROBLEMS" renk={RENK.mercan} boyut={27} />
       </Kamera>
       <Baslik t={t} bas={K(0, "reassuring")} bitis={c1(s)} metin="REASSURING," x={60} y={330} boyut={76} renk={RENK.koyuYesil} />
       <Baslik t={t} bas={K(0, "with a limit")} bitis={c1(s)} metin="WITH A LIMIT" x={60} y={424} boyut={76} renk={RENK.altin} />

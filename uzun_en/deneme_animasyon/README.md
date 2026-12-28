@@ -14,4 +14,7 @@
 - `ortak.patch` + `render.sh CIKTI SON_KARE "1:klasor 2:klasor"`: canlı sahneleri gerçek videonun (etiket, altyazı, ses) içine koyar.
 - `colab/`: aynı işin kullanıcının Colab Pro hesabındaki A100 sürümü (kullanıcı onayladı, 28 Aralık 2026; aylık işlem biriminden harcar, saatte ~12).
   Sıra: `kur.py` (paketler, model indirme) → `cizim.py` (FLUX.2 klein, `cizim.json`) → `wan.py` (`canlandir(...)`). `aktar.py` dosya indirir/yükler.
+  **L4 sürümü (28 Aralık 2026'da çalışan; A100 8 denemede açılmadı, makineyi kullanıcı Colab'dan elle açtı):** `cizim.py` aynen, sonra
+  `l4_hazirla.py 1` ve `2` (LoRA birleştirilir, 8 bit olarak diske yazılır; iki model birden 52 GB belleğe sığmıyor), sonra `l4_wan.py isler.json`.
+  Önce `pip install ftfy`; Colab'daki diffusers 0.43 ve peft 0.22 yetiyor. Makine adresi ağ iznine her seferinde eklenmeli.
   Kullanıcının kendi Colab makinelerine ve oturumlarına dokunma; yalnızca kendi açtığını kapat.
