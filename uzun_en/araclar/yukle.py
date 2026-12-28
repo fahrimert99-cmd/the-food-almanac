@@ -444,9 +444,14 @@ def degistir_istegi(yt, simdi):
                 govde = {k: st[k] for k in ("privacyStatus", "selfDeclaredMadeForKids", "embeddable", "license",
                                             "publicStatsViewable", "containsSyntheticMedia") if k in st}
                 yt.videos().update(part="status", body={"id": vid, "status": govde}).execute()   # publishAt yok: zamanlama kalkar
-                st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
-                if st.get("publishAt") or st.get("privacyStatus") != "private":
-                    return O.log(f"! {slug}: {vid} zamanlaması kaldırılamadı — istek korunur, sonraki çalıştırmada tekrar")
+                for deneme in range(7):          # YouTube değişikliği birkaç saniye geç gösterebiliyor
+                    time.sleep(10 if deneme else 0)
+                    st = yt.videos().list(part="status", id=vid).execute()["items"][0]["status"]
+                    if not st.get("publishAt") and st.get("privacyStatus") == "private":
+                        break
+                else:
+                    return O.log(f"! {slug}: {vid} zamanlaması kaldırılamadı ({st.get('privacyStatus')}, {st.get('publishAt')}) "
+                                 "— istek korunur, sonraki çalıştırmada tekrar")
                 if not it[0]["snippet"]["title"].startswith("OLD VERSION"):
                     baslik_guncelle(yt, vid, f"OLD VERSION - {it[0]['snippet']['title']}")
                 listeden_cikar(yt, vid)
