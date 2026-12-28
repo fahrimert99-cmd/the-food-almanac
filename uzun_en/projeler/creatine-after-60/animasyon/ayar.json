@@ -1,7 +1,11 @@
 [
+  {"sahne": 1, "gorsel": "01.jpg", "klip": "01.mp4", "hiz": 0.43, "bolge": [[0, 0, 760, 365], [500, 0, 745, 1080], [460, 585, 860, 1080], [320, 640, 860, 1080]]},
   {"sahne": 2, "klip": "02.mp4", "hiz": 0.75, "arasiz": true},
   {"sahne": 3, "klip": "03.mp4", "hiz": 0.72, "arasiz": true},
+  {"sahne": 6, "gorsel": "06.jpg"},
   {"sahne": 23, "gorsel": "23.jpg"},
+  {"sahne": 34, "gorsel": "34.jpg"},
+  {"sahne": 40, "gorsel": "40.jpg"},
   {"sahne": 42, "gorsel": "42.jpg"},
   {"sahne": 46, "gorsel": "46.jpg"},
   {"sahne": 56, "gorsel": "56.jpg"}

@@ -9,8 +9,8 @@ const S01: React.FC<SP> = ({ t, s }) => {
   return (
     <>
       <Kamera gorsel="tam/01" pencere={kameraYolu(t, s.sure, [0, 0, 1920], [30, 16, 1820])}>
-        <Etiket t={t} bas={K(0, "creatine")} capa={[650, 540]} konum={[900, 220]} metin="CREATINE" renk={RENK.altin} />
-        <Etiket t={t} bas={K(1, "weight training")} capa={[960, 700]} konum={[1220, 820]} metin="WEIGHT TRAINING" renk={RENK.yesil} />
+        <Etiket t={t} bas={K(0, "creatine")} capa={[640, 590]} konum={[905, 290]} metin="CREATINE" renk={RENK.altin} />
+        <Etiket t={t} bas={K(1, "weight training")} capa={[1160, 640]} konum={[1130, 850]} metin="WEIGHT TRAINING" renk={RENK.yesil} />
       </Kamera>
       {/* giriş sorusu, sonra deneme sayısı */}
       <Baslik t={t} bas={K(0, "over 60")} bitis={tDeneme - 0.25} metin="OVER 60?" x={1540} y={420} boyut={140} hiza="orta" renk={RENK.koyuYesil} />
