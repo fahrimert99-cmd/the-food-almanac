@@ -8,7 +8,7 @@
 //   Eski tam ekran "tam videoyu izle + abone ol" kapanışı yalnızca kisa.json'da "cta" verilirse çizilir (serit = null).
 // YouTube'un alt arayüzü ~1480 px altını örttüğü için yazılar üst 1450 px içinde. Veri: kisa.py -> kisa_props.json.
 import React from "react";
-import { AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Img, interpolate, OffthreadVideo, staticFile, useCurrentFrame } from "remotion";
 import "./fontlar";
 import { ANTON, INTER } from "./fontlar";
 import { RENK, eout, ilerle, pop } from "./zaman";
@@ -18,6 +18,7 @@ type BaslikVeri = { satirlar: string[]; vurgu?: string; not?: string } | null;
 export type KisaVeri = {
   fps: number; toplam: number; baslik: string[]; kanal: string; kapanis: number; kanca_son?: number; kapak?: string | null;
   serit?: number | null;
+  arka?: string | null;   // gerçekçi sürüm: çizimler yerine tek parça arka plan videosu (public/ altında)
   parcalar: { gorsel: string; bas: number; son: number; kutu: number[] | null; odak?: number; etiket?: string | null;
     baslik?: BaslikVeri; kaydir?: boolean; yer?: { olcek: number; dy: number } | null }[];
   altyazi: { t0: number; t1: number; kelimeler: Kelime[] }[];
@@ -133,7 +134,8 @@ export const Kisa: React.FC<KisaVeri> = (v) => {
   const baslikBas = aktif ? Math.max(aktif.bas, pi === 0 ? kancaSon : 0) : 0;
   return (
     <AbsoluteFill style={{ backgroundColor: RENK.lacivert }}>
-      {v.parcalar.map((p, i) => {
+      {v.arka && <OffthreadVideo src={staticFile(v.arka)} muted style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }} />}
+      {!v.arka && v.parcalar.map((p, i) => {
         const son = i + 1 < v.parcalar.length ? v.parcalar[i + 1].bas : v.toplam;
         const bas = i === 0 ? -1 : p.bas - GECIS;
         if (t < bas - 0.1 || t > son + 0.1) return null;
@@ -164,8 +166,10 @@ export const Kisa: React.FC<KisaVeri> = (v) => {
             transform: `scale(${kb})` }} />
         );
       })}
-      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(10,16,28,0.82) 0%, rgba(10,16,28,0.5) 22%, "
-        + "rgba(10,16,28,0) 38%, rgba(10,16,28,0) 52%, rgba(10,16,28,0.55) 64%, rgba(10,16,28,0.7) 100%)" }} />
+      <AbsoluteFill style={{ background: v.arka
+        ? "linear-gradient(180deg, rgba(10,16,28,0.7) 0%, rgba(10,16,28,0.42) 20%, rgba(10,16,28,0) 34%, rgba(10,16,28,0) 56%, rgba(10,16,28,0.42) 66%, rgba(10,16,28,0.6) 100%)"
+        : "linear-gradient(180deg, rgba(10,16,28,0.82) 0%, rgba(10,16,28,0.5) 22%, "
+          + "rgba(10,16,28,0) 38%, rgba(10,16,28,0) 52%, rgba(10,16,28,0.55) 64%, rgba(10,16,28,0.7) 100%)" }} />
       {icerik > 0 && (
         <AbsoluteFill style={{ opacity: icerik }}>
           {t < kancaSon + 0.2
