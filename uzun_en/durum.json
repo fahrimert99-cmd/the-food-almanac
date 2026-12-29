@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "nuts-seeds-popcorn-diverticulitis",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -485,6 +485,12 @@
       "slot": "2027-04-23T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-29T14:40:10Z",
+      "sahne_deneme": 0
+    },
+    "nuts-seeds-popcorn-diverticulitis": {
+      "slot": "2027-04-26T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-29T18:55:00Z",
       "sahne_deneme": 0
     }
   }
