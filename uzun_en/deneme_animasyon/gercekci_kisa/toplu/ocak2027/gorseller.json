@@ -1,0 +1,503 @@
+{
+ "aciklama": "Secilmis gorsellerin tam tarifi (FLUX.2 klein 4B, 1088x1920, 4 adim). Ayni tarif + ornek + tohum ayni gorseli verir. ornek: sec/AD.jpg dosyalari.",
+ "kart_tohum": {
+  "kadin2": 3,
+  "erkek1": 4,
+  "genc": 3,
+  "dede": 1,
+  "sporcu": 3,
+  "salon": 4,
+  "yatak": 3
+ },
+ "gorsel": {
+  "k03": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. Medium shot of four women between 58 and 70 years old sitting side by side on chairs in a calm medical center hallway with navy accents, each one holds a small glass of cloudy white water in her hands. The nearest woman with short white hair and a blue cardigan is sharp, the others are softly blurred, calm faces, lips closed. The upper third is a calm plain dark wall.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "k09": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme macro, scientific photography style: long parallel red muscle fibers fill the frame, glossy and detailed, tiny warm golden sparks of light glow between the fibers, dark navy background above.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "k12": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up: a small plain steel measuring spoon heaped with fine white powder above an open plain white jar, two fingers hold the spoon handle, dark walnut table, golden side light.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "k13": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a steel spoon stirring cloudy white water in a clear glass on a dark walnut table, a small whirlpool in the glass, golden backlight, next to it a plain white jar.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "k14": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up on a dark walnut table: the hand of an older man with dark brown skin holds a small brown glass pill bottle without any label, several plain white tablets lie in a small ceramic dish, next to it a closed plain white jar.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "k17": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up on a wooden gym bench: an older woman's hand grips the handle of a plain black dumbbell, beside it stands a closed plain white jar and a clear glass, dark navy background, golden side light.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p01": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a cafeteria tray on a dark table packed with soft white bread sandwiches, golden chicken nuggets, potato chips, glazed cookies and a glass of orange soda, a hand reaches in from the side and grabs a nugget.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "p03": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot in a calm hospital corridor with navy accents: a 35 year old nurse with brown hair in a bun and navy blue scrubs pushes a steel meal cart with two food trays under clear round covers toward the camera, soft ceiling light, lips closed.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "p04": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up on a light grey table: in the foreground a white plate with a soft white sandwich, potato chips and a glazed cookie, right behind it a second white plate with grilled salmon, broccoli, walnuts and a red apple, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "p05": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. An antique brass balance scale on a dark walnut table: the left pan is full of potato chips, cookies and nuggets, the right pan is full of broccoli, apples and walnuts, both pans hang at exactly the same height, golden light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p07": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up of a hand diving into a large bowl full of golden potato chips, crumbs and salt grains, warm light, dark background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p08": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a big spoon piling creamy macaroni and cheese on a white plate that is already full, melted cheese strings, light steam, warm light, dark background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p09": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up from the front at floor level: two bare feet of a man in dark blue pajama trousers step on a plain flat white bathroom scale with a smooth empty surface, dark grey tiles, soft light. No display, no dial.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p10": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of a 30 year old woman with straight black hair in a ponytail and a plain navy blue sweatshirt at a dining table. She holds a fork with a piece of broccoli in front of her mouth, relaxed, in front of her a white plate with grilled salmon and green salad, dark blurred dining room.",
+   "ornek": [],
+   "tohum": [
+    12
+   ]
+  },
+  "p11": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up of a fork digging into very soft creamy macaroni and cheese on a white plate, warm light, dark background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p14": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a row of foods on a dark walnut table: a glass of dark cola with ice, a sliced dark whole grain loaf with seeds, a white bowl of plain yogurt and a stack of cookies, golden side light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p15": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up: dark cola pours from above into a tall clear glass full of ice cubes, foam and bubbles rise, golden backlight, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p16": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up, high speed photography: white sugar cubes fall into a glass of dark cola, one cube just touches the surface and makes a crown of splashes, golden backlight, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p17": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a bread knife slicing a dark whole grain loaf covered with seeds on a walnut board, one thick slice is almost cut off, crumbs, warm light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p18": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of a spoon lifting a thick dollop of plain white yogurt out of a ceramic bowl with a few blueberries, soft window light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "p20": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up on a walnut counter: a woman's hand with a rolled up navy blue sleeve pushes a glass of dark cola with ice to the side, next to it stands an empty clear glass, soft window light, dark navy kitchen background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "s07": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme macro of coarse white salt crystals sinking through clear dark water, thin swirling trails behind them, golden backlight, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "s08": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up of a whole green pickled cucumber lifted out of a glass jar with a steel fork, cloudy juice drips from it, dill and garlic in the jar, golden backlight, dark navy background. The jar has no label.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "s09": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme macro, scientific photography style: a branching network of thin pale nerve fibers on a dark navy background, a bright golden pulse of light glows on the central fiber.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "s12": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot of three athletic men in their early twenties in plain white t-shirts and dark shorts sitting side by side on a bench in a dark blue sports laboratory, relaxed, lips closed, looking at the camera.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "s16": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up, high speed photography: coarse white salt crystals rain down on a heap of glossy wet green pickled cucumbers in a dark bowl, golden backlight, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    11
+   ]
+  },
+  "k04": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Low close-up on a wooden living room floor: a pair of plain black dumbbells lies unused in the foreground, sharp and dusty. Behind them softly blurred the woman from image 1 (66 years old, grey hair in a low ponytail, navy blue athletic t-shirt) sits in a comfortable armchair under a blanket and reads a book, warm lamp light.",
+   "ornek": [
+    "kadin2"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "k05": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Waist-up front view of the woman from image 1 (66 years old, grey hair in a low ponytail, navy blue athletic t-shirt) in the training room from image 2. She holds two plain black dumbbells at waist height, elbows bent, focused and strong, arms tensed, soft daylight from the side, lips closed.",
+   "ornek": [
+    "kadin2",
+    "salon"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "k07": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the man from image 1 (68 years old, shaved head, short white beard, dark grey athletic t-shirt) in the training room from image 2. He drinks cloudy white water from a clear glass, a small white towel around his neck, eyes looking down.",
+   "ornek": [
+    "erkek1",
+    "salon"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "k11": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Low front view at floor level in the training room from image 2: the man from image 1 (68 years old, shaved head, short white beard, dark grey athletic t-shirt) is in a push-up position on the wooden floor, arms bent, face to the camera, full of effort and determination, lips closed.",
+   "ornek": [
+    "erkek1",
+    "salon"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "k15": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot in a calm doctor office with navy accents: a 45 year old female doctor with dark hair in a bun, a white coat and a stethoscope around her neck sits across from the man from image 1 (68 years old, shaved head, short white beard, dark grey athletic t-shirt). She listens carefully to him, lips closed, he is seen from the side.",
+   "ornek": [
+    "erkek1"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "k16": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Waist-up front view in the training room from image 3: the woman from image 1 (66 years old, grey hair in a low ponytail, navy blue athletic t-shirt) and the man from image 2 (68 years old, shaved head, short white beard, dark grey athletic t-shirt) stand side by side, both hold plain black dumbbells at waist height, elbows bent, proud little smiles, lips closed.",
+   "ornek": [
+    "kadin2",
+    "erkek1",
+    "salon"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "p02": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the man from image 1 (short dark curly hair, light stubble, plain light grey sweatshirt) at a dining table. He holds a soft white bun sandwich with both hands in front of his mouth and takes a big hungry bite, dark blurred dining room.",
+   "ornek": [
+    "genc"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "p13": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the man from image 1 (short dark curly hair, light stubble, plain light grey sweatshirt) sitting behind a completely empty white plate with a few crumbs, one hand on his stomach, he looks down at the plate with a surprised expression, lips closed, dark blurred dining room.",
+   "ornek": [
+    "genc"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "p19": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the woman from image 1 (short wavy silver hair, navy blue linen shirt with rolled up sleeves, beige linen apron) in the kitchen from image 2. She takes a loaf of bread wrapped in plain brown paper out of a grocery bag on the counter and looks at it with a relaxed smile, lips closed.",
+   "ornek": [
+    "kadin",
+    "mutfak"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "s11": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the woman from image 1 (short wavy silver hair, navy blue linen shirt with rolled up sleeves, beige linen apron) in the kitchen from image 2. She holds up a glass jar of whole green pickles without any label at shoulder height and looks at it with a skeptical raised eyebrow, lips closed.",
+   "ornek": [
+    "kadin",
+    "mutfak"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "s01": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot at night of the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) in the bedroom from image 2. He sits up in bed, leans forward and grabs his lower leg with both hands, sudden pain in his face, eyes squeezed, blue moonlight and a weak warm lamp.",
+   "ornek": [
+    "dede",
+    "yatak"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "s06": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the man from image 1 (23 years old, short blond hair, plain white t-shirt) in a dark blue laboratory. He drinks pale green pickle juice from a small clear glass, eyes half closed.",
+   "ornek": [
+    "sporcu"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "s14": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot at night: the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) sits on the edge of the bed in the bedroom from image 2, bends forward and rubs his lower leg with both hands, tired face, small warm lamp behind him, lips closed.",
+   "ornek": [
+    "dede",
+    "yatak"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "s17": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot in a calm bright doctor office with navy blue accents: the man from image 1 (70 years old, thick grey hair, short grey mustache), now wearing a light blue shirt with one sleeve rolled up, sits with a dark blue blood pressure cuff wrapped around his upper arm and looks down at the cuff calmly, lips closed.",
+   "ornek": [
+    "dede"
+   ],
+   "tohum": [
+    11
+   ]
+  },
+  "s18": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Waist-up shot in the evening: the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) stands barefoot next to the bed in the bedroom from image 2, hands on his hips, relaxed little smile, warm lamp light, lips closed.",
+   "ornek": [
+    "dede",
+    "yatak"
+   ],
+   "tohum": [
+    12
+   ]
+  },
+  "p12": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up: a hand presses from above on a soft round burger bun with a shiny light golden top on a dark wooden table, the fingertips sink deep into the fluffy white bread, warm light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    21
+   ]
+  },
+  "p21": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up: crystal clear colorless water pours from a glass carafe into a tall clear glass with ice cubes and one lemon slice, clean cool white daylight, bright sparkling splashes, dark navy background. The water is completely transparent and colorless like pure spring water.",
+   "ornek": [],
+   "tohum": [
+    22
+   ]
+  },
+  "s03": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Side view close-up of the bare foot of a young man on a dark blue examination table, the toes are curled down tightly in a painful cramp and the arch is strongly bent, the tendons stand out, one round white electrode pad with a thin black cable is stuck on the ankle, hard side light, dark background.",
+   "ornek": [],
+   "tohum": [
+    21
+   ]
+  },
+  "s04": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up: crystal clear colorless water pours in a smooth stream from a glass carafe into a small plain drinking glass on a dark walnut table, right behind it stands a wooden sand timer with pale running sand, clean cool white light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    22
+   ]
+  },
+  "s05": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up: from the upper left a big glass jar with whole pickled cucumbers and dill is tilted, cloudy pale green pickle juice runs from it in a smooth stream into a small plain empty drinking glass that stands on a dark walnut table, golden backlight glows through the green liquid, dark navy background. The jar has no label.",
+   "ornek": [],
+   "tohum": [
+    22
+   ]
+  },
+  "s13": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up in a dark blue laboratory: two fingers in a blue rubber glove turn a plain round black knob on the front of a simple grey metal box that stands on a dark table, a small warm orange lamp glows on the box, two thin black cables lead out of the frame. No display, no dial, no markings.",
+   "ornek": [],
+   "tohum": [
+    21
+   ]
+  },
+  "s15": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up front view of an old wooden archive cabinet with many small square drawers with brass handles. One hand pulls one long narrow drawer straight out toward the camera, the drawer is completely empty inside, fine dust in the warm light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    21
+   ]
+  },
+  "p06": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of three small white ceramic bowls side by side on a dark walnut table: the left bowl is heaped with white sugar, the middle bowl holds clear golden olive oil, the right bowl is full of oat flakes. A thin stream of clear golden olive oil pours from above into the middle bowl. Golden side light.",
+   "ornek": [],
+   "tohum": [
+    22
+   ]
+  },
+  "k06": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot in the training room from image 2: the man from image 1 (68 years old, shaved head, short white beard, dark grey athletic t-shirt) in front does a half squat and holds one single black kettlebell with both hands close to his chest, behind him two other older adults softly blurred do the same exercise.",
+   "ornek": [
+    "erkek1",
+    "salon"
+   ],
+   "tohum": [
+    33
+   ]
+  },
+  "k08": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up from the side of the strongly flexed bare arm of a fit 68 year old man with dark brown skin: closed fist near the shoulder, forearm up, the biceps tensed and round, real skin texture with fine wrinkles and small sweat drops, golden rim light, dark navy background. Empty hand, nothing in the hand.",
+   "ornek": [],
+   "tohum": [
+    31
+   ]
+  },
+  "s02": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium shot in a dark blue sports science laboratory: the man from image 1 (23 years old, short blond hair, plain white t-shirt) in dark shorts sits on the edge of an examination table, both bare legs hang down side by side, clearly two legs and two bare feet. A female scientist in a white coat and blue gloves kneels beside him and presses one round white electrode pad with a thin wire on his ankle.",
+   "ornek": [
+    "sporcu"
+   ],
+   "tohum": [
+    31
+   ]
+  },
+  "s19": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. Full body side view in the evening in the bedroom from image 2: the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) stands in a lunge facing the wall on the left and presses both palms flat against the wall at shoulder height with straight arms. His front knee is bent with the front foot flat on the floor, his back leg is stretched out straight behind him with the back heel pressed flat on the wooden floor, his back is straight, head up. Classic standing calf stretch, warm lamp light. The upper third is a calm dark wall.",
+   "ornek": [
+    "dede",
+    "yatak"
+   ],
+   "tohum": [
+    31
+   ]
+  },
+  "k10": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Side view on a wooden staircase at home: the man from image 1 (68 years old, shaved head, short white beard, dark grey athletic t-shirt) climbs up the stairs from the left to the right, one foot two steps higher than the other, body leaning forward with effort, he carries one full brown paper grocery bag in his arms, warm window light, dark navy wall.",
+   "ornek": [
+    "erkek1"
+   ],
+   "tohum": [
+    23
+   ]
+  },
+  "s21": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) sits on the bed in the bedroom from image 2, one leg stretched out straight toward the camera, he bends forward and holds the toes of his bare foot with both hands and pulls them back toward his body. The sole of the bare foot and both hands are large in the center of the frame, warm lamp light, calm face, lips closed.",
+   "ornek": [
+    "dede",
+    "yatak"
+   ],
+   "tohum": [
+    31
+   ]
+  },
+  "t16": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Waist-up front view of the woman from image 1 (short wavy silver hair, navy blue linen shirt with rolled up sleeves, beige linen apron) standing behind the sink in the kitchen from image 2. She washes her hands: her two hands covered in white soap foam rub each other in front of her under the running water of the brass faucet, she looks down at her hands with a relaxed face, lips closed. Only her own two arms are visible.",
+   "ornek": [
+    "kadin",
+    "mutfak"
+   ],
+   "tohum": [
+    41
+   ]
+  },
+  "s20": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. Close-up at night on the edge of a bed: the man from image 1 (70 years old, thick grey hair, short grey mustache, navy blue cotton pajamas) sits and holds his own bare lower leg, the pajama trouser is pulled up to the knee, both of his hands grip the calf below the knee. The picture shows only his knees, his lower leg, his two hands and his bare foot on the wooden floor, no face. Blue moonlight, dark background.",
+   "ornek": [
+    "dede"
+   ],
+   "tohum": [
+    41,
+    42,
+    43
+   ]
+  }
+ },
+ "hareket": {
+  "k13": "The cloudy white liquid still spins slowly in the glass, small bubbles and white foam swirl around the resting spoon. The spoon, the glass and the white jar do not move. The camera moves very slowly closer. Audio: soft fizzing bubbles.",
+  "k02": "The grey haired woman stands with crossed arms, squeezes her upper arm with her fingers, looks at it, raises one eyebrow and breathes out through her nose, unimpressed. Lips stay closed. Static camera. Audio: quiet room tone.",
+  "k10": "The older man climbs up the wooden stairs from left to right with firm quick steps and holds the grocery bag in his arms, leaning forward with effort. Lips stay closed. The camera follows him slowly. Audio: firm footsteps on wooden stairs.",
+  "p01": "The hand lifts the golden nugget up and out of the frame, then comes back empty and takes another nugget from the plate. The plate and the glass do not move. Static camera. Audio: crunchy food and a busy dining room.",
+  "p06": "A thin stream of clear golden olive oil pours steadily from above into the middle bowl and makes soft ripples. The three bowls, the sugar and the oat flakes stay completely still. Static camera. Audio: a thin stream of oil pouring.",
+  "p07": "The hand drops a few potato chips, crumbs fall, then it dives into the bowl, grabs a big handful and lifts it up. The bowl does not move. Static camera. Audio: loud crunchy chips rustling.",
+  "p08": "The fork lifts the creamy macaroni slowly higher, the melted cheese stretches in long strings and light steam rises. The plate does not move. Static camera. Audio: a soft creamy sound.",
+  "p09": "The bare feet shift their weight a little on the plain white scale, the toes spread and settle, then the feet stand still. The scale does not move. Static camera. Audio: a soft step on a scale.",
+  "p12": "The hand presses the soft bun down until it is almost flat, then lets go, and the fluffy bun slowly springs back to its round shape. Static camera. Audio: a very soft squish.",
+  "p20": "The hand slides the glass of cola slowly to the left until it leaves the frame. The empty clear glass stays exactly in its place. Static camera. Audio: a glass sliding on wood, ice clinking.",
+  "s03": "The toes of the bare foot curl down slowly and tightly, the muscle in the arch tightens and trembles, the tendons on the foot stand out. The white pad, the cable and the table stay still. Static camera. Audio: a low electric buzz.",
+  "s04": "Clear water pours from the carafe into the small glass, the water level rises with small bubbles, behind it pale sand runs steadily inside the wooden sand timer. Nobody touches the timer. Static camera. Audio: pouring water.",
+  "s13": "The gloved fingers turn the black knob slowly to the right and the small orange lamp glows brighter and flickers. The metal box and the cable do not move. Static camera. Audio: a click and a low electric buzz.",
+  "s15": "The hand slowly pulls the long wooden drawer further out toward the camera, it is completely empty, a little dust rises in the warm light. The cabinet does not move. Static camera. Audio: a wooden drawer sliding.",
+  "s20": "The hand squeezes the cramped calf muscle suddenly and kneads it, the calf is hard and trembles, the toes of the bare foot stretch. Static camera. Audio: rustling sheets.",
+  "s21": "The older man pulls the toes of his bare foot slowly back toward his body with both hands, the foot bends up, the leg stays straight on the bed. Then he holds it still and breathes out calmly. Lips stay closed. Static camera. Audio: a quiet room, a relieved breath.",
+  "t03": "Slow motion side view. The clear stream of water keeps hitting the soft raw chicken and a crown of transparent droplets shoots sideways again and again. The steel stand, the faucet and the camera in the background do not move. Static camera. Audio: water splashing.",
+  "t10": "The hand lays the raw chicken breast on the wooden board, lets go and moves up out of the frame. The chicken stays on the board. The brass faucet behind stays closed, no water runs. Static camera. Audio: soft wet meat placed on wood.",
+  "t11": "Two hands are held up above the raw chicken, the fingers spread and turn slowly, wet juice glistens on the fingertips and one drop falls. The chicken and the board do not move. Static camera. Audio: quiet kitchen, a small wet sound.",
+  "t17": "The hand scrubs the wooden board with the yellow sponge in firm circles, white foam spreads over the board. The board and the brass faucet do not move. Static camera. Audio: scrubbing with a wet sponge.",
+  "t19": "The fingers push the thin steel probe slowly deeper into the thick golden chicken breast, a little clear juice runs out and steam rises. The probe stays straight and rigid, the pan does not move. Static camera. Audio: gentle sizzling.",
+  "s10": "The curled toes slowly relax and open, the tight muscle in the arch softens and the foot sinks down and lies completely relaxed on the table. The white pad, the cable and the table do not move. Static camera. Audio: a calm breath out.",
+  "s01": "The older man on the edge of the bed suddenly tenses his whole body, grabs his lower leg tighter with both hands and rocks forward, his face twists with sudden strong pain and his eyes squeeze shut, he breathes in sharply through his nose. Lips stay closed. Static camera. Audio: rustling sheets and a sharp breath.",
+  "t01": "Super slow motion. The stream of clear water keeps hitting the raw chicken breast on the steel rack, the sheet of water spreads and bursts into hundreds of droplets that fly outward in all directions and toward the camera. The chicken and the steel rack do not move. Nobody in the picture. Static camera. Audio: water splashing on a wet surface.",
+  "t16": "The silver haired woman washes her hands: her two soapy hands rub each other thoroughly in front of her, white foam moves and drips down into the sink, clear water runs from the brass faucet beside her. She looks down at her hands, relaxed. The faucet and the sink do not move. Lips stay closed. Static camera. Audio: running water and soapy rubbing.",
+  "k06": "The older man slowly sinks down into a squat and stands up again, he holds the black kettlebell with both hands close to his chest, steady and controlled. The people behind him do the same exercise. Lips stay closed. Static camera. Audio: quiet gym, a controlled breath.",
+  "k08": "Slow motion. The bent arm flexes harder, the biceps tightens and swells under the skin, tiny sweat drops glisten and one drop runs down, then the muscle relaxes a little. The hand stays an empty closed fist. Static camera. Audio: a slow breath.",
+  "s02": "The scientist presses the white pad gently on the ankle of the young man, he looks down at it calmly. His legs stay still and hang down. Both keep their lips closed. Static camera. Audio: quiet lab hum."
+ }
+}
