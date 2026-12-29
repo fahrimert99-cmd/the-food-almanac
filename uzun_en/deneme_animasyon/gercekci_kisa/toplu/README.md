@@ -14,6 +14,9 @@ genelleştirilmişi; farkı, anlatımın da burada yazılıp kanalın sesiyle (K
 | `seslendir.py` | burada | anlatım, altyazı zamanları, müzik (`kisa.py` ile aynı kurallar) |
 | `uret.py`, `sh_*.sh` | Colab | görsel ve klip işleri, kontrol levhası, paketleme |
 | `bak.py`, `sec.py`, `sesolc.py`, `sesbagla.py`, `kurgu.py`, `denet.py` | burada | klip denetimi, seçim, sessiz klipler, doğal ses bağlama, kurgu, son denetim |
+| `elbak.py`, `yavas.py`, `soluk.py` | burada | el ve yüz yakın planı; klibin sağlam bölümünü yayma (ya da `don` ile gidip gelme); aşırı kırmızı eti çiğ tavuk pembesine çekme |
+| `gorsel3.py` | Colab | klip sırası boşalınca bekleyen görselleri hızlı çizer ve kapanır (görsel 8–16 sn) |
+| `ocak2027/kuyruk.json`, `yay.json` | veri | kalan kliplerin sırası ve tarifleri; yayın metinleri |
 | `ocak2027/gorseller.json`, `duzeltme.json` | veri | seçilmiş görsellerin tam tarifi + tohumu, güncel hareket tarifleri |
 | `ocak2027/DEVAM.md` | not | **iş nerede kaldı, başka oturumdan nasıl sürdürülür** |
 
@@ -28,3 +31,11 @@ Hepsi `CALISMA` klasöründeki `metin.py`, `cekim.py`, `yazi.py` ile çalışır
 4. `uret.kart()` → karakter ve mekân kartları, seç (`sec`), sonra `cekim(...)`. Levhaya bak, bozukları **sunucu açıkken** yeniden sıraya koy. Görsel 8,5 sn, örnek görselli 16 sn.
 5. `/content/g_dur` ile görsel sunucusunu kapat, `klip(...)` işlerini yaz, `sh_d`'yi başlat. Klipleri 20–25 dk'da bir paketle al; arada en geç 8 dk'da bir `durum()`.
 6. `bak.py` ile her klibe bak, `sec.py` ile seç, `kurgu.py KOD`.
+
+## Öğrenilenler (tavuk videosunda kullanıcı "parmaklarda problemler vardı" dedi)
+
+- **Kol ve parmağı klipten önce, sabit görselde say.** Hatalı görselin klibi de hatalı çıkıyor; klip 2–3,5 dk, görsel 8 sn. Fazla el en çok kalabalık sahnede çıkıyor (üç elli aşçı, üç elli dede).
+- Eller hızlanınca bozuluyor. Eli düz, sakin ve tek hareketli yaz; "The hand keeps its natural shape" ekle. Gereksizse eli hiç gösterme: insanı arkadan çek, elleri kadraj ya da masa altında bırak.
+- Ayak parmağı, çömelme tutuşu, bıçak ve havlu gibi karmaşık nesneler çoğu denemede bozuk: çorap, hazır dilim, düz duruş kullan.
+- Başlık bölgesi karenin %8–23'ü, sayı kutusu %26–39'u: yüz oraya gelmemeli (`kay` ile aşağı al ya da başı kadraj dışında bırak).
+- Hareket tarifi seçilen görsele uymalı: kaşığı elsiz karıştırma, zaten tartıda olan ayağa "bassın" deme.

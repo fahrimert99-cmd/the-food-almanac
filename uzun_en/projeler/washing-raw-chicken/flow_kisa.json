@@ -1,0 +1,31 @@
+{
+  "eklenme": "2027-01-01",
+  "konu": "Does rinsing raw chicken make it safer?",
+  "ses": "Kokoro am_michael",
+  "kanca": [
+    "RAW CHICKEN:",
+    "RINSE OR SKIP?"
+  ],
+  "baslik_yt": "Why Rinsing Raw Chicken Doesn't Make It Safer",
+  "aciklama": "Engineers filmed the splash and grew bacteria from it. Then a test kitchen study of 300 home cooks showed why skipping the rinse is not enough. Here is what makes chicken safe.",
+  "aciklama_sonu": "Narration uses a synthetic voice. All visuals, including the people, are AI-generated; what the narration says comes from the sources above.\n\nThis video is for education only and is not medical advice. If you have diabetes or another health condition, or take medication, talk to your doctor before changing how you eat.",
+  "kaynaklar": [
+    "Carmody CD, Mueller RC, Grodner BM, Chlumsky O, Wilking JN, McCalla SG. Chickensplash! Exploring the health concerns of washing raw chicken. Physics of Fluids. 2022;34(3):031910. doi:10.1063/5.0083979",
+    "Shumaker ET, Kirchner M, Shelley L, Goulter R, Goodson L, Jaykus LA, Chapman B, Cates SC, Bernstein C, Lavallee A. Observational Study of the Impact of a Food Safety Intervention on Consumer Poultry Washing. Journal of Food Protection. 2022. doi:10.4315/JFP-21-397",
+    "Centers for Disease Control and Prevention. Chicken and Food Poisoning. CDC Food Safety. https://www.cdc.gov/food-safety/foods/chicken.html",
+    "U.S. Department of Agriculture, Food Safety and Inspection Service, with RTI International and North Carolina State University. Washing Raw Poultry: Our Science, Your Choice (home kitchen observational study). 2019."
+  ],
+  "uretim": {
+    "arac": "uzun_en/deneme_animasyon/gercekci_kisa (LTX-2.5, Colab L4)",
+    "tarih": "2026-12-29",
+    "kredi": 0,
+    "not": "yeni anlatim, 20 gercekci cekim"
+  },
+  "format": "gercekci",
+  "anlatim": "Rinsing raw chicken doesn't make it safer. When engineers filmed the splash with high speed cameras, droplets flew off the meat, and bacteria grew on the plates around it. But here's the twist. In a test kitchen study of 300 home cooks, about one in four got bacteria from the chicken onto their salad. Even cooks who skipped the rinse. Scientists suspect the hands. They touch the meat, then the faucet, then the lettuce. So skip the rinse, but don't stop there. Wash your hands for twenty seconds, and clean the board and the sink. Then cook the chicken to 165 degrees. Heat is what makes it safe.",
+  "medya": {
+    "commit": "97807425f492b99c0ad071eee0237477a1257e8c",
+    "yol": "uzun_en/flow/medya/washing-raw-chicken.mp4",
+    "sha256": "03a144a85cce169cb1a6f0599036b9c43b588a3a859c5e8b02b4473be2983358"
+  }
+}
