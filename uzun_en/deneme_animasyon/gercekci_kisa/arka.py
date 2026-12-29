@@ -11,14 +11,14 @@ for ad,(b,n) in K.items():
             ok,k=v.read()
             if not ok: break
             L.append(k)
-        r=subprocess.run(['ffmpeg','-v','error','-i',f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True).stdout; x=np.frombuffer(r,'f4').reshape(-1,2)[round(a/24*SR):round((a+n)/24*SR)].copy()
+        g=s.get('ses_klip'); q=s.get('ses_bas',a) if g else a; r=subprocess.run(['ffmpeg','-v','error','-i',D+f'in/klip/{g}.mp4' if g else f,'-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True).stdout; x=np.frombuffer(r,'f4').reshape(-1,2)[round(q/24*SR):round((q+n)/24*SR)].copy()   # ses_klip: ses baska klipten (LTX-2.5 bazen sessiz uretiyor)
         if len(x):
             m=min(len(x)//3,round(.06*SR)); x[:m]*=np.linspace(0,1,m)[:,None]; x[-m:]*=np.linspace(1,0,m)[:,None]; i=round(b/24*SR); A[i:i+len(x)]+=x*s.get('ses',1.0)
     elif s.get('gorsel'): L=[cv2.imread(D+s['gorsel'])]*(n+a)
     if not L: L=[np.zeros((1920,1088,3),'u1')]*(n+a)
     if len(L)<a+n: print('KISA',ad,len(L),a+n)
     if s.get('etiket') and L:
-        import etiket; L,_=etiket.isle(L,s['etiket'])
+        import etiket; L,_=etiket.isle(L,s['etiket'],s.get('etiket_bitis'))
     for i in range(a,a+n):
         k=L[min(i,len(L)-1)]; h,w=k.shape[:2]
         if (w,h)!=(1088,1920): k=cv2.resize(k,(1088,1920),interpolation=cv2.INTER_LANCZOS4)
