@@ -1,0 +1,31 @@
+{
+  "eklenme": "2027-01-02",
+  "konu": "Does creatine build muscle after 60 without exercise?",
+  "ses": "Kokoro am_michael",
+  "kanca": [
+    "CREATINE,",
+    "NO MUSCLE?"
+  ],
+  "baslik_yt": "Creatine After 60: It Needs One Thing to Work",
+  "aciklama": "In a two-year trial, creatine without an exercise program added no extra lean mass. In 22 trials with strength training, it added about three pounds. Here is why.",
+  "aciklama_sonu": "Narration uses a synthetic voice. All visuals, including the people, are AI-generated; what the narration says comes from the sources above.\n\nThis video is for education only and is not medical advice. If you have diabetes or another health condition, or take medication, talk to your doctor before changing how you eat.",
+  "kaynaklar": [
+    "Sales LP, Pinto AJ, Rodrigues SF, et al. Creatine supplementation (3 g/d) and bone health in older women: a 2-year, randomized, placebo-controlled trial. Journals of Gerontology Series A. 2020. doi:10.1093/gerona/glz162",
+    "Chilibeck PD, Kaviani M, Candow DG, Zello GA. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access Journal of Sports Medicine. 2017. doi:10.2147/oajsm.s123529",
+    "Kreider RB, Kalman DS, Antonio J, et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation. Journal of the International Society of Sports Nutrition. 2017. doi:10.1186/s12970-017-0173-z",
+    "American Kidney Fund. The creatine scoop: essential cautions for the kidney community. kidneyfund.org."
+  ],
+  "uretim": {
+    "arac": "uzun_en/deneme_animasyon/gercekci_kisa (LTX-2.5, Colab L4)",
+    "tarih": "2026-12-29",
+    "kredi": 0,
+    "not": "yeni anlatim, 17 gercekci cekim"
+  },
+  "format": "gercekci",
+  "anlatim": "Two years of daily creatine, and no extra muscle. That's from a trial of 200 women past menopause, with no exercise program. Add strength training, and the picture changes. Across 22 trials in older adults, creatine plus weights built about three pounds more lean tissue than weights alone. Here's why. Creatine helps your muscles rebuild energy during short, hard efforts, so you may manage a little more work each session. The usual dose is three to five grams a day of plain creatine monohydrate. If you have kidney disease or take medicines, ask your doctor first. And lift. Creatine helps the exercise, it doesn't replace it.",
+  "medya": {
+    "commit": "6174ba32a3ca36c61d007e53cf05187945f401b1",
+    "yol": "uzun_en/flow/medya/creatine-after-60.mp4",
+    "sha256": "9b4e33be1563971493a467434a26a6dd4233e66dc3125774316ec71de7b48cdb"
+  }
+}
