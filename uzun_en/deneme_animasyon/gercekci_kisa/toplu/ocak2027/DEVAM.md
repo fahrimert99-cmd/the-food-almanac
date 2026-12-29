@@ -16,7 +16,8 @@ YouTube'a hiçbiri yüklenmedi, `flow_kisa.json` dosyaları henüz yok.
 
 **Tavukta yenilenen sahneler** (kullanıcı "görsel ve parmak hatalarını düzelt" dedi): t02 (eller birden beliriyor), t03 (sıçrama donuk), t06 ve t14 (et kırmızı, çiğ tavuğa
 benzemiyor; t14'te parmaklar karışık), t10 (gömlek kolu yarım), t11 (sağ elde altı parmak), t12 (arkada ikinci el), t13 (su musluğun kolundan akıyor), t16 (fazla kollar), t17
-(musluğun ağzı yok). Yeni görsel ve hareket tarifleri `duzeltme.json`'da.
+(musluğun ağzı yok). Yeni görsel ve hareket tarifleri `duzeltme.json`'da; seçilen
+tohumlar: t02 53, t03 51, t06 51, t10 51, t11 52, t12 52, t13 51, t14 51 (t17 henüz seçilmedi). t16 `gorseller.json`'da. t13'ün hareketi: el boruyu tutuyor, sonra bırakıyor.
 
 ## Ne nerede
 
@@ -28,6 +29,8 @@ benzemiyor; t14'te parmaklar karışık), t10 (gömlek kolu yarım), t11 (sağ e
 | Seçilmiş görsellerin tam tarifi + tohumu, güncel hareket tarifleri | `gorseller.json` (aynı tarif ve tohum aynı görseli verir; 64 görsel ~8 dk) |
 | Kurgudaki klipler | `secim_tavuk.json` (diğerleri oldukça eklenir) |
 | Sesler (FLAC), altyazı zamanları, hazır klipler | ana dalda değil; commit `d0e8871b0c1617e081b500841f8e31abb27a85aa`, klasör `uzun_en/flow/medya/ocak2027/` |
+| Seçilmiş 65 görsel (JPG, `sec/`) | commit `2ba415e51c9080c19e81ec6b2beff338b2fb1372`, aynı klasör |
+| **Daha yenisi** | `claude/jolly-johnson-m92l9s` dalının ucu: aynı klasör ve bu dosyanın güncel hâli (iş sürerken oraya gönderilir) |
 
 Medyayı almak: `git fetch origin d0e8871b0c1617e081b500841f8e31abb27a85aa && git archive d0e8871b0c1617e081b500841f8e31abb27a85aa uzun_en/flow/medya/ocak2027 | tar -x -C CALISMA_KLASORU`.
 Çalışma klasörü düzeni: `CALISMA/klip/*.mp4`, `CALISMA/KOD/{kisa_props.json,kelime.json,kisa_ses.wav,kisa_anlatim.wav,secim.json}`, `CALISMA/{metin,cekim,yazi}.py`, `CALISMA/remotion/`
