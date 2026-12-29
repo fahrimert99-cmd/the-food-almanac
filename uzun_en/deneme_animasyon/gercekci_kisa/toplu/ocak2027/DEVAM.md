@@ -3,11 +3,11 @@
 Bu dosya, işe **başka bir oturumdan ya da başka bir Claude profilinden** devam edebilmek içindir. Her ilerlemede güncellenir. Kullanıcının isteği (29 Aralık 2026): sarımsak
 Shorts'u gibi gerçekçi dört Shorts, sırayla her Cumartesi 20:00 TR (17:00 UTC). Her video bitince **önce sohbette kullanıcıya gönderilir**, onaylayınca zamanlanır.
 
-## Durum (29 Aralık 2026, 21:30 TR: kullanıcı "makineyi durdur, sonra devam edelim" dedi, Colab makinesi kapatıldı)
+## Durum (29 Aralık 2026, 21:45 TR: kreatin üretimi yeni L4 makinede sürüyor; kullanıcı "kreatin videosu bitince yükle" dedi)
 
 | Video | Proje | Cumartesi | Durum |
 | :--- | :--- | :--- | :--- |
-| tavuk | `washing-raw-chicken` | 9 Ocak | **bitti**, kullanıcı onayıyla `flow_kisa.json` eklendi (hat 9 Ocak'a zamanlar) |
+| tavuk | `washing-raw-chicken` | 9 Ocak | **bitti, YouTube'a zamanlandı** (`RbtMCXePbcQ`) |
 | kreatin | `creatine-after-60` | 16 Ocak | 8/17 çekim hazır ve denetlendi (`secim_kreatin.json`); kalan: k08, k10–k17 (~25 dk) |
 | paket | `ultra-processed-foods` | 23 Ocak | görseller hazır, klip 0/21 (~48 dk) |
 | tursu | `pickle-juice-leg-cramps` | 30 Ocak | görseller hazır (yalnızca s21 çizilecek), klip 0/21 (~49 dk) |
@@ -32,7 +32,7 @@ Sıra önemli: ikinci ve üçüncü kaydı aynı klasöre üst üste aç. Çalı
 ## Devam sırası
 
 1. Colab'da L4 aç, `../README.md`'deki kurulum (~10 dk). `sec/` görsellerini makineye gönder (`hf_aktar.py girdi`); yeniden çizmek gerekmez.
-2. `k08q` ve `s21q`'yu `gorsel3.py` ile çiz, birer tane seç. (k08: baş kadraj dışında kalsın, yoksa başlık ve sayı kutusu adamın yüzünü kapatıyor. s21: çoraplı ayak, el ve havlu yok.)
+2. `k08q` ve `s21q` çizildi: k08q 83 (üstteki yüz gölgeye alındı), s21q 72. (k08: baş kadraj dışında kalsın, yoksa başlık ve sayı kutusu adamın yüzünü kapatıyor. s21: çoraplı ayak, el ve havlu yok.)
 3. `kuyruk.json`'daki klipleri LTX-2.5 ile sırayla üret. 15–20 dk'da bir al; **makine kapanırsa üzerindeki her şey silinir.**
 4. Her klibe `bak.py`, elin göründüğü her sahneye `elbak.py` ile **yakından** bak: kol, parmak, dambıl, musluk. Bozuk bölüm klibin başında ya da sonundaysa yeniden üretme; sağlam bölümü
    `yavas.py` ile yay (k04y, k06y, k07y, t18y böyle yapıldı).
