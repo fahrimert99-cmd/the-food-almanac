@@ -19,7 +19,7 @@ Shorts; gün/saat marka.json "flow_kisa" ile değiştirilebilir (varsayılan Cum
 Gerekli: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN; varlığı indirmek için GH_TOKEN.
 Kota dolarsa çıkış kodu 3 (iş akışı bunu hata saymaz; ertesi gün kaldığı yerden devam eder).
 """
-import argparse, datetime as dt, glob, os, subprocess, sys
+import argparse, datetime as dt, glob, hashlib, os, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ortak as O  # noqa: E402
@@ -88,8 +88,9 @@ def aciklama(slug, tanim, uzun_id):
     kaynak = tanim.get("kaynaklar") or p.get("kaynaklar") or []
     if kaynak:
         parca.append("SOURCES\n" + "\n".join(f"{i}. {k}" for i, k in enumerate(kaynak, 1)))
-    if m.get("aciklama_sonu"):
-        parca.append(m["aciklama_sonu"].strip())
+    son = tanim.get("aciklama_sonu") or m.get("aciklama_sonu")     # gravür olmayan videoda kanal notu değişir
+    if son:
+        parca.append(son.strip())
     parca.append(("#Shorts " + M.hashtag(tanim.get("etiketler") or p.get("etiketler", []), n=2)).strip())
     return M.temiz("\n\n".join(x for x in parca if x))[:4900]
 
@@ -104,20 +105,28 @@ def videoyu_getir(slug):
                        capture_output=True, text=True)
     if r.returncode == 0 and os.path.exists(yol):
         return yol
-    # Yedek: video ayrı "flow-medya" dalında (MEDYA_DALI/SLUG/flow_kisa.mp4) olabilir.
-    # Bulunursa sürüme de yüklenir, bir dahaki sefere oradan gelir.
-    f = subprocess.run(["git", "fetch", "--depth", "1", "origin", MEDYA_DALI], capture_output=True, text=True)
-    if f.returncode == 0:
+    # Yedek: video depoda bir commit'te (flow_kisa.json "medya": {"commit", "yol", "sha256"}) ya da ayrı "flow-medya"
+    # dalında (MEDYA_DALI/SLUG/flow_kisa.mp4) olabilir. Bulunursa sürüme de yüklenir, bir dahaki sefere oradan gelir.
+    md = (O.json_oku(os.path.join(O.proje_dir(slug), TANIM), {}) or {}).get("medya") or {}
+    for ref, ic, ozet in ([(md["commit"], md["yol"], md.get("sha256"))] if md.get("commit") else []) + [
+            (MEDYA_DALI, f"{slug}/{VIDEO}", None)]:
+        if subprocess.run(["git", "fetch", "--depth", "1", "origin", ref], capture_output=True).returncode != 0:
+            continue
         with open(yol, "wb") as fh:
-            g = subprocess.run(["git", "show", f"FETCH_HEAD:{slug}/{VIDEO}"], stdout=fh, stderr=subprocess.PIPE)
-        if g.returncode == 0 and os.path.getsize(yol) > 0:
+            g = subprocess.run(["git", "show", f"FETCH_HEAD:{ic}"], stdout=fh, stderr=subprocess.PIPE)
+        tam = g.returncode == 0 and os.path.getsize(yol) > 0
+        if tam and ozet:
+            with open(yol, "rb") as fh:
+                tam = hashlib.sha256(fh.read()).hexdigest() == ozet
+            if not tam:
+                O.log(f"! {slug}: {ref[:12]} içindeki video beklenen parmak iziyle uyuşmuyor")
+        if tam:
             u = subprocess.run(["gh", "release", "upload", f"uzun-en-{slug}", yol, "--clobber"],
                                capture_output=True, text=True)
-            O.log(f"  {slug}: {VIDEO} {MEDYA_DALI} dalından alındı"
+            O.log(f"  {slug}: {VIDEO} {ref[:12]} içinden alındı"
                   + (", sürüme yüklendi" if u.returncode == 0 else f" (sürüme yüklenemedi: {u.stderr.strip()[:80]})"))
             return yol
-        if os.path.exists(yol):
-            os.remove(yol)
+        os.remove(yol)
     O.log(f"! {slug}: {VIDEO} ne sürümde (uzun-en-{slug}) ne {MEDYA_DALI} dalında — atlanıyor ({r.stderr.strip()[:120]})")
     return None
 

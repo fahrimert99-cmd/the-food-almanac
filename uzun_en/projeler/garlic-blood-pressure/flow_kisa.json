@@ -1,0 +1,29 @@
+{
+  "eklenme": "2026-12-29",
+  "konu": "Why let crushed garlic rest for ten minutes before cooking?",
+  "ses": "Kokoro am_michael",
+  "kanca": [
+    "CRUSH GARLIC,",
+    "THEN WAIT?"
+  ],
+  "baslik_yt": "Crush Garlic, Then Wait 10 Minutes?",
+  "aciklama": "Crush a garlic clove and an enzyme goes to work. Here is what forms inside, what heat did to it in a 2001 rat study, and what has never been tested for blood pressure.",
+  "aciklama_sonu": "Narration uses a synthetic voice. All visuals, including the people, are AI-generated; what the narration says comes from the sources above.\n\nThis video is for education only and is not medical advice. If you have diabetes or another health condition, or take medication, talk to your doctor before changing how you eat.",
+  "kaynaklar": [
+    "Song K, Milner JA. The influence of heating on the anticancer properties of garlic. Journal of Nutrition. 2001;131(3s):1054S-1057S. PMID 11238815. DOI 10.1093/jn/131.3.1054S.",
+    "Ried K. Garlic lowers blood pressure in hypertensive subjects, improves arterial stiffness and gut microbiota: a review and meta-analysis. Experimental and Therapeutic Medicine. 2019;19(2):1472-1478. PMID 32010325. DOI 10.3892/etm.2019.8374.",
+    "National Center for Complementary and Integrative Health (NIH). Garlic. https://www.nccih.nih.gov/health/garlic"
+  ],
+  "uretim": {
+    "arac": "uzun_en/deneme_animasyon/gercekci_kisa (LTX-2.5, Colab L4)",
+    "tarih": "2026-12-29",
+    "kredi": 0,
+    "not": "kisa_2 anlatimi, 19 gercekci cekim"
+  },
+  "format": "gercekci",
+  "medya": {
+    "commit": "d2d1c8dd4c660ccb516c41eabb4903dacecfa913",
+    "yol": "uzun_en/flow/medya/garlic-blood-pressure.mp4",
+    "sha256": "2c46c5aba9315375e7832e7f870d8f6a2b4db1ecc5ac7a2495c7aad87f8ffcd5"
+  }
+}

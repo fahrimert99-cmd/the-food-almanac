@@ -23,7 +23,8 @@ konu (yayınlanmış uzun video) → Claude: kaynak kontrolü + 7 sahnelik senar
    `python3 uzun_en/flow/son_islem.py --proje SLUG --klipler KLASOR --cikti flow_kisa.mp4`
 4. **Yayına koy:** `flow_kisa.mp4`'ü `flow-medya` dalına `SLUG/flow_kisa.mp4` olarak koy (ya da
    `gh release upload uzun-en-SLUG flow_kisa.mp4 --clobber`), sonra `projeler/SLUG/flow_kisa.json`'u main'e gönder.
-   İş akışı videoyu dalda bulursa sürüme kendisi yükler. `flow_kisa.yml` bir sonraki boş Cumartesi 17:00 UTC (20:00 TR) için zamanlanmış yükler ve
+   İş akışı videoyu dalda bulursa sürüme kendisi yükler. Bulut oturumunda ikisi de kapalıysa: videoyu çalışma dalında bir ara
+   commit'e koy, sonraki commit'te sil, `flow_kisa.json`'a `"medya": {"commit", "yol", "sha256"}` yaz (birleştirme squash olduğu için ana dala girmez; PR kaydı commit'i saklar). `flow_kisa.yml` bir sonraki boş Cumartesi 17:00 UTC (20:00 TR) için zamanlanmış yükler ve
    `flow_kisa_yayin.json`'u yazar. Haftada en çok bir Flow Shorts; gün/saat `marka.json` içinde
    `"flow_kisa": {"gun": 5, "saat_utc": "17:00"}` ile değiştirilebilir (gun: 0 = Pazartesi).
 
@@ -39,6 +40,7 @@ Deneme: Actions → "Flow Shorts yükleme" → Run workflow → "Kuru çalışma
 | `baslik_yt` | YouTube başlığı (15–70 karakter, uzun videonun ve diğer Shorts'ların başlığından farklı) |
 | `aciklama` | 1–2 cümle; araç uzun video bağlantısı, kaynaklar, kanal notu ve #Shorts ekler |
 | `kaynaklar` | Açıklamadaki SOURCES listesi (yoksa `proje.json` kaynakları) |
+| `aciklama_sonu` | İsteğe bağlı: kanalın sabit notu yerine (gravür olmayan, fotoğraf gibi videoda "Illustrations are … engravings" cümlesi yanlış olur) |
 | `kaynak_etiketleri` | `{"sahne no": "Yazar · Dergi · Yıl"}` — bulgu verilen sahnelerde ekranda |
 | `sahneler[]` | `aksiyon`, `anlatim`, `vurgu` (sarı yazılacak kelimeler), `sure_sn` (Flow'daki ses süresi), `ses_adi` |
 | `format` | `tahmin`, `efsane`, `rakam`, `mutfak` (eski videolar `klasik`) — kancadaki etiket ve vurgu rengi buna göre |
