@@ -102,9 +102,9 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 
 ## Bekleyenler (güncel tut)
 
-0. **SÜREN İŞ: dört gerçekçi Ocak Shorts'u (9, 16, 23, 30 Ocak 2027 Cumartesi 20:00 TR).** Tavuk bitti, 9 Ocak'a zamanlandı; kreatin 8/17 çekimde, 29 Aralık'ta kullanıcı isteğiyle durduruldu
-   (Colab makinesi kapalı, her şey GitHub'da). Kaldığı yer ve başka oturumdan / profilden sürdürme: `uzun_en/deneme_animasyon/gercekci_kisa/toplu/ocak2027/DEVAM.md`. Kullanıcı "devam et" derse önce onu oku.
-   Her video önce sohbette gönderilir, "yükle" deyince zamanlanır; el ve parmaklar göndermeden önce tek tek sayılır.
+0. **SÜREN İŞ: dört gerçekçi Ocak Shorts'u (Cumartesi 20:00 TR).** Tavuk 9 Ocak'a, kreatin 16 Ocak'a YouTube'da zamanlandı. **Kalan ikisi:** `ultra-processed-foods` (23 Ocak, klip 3/21) ve
+   `pickle-juice-leg-cramps` (30 Ocak, klip 0/21). 29 Aralık'ta kullanıcı üretimi durdurdu (Colab makinesi kapalı, her şey GitHub'da). Kaldığı yer ve sürdürme:
+   `uzun_en/deneme_animasyon/gercekci_kisa/toplu/ocak2027/DEVAM.md`. "Devam et" derse önce onu oku; bitince denetle, sohbette gönder ve yükle (kullanıcı "diğer videolar da bitince yükle" dedi).
 1. **Ceviz Flow Shorts'u** (`walnuts-heart`): senaryo taslağı hazır (tahmin formatı, kanca `WALNUTS DAILY / LDL DROP?`).
    (19 Aralık'ta MP4 gelmedi, o hafta Flow Shorts çıkmadı.) Taslaklar: `uzun_en/flow/taslak/walnuts-heart_flow_kisa.json` (hazır JSON; `sure_sn` ve `uretim` MP4'ten sonra
    doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:

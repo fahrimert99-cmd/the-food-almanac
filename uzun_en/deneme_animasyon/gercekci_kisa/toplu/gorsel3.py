@@ -4,6 +4,7 @@ from PIL import Image
 from diffusers import Flux2KleinPipeline
 torch.set_grad_enabled(False)
 def bekleyen(): return [f for f in glob.glob('/content/is/v/*.json') if not os.path.exists(f[:-5]+'.bitti')]
+while not os.path.exists('/content/FLUX_TAMAM'): time.sleep(1)
 t0=time.time(); p=Flux2KleinPipeline.from_pretrained('black-forest-labs/FLUX.2-klein-4B',torch_dtype=torch.bfloat16); p.set_progress_bar_config(disable=True); print('YUKLENDI',round(time.time()-t0),'sn',flush=True)
 while bekleyen(): time.sleep(1)
 J=[(f,json.load(open(f))) for f in sorted(glob.glob('/content/is/g/*.json')) if not os.path.exists(f[:-5]+'.bitti')]

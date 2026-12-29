@@ -15,6 +15,7 @@ genelleştirilmişi; farkı, anlatımın da burada yazılıp kanalın sesiyle (K
 | `uret.py`, `sh_*.sh` | Colab | görsel ve klip işleri, kontrol levhası, paketleme |
 | `bak.py`, `sec.py`, `sesolc.py`, `sesbagla.py`, `kurgu.py`, `denet.py` | burada | klip denetimi, seçim, sessiz klipler, doğal ses bağlama, kurgu, son denetim |
 | `elbak.py`, `yavas.py`, `soluk.py` | burada | el ve yüz yakın planı; klibin sağlam bölümünü yayma (ya da `don` ile gidip gelme); aşırı kırmızı eti çiğ tavuk pembesine çekme |
+| `yaziprova.py`, `sonbak.py` | burada | başlık yüze biniyor mu (klip gelmeden, sabit görselle de olur); bitmiş videodan çekim başına üç kare |
 | `gorsel3.py` | Colab | klip sırası boşalınca bekleyen görselleri hızlı çizer ve kapanır (görsel 8–16 sn) |
 | `ocak2027/kuyruk.json`, `yay.json` | veri | kalan kliplerin sırası ve tarifleri; yayın metinleri |
 | `ocak2027/gorseller.json`, `duzeltme.json` | veri | seçilmiş görsellerin tam tarifi + tohumu, güncel hareket tarifleri |
@@ -39,3 +40,6 @@ Hepsi `CALISMA` klasöründeki `metin.py`, `cekim.py`, `yazi.py` ile çalışır
 - Ayak parmağı, çömelme tutuşu, bıçak ve havlu gibi karmaşık nesneler çoğu denemede bozuk: çorap, hazır dilim, düz duruş kullan.
 - Başlık bölgesi karenin %8–23'ü, sayı kutusu %26–39'u: yüz oraya gelmemeli (`kay` ile aşağı al ya da başı kadraj dışında bırak).
 - Hareket tarifi seçilen görsele uymalı: kaşığı elsiz karıştırma, zaten tartıda olan ayağa "bassın" deme.
+- `gorsel3.py` klip sırası **boşken** başlar: önce görselleri çiz, klip işlerini sonra yaz (ya da `.bekle` ile ertele); ikisi aynı anda karta sığmaz.
+- Klip hareketi tersine dönmüşse (kolu kaldırmak yerine indiriyor) `yavas.py ... don` ile ileri geri oynat; klibin başında beliren nesneyi (boş elde dambıl) baştan keserek at.
+- Anlatımla karşılaştır: "zorlu efor" denirken adam merdivenden iniyordu, yeniden çizildi.
