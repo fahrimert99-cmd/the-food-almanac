@@ -465,11 +465,9 @@
     },
     "intermittent-fasting-muscle": {
       "slot": "2027-04-16T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-28T23:05:31Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-28T23:22:51Z",
-      "gorsel_bekle": "2026-12-29T12:29:31Z"
+      "sahne_deneme": 0
     }
   }
 }
