@@ -82,6 +82,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
   İstek sırasında bağlantıyı kesme (hak yine harcanır, klipler kaybolur). Real-ESRGAN gravür taramasını bozuyor, kullanma.
 - **ElevenLabs (28 Aralık 2026, kullanıcının ücretsiz hesabı, anahtarı ortamda kayıtlı):** kullanıcının kendi Türkçe videosu için kullanıldı. Ayda 24.580 kredi (1 harf ~1),
   aynı anda en çok 2 istek, Türkçede `eleven_v4` en iyisi. Türkçe kitaplık sesleri ve ses tasarımı dışarıdan yalnızca ücretli planda; ücretsiz planda ticari kullanım yok. Kanalın sesi Kokoro kalır.
+- **Gerçekçi, konuşan klip (29 Aralık 2026, kullanıcının kendi Türkçe dizisi için denendi, kanalda kullanılmıyor):** Colab L4'te fotoğraf gibi karakter + ses dosyası → dudağı sese uyan Full HD klip
+  (5 sn'lik klip 204 sn, görsel 16 sn). Kod, sıra ve öğrenilenler: `uzun_en/deneme_animasyon/konusan/README.md`. Yayınlanırsa yapay zekâ içeriği olarak işaretlenmeli (lisans ve YouTube kuralı).
 - **Acil görsel yedeği (24 Aralık 2026, kullanıcı onayladı):** günlük kota yenilenmesine rağmen 26 saat kaliteli görsel gelmezse hat
   `uzun_en_gorsel_yedek.yml`'i kendisi başlatır: aynı model (FLUX.2 klein 4B) GitHub makinesinde, 14 makinede, görsel başına 17–30 dk, video başına 2–2,5 saat, kota ve kredi yok.
   Yalnızca eksik görseller üretilir. Olağan kota beklemesinde ÇALIŞMAZ; günlük üretim için kullanma. Elle deneme: `gorsel_yedek_deneme.json` (claude/ dalı).
