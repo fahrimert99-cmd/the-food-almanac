@@ -1,0 +1,601 @@
+{
+  "slug": "nuts-seeds-popcorn-diverticulitis",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Are Nuts and Popcorn Bad for Diverticulosis?",
+  "yorum": "Were you ever told to give up nuts, seeds or popcorn? Which one did you miss the most, and has your doctor said anything different since?",
+  "aciklama_giris": "People with diverticulosis have often been told to skip nuts, seeds and popcorn because these foods could get caught in the colon's small pouches. Two large US studies, one in men and one in women, found no higher risk of diverticulitis in people who ate more nuts or popcorn, and the study in women found the same for seeds. These were observational studies, so they cannot prove cause and effect.\n\nThis video covers what the research found and what it could not test, where fiber fits, what to eat during a flare, warning signs that need prompt care, and simple ways to bring these foods back with your doctor's advice.",
+  "kaynaklar": [
+    "Strate LL, Liu YL, Syngal S, Aldoori WH, Giovannucci EL. Nut, corn, and popcorn consumption and the incidence of diverticular disease. JAMA. 2008;300(8):907-914. doi:10.1001/jama.300.8.907. PMID: 18728264.",
+    "Barlowe TS, et al. Diet and risk for incident diverticulitis in women: a prospective cohort study. Annals of Internal Medicine. 2025;178:788-795. doi:10.7326/ANNALS-24-03353.",
+    "Ma W, et al. Intake of dietary fiber, fruits, and vegetables and risk of diverticulitis. American Journal of Gastroenterology. 2019;114(9):1531-1538. PMID: 31397679.",
+    "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK). Diverticular Disease: Definition and Facts; Symptoms and Causes; Eating, Diet, and Nutrition; Treatment.",
+    "Peery AF, Shaukat A, Strate LL. AGA Clinical Practice Update on Medical Management of Colonic Diverticulitis: Expert Review. Gastroenterology. 2021;160(3):906-911. doi:10.1053/j.gastro.2020.09.059.",
+    "American Gastroenterological Association Institute Guideline on the Management of Acute Diverticulitis. Gastroenterology. 2015. doi:10.1053/j.gastro.2015.10.003.",
+    "NHS. Diverticular disease and diverticulitis.",
+    "U.S. Department of Agriculture. Food Sources of Fiber (FoodData Central data). August 2024."
+  ],
+  "kapak": {
+    "satirlar": [
+      "POPCORN",
+      "BANNED?"
+    ],
+    "vurgu": "–28%",
+    "vurgu_alt": "risk",
+    "serit": "Study of men · not proof",
+    "gorsel": "a very large bowl heaped with fluffy golden popcorn seen close up, a generous pile of almonds, walnuts and pumpkin seeds overlapping in front of the bowl, tightly grouped, bright and appetizing"
+  },
+  "etiketler": [
+    "diverticulosis",
+    "diverticulitis",
+    "diverticulosis diet",
+    "nuts and diverticulitis",
+    "popcorn and diverticulitis",
+    "seeds to avoid",
+    "fiber",
+    "gut health after 60",
+    "healthy aging",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "NIDDK": "N I D D K",
+    "NSAIDs": "en sayds",
+    "DASH": "dash"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "The old popcorn rule",
+      "metin": "Gave up popcorn for diverticulosis? In a study of 47,228 men, those eating it at least twice a week had 28 percent lower diverticulitis risk than rare eaters.",
+      "gorsel": "a large glass bowl overflowing with fluffy popcorn on a wooden kitchen table, a few almonds and walnuts scattered beside it, warm lamp light",
+      "etiket": "Strate et al. · JAMA · 2008",
+      "baslik": {
+        "satirlar": [
+          "POPCORN",
+          "TWICE A WEEK"
+        ],
+        "vurgu": "–28%",
+        "not": "diverticulitis risk in men, vs rare eaters"
+      }
+    },
+    {
+      "id": 2,
+      "metin": "The catch: those men didn't start with diagnosed pouches, and a flare changes the menu.",
+      "gorsel": "a bowl of popcorn set to one side of a kitchen table, and in the middle a simple bowl of clear broth with a spoon"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what to eat on ordinary days and on sick days.",
+      "gorsel": "two place settings side by side on a tablecloth, one with a small dish of mixed nuts and fresh raspberries, the other with a cup of broth and a glass of water"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what those little pouches actually are.",
+      "gorsel": "a textbook engraving of a length of large intestine with several small rounded pouches bulging outward from its wall, clean and calm"
+    },
+    {
+      "id": 5,
+      "metin": "Diverticulosis means small pouches have formed and pushed outward through weak spots in the wall of the colon. Most form in the lower left part, called the sigmoid colon.",
+      "gorsel": "a textbook engraving of the large intestine as a whole loop, with a cluster of small round pouches on its lower left section, a thin circle drawn around them",
+      "etiket": "NIDDK",
+      "baslik": {
+        "satirlar": [
+          "SMALL",
+          "POUCHES"
+        ],
+        "not": "diverticulosis: pouches in the colon wall"
+      }
+    },
+    {
+      "id": 6,
+      "metin": "They are very common with age. According to the National Institutes of Health, more than 30 percent of American adults in their fifties have them, and more than 70 percent of those over 80.",
+      "gorsel": "a row of antique hourglasses of increasing size on a wooden shelf, a small dish of seeds beside them",
+      "baslik": {
+        "satirlar": [
+          "AFTER 80"
+        ],
+        "vurgu": "70%+",
+        "not": "of US adults have diverticulosis"
+      }
+    },
+    {
+      "id": 7,
+      "metin": "Most people with these pouches never have any trouble. Diverticulitis, which is when a pouch becomes inflamed, happens in fewer than 5 percent of people who have diverticulosis.",
+      "gorsel": "a long garden path with many small smooth pebbles, only one of them slightly larger and set apart, calm morning light",
+      "baslik": {
+        "satirlar": [
+          "DIVERTICULITIS"
+        ],
+        "vurgu": "<5%",
+        "not": "of people with diverticulosis"
+      }
+    },
+    {
+      "id": 8,
+      "metin": "Still, when it does happen, it can mean sudden pain, usually on the lower left side, sometimes with fever, nausea, or a change in bowel habits. So it makes sense that people want to avoid anything that might set it off.",
+      "gorsel": "a quiet bedroom side table with a glass of water, an old glass thermometer and a folded warm compress, an armchair behind"
+    },
+    {
+      "id": 9,
+      "bolum": "Where the warning came from",
+      "tip": "kart",
+      "metin": "So where did the rule against nuts and popcorn come from? Mostly from an idea that sounded sensible.",
+      "kart": {
+        "ust": "THE OLD RULE",
+        "baslik": "No nuts, seeds or popcorn",
+        "alt": "An idea that sounded sensible"
+      }
+    },
+    {
+      "id": 10,
+      "metin": "The worry was that hard little bits might damage or irritate the pouches, causing inflammation or bleeding. You can picture it: a popcorn hull or a seed finding its way into a pocket.",
+      "gorsel": "an enlarged textbook engraving of a single small pouch in the intestine wall with a tiny popcorn hull and a seed near its opening",
+      "baslik": {
+        "satirlar": [
+          "STUCK IN",
+          "A POUCH?"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "metin": "So for a long time, many patients were told to give these foods up. It seemed like a cheap precaution. But cutting foods has a cost, because nuts, seeds and popcorn all bring fiber to the table.",
+      "gorsel": "a pantry shelf with closed glass jars of nuts, seeds and popcorn kernels pushed to the very back, a few strawberries and tomatoes in front"
+    },
+    {
+      "id": 12,
+      "metin": "The problem is that the rule had little evidence behind it. A picture that makes sense is a starting point for research. It is not proof. So researchers went looking.",
+      "gorsel": "a large magnifying glass lying over a scattering of almonds, sunflower seeds and popcorn kernels on an old wooden desk"
+    },
+    {
+      "id": 13,
+      "bolum": "The study in men",
+      "tip": "kart",
+      "metin": "The first big test came in 2008, when researchers led by Lisa Strate published a long study of male health professionals.",
+      "kart": {
+        "ust": "THE FIRST TEST",
+        "baslik": "18 years of follow-up",
+        "alt": "Health Professionals Follow-up Study · 2008"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "They followed 47,228 men, aged 40 to 75, who had no known diverticular disease at the start. The men reported what they ate on repeated questionnaires, from 1986 to 2004.",
+      "gorsel": "an old wooden desk with a stack of blank questionnaire sheets, a fountain pen, a wall calendar with empty squares and a dish of walnuts",
+      "etiket": "Strate et al. · JAMA · 2008",
+      "baslik": {
+        "satirlar": [
+          "47,228 MEN"
+        ],
+        "not": "followed from 1986 to 2004"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "Over those 18 years, 801 of them developed diverticulitis, and 383 had bleeding from the pouches. Then the team compared frequent nut and popcorn eaters with men who rarely ate them.",
+      "gorsel": "two small bowls on a balance scale, one heaped with mixed nuts and popcorn, the other holding only a few pieces"
+    },
+    {
+      "id": 16,
+      "metin": "If the old rule were right, the frequent eaters should have had more trouble. They didn't. Men who ate popcorn at least twice a week had about 28 percent lower risk of diverticulitis.",
+      "gorsel": "a cheerful wide bowl of popcorn in the foreground with a second small bowl of popcorn kernels, on a porch table",
+      "baslik": {
+        "satirlar": [
+          "NOT MORE.",
+          "LESS."
+        ],
+        "vurgu": "–28%",
+        "not": "men, popcorn twice a week or more"
+      }
+    },
+    {
+      "id": 17,
+      "metin": "Frequent nut eaters had about 20 percent lower risk. That result was less certain, though, and could have been chance. Corn showed no link either way.",
+      "gorsel": "a heap of walnuts, hazelnuts and almonds beside two ears of sweet corn on a cutting board",
+      "baslik": {
+        "satirlar": [
+          "NUTS"
+        ],
+        "vurgu": "–20%",
+        "not": "less certain; could be chance"
+      }
+    },
+    {
+      "id": 18,
+      "metin": "And for bleeding, there was no link with nuts, corn or popcorn. The authors concluded that the findings refute a widespread but unproven belief, and suggested that the advice to avoid these foods be reconsidered.",
+      "gorsel": "an open antique book with blank pages on a library table, a walnut and a few popcorn pieces resting on it"
+    },
+    {
+      "id": 19,
+      "bolum": "Then the study in women",
+      "metin": "One weakness was obvious. Every person in that study was a man. After age 50, diverticulitis is actually more common in women, so this mattered.",
+      "gorsel": "a kitchen table with two teacups and a small bowl of mixed nuts, a woman's knitted cardigan draped over one chair",
+      "baslik": {
+        "satirlar": [
+          "WHAT ABOUT",
+          "WOMEN?"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "metin": "In 2025, the Annals of Internal Medicine published a study of 29,916 women from the United States and Puerto Rico, aged 35 to 74 when they joined.",
+      "gorsel": "a stack of medical journals with blank covers beside a bowl of sunflower seeds and a pair of reading glasses",
+      "etiket": "Barlowe et al. · Ann Intern Med · 2025",
+      "baslik": {
+        "satirlar": [
+          "29,916",
+          "WOMEN"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "metin": "During the follow-up, 1,531 cases of diverticulitis appeared. Women who ate the most peanuts, nuts and seeds had about the same risk as women who ate the least.",
+      "gorsel": "a balance scale in perfect level, with peanuts and pumpkin seeds in one pan and a few almonds in the other",
+      "baslik": {
+        "satirlar": [
+          "NUTS AND",
+          "SEEDS"
+        ],
+        "not": "no meaningful difference in risk"
+      }
+    },
+    {
+      "id": 22,
+      "metin": "Fresh fruits with small edible seeds showed no higher risk either. Neither did popcorn, and corn was actually linked with slightly lower risk. If you gave up strawberries or kiwi because of the seeds, that is worth knowing.",
+      "gorsel": "a colander of fresh strawberries and raspberries, a sliced kiwi, an ear of corn and a small bowl of popcorn on a kitchen counter",
+      "baslik": {
+        "satirlar": [
+          "BERRIES",
+          "AND CORN"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "metin": "The researchers wrote that their findings refute the widely held belief that these small particles should be avoided to prevent diverticulitis. So men and women now point the same way.",
+      "gorsel": "two sturdy wooden signposts pointing in the same direction along a country path, baskets of nuts and popcorn at their base"
+    },
+    {
+      "id": 24,
+      "bolum": "What these studies cannot say",
+      "tip": "kart",
+      "metin": "Now the honest part. Both studies are reassuring, but they have limits you should know.",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "Reassuring, not proof",
+        "alt": "Observational studies and their limits"
+      }
+    },
+    {
+      "id": 25,
+      "metin": "These were observational studies. Nobody was assigned to eat popcorn or avoid it. People who eat nuts often may differ in other ways, such as exercise, weight or smoking.",
+      "gorsel": "a pair of well-worn walking shoes, a bowl of almonds and an apple arranged together on a bench in a park",
+      "baslik": {
+        "satirlar": [
+          "OBSERVED,",
+          "NOT TESTED"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "metin": "Researchers adjust for those differences, but never perfectly. So the lower risk in men does not show that popcorn protects anyone. The safer reading is that it did not appear to harm.",
+      "gorsel": "a jumble of tangled colored yarn beside a small bowl of popcorn on a craft table"
+    },
+    {
+      "id": 27,
+      "metin": "Also, the studies did not test people right after a flare, and they were not designed around people who already knew they had pouches. Food diaries and memories can be wrong too.",
+      "gorsel": "an empty examination room chair beside a small desk with a blank notebook and a pencil",
+      "baslik": {
+        "satirlar": [
+          "OPEN",
+          "QUESTIONS"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "metin": "A 2015 gastroenterology guideline advised against routinely telling people who have had diverticulitis to avoid nuts and popcorn. It rated that evidence as very low quality, so the old ban was never well supported.",
+      "gorsel": "a neat stack of bound medical guideline booklets with blank covers next to a dish of walnuts"
+    },
+    {
+      "id": 29,
+      "metin": "Today, the National Institute of Diabetes and Digestive and Kidney Diseases says most people with diverticulosis do not need to avoid specific foods, including nuts, popcorn and seeds.",
+      "gorsel": "an open market basket holding jars of nuts and seeds and a paper cone of popcorn on a sunny windowsill",
+      "etiket": "NIDDK · Eating, Diet and Nutrition",
+      "baslik": {
+        "satirlar": [
+          "NO BLANKET",
+          "BAN"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "bolum": "Where fiber fits in",
+      "tip": "kart",
+      "metin": "If the little bits are not the problem, what matters more? Your overall way of eating, and especially fiber.",
+      "kart": {
+        "ust": "WHAT MATTERS MORE",
+        "baslik": "Fiber and the whole diet",
+        "alt": "The bigger picture on your plate"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "In a study of 50,019 American nurses followed for about 24 years, women who ate the most fiber had about 14 percent lower risk of diverticulitis than women who ate the least.",
+      "gorsel": "a generous spread of whole grain bread, pears, raspberries, lentils and green peas on a farmhouse table",
+      "etiket": "Ma et al. · Am J Gastroenterol · 2019",
+      "baslik": {
+        "satirlar": [
+          "MORE FIBER"
+        ],
+        "vurgu": "–14%",
+        "not": "diverticulitis risk, women, observational"
+      }
+    },
+    {
+      "id": 32,
+      "metin": "Fruit fiber stood out in that study, with apples, pears and prunes among the foods linked with lower risk. Vegetable fiber on its own showed no clear link. These are modest associations. Later, there's one common medicine habit worth checking.",
+      "gorsel": "a wooden bowl with apples, pears and dried prunes, a few loose seeds around it"
+    },
+    {
+      "id": 33,
+      "tip": "grafik",
+      "metin": "In the 2025 study of women, healthy eating patterns also went with lower risk. For the DASH diet, designed to help blood pressure, the top group had about 23 percent lower risk than the bottom group.",
+      "grafik": {
+        "baslik": "Lower risk with healthier eating",
+        "alt": "Women, highest vs lowest group for each diet score",
+        "cubuklar": [
+          {
+            "etiket": "DASH diet",
+            "deger": 23,
+            "metin": "−23%"
+          },
+          {
+            "etiket": "Healthy Eating",
+            "deger": 22,
+            "metin": "−22%"
+          },
+          {
+            "etiket": "Alternative HEI",
+            "deger": 19,
+            "metin": "−19%"
+          },
+          {
+            "etiket": "Mediterranean*",
+            "deger": 9,
+            "metin": "−9%"
+          }
+        ],
+        "kaynak": "Barlowe et al., Ann Intern Med 2025 · 29,916 women · *may be chance"
+      }
+    },
+    {
+      "id": 34,
+      "metin": "Those patterns share familiar foods: vegetables, fruit, whole grains, beans, and nuts. So the foods once banned can be part of the kind of diet linked with less trouble.",
+      "gorsel": "a colorful dinner table with a bean stew, a green salad sprinkled with seeds, whole grain bread and a small dish of almonds",
+      "baslik": {
+        "satirlar": [
+          "THE WHOLE",
+          "PLATE"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "metin": "The National Institutes of Health also notes that a diet low in fiber and high in red meat may raise the risk. Regular activity, a healthy weight and not smoking matter too. No single food carries the whole story.",
+      "gorsel": "walking shoes beside a basket of leafy greens, beans and whole grain bread on a porch step"
+    },
+    {
+      "id": 36,
+      "metin": "A common fiber target is about 14 grams for every 1,000 calories. On a 2,000 calorie day, that is roughly 28 grams. Here is how some of the once-forbidden foods add up.",
+      "gorsel": "an antique kitchen scale with a small heap of almonds and pumpkin seeds in its pan, measuring cups nearby",
+      "baslik": {
+        "satirlar": [
+          "FIBER GOAL"
+        ],
+        "vurgu": "28 g",
+        "not": "on a 2,000 calorie day"
+      }
+    },
+    {
+      "id": 37,
+      "tip": "grafik",
+      "metin": "Three cups of popcorn give about 5.8 grams of fiber. An ounce of whole pumpkin seeds, shells included, gives 5.2,an ounce of almonds 3.5, and a cup of raspberries 8 grams.",
+      "grafik": {
+        "baslik": "Fiber in everyday portions",
+        "alt": "Grams of fiber, USDA data",
+        "cubuklar": [
+          {
+            "etiket": "Raspberries 1 cup",
+            "deger": 8.0,
+            "metin": "8 g"
+          },
+          {
+            "etiket": "Popcorn 3 cups",
+            "deger": 5.8,
+            "metin": "5.8 g"
+          },
+          {
+            "etiket": "Whole pumpkin seeds 1 oz",
+            "deger": 5.2,
+            "metin": "5.2 g"
+          },
+          {
+            "etiket": "Almonds 1 oz",
+            "deger": 3.5,
+            "metin": "3.5 g"
+          }
+        ],
+        "kaynak": "USDA Food Sources of Fiber, 2024"
+      }
+    },
+    {
+      "id": 38,
+      "bolum": "When a flare changes the menu",
+      "tip": "kart",
+      "metin": "Everything so far is about ordinary, comfortable days. An active flare of diverticulitis is different, and it needs a call to your doctor.",
+      "kart": {
+        "ust": "SICK DAYS",
+        "baslik": "During a flare",
+        "alt": "Short-term changes, with medical advice"
+      }
+    },
+    {
+      "id": 39,
+      "metin": "For uncomplicated diverticulitis, the American Gastroenterological Association advises a clear liquid diet during the acute phase, then moving back toward normal food as symptoms improve. Clear broth is one example.",
+      "gorsel": "a tray with a bowl of clear golden broth, a glass of water, a cup of plain tea and a small spoon",
+      "etiket": "Peery et al. · Gastroenterology · 2021",
+      "baslik": {
+        "satirlar": [
+          "CLEAR",
+          "LIQUIDS"
+        ],
+        "not": "short term, during the acute phase"
+      }
+    },
+    {
+      "id": 40,
+      "metin": "This is a short-term step to keep you comfortable, not a way to live. Your care team will tell you when to add solid food. Not everyone needs antibiotics, so let a doctor decide.",
+      "gorsel": "a wall calendar with a few empty squares beside a cup of broth and then a small plate of soft toast"
+    },
+    {
+      "id": 41,
+      "metin": "Call your doctor promptly for belly pain that is getting worse or won't go away, fever or shivers, blood in your stool, or vomiting when fluids won't stay down.",
+      "gorsel": "an old rotary telephone on a side table next to a glass thermometer and a glass of water",
+      "baslik": {
+        "satirlar": [
+          "CALL YOUR",
+          "DOCTOR"
+        ],
+        "not": "pain, fever, bleeding, vomiting"
+      }
+    },
+    {
+      "id": 42,
+      "metin": "Call 911 for heavy bleeding, fainting, confusion, trouble breathing, or severe pain with a swollen belly or vomiting. Do not wait to see whether it passes.",
+      "gorsel": "a front hallway at night with a lit porch lamp, house keys and a packed small bag on a chair",
+      "baslik": {
+        "satirlar": [
+          "EMERGENCY"
+        ],
+        "vurgu": "911",
+        "not": "heavy bleeding or severe symptoms"
+      }
+    },
+    {
+      "id": 43,
+      "metin": "Here is that medicine habit. After diverticulitis, gastroenterologists advise against regular use of anti-inflammatory painkillers called NSAIDs, such as ibuprofen or naproxen, meaning twice a week or more.",
+      "gorsel": "a bathroom shelf with two plain unlabeled pill bottles and a glass of water",
+      "baslik": {
+        "satirlar": [
+          "CHECK YOUR",
+          "PAINKILLER"
+        ]
+      }
+    },
+    {
+      "id": 44,
+      "metin": "The exception is aspirin prescribed to protect you after heart disease or stroke. Never stop it on your own. Ask your doctor or pharmacist which pain reliever suits you.",
+      "gorsel": "a pharmacy counter with a mortar and pestle, a few plain bottles and a small notepad with blank pages"
+    },
+    {
+      "id": 45,
+      "bolum": "How to bring them back",
+      "tip": "kart",
+      "metin": "If you have been avoiding these foods for years, here are five sensible steps for ordinary, flare-free days.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Five sensible steps",
+        "alt": "For flare-free days"
+      }
+    },
+    {
+      "id": 46,
+      "metin": "One. Ask first. If your doctor told you to avoid these foods, ask whether that still applies to you. There may be a reason particular to your health, or the advice may simply be old.",
+      "gorsel": "a consulting desk with a stethoscope, a closed notebook and a small dish of mixed nuts"
+    },
+    {
+      "id": 47,
+      "metin": "Two. Add fiber slowly. A sudden jump can leave you gassy and bloated. Start with a small handful of nuts or a spoonful of seeds, and build up over several weeks, so your gut has time to adjust.",
+      "gorsel": "a small cupped dish holding a few almonds, then a slightly larger dish, then a fuller bowl, lined up on a counter",
+      "baslik": {
+        "satirlar": [
+          "START",
+          "SMALL"
+        ]
+      }
+    },
+    {
+      "id": 48,
+      "metin": "Three. Drink enough as you add fiber. If you have heart failure or kidney disease and limit fluids, or follow a special diet, check with your care team first.",
+      "gorsel": "a clear glass pitcher of water and a full glass beside a bowl of whole grain cereal with raspberries",
+      "baslik": {
+        "satirlar": [
+          "FIBER NEEDS",
+          "WATER"
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "metin": "Four. Mind the extras. Plain or lightly seasoned popcorn and unsalted nuts keep the salt and butter down. And if you have a nut allergy, nuts are still off your list.",
+      "gorsel": "a pot of freshly popped plain popcorn next to a jar of unsalted mixed nuts, a small dish of herbs for seasoning"
+    },
+    {
+      "id": 50,
+      "metin": "Five. Think about your teeth and swallowing. If chewing is hard, try smooth nut butter, ground seeds or ripe raspberries. Whole nuts and popcorn can be a choking risk for some people.",
+      "gorsel": "a jar of smooth nut butter with a knife, a small mill with ground seeds and a bowl of ripe raspberries",
+      "baslik": {
+        "satirlar": [
+          "SOFTER",
+          "OPTIONS"
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "metin": "And keep a simple note. If a particular food seems to bother your stomach, you can talk it over with your doctor. Comfort matters, even when research shows no added risk.",
+      "gorsel": "a kitchen notebook with blank lined pages, a pencil, and a small saucer of sunflower seeds"
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "No automatic ban",
+        "alt": "Nuts, seeds and popcorn"
+      }
+    },
+    {
+      "id": 53,
+      "metin": "Large studies of men and women found no higher diverticulitis risk in people who ate more nuts or popcorn, and women who ate more seeds fared similarly. They were observational, so they cannot prove these foods protect you.",
+      "gorsel": "a balanced arrangement of popcorn, almonds, pumpkin seeds and strawberries on a round wooden board"
+    },
+    {
+      "id": 54,
+      "metin": "What may matter more is the whole pattern: enough fiber, plenty of plant foods, less red meat, staying active, a healthy weight and not smoking. Nuts, seeds and popcorn can have a place in that.",
+      "gorsel": "a sunny kitchen counter with beans, leafy greens, pears, whole grain bread and a bowl of walnuts"
+    },
+    {
+      "id": 55,
+      "metin": "A flare is a different situation, with short-term liquids and medical care. And for warning signs like fever, bleeding or worsening pain, call promptly.",
+      "gorsel": "a cup of clear broth and a rotary telephone side by side on a small table"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
