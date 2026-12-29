@@ -1,0 +1,796 @@
+{
+  "fps": 30,
+  "toplam": 43.927,
+  "baslik": [
+    "WHY CAN'T YOU",
+    "STOP EATING?"
+  ],
+  "kanal": "The Food Almanac",
+  "parcalar": [
+    {
+      "gorsel": "kisa/01",
+      "bas": 0.15,
+      "son": 3.788,
+      "kutu": null,
+      "odak": 50,
+      "etiket": null,
+      "baslik": null,
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 4.238,
+      "son": 12.421,
+      "kutu": null,
+      "odak": 50,
+      "etiket": "Hall et al. · Cell Metab · 2019",
+      "baslik": {
+        "satirlar": [
+          "SAME CALORIES",
+          "ON OFFER"
+        ]
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 12.871,
+      "son": 19.8,
+      "kutu": null,
+      "odak": 50,
+      "etiket": "Hall et al. · Cell Metab · 2019",
+      "baslik": {
+        "satirlar": [
+          "ULTRA-",
+          "PROCESSED"
+        ],
+        "vurgu": "+500",
+        "not": "calories a day"
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 20.25,
+      "son": 22.335,
+      "kutu": null,
+      "odak": 50,
+      "etiket": "Hall et al. · Cell Metab · 2019",
+      "baslik": {
+        "satirlar": [
+          "UNPROCESSED"
+        ],
+        "vurgu": "-2 LB",
+        "not": "in two weeks"
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 22.785,
+      "son": 29.246,
+      "kutu": null,
+      "odak": 50,
+      "etiket": null,
+      "baslik": {
+        "satirlar": [
+          "TOO FAST",
+          "TO FEEL FULL?"
+        ]
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 29.696,
+      "son": 37.94,
+      "kutu": null,
+      "odak": 50,
+      "etiket": "Chen et al. · Diabetes Care · 2023",
+      "baslik": {
+        "satirlar": [
+          "NOT ALL",
+          "THE SAME"
+        ]
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    },
+    {
+      "gorsel": "kisa/01",
+      "bas": 38.39,
+      "son": 43.427,
+      "kutu": null,
+      "odak": 50,
+      "etiket": null,
+      "baslik": {
+        "satirlar": [
+          "START WITH",
+          "THE DRINKS"
+        ]
+      },
+      "dikey": true,
+      "yer": null,
+      "kaydir": false
+    }
+  ],
+  "altyazi": [
+    {
+      "t0": 0.15,
+      "t1": 1.751,
+      "kelimeler": [
+        {
+          "w": "This",
+          "t": 0.15
+        },
+        {
+          "w": "menu",
+          "t": 0.514
+        },
+        {
+          "w": "made",
+          "t": 0.878
+        },
+        {
+          "w": "people",
+          "t": 1.241
+        }
+      ]
+    },
+    {
+      "t0": 1.751,
+      "t1": 2.697,
+      "kelimeler": [
+        {
+          "w": "eat",
+          "t": 1.751
+        },
+        {
+          "w": "500",
+          "t": 2.042
+        },
+        {
+          "w": "more",
+          "t": 2.333
+        }
+      ]
+    },
+    {
+      "t0": 2.697,
+      "t1": 3.888,
+      "kelimeler": [
+        {
+          "w": "calories",
+          "t": 2.697
+        },
+        {
+          "w": "a",
+          "t": 3.351
+        },
+        {
+          "w": "day.",
+          "t": 3.497
+        }
+      ]
+    },
+    {
+      "t0": 4.238,
+      "t1": 5.918,
+      "kelimeler": [
+        {
+          "w": "In",
+          "t": 4.238
+        },
+        {
+          "w": "a",
+          "t": 4.418
+        },
+        {
+          "w": "hospital",
+          "t": 4.538
+        },
+        {
+          "w": "trial,",
+          "t": 5.078
+        }
+      ]
+    },
+    {
+      "t0": 5.918,
+      "t1": 7.142,
+      "kelimeler": [
+        {
+          "w": "20",
+          "t": 5.918
+        },
+        {
+          "w": "adults",
+          "t": 6.102
+        },
+        {
+          "w": "spent",
+          "t": 6.53
+        },
+        {
+          "w": "two",
+          "t": 6.897
+        }
+      ]
+    },
+    {
+      "t0": 7.142,
+      "t1": 7.999,
+      "kelimeler": [
+        {
+          "w": "weeks",
+          "t": 7.142
+        },
+        {
+          "w": "on",
+          "t": 7.509
+        },
+        {
+          "w": "each",
+          "t": 7.693
+        }
+      ]
+    },
+    {
+      "t0": 7.999,
+      "t1": 8.894,
+      "kelimeler": [
+        {
+          "w": "of",
+          "t": 7.999
+        },
+        {
+          "w": "two",
+          "t": 8.182
+        },
+        {
+          "w": "menus.",
+          "t": 8.427
+        }
+      ]
+    },
+    {
+      "t0": 9.094,
+      "t1": 10.734,
+      "kelimeler": [
+        {
+          "w": "Same",
+          "t": 9.094
+        },
+        {
+          "w": "calories",
+          "t": 9.375
+        },
+        {
+          "w": "on",
+          "t": 9.88
+        },
+        {
+          "w": "offer,",
+          "t": 10.048
+        }
+      ]
+    },
+    {
+      "t0": 10.734,
+      "t1": 11.594,
+      "kelimeler": [
+        {
+          "w": "same",
+          "t": 10.734
+        },
+        {
+          "w": "sugar,",
+          "t": 11.048
+        }
+      ]
+    },
+    {
+      "t0": 11.594,
+      "t1": 12.521,
+      "kelimeler": [
+        {
+          "w": "fat",
+          "t": 11.594
+        },
+        {
+          "w": "and",
+          "t": 11.831
+        },
+        {
+          "w": "fiber.",
+          "t": 12.067
+        }
+      ]
+    },
+    {
+      "t0": 12.871,
+      "t1": 14.831,
+      "kelimeler": [
+        {
+          "w": "On",
+          "t": 12.871
+        },
+        {
+          "w": "the",
+          "t": 13.026
+        },
+        {
+          "w": "ultra-processed",
+          "t": 13.232
+        },
+        {
+          "w": "one,",
+          "t": 14.055
+        }
+      ]
+    },
+    {
+      "t0": 14.831,
+      "t1": 15.409,
+      "kelimeler": [
+        {
+          "w": "they",
+          "t": 14.831
+        },
+        {
+          "w": "ate",
+          "t": 15.152
+        }
+      ]
+    },
+    {
+      "t0": 15.409,
+      "t1": 16.372,
+      "kelimeler": [
+        {
+          "w": "about",
+          "t": 15.409
+        },
+        {
+          "w": "500",
+          "t": 15.794
+        },
+        {
+          "w": "more",
+          "t": 16.051
+        }
+      ]
+    },
+    {
+      "t0": 16.372,
+      "t1": 18.071,
+      "kelimeler": [
+        {
+          "w": "calories",
+          "t": 16.372
+        },
+        {
+          "w": "every",
+          "t": 16.949
+        },
+        {
+          "w": "day,",
+          "t": 17.335
+        }
+      ]
+    },
+    {
+      "t0": 18.071,
+      "t1": 18.751,
+      "kelimeler": [
+        {
+          "w": "and",
+          "t": 18.071
+        },
+        {
+          "w": "gained",
+          "t": 18.318
+        }
+      ]
+    },
+    {
+      "t0": 18.751,
+      "t1": 19.9,
+      "kelimeler": [
+        {
+          "w": "about",
+          "t": 18.751
+        },
+        {
+          "w": "two",
+          "t": 19.121
+        },
+        {
+          "w": "pounds.",
+          "t": 19.368
+        }
+      ]
+    },
+    {
+      "t0": 20.25,
+      "t1": 21.2,
+      "kelimeler": [
+        {
+          "w": "On",
+          "t": 20.25
+        },
+        {
+          "w": "the",
+          "t": 20.386
+        },
+        {
+          "w": "other",
+          "t": 20.567
+        },
+        {
+          "w": "one,",
+          "t": 20.839
+        }
+      ]
+    },
+    {
+      "t0": 21.2,
+      "t1": 22.435,
+      "kelimeler": [
+        {
+          "w": "they",
+          "t": 21.2
+        },
+        {
+          "w": "lost",
+          "t": 21.484
+        },
+        {
+          "w": "about",
+          "t": 21.767
+        },
+        {
+          "w": "two.",
+          "t": 22.108
+        }
+      ]
+    },
+    {
+      "t0": 22.785,
+      "t1": 24.101,
+      "kelimeler": [
+        {
+          "w": "One",
+          "t": 22.785
+        },
+        {
+          "w": "clue",
+          "t": 23.055
+        },
+        {
+          "w": "is",
+          "t": 23.393
+        },
+        {
+          "w": "speed.",
+          "t": 23.596
+        }
+      ]
+    },
+    {
+      "t0": 24.301,
+      "t1": 25.369,
+      "kelimeler": [
+        {
+          "w": "Soft",
+          "t": 24.301
+        },
+        {
+          "w": "food",
+          "t": 24.657
+        },
+        {
+          "w": "goes",
+          "t": 25.013
+        }
+      ]
+    },
+    {
+      "t0": 25.369,
+      "t1": 26.551,
+      "kelimeler": [
+        {
+          "w": "down",
+          "t": 25.369
+        },
+        {
+          "w": "fast,",
+          "t": 25.725
+        }
+      ]
+    },
+    {
+      "t0": 26.551,
+      "t1": 28.664,
+      "kelimeler": [
+        {
+          "w": "maybe",
+          "t": 26.551
+        },
+        {
+          "w": "faster",
+          "t": 26.868
+        },
+        {
+          "w": "than",
+          "t": 27.238
+        },
+        {
+          "w": "your",
+          "t": 27.502
+        },
+        {
+          "w": "fullness",
+          "t": 27.766
+        },
+        {
+          "w": "signals",
+          "t": 28.242
+        }
+      ]
+    },
+    {
+      "t0": 28.664,
+      "t1": 29.346,
+      "kelimeler": [
+        {
+          "w": "can",
+          "t": 28.664
+        },
+        {
+          "w": "follow.",
+          "t": 28.876
+        }
+      ]
+    },
+    {
+      "t0": 29.696,
+      "t1": 30.553,
+      "kelimeler": [
+        {
+          "w": "But",
+          "t": 29.696
+        },
+        {
+          "w": "the",
+          "t": 29.941
+        },
+        {
+          "w": "label",
+          "t": 30.186
+        }
+      ]
+    },
+    {
+      "t0": 30.553,
+      "t1": 31.204,
+      "kelimeler": [
+        {
+          "w": "is",
+          "t": 30.553
+        },
+        {
+          "w": "broad.",
+          "t": 30.737
+        }
+      ]
+    },
+    {
+      "t0": 31.404,
+      "t1": 32.764,
+      "kelimeler": [
+        {
+          "w": "In",
+          "t": 31.404
+        },
+        {
+          "w": "a",
+          "t": 31.572
+        },
+        {
+          "w": "large",
+          "t": 31.684
+        },
+        {
+          "w": "study,",
+          "t": 32.019
+        }
+      ]
+    },
+    {
+      "t0": 32.764,
+      "t1": 34.139,
+      "kelimeler": [
+        {
+          "w": "sweet",
+          "t": 32.764
+        },
+        {
+          "w": "drinks",
+          "t": 33.094
+        },
+        {
+          "w": "were",
+          "t": 33.479
+        },
+        {
+          "w": "linked",
+          "t": 33.754
+        }
+      ]
+    },
+    {
+      "t0": 34.139,
+      "t1": 35.664,
+      "kelimeler": [
+        {
+          "w": "with",
+          "t": 34.139
+        },
+        {
+          "w": "more",
+          "t": 34.414
+        },
+        {
+          "w": "diabetes,",
+          "t": 34.689
+        }
+      ]
+    },
+    {
+      "t0": 35.664,
+      "t1": 36.714,
+      "kelimeler": [
+        {
+          "w": "whole",
+          "t": 35.664
+        },
+        {
+          "w": "grain",
+          "t": 36.014
+        },
+        {
+          "w": "bread",
+          "t": 36.364
+        }
+      ]
+    },
+    {
+      "t0": 36.714,
+      "t1": 38.04,
+      "kelimeler": [
+        {
+          "w": "and",
+          "t": 36.714
+        },
+        {
+          "w": "yogurt",
+          "t": 36.948
+        },
+        {
+          "w": "with",
+          "t": 37.356
+        },
+        {
+          "w": "less.",
+          "t": 37.648
+        }
+      ]
+    },
+    {
+      "t0": 38.39,
+      "t1": 39.246,
+      "kelimeler": [
+        {
+          "w": "So",
+          "t": 38.39
+        },
+        {
+          "w": "don't",
+          "t": 38.573
+        },
+        {
+          "w": "fear",
+          "t": 38.94
+        }
+      ]
+    },
+    {
+      "t0": 39.246,
+      "t1": 40.202,
+      "kelimeler": [
+        {
+          "w": "every",
+          "t": 39.246
+        },
+        {
+          "w": "package.",
+          "t": 39.613
+        }
+      ]
+    },
+    {
+      "t0": 40.402,
+      "t1": 41.742,
+      "kelimeler": [
+        {
+          "w": "Start",
+          "t": 40.402
+        },
+        {
+          "w": "with",
+          "t": 40.677
+        },
+        {
+          "w": "the",
+          "t": 40.907
+        },
+        {
+          "w": "drinks,",
+          "t": 41.091
+        }
+      ]
+    },
+    {
+      "t0": 41.742,
+      "t1": 42.323,
+      "kelimeler": [
+        {
+          "w": "and",
+          "t": 41.742
+        },
+        {
+          "w": "trade",
+          "t": 41.974
+        }
+      ]
+    },
+    {
+      "t0": 42.323,
+      "t1": 43.527,
+      "kelimeler": [
+        {
+          "w": "one",
+          "t": 42.323
+        },
+        {
+          "w": "soda",
+          "t": 42.555
+        },
+        {
+          "w": "for",
+          "t": 42.846
+        },
+        {
+          "w": "water.",
+          "t": 43.078
+        }
+      ]
+    }
+  ],
+  "kapanis": 43.927,
+  "serit": 40.427,
+  "kanca_son": 3.788,
+  "kapak": null
+}
