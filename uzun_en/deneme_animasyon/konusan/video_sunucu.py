@@ -23,8 +23,8 @@ class Metin:   # tarifleri bir kez okur, diske yazar
         E=[p for p in dict.fromkeys(ps) if not os.path.exists(yol(p))]
         if E:
             t=time.time(); pe=PromptEncoder(mp,torch.bfloat16,dev,offload_mode=OffloadMode.DISK if B else OffloadMode.CPU)   # ilk toplu okumada bellek bos: cok daha hizli
-            for i in range(0,len(E),34):   # en cok 34 tarif: 79 tarif tek seferde L4 bellegini tasirdi; her grup ~130 sn (model yeniden yuklenir)
-                G=E[i:i+34]
+            for i in range(0,len(E),19):   # en cok 19 tarif: 34 ve 79 tarif L4 bellegini tasirdi; her grup ~2 dk (model yeniden yuklenir)
+                G=E[i:i+19]
                 for p,o in zip(G,pe(G)): torch.save(o,yol(p))
                 torch.cuda.empty_cache()
             print('metin',len(E),round(time.time()-t),'sn',flush=True)
