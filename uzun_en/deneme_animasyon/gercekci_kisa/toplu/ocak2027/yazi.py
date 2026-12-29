@@ -1,0 +1,13 @@
+"""yazi.py : ekrandaki basliklar, rozetler ve kaynak etiketleri: (baslangic sn, satirlar, rozet, rozet notu, kaynak)"""
+MI='Miller et al. · Med Sci Sports Exerc · 2010'; HA='Hall et al. · Cell Metab · 2019'; CH='Chen et al. · Diabetes Care · 2023'; SH='Shumaker et al. · J Food Prot · 2022'; CA='Carmody et al. · Phys Fluids · 2022'
+Y={
+'tavuk':[(0.15,None,None,None,None),(3.05,['WATCH','THE SPLASH'],None,None,CA),(8.62,['IT CARRIES','BACTERIA'],None,None,CA),(11.36,["HERE'S",'THE TWIST'],None,None,None),(13.1,['300 HOME','COOKS'],None,None,SH),
+ (16.25,['THE SALAD','GOT IT TOO'],'25%','of salads contaminated',None),(20.55,['EVEN WITH','NO RINSE'],None,None,SH),(22.75,['BLAME','THE HANDS?'],None,None,SH),(27.75,['WASH HANDS,','NOT CHICKEN'],None,None,None),(34.5,['HEAT DOES IT'],'165°F','USDA safe temperature',None)],
+'kreatin':[(0.15,None,None,None,None),(3.77,['200 WOMEN,','TWO YEARS'],None,None,'Sales et al. · J Gerontol A · 2020'),(6.7,['CREATINE,','NO TRAINING'],None,None,'Sales et al. · J Gerontol A · 2020'),(9.6,['NOW ADD','WEIGHTS'],None,None,None),(12.5,['22 TRIALS'],None,None,'Chilibeck et al. · 22 trials · 2017'),
+ (16.95,['CREATINE','+ WEIGHTS'],'+3 LB','more lean tissue',None),(20.6,['QUICK','ENERGY'],None,None,'Kreider et al. · JISSN · 2017'),(26.25,['A LITTLE','MORE WORK'],None,None,'Kreider et al. · JISSN · 2017'),
+ (29.4,['PLAIN IS FINE'],'3-5 G','a day, monohydrate',None),(34.75,['KIDNEYS?','ASK FIRST'],None,None,None),(39.4,['HELPER,','NOT MAGIC'],None,None,None)],
+'paket':[(0.15,None,None,None,None),(4.24,['ONE HOSPITAL,','TWO MENUS'],None,None,HA),(9.1,['SAME CALORIES','ON OFFER'],None,None,HA),(12.87,['ULTRA-','PROCESSED'],None,None,HA),(15.1,['ULTRA-','PROCESSED'],'+500','calories a day',None),
+ (18.1,['ULTRA-','PROCESSED'],'+2 LB','in two weeks',None),(20.25,['UNPROCESSED:','-2 LB'],None,None,HA),(22.8,['TOO FAST','TO FEEL FULL?'],None,None,HA),(29.7,['NOT ALL','THE SAME'],None,None,CH),(32.6,['SWEET DRINKS:','MORE RISK'],None,None,CH),
+ (35.5,['BREAD, YOGURT:','LESS RISK'],None,None,CH),(38.4,['START WITH','THE DRINKS'],None,None,None)],
+'tursu':[(0.15,None,None,None,None),(2.5,['PICKLE JUICE','ON TEST'],None,None,MI),(5.7,['WITH','WATER'],'134 SEC','per cramp',None),(8.75,['WITH PICKLE','JUICE'],'85 SEC','per cramp',None),(12.0,['TOO FAST','FOR SALT'],None,None,MI),(14.85,['A NERVE','REFLEX?'],None,None,MI),
+ (19.9,['LAB CRAMPS,','YOUNG MEN'],None,None,MI),(26.15,['NIGHT CRAMPS?','NO TRIAL YET'],None,None,None),(30.5,['EASY ON','THE SALT'],None,None,None),(35.0,['STRETCH','BEFORE BED'],None,None,'Hallegraeff et al. · J Physiother · 2012'),(39.8,['TOES TOWARD','YOUR SHIN'],None,None,None)]}
