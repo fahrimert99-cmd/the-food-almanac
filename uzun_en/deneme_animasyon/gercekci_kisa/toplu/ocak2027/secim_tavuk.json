@@ -9,12 +9,12 @@
 "t02": {
 "bas": 3,
 "db": -38,
-"klip": "t02_7"
+"klip": "t02n_7"
 },
 "t03": {
 "bas": 3,
 "db": -28,
-"klip": "t03_7",
+"klip": "t03n_7",
 "ses_bas": 3,
 "ses_klip": "ses_t03_21"
 },
@@ -26,19 +26,22 @@
 "t05": {
 "bas": 4,
 "db": -48,
-"klip": "t05_7"
+"klip": "t05s",
+"ses_bas": 4,
+"ses_klip": "t05_7"
 },
 "t06": {
-"bas": 4,
+"bas": 3,
 "db": -50,
-"kay": 110,
-"klip": "t06_7"
+"kay": 95,
+"klip": "t06n_7",
+"ses_bas": 4,
+"ses_klip": "t06_7"
 },
 "t07": {
 "bas": 3,
 "db": -38,
-"kay": 95,
-"klip": "t07_7",
+"klip": "t07r_7",
 "ses_bas": 3,
 "ses_klip": "x_dograma"
 },
@@ -55,50 +58,61 @@
 "klip": "t09_7"
 },
 "t10": {
-"bas": 1,
+"bas": 3,
 "db": -34,
-"klip": "t10y_8"
+"klip": "t10n_7",
+"ses_bas": 1,
+"ses_klip": "t10y_8"
 },
 "t11": {
-"bas": 2,
+"bas": 1,
 "db": -42,
-"klip": "t11_7"
+"klip": "t11n_7",
+"ses_bas": 2,
+"ses_klip": "t11_7"
 },
 "t12": {
-"bas": 12,
+"bas": 8,
 "db": -32,
-"klip": "t12_7"
+"klip": "t12n_7",
+"ses_bas": 12,
+"ses_klip": "t12_7"
 },
 "t13": {
-"bas": 8,
+"bas": 5,
 "db": -30,
-"klip": "t13_7"
+"klip": "t13n_7"
 },
 "t14": {
-"bas": 12,
+"bas": 6,
 "db": -32,
-"klip": "t14_7"
+"klip": "t14n_7",
+"ses_bas": 12,
+"ses_klip": "t14_7"
 },
 "t15": {
-"bas": 1,
+"bas": 3,
 "db": -36,
-"kay": 90,
-"klip": "t15b_9"
+"kay": 135,
+"klip": "t15r_7"
 },
 "t16": {
-"bas": 3,
+"bas": 4,
 "db": -27,
-"klip": "t16y_8"
+"kay": 165,
+"klip": "t16s_8"
 },
 "t17": {
 "bas": 3,
 "db": -28,
-"klip": "t17_7"
+"klip": "t17n_7"
 },
 "t18": {
-"bas": 2,
+"bas": 1,
 "db": -23,
-"klip": "t18b_8"
+"klip": "t18y",
+"ses_bas": 2,
+"ses_klip": "t18b_8"
 },
 "t19": {
 "bas": 3,
