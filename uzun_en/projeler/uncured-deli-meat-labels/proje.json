@@ -1,0 +1,576 @@
+{
+  "slug": "uncured-deli-meat-labels",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is 'Uncured' Deli Meat Better for You?",
+  "yorum": "Do you buy deli meat marked uncured? What usually goes in your lunch sandwich, and have you found a swap you enjoy?",
+  "aciklama_giris": "The package says uncured, with no nitrates or nitrites added. Yet when Consumer Reports tested 31 deli meats, cured and uncured products held essentially the same amounts on average. This video explains how celery powder does the curing and what USDA labeling rules require.\n\nWe also cover what cancer, diabetes and heart research says about processed meat, the sodium in a sandwich, Listeria risk after 65, and easy swaps.",
+  "kaynaklar": [
+    "Consumer Reports. Tests of 31 packaged deli meats for nitrates and nitrites, cured versus uncured. 2019 (petition with the Center for Science in the Public Interest, August 2019).",
+    "Sebranek JG, Bacus JN. Cured meat products without direct addition of nitrate or nitrite: what are the issues? Meat Science. 2007;77(1):136-147. doi:10.1016/j.meatsci.2007.03.025",
+    "Nuñez De González MT, et al. Survey of residual nitrite and nitrate in conventional and organic/natural/uncured/indirectly cured meats available at retail in the United States. J Agric Food Chem. 2012;60(15):3981-3990. doi:10.1021/jf204611k",
+    "U.S. Code of Federal Regulations, Title 9, Section 317.17: labeling of products prepared without nitrate or nitrite.",
+    "USDA Food Safety and Inspection Service. Final response to petition 19-03 from CSPI and Consumer Reports, December 10, 2020.",
+    "European Food Safety Authority. EFSA confirms safe levels for nitrites and nitrates added to food. 15 June 2017.",
+    "International Agency for Research on Cancer. IARC Monographs evaluate consumption of red meat and processed meat. Press release 240, 26 October 2015.",
+    "Bouvard V, et al. Carcinogenicity of consumption of red and processed meat. Lancet Oncology. 2015;16(16):1599-1600. doi:10.1016/S1470-2045(15)00444-1",
+    "Li C, et al. Meat consumption and incident type 2 diabetes: an individual-participant federated meta-analysis of 1.97 million adults. Lancet Diabetes Endocrinol. 2024;12(9):619-630. doi:10.1016/S2213-8587(24)00179-7",
+    "Micha R, Wallace SK, Mozaffarian D. Red and processed meat consumption and risk of incident coronary heart disease, stroke, and diabetes mellitus. Circulation. 2010;121(21):2271-2283. doi:10.1161/CIRCULATIONAHA.109.924977",
+    "Haile D, et al. Health effects associated with consumption of processed meat, sugar-sweetened beverages and trans fatty acids: a Burden of Proof study. Nature Medicine. 2025;31(7):2244-2254. doi:10.1038/s41591-025-03775-8",
+    "American Heart Association. How much sodium should I eat per day? and The Salty Six infographic.",
+    "USDA FoodData Central, SR Legacy: turkey breast, sliced, prepackaged (FDC 172941); turkey breast, meat only, roasted (FDC 171496).",
+    "Centers for Disease Control and Prevention. Listeria: people at increased risk, and prevention.",
+    "Sullivan GA, et al. Inhibition of Listeria monocytogenes using natural antimicrobials in no-nitrate-or-nitrite-added ham. Journal of Food Protection. 2012;75(6):1071-1076. doi:10.4315/0362-028X.JFP-11-511",
+    "U.S. Food and Drug Administration. Food Safety for Older Adults and People with Cancer, Diabetes, HIV/AIDS, Organ Transplants, and Autoimmune Diseases. July 2020.",
+    "European Food Safety Authority. Nitrate in vegetables: scientific opinion of the Panel on Contaminants in the Food Chain. EFSA Journal. 2008;689:1-79.",
+    "EFSA CONTAM Panel. Risk assessment of N-nitrosamines in food. EFSA Journal. 2023;21(3):7884. doi:10.2903/j.efsa.2023.7884",
+    "Bechthold A, et al. Food groups and risk of coronary heart disease, stroke and heart failure: a systematic review and dose-response meta-analysis of prospective studies. Crit Rev Food Sci Nutr. 2019;59(7):1071-1090. doi:10.1080/10408398.2017.1392288",
+    "U.S. Food and Drug Administration. Sodium in Your Diet."
+  ],
+  "kapak": {
+    "satirlar": [
+      "UNCURED",
+      "BETTER?"
+    ],
+    "vurgu": "9×",
+    "vurgu_alt": "sodium",
+    "serit": "DELI VS ROAST TURKEY",
+    "gorsel": "a very large folded stack of rosy pink sliced deli meat seen close up, overlapping a sandwich on crusty bread, with a fresh bright celery stalk tucked tightly behind, grouped closely, bright and appetizing"
+  },
+  "kahraman": "deli meat",
+  "etiketler": [
+    "uncured meat",
+    "uncured vs cured",
+    "nitrate free deli meat",
+    "celery powder nitrite",
+    "deli meat",
+    "lunch meat for seniors",
+    "processed meat",
+    "listeria over 65",
+    "sodium in deli meat",
+    "food labels"
+  ],
+  "seslendirme_duzelt": {
+    "USDA": "U S D A",
+    "Listeria": "liss-teer-ee-uh"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Same nitrite, new name",
+      "metin": "If you buy deli meat marked uncured, know this. Consumer Reports tested 31 kinds, and on average, cured and uncured held essentially the same nitrite and nitrate.",
+      "gorsel": "a neat folded stack of sliced deli meat on white butcher paper beside an opened plain package, a kitchen table in morning light",
+      "baslik": {
+        "satirlar": [
+          "UNCURED VS",
+          "CURED"
+        ],
+        "vurgu": "31",
+        "not": "deli meats tested"
+      },
+      "etiket": "Consumer Reports · 2019"
+    },
+    {
+      "id": 2,
+      "metin": "The catch is one vegetable powder, and a wording rule that can make the package sound like the opposite.",
+      "gorsel": "a bright bunch of celery and a small wooden spoon of pale green powder next to folded slices of deli meat"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what to check, and which lunch swaps matter most after 60.",
+      "gorsel": "a wholesome sandwich cut in half beside a plate of sliced deli meat, roast chicken and fresh tomato slices"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what curing actually does.",
+      "gorsel": "an old-fashioned butcher counter with a meat slicer and a fresh pile of thinly sliced deli meat"
+    },
+    {
+      "id": 5,
+      "metin": "Curing is an old way of preserving meat. Nitrite gives ham and many cold cuts their pink color and tangy flavor, and it helps hold back some dangerous bacteria.",
+      "gorsel": "hams hanging in a cool stone cellar, a wooden table below with a few slices of pink deli meat",
+      "baslik": {
+        "satirlar": [
+          "WHAT NITRITE",
+          "DOES"
+        ],
+        "not": "color, flavor, preservation"
+      }
+    },
+    {
+      "id": 6,
+      "metin": "Celery is naturally high in a close chemical cousin, called nitrate. So meat makers can use celery powder or juice, plus a starter culture of helpful bacteria.",
+      "gorsel": "fresh celery stalks, a glass jar of green juice and a small bowl of powder on a wooden bench",
+      "etiket": "Sebranek and Bacus · Meat Science · 2007"
+    },
+    {
+      "id": 7,
+      "metin": "Those bacteria turn the nitrate into nitrite. The nitrite then cures the meat, much as the factory-made version would. Some makers buy celery powder that has already been converted.",
+      "gorsel": "a mixing bowl of pale green celery powder beside raw sliced pork being prepared, with celery leaves nearby",
+      "baslik": {
+        "satirlar": [
+          "CELERY TO",
+          "NITRITE"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "metin": "A nitrite molecule is a nitrite molecule. Whether it started in celery or in a factory, it's the same compound. So if you pay extra for uncured meat to avoid nitrite, you may not get what you expect.",
+      "gorsel": "two identical folded stacks of deli meat on two plates, a celery stalk beside one and a plain glass jar beside the other",
+      "baslik": {
+        "satirlar": [
+          "SAME",
+          "COMPOUND"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "metin": "A larger retail survey looked at 470 cured meat products from five American cities. Nitrite levels were generally similar in conventional and natural or uncured products. Some of the natural ones did have less nitrate.",
+      "gorsel": "rows of sealed plain packages of deli meat in a grocery cooler case, a shopping basket in front",
+      "etiket": "Nuñez De González et al. · J Agric Food Chem · 2012",
+      "baslik": {
+        "satirlar": [
+          "SIMILAR",
+          "NITRITE"
+        ],
+        "vurgu": "470",
+        "not": "products surveyed"
+      }
+    },
+    {
+      "id": 10,
+      "metin": "Brands do differ, so one uncured package may hold less than one cured package, and another may hold more. The word uncured alone cannot tell you which.",
+      "gorsel": "a balance scale with a small pile of sliced deli meat on each pan, sitting perfectly level on a kitchen counter"
+    },
+    {
+      "id": 11,
+      "bolum": "What the label rules say",
+      "tip": "kart",
+      "metin": "So why does the package say no nitrates or nitrites added? The answer is in federal labeling rules.",
+      "kart": {
+        "ust": "THE FINE PRINT",
+        "baslik": "Why it says 'uncured'",
+        "alt": "USDA labeling rules"
+      }
+    },
+    {
+      "id": 12,
+      "metin": "Celery powder is not on the official list of curing agents. So when a company makes a ham or similar product this way, the rules require the word uncured before the name.",
+      "gorsel": "a plain paper-wrapped parcel of deli meat tied with string beside a magnifying glass and a stalk of celery",
+      "etiket": "Code of Federal Regulations · Title 9 · 317.17"
+    },
+    {
+      "id": 13,
+      "metin": "The rules also require the phrase, no nitrate or nitrite added. Many packages add small print saying except what occurs naturally in ingredients like celery powder.",
+      "gorsel": "an elderly pair of reading glasses resting on a sealed package of deli meat with a blank paper band",
+      "baslik": {
+        "satirlar": [
+          "READ THE",
+          "SMALL PRINT"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "metin": "In 2019, the Center for Science in the Public Interest and Consumer Reports asked the Department of Agriculture to change this. They argued that the wording misleads shoppers.",
+      "gorsel": "a sealed envelope and a stack of blank folders on an oak desk next to a small plate of sliced deli meat"
+    },
+    {
+      "id": 15,
+      "metin": "In December 2020, the department partly agreed. It said it planned to propose ending the uncured and no nitrate added wording for meats made with any source of nitrite, celery included.",
+      "gorsel": "a grand government building with columns, seen from the street, with bare trees in front",
+      "baslik": {
+        "satirlar": [
+          "A PLANNED",
+          "CHANGE"
+        ],
+        "vurgu": "2020",
+        "not": "USDA partly agreed"
+      },
+      "etiket": "USDA FSIS response · December 2020"
+    },
+    {
+      "id": 16,
+      "metin": "That was only a plan to propose a rule, first expected in 2021. In our search, we found no published proposal. So check the small print yourself.",
+      "gorsel": "a wall calendar with blank pages curling and an hourglass beside a package of deli meat on a table"
+    },
+    {
+      "id": 17,
+      "metin": "One helpful habit is to turn the package over. If the ingredients list celery powder, celery juice or sea salt with vegetable powder, treat it much like cured meat.",
+      "gorsel": "a hand turning over a sealed package of deli meat above a kitchen counter with celery beside it"
+    },
+    {
+      "id": 18,
+      "metin": "Does that mean you should fear celery, or spinach? No. Vegetables are the main source of nitrate in most diets, and they come packaged with fiber, vitamins and protective plant compounds.",
+      "gorsel": "a colorful basket of spinach, lettuce, celery and beets on a sunny windowsill",
+      "etiket": "European Food Safety Authority · 2008"
+    },
+    {
+      "id": 19,
+      "metin": "The concern is nitrite in meat. It can contribute to compounds called nitrosamines, and some of those cause cancer. In 2017, European regulators judged nitrosamines from the allowed additives to be of low concern, but in 2023 they flagged total nitrosamines in food as a health concern.",
+      "gorsel": "a sizzling skillet with slices of deli meat browning at the edges over a low stove flame",
+      "baslik": {
+        "satirlar": [
+          "NITROSAMINES"
+        ],
+        "not": "some cause cancer"
+      }
+    },
+    {
+      "id": 20,
+      "bolum": "What processed meat does",
+      "tip": "kart",
+      "metin": "Now for the bigger question. Cured or uncured, this is still processed meat. Later, we'll get to a safety step that matters a lot after 65.",
+      "kart": {
+        "ust": "THE BIGGER PICTURE",
+        "baslik": "It's still processed meat",
+        "alt": "Cancer · diabetes · heart"
+      }
+    },
+    {
+      "id": 21,
+      "metin": "The World Health Organization's cancer agency defines processed meat as meat changed by salting, curing, fermentation, smoking or similar methods. There is no exception for celery powder.",
+      "gorsel": "a butcher's wooden board with ham, sausages, a smoked sausage link and sliced deli meat"
+    },
+    {
+      "id": 22,
+      "metin": "In 2015, after reviewing more than 800 studies of red and processed meat, its expert group placed processed meat in Group 1. That means there is sufficient evidence that it causes colorectal cancer.",
+      "gorsel": "a tall stack of bound research volumes beside a plate of sliced deli meat in a quiet library",
+      "etiket": "IARC · Lancet Oncology · 2015",
+      "baslik": {
+        "satirlar": [
+          "GROUP 1"
+        ],
+        "not": "causes colorectal cancer"
+      }
+    },
+    {
+      "id": 23,
+      "metin": "The experts estimated that each 50 grams eaten every day, a little under 2 ounces, raises colorectal cancer risk by about 18 percent. With the packaged turkey we'll meet shortly, that is only about 3 slices.",
+      "gorsel": "a small brass kitchen scale weighing a modest folded pile of deli meat",
+      "baslik": {
+        "satirlar": [
+          "PER 50 GRAMS",
+          "A DAY"
+        ],
+        "vurgu": "+18%",
+        "not": "relative colorectal cancer risk"
+      }
+    },
+    {
+      "id": 24,
+      "metin": "That is a relative increase. The agency stressed that for one person, the risk from processed meat remains small, but it rises with the amount. Group 1 describes how sure scientists are, not how strong the danger is.",
+      "gorsel": "a single slice of deli meat on a small saucer next to a large pile of slices on a platter"
+    },
+    {
+      "id": 25,
+      "metin": "Diabetes is the next concern. A 2024 analysis pooled nearly 2 million adults from 31 study groups in 20 countries, followed for about 10 years.",
+      "gorsel": "a world globe on a desk beside a plate with a deli meat sandwich and a glucose meter with a blank screen",
+      "etiket": "Li et al. · Lancet Diabetes Endocrinol · 2024"
+    },
+    {
+      "id": 26,
+      "tip": "grafik",
+      "metin": "Each extra 50 grams of processed meat a day was linked with 15 percent higher risk of type 2 diabetes. For unprocessed red meat it was 10 percent per 100 grams, and for poultry 8 percent per 100 grams, a weaker finding.",
+      "grafik": {
+        "baslik": "Higher type 2 diabetes risk",
+        "alt": "Note the different daily amounts",
+        "cubuklar": [
+          {
+            "etiket": "Processed, 50 g",
+            "deger": 15,
+            "metin": "+15%"
+          },
+          {
+            "etiket": "Red meat, 100 g",
+            "deger": 10,
+            "metin": "+10%"
+          },
+          {
+            "etiket": "Poultry, 100 g",
+            "deger": 8,
+            "metin": "+8%"
+          }
+        ],
+        "kaynak": "Li et al., Lancet Diabetes Endocrinol 2024 · 1.97 million adults"
+      }
+    },
+    {
+      "id": 27,
+      "metin": "A 2010 review linked each daily 50 grams of processed meat with 42 percent higher risk of coronary heart disease. A later analysis found a smaller increase.",
+      "gorsel": "a red heart symbol made of paper beside a plate of sliced deli meat and a sausage",
+      "etiket": "Micha et al. · Circulation · 2010",
+      "baslik": {
+        "satirlar": [
+          "HEART",
+          "DISEASE"
+        ],
+        "vurgu": "+42%",
+        "not": "per 50 g a day, observational"
+      }
+    },
+    {
+      "id": 28,
+      "metin": "These studies watched what people ate. They cannot prove cause, and people who eat more cold cuts may differ in other ways. A 2025 analysis rated the diabetes and bowel cancer evidence as fairly weak or inconsistent.",
+      "gorsel": "a magnifying glass lying over blank research papers, a half sandwich with deli meat at the side",
+      "etiket": "Haile et al. · Nature Medicine · 2025"
+    },
+    {
+      "id": 29,
+      "metin": "Also, much of this research involved pork and beef products. Plain deli turkey has been studied less on its own, though it usually fits the broad definition of processed meat. And if turkey is your usual choice, the next two concerns apply to you fully.",
+      "gorsel": "slices of deli meat from turkey and ham arranged side by side on a ceramic platter"
+    },
+    {
+      "id": 30,
+      "bolum": "The salt in your sandwich",
+      "tip": "kart",
+      "metin": "Whatever the label says, there is something else in that package that deserves a look. Sodium.",
+      "kart": {
+        "ust": "IN EVERY SLICE",
+        "baslik": "The sodium question",
+        "alt": "Blood pressure and your sandwich"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "The American Heart Association advises no more than 2,300 milligrams of sodium a day, and ideally 1,500 for most adults, especially with high blood pressure.",
+      "gorsel": "a small glass salt cellar with a spoon beside a sphygmomanometer cuff on a wooden table",
+      "baslik": {
+        "satirlar": [
+          "DAILY",
+          "SODIUM"
+        ],
+        "vurgu": "1,500",
+        "not": "milligrams, ideal limit"
+      }
+    },
+    {
+      "id": 32,
+      "metin": "The association lists cold cuts among its salty six foods. One 2 ounce serving of deli meat, about 6 thin slices, can hold as much as a third of a day's limit.",
+      "gorsel": "six thin slices of deli meat fanned out neatly on a white plate",
+      "etiket": "American Heart Association"
+    },
+    {
+      "id": 33,
+      "metin": "Using Department of Agriculture data, one 16 gram slice of packaged turkey breast averages about 144 milligrams of sodium. Two ounces comes to about 509 milligrams.",
+      "gorsel": "a single slice of deli meat lifted by a fork over a small stack on a cutting board",
+      "baslik": {
+        "satirlar": [
+          "ONE SLICE"
+        ],
+        "vurgu": "144 mg",
+        "not": "average packaged turkey"
+      }
+    },
+    {
+      "id": 34,
+      "tip": "grafik",
+      "metin": "Plain roasted turkey breast, by comparison, has about 56 milligrams in 2 ounces. That's roughly 9 times less than the packaged deli slices.",
+      "grafik": {
+        "baslik": "Sodium in 2 ounces of turkey",
+        "alt": "Milligrams, database averages",
+        "cubuklar": [
+          {
+            "etiket": "Packaged slices",
+            "deger": 509,
+            "metin": "509 mg"
+          },
+          {
+            "etiket": "Plain roasted",
+            "deger": 56,
+            "metin": "56 mg"
+          }
+        ],
+        "kaynak": "USDA FoodData Central, SR Legacy · calculated per 2 oz"
+      }
+    },
+    {
+      "id": 35,
+      "metin": "Brands vary a lot, so compare labels. The Food and Drug Administration calls 20 percent of the daily value per serving high, and 5 percent or less low.",
+      "gorsel": "two sealed packages of deli meat held up side by side over a grocery basket",
+      "baslik": {
+        "satirlar": [
+          "CHECK THE",
+          "SERVING"
+        ],
+        "not": "5 percent low, 20 percent high"
+      }
+    },
+    {
+      "id": 36,
+      "metin": "Check the serving size too. If your sandwich holds twice the listed serving, you get twice the sodium. A pickle, cheese and bread add more on top. If you take medicine for blood pressure, mention your lunch habits to your doctor or pharmacist.",
+      "gorsel": "a tall sandwich piled high with deli meat, cheese and bread, a pickle beside it on a plate"
+    },
+    {
+      "id": 37,
+      "bolum": "Listeria after 65",
+      "tip": "kart",
+      "metin": "Here is the safety step we promised. It applies to cured and uncured deli meat alike.",
+      "kart": {
+        "ust": "DON'T SKIP THIS",
+        "baslik": "Listeria and cold cuts",
+        "alt": "Especially after 65"
+      }
+    },
+    {
+      "id": 38,
+      "metin": "Listeria is a germ that can grow even inside a cold refrigerator. According to the Centers for Disease Control, more than half of infections occur in people 65 and older.",
+      "gorsel": "an open refrigerator with a sealed package of deli meat on a shelf, cool misty light",
+      "etiket": "Centers for Disease Control and Prevention",
+      "baslik": {
+        "satirlar": [
+          "65 AND",
+          "OLDER"
+        ],
+        "vurgu": "1 IN 2",
+        "not": "more than half of infections"
+      }
+    },
+    {
+      "id": 39,
+      "metin": "Older adults who get it almost always need hospital care, and about 1 in 6 of them die. The immune system weakens with age, and so does protective stomach acid.",
+      "gorsel": "a quiet hospital room window with an empty neatly made bed and soft afternoon light"
+    },
+    {
+      "id": 40,
+      "metin": "So federal health agencies advise people 65 and older not to eat deli meat cold. Heat it until it is steaming hot, ideally to 165 degrees Fahrenheit. It can cool a little, but eat it soon.",
+      "gorsel": "steaming slices of deli meat in a skillet with visible curls of steam and a kitchen thermometer beside",
+      "baslik": {
+        "satirlar": [
+          "HEAT UNTIL",
+          "STEAMING"
+        ],
+        "vurgu": "165°F"
+      },
+      "etiket": "CDC · FDA"
+    },
+    {
+      "id": 41,
+      "metin": "Natural does not mean safer here. In a 2012 laboratory test, ham cured only with pre-converted celery powder let Listeria grow about as much as uncured control ham. Added natural preservatives closed that gap.",
+      "gorsel": "laboratory glass dishes on a clean bench beside a few slices of deli meat ham",
+      "etiket": "Sullivan et al. · J Food Prot · 2012"
+    },
+    {
+      "id": 42,
+      "metin": "That was an experiment with test hams, not a study of illness from store brands. The safe rule stays the same for every package. Heat it.",
+      "gorsel": "a toaster oven with a grilled sandwich of deli meat turning golden inside"
+    },
+    {
+      "id": 43,
+      "metin": "Also watch the clock. Once opened, use deli meat within 3 to 5 days, unopened within about 2 weeks, and keep your refrigerator at 40 degrees or colder.",
+      "gorsel": "an open package of deli meat beside an appliance thermometer and a round kitchen clock with a blank face",
+      "baslik": {
+        "satirlar": [
+          "OPENED",
+          "PACKAGE"
+        ],
+        "vurgu": "3–5",
+        "not": "days in the refrigerator"
+      },
+      "etiket": "FDA · Food Safety for Older Adults"
+    },
+    {
+      "id": 44,
+      "bolum": "Easy swaps",
+      "tip": "kart",
+      "metin": "You do not have to give up lunch. Here are some easy swaps, starting with the biggest difference.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Smarter sandwich fillings",
+        "alt": "Small changes, same lunch"
+      }
+    },
+    {
+      "id": 45,
+      "metin": "First, roast your own chicken or turkey breast, without heavy salt or brine, and slice it thin. It avoids added nitrite and cuts sodium sharply.",
+      "gorsel": "a golden roasted turkey breast on a wooden board being sliced thinly beside a small pile resembling deli meat",
+      "baslik": {
+        "satirlar": [
+          "ROAST YOUR",
+          "OWN"
+        ]
+      }
+    },
+    {
+      "id": 46,
+      "metin": "Keep cooked slices in the refrigerator for 3 to 4 days, and freeze the rest in small lunch portions.",
+      "gorsel": "small glass containers of sliced roast chicken lined up beside an open freezer drawer"
+    },
+    {
+      "id": 47,
+      "metin": "Second, try canned salmon or tuna, which the Food and Drug Administration lists as a lower risk choice. Look for lower sodium cans, and eat leftovers within a few days.",
+      "gorsel": "an opened can of salmon beside a bowl of salmon salad and whole grain bread"
+    },
+    {
+      "id": 48,
+      "metin": "Third, use egg, hummus or mashed beans as a filling on some days. Keep them chilled, and check the sodium on store-bought tubs. Rotating them also keeps lunch from getting dull.",
+      "gorsel": "a bowl of hummus, sliced boiled eggs and mashed white beans with cucumber rounds on a wooden table"
+    },
+    {
+      "id": 49,
+      "metin": "Fourth, if you love deli meat, make it an occasional treat. Use fewer slices, choose a lower sodium version, and fill the rest with tomato, lettuce and peppers.",
+      "gorsel": "a sandwich with a thin layer of deli meat and generous lettuce, tomato and bell pepper slices",
+      "baslik": {
+        "satirlar": [
+          "FEWER",
+          "SLICES"
+        ],
+        "not": "more vegetables"
+      }
+    },
+    {
+      "id": 50,
+      "metin": "Protein still matters after 60, so don't just remove the meat and leave bread and lettuce. Replace it with another protein food you enjoy. Fish, eggs, beans, yogurt or leftover roast chicken all add protein to a meal.",
+      "gorsel": "a balanced lunch plate with fish, eggs, beans and whole grain bread, small folded deli meat to one side"
+    },
+    {
+      "id": 51,
+      "metin": "If you have kidney disease, heart failure or a prescribed diet, ask your doctor or dietitian which swaps fit.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook and a small package of deli meat",
+      "baslik": {
+        "satirlar": [
+          "ASK FIRST"
+        ],
+        "not": "your own diet plan comes first"
+      }
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "Uncured is not nitrite free",
+        "alt": "Check the ingredients"
+      }
+    },
+    {
+      "id": 53,
+      "metin": "Uncured meat made with celery powder still contains nitrite, on average about as much as cured meat in the tests we saw. The wording comes from labeling rules. The ingredients list tells you more than the front of the package.",
+      "gorsel": "celery stalks and folded deli meat arranged together on a white plate"
+    },
+    {
+      "id": 54,
+      "metin": "It is still processed meat, linked with colorectal cancer, diabetes and heart disease, and often high in sodium. Eating it less often is the change that counts. No single sandwich decides your health. What you eat most days matters more.",
+      "gorsel": "a modest sandwich with one slice of deli meat next to a large fresh salad"
+    },
+    {
+      "id": 55,
+      "metin": "And after 65, heat deli meat until steaming, and use opened packages within 3 to 5 days.",
+      "gorsel": "a warm steaming sandwich of deli meat on a plate beside a cup of tea"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
