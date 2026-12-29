@@ -1,5 +1,5 @@
 {
-  "aktif": "bone-broth-joints-bones",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -483,7 +483,7 @@
     },
     "bone-broth-joints-bones": {
       "slot": "2027-04-23T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-29T14:40:10Z",
       "sahne_deneme": 0
     }
