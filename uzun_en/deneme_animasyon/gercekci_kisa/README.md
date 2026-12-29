@@ -26,3 +26,21 @@ Ortam değişkenleri: `CALISMA` (çalışma klasörü), `KISA` (`cikti/kisa_N` k
 - Doğal ses: klibin kendi sesi (cızırtı, bıçak, kapsül) çekim başına hedef düzeye getirilir (`secim.json` → `ses`), anlatımın altında kısılır. Yüklemeden önce konuşma olup olmadığını denetle.
 - Süre (51 sn'lik video): görseller ~25 dk, klipler ~55 dk, kurgu 3 dk; L4 kartında toplam ~1,5–2 saat.
 - **Colab makinesi:** bağlayıcıdan ~20 dk hiç çağrı gelmeyince, hücre çalışsa bile kapandı (29 Aralık'ta iki kez). En geç 10 dk'da bir `execute_code` ile yokla, her klibi hemen indir.
+
+## LTX-2.5 (29 Aralık 2026'da denendi)
+
+Aynı görsel, tarif ve tohumla altı klip iki sürümde üretilip karşılaştırıldı:
+
+| Çekim | LTX-2.3 | LTX-2.5 |
+| :--- | :--- | :--- |
+| Havanda ezme (2 deneme) | 1'inde tahtadaki sarımsaklar kayboldu, elde bulanıklık | ikisi de temiz; sarımsak gerçekten eziliyor |
+| Kadın kokluyor ("dudaklar kapalı") | ağız açılıyor, hızlı harekette yüz bulanık | tarife uyuyor, yüz hep net |
+| Kum saati | kum kapaktan içeri akıyor | üst hazne boşalıyor, alt doluyor, akış inceliyor |
+| Tavada kızartma (2 deneme) | alev alan yığın / pembe köpük | ilk 1,2 sn doğal, sonra tavayı kaldırıyor (ikisinde de) |
+
+- Tava, tarife "tava bütün çekim boyunca yerinden oynamaz, kimse dokunmaz, el görünmez, sabit kamera" yazılınca ilk denemede temiz çıktı. Sabit kalması gerekeni açıkça yaz.
+- Doğal seste vuruş aralarındaki hışırtı ~12 dB daha az; klipte istenmeyen konuşma çıkmadı.
+- Süre klip başına %30–40 uzun (49 kare 115 sn, 57 kare 133 sn, 73 kare 169 sn; 2.3'te 82, 94, 129). Kart belleği en çok 13,9 GB, makine belleği ~25 GB.
+- Kurulum: `apt-get install aria2`, `python3 ../konusan/indir25.py` (71 GB, ~3,5 dk), sonra `LTX=2.5 /content/ltxenv/bin/python ../konusan/video_sunucu.py`. İş dosyaları aynı.
+- Resmî sayfa (`Lightricks/LTX-2.5`) kullanıcı onayı ister; kullanıcı 29 Aralık'ta lisansın izin verdiği herkese açık kopyadan indirmeyi seçti. `indir25.py` her dosyanın parmak izini resmî listeyle karşılaştırır.
+- `natten` paketini kurma: indirme adresi (`whl.natten.org`) 29 Aralık'ta boş bir yer tutucu sayfaydı. Kodun yerleşik Triton yedeği çalışıyor.

@@ -1,4 +1,4 @@
-"""video_sunucu.py : /content/is/v/*.json islerinden klip uretir (LTX-2.3 22B damitilmis, fp8, agirliklar bellekten karta akitilir).
+"""video_sunucu.py : /content/is/v/*.json islerinden klip uretir (LTX-2.3 22B damitilmis, fp8, agirliklar bellekten karta akitilir; LTX=2.5 ortam degiskeniyle yeni surum).
 Is: {ad,resim,kare(8k+1),istem,tohum,w,h[,ses][,mod][,cfg][,fps][,guc]}. "ses" verilirse karakter o sesle konusur; verilmezse klip kendi dogal sesini de uretir."""
 import json,glob,os,time,hashlib,torch,traceback,logging
 logging.basicConfig(level=logging.WARNING)
@@ -13,9 +13,10 @@ from ltx_pipelines.utils.constants import DISTILLED_SIGMAS,DEFAULT_NEGATIVE_PROM
 from ltx_pipelines.utils.media_io import encode_media_segments
 from ltx_pipelines.utils.model_paths import ModelPaths
 from ltx_pipelines.utils.types import ImageConditioningInput,OffloadMode
-W='/content/w'; dev=torch.device('cuda'); CK=f'{W}/ltx-2.3-22b-distilled-1.1.safetensors'; [os.makedirs(f'/content/is/{k}',exist_ok=True) for k in ('v','klip','metin')]
+W='/content/w'; dev=torch.device('cuda'); S25=os.environ.get('LTX','2.3')=='2.5'; Y=f'{W}/ltx25/'; CK=Y+'diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors' if S25 else f'{W}/ltx-2.3-22b-distilled-1.1.safetensors'; [os.makedirs(f'/content/is/{k}',exist_ok=True) for k in ('v','klip','metin')]
 while not os.path.exists('/content/MODEL_TAMAM'): time.sleep(2)
-mp=ModelPaths.from_monolith(CK,f'{W}/gemma'); B={}
+mp=ModelPaths.from_split(transformer_path=CK,text_encoder_path=Y+'text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors',video_vae_path=Y+'vae/ltx-2.5-video-vae-bf16.safetensors',audio_vae_path=Y+'vae/ltx-2.5-audio-vae-bf16.safetensors') if S25 else ModelPaths.from_monolith(CK,f'{W}/gemma'); B={}
+UST=Y+'latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors' if S25 else f'{W}/ltx-2.3-spatial-upscaler-x2-1.1.safetensors'
 def yol(m): return '/content/is/metin/'+hashlib.sha1(m.encode()).hexdigest()+'.pt'
 class Metin:   # tarifleri bir kez okur, diske yazar
     def __call__(self,ps,**k):
@@ -25,7 +26,7 @@ class Metin:   # tarifleri bir kez okur, diske yazar
             for p,o in zip(E,pe(E)): torch.save(o,yol(p))
             print('metin',len(E),round(time.time()-t),'sn',flush=True)
         return [torch.load(yol(p),map_location='cuda',weights_only=False) for p in ps]
-OR=dict(model_paths=mp,spatial_upsampler_path=f'{W}/ltx-2.3-spatial-upscaler-x2-1.1.safetensors',loras=[],device=dev,quantization=build_policy(CK),offload_mode=OffloadMode.CPU,registry=ModelRegistry(placement_policy=RetentionPolicy(active=Placement(torch.device('cpu'),pin_memory=True))))
+OR=dict(model_paths=mp,spatial_upsampler_path=UST,loras=[],device=dev,quantization=build_policy(CK),offload_mode=OffloadMode.CPU,registry=ModelRegistry(placement_policy=RetentionPolicy(active=Placement(torch.device('cpu'),pin_memory=True))))
 def boru(k):
     if k not in B: B[k]=A2VidPipelineTwoStage(distilled_lora=[],**OR) if k=='ses' else DistilledPipeline(**OR); B[k].prompt_encoder=Metin()
     return B[k]
