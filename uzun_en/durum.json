@@ -1,5 +1,5 @@
 {
-  "aktif": "cheese-heart",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -471,7 +471,7 @@
     },
     "cheese-heart": {
       "slot": "2027-04-19T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-29T13:11:30Z",
       "sahne_deneme": 0
     }
