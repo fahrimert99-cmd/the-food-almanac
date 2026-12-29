@@ -1,0 +1,106 @@
+{
+ "aciklama": "Tavuk videosunda yenilenen sahneler (kullanicinin istegi: gorsel ve parmak hatalari). gorsel: FLUX tarifi, tohumlardan biri secilir; hareket: LTX-2.5 tarifi.",
+ "gorsel": {
+  "t13": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up side view of one simple modern brass kitchen faucet with one long curved spout and one small lever handle on its side, above a dark kitchen sink. A wet hand with a rolled up navy blue sleeve pushes the small side lever, clear water runs out of the end of the curved spout down into the sink. Only one faucet, soft window light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t06": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Chest-up shot of the woman from image 1 (short wavy silver hair, navy blue linen shirt with rolled up sleeves, beige linen apron) standing behind the walnut counter in the kitchen from image 2. She looks straight into the camera with raised eyebrows and a knowing half smile, lips closed. On the counter in front of her a bowl of fresh green salad and a wooden board with two raw skinless chicken breasts, smooth pale pink raw poultry.",
+   "ornek": [
+    "kadin",
+    "mutfak"
+   ],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t14": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of one hand with a rolled up navy blue sleeve reaching into a white bowl full of fresh green lettuce, the fingers grab the leaves, right next to the bowl on the walnut counter a wooden board with two raw skinless chicken breasts, smooth pale pink raw poultry, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53
+   ]
+  },
+  "t12": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Extreme close-up: one single hand with a rolled up navy blue sleeve presses its fingertips on a raw skinless pale pink chicken breast on a wooden board, glistening juice around the fingertips. Only one hand in the whole picture, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t10": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up: one hand lays a raw skinless pale pink chicken breast on an empty wooden cutting board, all fingers clearly visible, the whole forearm is covered by a long navy blue linen sleeve down to the wrist. Behind it a completely dry dark sink with one closed curved brass faucet, no water, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t03": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Side view in a dark laboratory: a straight vertical stream of crystal clear colorless water from a steel faucet hits a raw pale pink chicken breast that lies on a small round steel stand, a big crown of water and hundreds of droplets burst from the meat in all directions. Right behind it a large black high speed camera on a tripod films the splash, clean cool white light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t17": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up of one hand with a rolled up navy blue sleeve scrubbing a wooden cutting board with a yellow sponge in a dark kitchen sink, white foam on the board, behind it one curved brass faucet with a thin stream of clear running water, warm window light, dark navy background. Only one hand.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53
+   ]
+  },
+  "t11": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The subject is large and fills the whole width of the tall frame at mid height, above it a calm dark background. Close-up slightly from above: the two hands of one person lie flat and relaxed with spread fingers on a dark wooden cutting board, a raw skinless pale pink chicken breast lies between them. Palms down, perfect natural anatomy, each hand has one thumb and four fingers, wet shiny skin with chicken juice, long navy blue linen sleeves, warm side light, dark navy background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53,
+    54
+   ]
+  },
+  "t02": {
+   "istem": "Photorealistic vertical still frame from a premium documentary, shot on a digital cinema camera, soft directional light, dark navy and walnut color palette with warm golden highlights, natural colors, crisp real texture, shallow depth of field. No text, no letters, no numbers, no logos. The upper third of the tall frame is calm empty background, the face is in the exact middle of the frame. Medium close-up in a dark blue fluid dynamics laboratory: a 40 year old engineer with short black hair, clear safety glasses and a navy lab coat stands behind a large black high speed camera on a tripod, both of his hands calmly hold the camera body, he looks over the camera at something in front of it. The lens is dark glass with soft reflections, fine water mist in cool white light, dark background.",
+   "ornek": [],
+   "tohum": [
+    51,
+    52,
+    53
+   ]
+  }
+ },
+ "hareket": {
+  "t02": "The engineer holds the camera with both hands and slowly leans a little closer, he watches with focus and his eyes move. His hands stay calmly on the camera, the fingers do not move. Fine water mist drifts through the cool light. Lips stay closed. Static camera. Audio: running water and a quiet fan.",
+  "t03": "Slow motion. The straight stream of water keeps hitting the raw chicken, new sheets of water and hundreds of droplets burst from the meat again and again and fly away in all directions. The steel stand, the faucet and the camera behind do not move. Static camera. Audio: strong water splashing.",
+  "t06": "The silver haired woman looks straight into the camera, slowly raises her eyebrows, tilts her head a little and gives a small knowing smile. Lips stay closed. The salad bowl and the chicken on the counter do not move. Static camera. Audio: quiet kitchen room tone.",
+  "t10": "The hand lays the raw chicken breast on the wooden board, lets go and moves slowly up out of the frame, the fingers keep their natural shape. The chicken stays on the board. The faucet behind stays closed, no water runs. Static camera. Audio: soft wet meat placed on wood.",
+  "t11": "The two hands stay flat on the board, the fingers do not move at all. Wet chicken juice glistens on the skin and one small drop slides down over the back of one hand. The camera moves very slowly closer. Audio: a quiet kitchen.",
+  "t12": "The fingertips press gently on the raw chicken, the soft meat gives way a little, then the hand lifts slowly straight up. The fingers keep their natural shape. Static camera. Audio: a short wet sound.",
+  "t13": "Clear water runs out of the end of the curved spout into the dark sink, the wet hand holds the small side lever and then slowly lets go. The brass faucet is rigid and never changes its shape. Static camera. Audio: running water.",
+  "t14": "The hand grabs a few green lettuce leaves, lifts them slowly a little and lets them fall back into the bowl. The fingers keep their natural shape. The bowl, the board and the raw chicken do not move. Static camera. Audio: rustling lettuce leaves.",
+  "t17": "The hand scrubs the wooden board slowly with the yellow sponge in small circles, white foam spreads. The fingers stay closed around the sponge and keep their shape. The board and the faucet do not move, clear water keeps running. Static camera. Audio: scrubbing with a wet sponge and running water."
+ }
+}

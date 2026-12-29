@@ -102,6 +102,8 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
 
 ## Bekleyenler (güncel tut)
 
+0. **SÜREN İŞ: dört gerçekçi Ocak Shorts'u (9, 16, 23, 30 Ocak 2027 Cumartesi 20:00 TR).** Nerede kaldığı ve başka oturumdan / profilden nasıl sürdürüleceği:
+   `uzun_en/deneme_animasyon/gercekci_kisa/toplu/ocak2027/DEVAM.md`. Kullanıcı "devam et" derse önce onu oku.
 1. **Ceviz Flow Shorts'u** (`walnuts-heart`): senaryo taslağı hazır (tahmin formatı, kanca `WALNUTS DAILY / LDL DROP?`).
    (19 Aralık'ta MP4 gelmedi, o hafta Flow Shorts çıkmadı.) Taslaklar: `uzun_en/flow/taslak/walnuts-heart_flow_kisa.json` (hazır JSON; `sure_sn` ve `uretim` MP4'ten sonra
    doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:

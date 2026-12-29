@@ -13,7 +13,9 @@ genelleştirilmişi; farkı, anlatımın da burada yazılıp kanalın sesiyle (K
 | `ocak2027/secim_*.json` | veri | kurguda kullanılan klipler |
 | `seslendir.py` | burada | anlatım, altyazı zamanları, müzik (`kisa.py` ile aynı kurallar) |
 | `uret.py`, `sh_*.sh` | Colab | görsel ve klip işleri, kontrol levhası, paketleme |
-| `bak.py`, `sec.py`, `kurgu.py` | burada | klip denetimi, seçim, kurgu + ekran yazısı + ses + son video |
+| `bak.py`, `sec.py`, `sesolc.py`, `sesbagla.py`, `kurgu.py`, `denet.py` | burada | klip denetimi, seçim, sessiz klipler, doğal ses bağlama, kurgu, son denetim |
+| `ocak2027/gorseller.json`, `duzeltme.json` | veri | seçilmiş görsellerin tam tarifi + tohumu, güncel hareket tarifleri |
+| `ocak2027/DEVAM.md` | not | **iş nerede kaldı, başka oturumdan nasıl sürdürülür** |
 
 Hepsi `CALISMA` klasöründeki `metin.py`, `cekim.py`, `yazi.py` ile çalışır.
 

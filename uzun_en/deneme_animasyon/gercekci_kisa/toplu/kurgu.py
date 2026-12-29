@@ -28,7 +28,9 @@ if 'ses' in AD:
         s=S.get(ad,{}); 
         if not s.get('klip'): continue
         a=s.get('bas',3); g=s.get('ses_klip'); q=s.get('ses_bas',a) if g else a
-        x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f"{B}klip/{g or s['klip']}.mp4",'-af','highpass=f=90,lowpass=f=13000','-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True).stdout,'f4').reshape(-1,2)[round(q/24*SR):round((q+n)/24*SR)].copy()
+        x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f"{B}klip/{g or s['klip']}.mp4",'-af','highpass=f=90,lowpass=f=13000','-f','f32le','-ac','2','-ar',str(SR),'-'],capture_output=True).stdout,'f4').reshape(-1,2)[round(q/24*SR):round((q+n)/24*SR)].copy(); h0=round(n/24*SR)
+        while SR*.6<len(x)<h0-SR*.05:   # ses kisa kaldiysa yumusak gecisle basa sarar
+            g0=round(.2*SR); r0=np.linspace(0,1,g0)[:,None]; x=np.concatenate([x[:-g0],x[-g0:]*(1-r0)+x[:g0]*r0,x[g0:]])[:max(h0,len(x)-g0) if len(x)*2-g0>h0 else None][:h0]
         if not len(x): continue
         r=20*np.log10(np.sqrt((x**2).mean())+1e-7); t=20*np.log10(np.abs(x).max()+1e-7); h=s.get('db',-40); c=min(h-r,14); c=min(c,-1.5-t) if t+c>-1.5 else c; O.append((ad,round(r),round(r+c)))
         m=min(len(x)//3,round(.06*SR)); x[:m]*=np.linspace(0,1,m)[:,None]; x[-m:]*=np.linspace(1,0,m)[:,None]; i=round(b/24*SR); A[i:i+len(x)]+=x*10**(c/20)
