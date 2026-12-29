@@ -1,0 +1,394 @@
+{
+  "slug": "nightcap-sleep",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Does a Nightcap Help You Sleep After 60?",
+  "yorum": "Have you ever had a drink to help you sleep, and then found yourself awake in the middle of the night? What have you noticed about your own evenings?",
+  "aciklama_giris": "A nightcap can feel like it works, because a drink may bring sleep a little sooner. The trouble tends to come later. In one small sleep laboratory study of men in their early sixties, a dose of roughly three drinks taken six hours before bed doubled the time awake in the second half of the night.\n\nThis video covers what sleep studies found about REM sleep and waking, why age changes the picture, snoring and breathing, bathroom trips and falls, medicines that do not mix with alcohol, and what to try instead.",
+  "kaynaklar": [
+    "Landolt HP, Roth C, Dijk DJ, Borbély AA. Late-afternoon ethanol intake affects nocturnal sleep and the sleep EEG in middle-aged men. Journal of Clinical Psychopharmacology. 1996;16(6):428-436. PMID: 8959467.",
+    "Ebrahim IO, Shapiro CM, Williams AJ, Fenwick PB. Alcohol and sleep I: effects on normal sleep. Alcoholism: Clinical and Experimental Research. 2013;37(4):539-549. PMID: 23347102.",
+    "Gardiner C, Weakley J, Burke LM, et al. The effect of alcohol on subsequent sleep in healthy adults: a systematic review and meta-analysis. Sleep Medicine Reviews. 2025;80:102030. PMID: 39631226.",
+    "Roehrs T, Roth T. Insomnia as a path to alcoholism: tolerance development and dose escalation. Sleep. 2018;41(8):zsy091. PMID: 29762764.",
+    "National Institute on Alcohol Abuse and Alcoholism. Older Adults (official web page). niaaa.nih.gov/older-adults.",
+    "Kolla BP, Foroughi M, Saeidifard F, Chakravorty S, Wang Z, Mansukhani MP. The impact of alcohol on breathing parameters during sleep: a systematic review and meta-analysis. Sleep Medicine Reviews. 2018;42:59-67. PMID: 30017492.",
+    "Simou E, Britton J, Leonardi-Bee J. Alcohol and the risk of sleep apnoea: a systematic review and meta-analysis. Sleep Medicine. 2018;42:38-46. PMID: 29458744.",
+    "Polhuis KCMM, Wijnen AHC, Sierksma A, Calame W, Tieland M. The diuretic action of weak and strong alcoholic beverages in elderly men: a randomized diet-controlled crossover trial. Nutrients. 2017;9(7):660. PMID: 28657601.",
+    "National Institute on Alcohol Abuse and Alcoholism. Harmful Interactions: Mixing Alcohol With Medicines (official fact sheet). niaaa.nih.gov.",
+    "Qaseem A, Kansagara D, Forciea MA, Cooke M, Denberg TD. Management of chronic insomnia disorder in adults: a clinical practice guideline from the American College of Physicians. Annals of Internal Medicine. 2016;165(2):125-133. PMID: 27136449.",
+    "MedlinePlus, National Library of Medicine. Sleep disorders in older adults (medical encyclopedia). medlineplus.gov/ency/article/000064.htm.",
+    "National Institute on Alcohol Abuse and Alcoholism. What Is a Standard Drink? (official web page). niaaa.nih.gov."
+  ],
+  "kapak": {
+    "satirlar": ["NIGHTCAP", "WAKES YOU?"],
+    "vurgu": "2×",
+    "vurgu_alt": "awake",
+    "gorsel": "a very large close-up whiskey tumbler with amber drink and ice, an old brass alarm clock overlapping behind it and a crescent moon tucked above, tightly grouped, bright and rich"
+  },
+  "kahraman": "tumbler",
+  "etiketler": [
+    "nightcap before bed",
+    "alcohol and sleep",
+    "does alcohol help you sleep",
+    "alcohol and sleep after 60",
+    "waking up at 3am",
+    "rem sleep",
+    "sleep apnea and alcohol",
+    "older adults sleep",
+    "insomnia",
+    "alcohol and medications"
+  ],
+  "seslendirme_duzelt": {
+    "REM": "rem",
+    "CBT-I": "C B T I"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "The nightcap catch",
+      "metin": "If you take a nightcap: in a sleep lab study of ten men around sixty-two, about three drinks in the evening doubled later wakefulness.",
+      "gorsel": "a whiskey tumbler with amber drink on a bedside table beside a glowing lamp, a crescent moon in the dark window behind",
+      "etiket": "Landolt et al. · J Clin Psychopharmacol · 1996",
+      "baslik": {"satirlar": ["AWAKE LATER"], "vurgu": "2×", "not": "second half of the night"}
+    },
+    {
+      "id": 2,
+      "metin": "That alcohol came six hours before bed. By lights out, their breath showed no alcohol.",
+      "gorsel": "a whiskey tumbler on a kitchen table in warm late afternoon light, an antique wall clock with a blank face behind it"
+    },
+    {
+      "id": 3,
+      "metin": "You'll learn why, and which common medicines make a nightcap risky.",
+      "gorsel": "a whiskey tumbler next to several small unmarked pill bottles on a wooden nightstand, soft moonlight across them"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what was in the glass, and what happened to those ten men.",
+      "gorsel": "a single whiskey tumbler and a plain glass of water standing side by side on a laboratory bench with an antique brass microscope"
+    },
+    {
+      "id": 5,
+      "metin": "The researchers gave ten healthy men, average age about sixty-two, a moderate dose of alcohol on one occasion and mineral water on another. The sleep lab then recorded their brain waves through the night.",
+      "gorsel": "a quiet sleep laboratory bedroom with a neatly made bed, soft electrode wires resting on the pillow and a recording machine with blank dials",
+      "etiket": "Landolt et al. · J Clin Psychopharmacol · 1996"
+    },
+    {
+      "id": 6,
+      "metin": "The dose depended on body weight. For a man of 180 pounds, it works out to roughly three American drinks. So this was not a tiny sip.",
+      "gorsel": "three whiskey tumbler glasses of equal amber pours lined up in a row beside an old brass balance scale on a wooden table",
+      "baslik": {"satirlar": ["ABOUT", "3 DRINKS"], "not": "for a 180 pound man"}
+    },
+    {
+      "id": 7,
+      "metin": "After the alcohol, the men slept less in total and less efficiently, and they got less REM sleep, the stage linked with vivid dreaming. They also felt their sleep was lighter.",
+      "gorsel": "an older man seen from behind sitting on the edge of a rumpled bed in blue predawn light, a whiskey tumbler on the nightstand"
+    },
+    {
+      "id": 8,
+      "metin": "In the second half of the night, time spent awake was about twice as high as on the water night. It is a very small study, in men only, so treat the exact figure with caution.",
+      "gorsel": "an antique alarm clock with a blank face on a dark nightstand beside an empty whiskey tumbler, crescent moon setting outside the window",
+      "baslik": {"satirlar": ["SECOND HALF"], "vurgu": "2×", "not": "more time awake than after water"}
+    },
+    {
+      "id": 9,
+      "bolum": "Why it seems to work",
+      "tip": "kart",
+      "metin": "So why do so many people feel that a drink helps them sleep? Because, at the start of the night, it can seem to.",
+      "kart": {"ust": "THE FIRST HALF", "baslik": "Why it feels like help", "alt": "What a drink does as you drift off"}
+    },
+    {
+      "id": 10,
+      "metin": "Alcohol has a sedating effect. You may feel relaxed, heavy and drowsy. A review of laboratory studies in healthy adults found that alcohol generally shortened the time needed to fall asleep.",
+      "gorsel": "a cozy armchair with a folded wool blanket, a whiskey tumbler on the side table and a closed book in warm lamplight",
+      "etiket": "Ebrahim et al. · Alcohol Clin Exp Res · 2013"
+    },
+    {
+      "id": 11,
+      "metin": "The same review found that the first part of the night often looked more settled, with more deep sleep, especially at higher doses. That early stretch is the part people tend to remember.",
+      "gorsel": "a peaceful bedroom at night with a plump pillow and smooth quilt, a whiskey tumbler on the nightstand and stars outside",
+      "baslik": {"satirlar": ["CALM", "FIRST HALF"]}
+    },
+    {
+      "id": 12,
+      "metin": "But the second half of the night was more disturbed. The lead author cautioned that alcohol only seems to improve sleep in the short term, and should not be used as a sleep aid.",
+      "gorsel": "a twisted quilt and a flattened pillow on a bed in cold early light, a whiskey tumbler left on the floor beside it",
+      "etiket": "Ebrahim et al. · Alcohol Clin Exp Res · 2013",
+      "baslik": {"satirlar": ["NOT A", "SLEEP AID"]}
+    },
+    {
+      "id": 13,
+      "metin": "A newer analysis, published in 2025, pooled 27 studies of healthy adults. It asked how much alcohol it takes to change sleep, and the answer was surprising.",
+      "gorsel": "a neat stack of research journals with blank covers beside a whiskey tumbler and a pair of round eyeglasses",
+      "etiket": "Gardiner et al. · Sleep Med Rev · 2025"
+    },
+    {
+      "id": 14,
+      "tip": "grafik",
+      "metin": "Falling asleep clearly faster showed up only at high doses, roughly five standard drinks. But disrupted REM sleep appeared at low doses, about two drinks, and grew worse as the dose went up.",
+      "grafik": {
+        "baslik": "Where each effect showed up",
+        "alt": "Approximate standard drinks, as described by the authors",
+        "cubuklar": [
+          {"etiket": "REM sleep disrupted", "deger": 2, "metin": "about 2"},
+          {"etiket": "Faster to sleep", "deger": 5, "metin": "about 5"}
+        ],
+        "kaynak": "Gardiner et al., Sleep Medicine Reviews 2025 · 27 studies, healthy adults"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "In other words, at modest amounts you may pay part of the price without getting much of the benefit. Most of this research was not done specifically in people over sixty, so keep that in mind.",
+      "gorsel": "an old brass balance scale with a whiskey tumbler on one side and a small soft pillow on the other, the glass side heavier"
+    },
+    {
+      "id": 16,
+      "bolum": "The second half",
+      "tip": "kart",
+      "metin": "Now let's follow the night past the first few hours. This is where the three in the morning wake-up comes in.",
+      "kart": {"ust": "INSIDE THE NIGHT", "baslik": "The early-hours wake-up", "alt": "REM sleep and the rebound"}
+    },
+    {
+      "id": 17,
+      "metin": "Sleep runs in cycles. Early in the night you get more deep sleep. Toward morning, you get more REM sleep, which is linked with memory and emotional processing.",
+      "gorsel": "a long winding garden path through gentle rising and falling hills under a night sky that slowly turns to dawn",
+      "baslik": {"satirlar": ["SLEEP", "IN CYCLES"]}
+    },
+    {
+      "id": 18,
+      "metin": "Alcohol tends to push the first REM period later, and at moderate and high doses, many studies found less REM sleep across the whole night. That delay was one of the most consistent findings.",
+      "gorsel": "an hourglass with golden sand flowing slowly beside a whiskey tumbler, a crescent moon and soft clouds behind",
+      "etiket": "Ebrahim et al. · Alcohol Clin Exp Res · 2013",
+      "baslik": {"satirlar": ["REM", "PUSHED BACK"]}
+    },
+    {
+      "id": 19,
+      "metin": "Meanwhile, your liver is clearing the alcohol. As its sedating effect fades, the brain can swing the other way, toward lighter and more broken sleep. Researchers often call this a rebound.",
+      "gorsel": "textbook engraving of a human liver beside a whiskey tumbler, a fine swinging pendulum drawn between them",
+      "baslik": {"satirlar": ["THE REBOUND"]}
+    },
+    {
+      "id": 20,
+      "metin": "So you may fall asleep easily, then find yourself staring at the ceiling a few hours later. You might blame your age, your bladder or your worries, and never suspect the drink.",
+      "gorsel": "a dim bedroom ceiling seen from the pillow with a band of moonlight across it, a whiskey tumbler at the edge of the view"
+    },
+    {
+      "id": 21,
+      "metin": "There is a second catch. In a small study of adults aged 21 to 55 with insomnia, a moderate bedtime dose improved sleep at first. By the sixth night, that benefit was gone.",
+      "gorsel": "six small whiskey tumbler glasses arranged in a row on a windowsill, each catching a little less moonlight than the one before",
+      "etiket": "Roehrs & Roth · Sleep · 2018",
+      "baslik": {"satirlar": ["BY NIGHT 6"], "not": "the early benefit had faded"}
+    },
+    {
+      "id": 22,
+      "metin": "And those who had been drinking for six nights then chose to pour themselves more than was seen after placebo. This is how one nightcap can slowly become two.",
+      "gorsel": "a whiskey tumbler being refilled from a plain decanter on a dark wooden sideboard, a second empty tumbler waiting nearby"
+    },
+    {
+      "id": 23,
+      "bolum": "Why age matters",
+      "tip": "kart",
+      "metin": "All of this can apply at any age. But after sixty, the same drink can hit harder.",
+      "kart": {"ust": "AFTER 60", "baslik": "Same drink, bigger effect", "alt": "How the aging body handles alcohol"}
+    },
+    {
+      "id": 24,
+      "metin": "The National Institute on Alcohol Abuse and Alcoholism explains that as we age, we tend to have less muscle and less body water. So the same amount of alcohol can reach a higher level in the body.",
+      "gorsel": "two clear glass jugs of water, one full and one less full, each with the same amber swirl poured in from a whiskey tumbler",
+      "etiket": "National Institute on Alcohol Abuse and Alcoholism",
+      "baslik": {"satirlar": ["LESS WATER,", "HIGHER LEVEL"]}
+    },
+    {
+      "id": 25,
+      "metin": "Older people are also more sensitive to its sleepy effects, and to its effects on balance, coordination and attention. A habit that felt harmless at forty may not behave the same way at seventy.",
+      "gorsel": "a whiskey tumbler on a hall table beside a wooden walking cane and a pair of soft slippers"
+    },
+    {
+      "id": 26,
+      "metin": "The institute also notes that women may be more affected by alcohol than men. And it warns that drinking to help with poor sleep can actually make sleep problems worse.",
+      "gorsel": "two whiskey tumbler glasses, one large and one small, holding the same pour, on a lace cloth beside a lamp"
+    },
+    {
+      "id": 27,
+      "metin": "It helps to know what counts as one drink. In the United States, that is 12 ounces of regular beer, 5 ounces of wine, or one and a half ounces of spirits. Home pours are often larger.",
+      "gorsel": "a mug of beer, a glass of wine and a small whiskey tumbler of spirits standing together on a wooden table",
+      "baslik": {"satirlar": ["ONE DRINK"], "vurgu": "14 g", "not": "of pure alcohol"}
+    },
+    {
+      "id": 28,
+      "metin": "Coming up, there's one group for whom a drink adds noticeably more breathing pauses at night, and many of them don't know they're in it.",
+      "gorsel": "a moonlit bedroom with a gently billowing curtain at an open window, a whiskey tumbler on the sill"
+    },
+    {
+      "id": 29,
+      "bolum": "Snoring, bathroom, falls",
+      "metin": "That group is people with sleep apnea, where breathing repeatedly slows or stops during sleep. Alcohol relaxes the throat muscles that help keep the airway open.",
+      "gorsel": "textbook engraving of an open side view of a sleeping head showing the nose, tongue and throat airway, a whiskey tumbler nearby",
+      "baslik": {"satirlar": ["SNORING &", "BREATHING"]}
+    },
+    {
+      "id": 30,
+      "tip": "grafik",
+      "metin": "A 2018 analysis of 14 trials with 422 people found that alcohol added about two breathing interruptions per hour on average. In people already diagnosed with sleep apnea, it added about seven.",
+      "grafik": {
+        "baslik": "Extra breathing events per hour",
+        "alt": "After alcohol, compared with no alcohol",
+        "cubuklar": [
+          {"etiket": "All participants", "deger": 2.33, "metin": "+2.3"},
+          {"etiket": "With sleep apnea", "deger": 7.1, "metin": "+7.1"}
+        ],
+        "kaynak": "Kolla et al., Sleep Medicine Reviews 2018 · 14 trials, 422 people, mostly men"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "Oxygen levels also dipped slightly. And snorers saw a bigger rise than the group as a whole. A separate analysis linked higher drinking with about a 25 percent higher risk of sleep apnea.",
+      "gorsel": "a sleeping older couple seen from behind under a quilt, a whiskey tumbler on the nightstand and a small fan of sound lines above one pillow",
+      "etiket": "Simou et al. · Sleep Med · 2018"
+    },
+    {
+      "id": 32,
+      "metin": "That second finding comes from observational studies, so it cannot prove that drinking causes the condition. Still, if someone says you snore loudly or stop breathing at night, please tell your doctor.",
+      "gorsel": "a doctor's consulting desk with a stethoscope, a closed notebook and a small sleep monitor with blank display",
+      "baslik": {"satirlar": ["TELL YOUR", "DOCTOR"]}
+    },
+    {
+      "id": 33,
+      "metin": "Then there are bathroom trips. In a trial of healthy Dutch men aged 60 to 75, wine and spirits led to somewhat more urine in the first four hours than alcohol-free comparisons.",
+      "gorsel": "a glass of wine and a small whiskey tumbler beside an antique water jug on a lunch table",
+      "etiket": "Polhuis et al. · Nutrients · 2017"
+    },
+    {
+      "id": 34,
+      "metin": "The honest detail is that the effect was small, it faded within a day, and the drinks were taken with lunch, not at bedtime. Regular strength beer made no difference compared with alcohol-free beer.",
+      "gorsel": "two tall beer glasses with equal foam side by side on a sunny lunch table with bread and cheese"
+    },
+    {
+      "id": 35,
+      "metin": "Even so, any drink is fluid your body has to handle. And a trip to the bathroom in the dark, while still drowsy or unsteady, is a moment when falls can happen.",
+      "gorsel": "a dim hallway at night leading to a half open door, a small floor night light glowing, a whiskey tumbler on a side shelf",
+      "baslik": {"satirlar": ["NIGHT TRIPS", "AND FALLS"]}
+    },
+    {
+      "id": 36,
+      "metin": "The National Institute on Alcohol Abuse and Alcoholism says older adults face a higher risk of falls and other injuries from drinking, and sedating medicines raise that risk further.",
+      "gorsel": "a rumpled hallway rug beside a fallen slipper and a walking cane at night, a whiskey tumbler on a small table",
+      "etiket": "National Institute on Alcohol Abuse and Alcoholism"
+    },
+    {
+      "id": 37,
+      "bolum": "Medicines and alcohol",
+      "tip": "kart",
+      "metin": "That brings us to the most important part of this video: what is in your medicine cabinet.",
+      "kart": {"ust": "CHECK FIRST", "baslik": "Alcohol and your medicines", "alt": "Some combinations can be deadly"}
+    },
+    {
+      "id": 38,
+      "metin": "Start with sleep medicines. These include zolpidem, sold as Ambien, eszopiclone, sold as Lunesta, and temazepam. Mixing them with alcohol can slow breathing, impair movement and cloud memory.",
+      "gorsel": "several unmarked amber pill bottles on a nightstand beside a whiskey tumbler, a red warning triangle shape behind",
+      "etiket": "National Institute on Alcohol Abuse and Alcoholism",
+      "baslik": {"satirlar": ["SLEEP PILLS"], "not": "never mix with alcohol without asking"}
+    },
+    {
+      "id": 39,
+      "metin": "Store-bought sleep aids count too. Diphenhydramine and doxylamine, found in many nighttime products, add to drowsiness. Even herbal valerian or chamomile may increase sleepiness when combined with alcohol.",
+      "gorsel": "a cup of herbal tea with small white flowers, a plain pill blister strip and a whiskey tumbler on a kitchen counter"
+    },
+    {
+      "id": 40,
+      "metin": "Medicines for anxiety, such as alprazolam or lorazepam, and strong pain medicines, such as oxycodone, carry serious risks with alcohol, including overdose and trouble breathing.",
+      "gorsel": "a closed wooden medicine cabinet with a small brass key, a whiskey tumbler standing apart on the shelf below",
+      "baslik": {"satirlar": ["SERIOUS RISK"]}
+    },
+    {
+      "id": 41,
+      "metin": "The list does not stop there. Some blood pressure medicines can cause dizziness or fainting with alcohol. Some diabetes medicines can push sugar levels too low. Warfarin and aspirin can raise bleeding risk.",
+      "gorsel": "a sphygmomanometer cuff, a glucose meter with a blank screen and a weekly pill organizer beside a whiskey tumbler"
+    },
+    {
+      "id": 42,
+      "metin": "So bring every medicine, vitamin and herbal product to your pharmacist, and ask plainly: is it safe to drink with this? Do not stop or change a prescription on your own.",
+      "gorsel": "a pharmacy counter with a paper bag, assorted unmarked medicine bottles and a small brass bell",
+      "baslik": {"satirlar": ["ASK YOUR", "PHARMACIST"]}
+    },
+    {
+      "id": 43,
+      "bolum": "A better night",
+      "tip": "kart",
+      "metin": "If the nightcap is your way of getting to sleep, what could take its place? Here are five practical ideas.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Five ideas for better nights", "alt": "Simple and safe to try"}
+    },
+    {
+      "id": 44,
+      "metin": "One. Try a two week experiment. Skip the evening drink, and each morning jot down when you woke and how rested you feel. Your own notes can be more convincing than any study.",
+      "gorsel": "an open notebook with blank lines and a pencil on a sunny breakfast table, an upside down whiskey tumbler beside it",
+      "baslik": {"satirlar": ["2 WEEK TEST"]}
+    },
+    {
+      "id": 45,
+      "metin": "One important exception. If you drink heavily or every day, do not stop suddenly on your own. Alcohol withdrawal can be dangerous, so talk to your doctor first.",
+      "gorsel": "a doctor's desk with a stethoscope and a cup of water, a comfortable empty chair beside it in soft window light",
+      "baslik": {"satirlar": ["SAFETY", "FIRST"]}
+    },
+    {
+      "id": 46,
+      "metin": "Two. If you do drink, have less, and have it earlier, ideally with a meal. Earlier is not a cure, as that sleep lab study showed, but a smaller amount means less alcohol to disturb the night.",
+      "gorsel": "a dinner plate with roast chicken and vegetables at early evening, one small glass of wine and a plain water glass"
+    },
+    {
+      "id": 47,
+      "metin": "Three. Build a wind-down routine you enjoy. A warm caffeine-free drink, quiet music, a book, or a warm bath can signal that the day is ending. Keep your bedtime and wake time steady.",
+      "gorsel": "a steaming mug, a closed book, a folded towel and reading glasses on a tray beside a softly lit bath",
+      "baslik": {"satirlar": ["WIND DOWN"]}
+    },
+    {
+      "id": 48,
+      "metin": "Four. If you lie awake for about twenty minutes, get up, do something calm in dim light, and return to bed when you feel sleepy. This helps your brain link the bed with sleep.",
+      "gorsel": "a quiet armchair with a knitted throw and a small lamp in a dark living room, an open book resting face down"
+    },
+    {
+      "id": 49,
+      "metin": "Five. If poor sleep goes on for weeks, ask about cognitive behavioral therapy for insomnia. The American College of Physicians recommends it as the first treatment for adults with long-lasting insomnia.",
+      "gorsel": "two comfortable chairs facing each other in a calm sunlit office with a small potted plant and a closed notebook",
+      "etiket": "Qaseem et al. · Ann Intern Med · 2016",
+      "baslik": {"satirlar": ["FIRST CHOICE"], "not": "therapy for insomnia, not a drink"}
+    },
+    {
+      "id": 50,
+      "metin": "And make the night path safe. Clear loose rugs, use night lights, and sit on the edge of the bed for a moment before standing up.",
+      "gorsel": "a tidy hallway with glowing night lights along the floor and a sturdy handrail leading to a bathroom door"
+    },
+    {
+      "id": 51,
+      "metin": "One more honest note. The sleep studies are mostly small and short, many in younger people, and they cannot tell you exactly how your body will respond. The direction, though, is consistent.",
+      "gorsel": "a magnifying glass resting on a few research papers with blank pages beside a whiskey tumbler"
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Sleepy first, awake later", "alt": "What a nightcap really does"}
+    },
+    {
+      "id": 53,
+      "metin": "A drink may help you doze off, but it tends to disturb the rest of the night. In one small study of men around sixty-two, about three drinks doubled second-half wakefulness.",
+      "gorsel": "a whiskey tumbler beside an antique alarm clock with a blank face, moon on one side of the window and pale dawn on the other"
+    },
+    {
+      "id": 54,
+      "metin": "After sixty, the same drink can reach higher levels and affect balance more. It can worsen breathing in people with sleep apnea, and it mixes badly with many medicines.",
+      "gorsel": "a whiskey tumbler, a pill organizer and a walking cane arranged on a wooden bedside table"
+    },
+    {
+      "id": 55,
+      "metin": "Better choices include a calming routine, a safe path at night, and therapy for insomnia if sleeplessness lasts. Your pharmacist can check your medicines in a few minutes.",
+      "gorsel": "a warm mug, a soft pillow and a glowing night light on a tidy nightstand, an upside down empty tumbler at the back"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
