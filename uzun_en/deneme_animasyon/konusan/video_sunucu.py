@@ -23,10 +23,13 @@ class Metin:   # tarifleri bir kez okur, diske yazar
         E=[p for p in dict.fromkeys(ps) if not os.path.exists(yol(p))]
         if E:
             t=time.time(); pe=PromptEncoder(mp,torch.bfloat16,dev,offload_mode=OffloadMode.DISK if B else OffloadMode.CPU)   # ilk toplu okumada bellek bos: cok daha hizli
-            for i in range(0,len(E),19):   # en cok 19 tarif: 34 ve 79 tarif L4 bellegini tasirdi; her grup ~2 dk (model yeniden yuklenir)
-                G=E[i:i+19]
-                for p,o in zip(G,pe(G)): torch.save(o,yol(p))
-                torch.cuda.empty_cache()
+            import gc,ltx_pipelines.utils.blocks.prompt_encoder as PE   # okuyucu bir kez yuklenir (~110 sn), tarifler 8'erli okunur (12 ve ustu L4 bellegini tasirdi)
+            with pe._text_encoder_ctx() as te, PE.gpu_model(pe._build_embeddings_processor(),alloc_trim_strategy=pe._alloc_trim_strategy) as ep:
+                for i in range(0,len(E),8):
+                    G=E[i:i+8]; R=te.encode(G)
+                    while R:
+                        hs,m=R.pop(0); o=ep.process_hidden_states(hs,m); torch.save(o,yol(G[len(G)-len(R)-1])); del hs,m,o
+                    del R; gc.collect(); torch.cuda.empty_cache()
             print('metin',len(E),round(time.time()-t),'sn',flush=True)
         return [torch.load(yol(p),map_location='cuda',weights_only=False) for p in ps]
 OR=dict(model_paths=mp,spatial_upsampler_path=UST,loras=[],device=dev,quantization=build_policy(CK),offload_mode=OffloadMode.CPU,registry=ModelRegistry(placement_policy=RetentionPolicy(active=Placement(torch.device('cpu'),pin_memory=True))))
