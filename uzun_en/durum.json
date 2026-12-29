@@ -1,5 +1,5 @@
 {
-  "aktif": "intermittent-fasting-muscle",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -465,7 +465,7 @@
     },
     "intermittent-fasting-muscle": {
       "slot": "2027-04-16T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-28T23:05:31Z",
       "sahne_deneme": 0
     }
