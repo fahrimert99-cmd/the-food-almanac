@@ -8,7 +8,7 @@ Var olan bir Shorts'u, aynı anlatım ve aynı yazı şablonuyla, gravür çizim
 1. `python3 uzun_en/araclar/kisa.py --proje SLUG --no N` → `kisa_props.json` (kelime zamanları), `kisa_ses.wav`, `kisa_anlatim.wav`.
 2. `plan.py`: çekim listesi `(no, başlangıç sn, görsel tarifi, örnek görsel, hareket + ses tarifi)`. Kesmeleri kelime zamanlarına oturt, çekim başına 1,5–5 sn.
    `python3 plan.py` görsel işlerini (`isler/g/*.json`) yazar.
-3. Colab L4: `../konusan/README.md`'deki kurulum (`isci.py`, `indir.py`, `gorsel_sunucu.py`). Önce karakter kartı ve mekân, sonra çekimler (çekim başına 4 aday). Seçilenler `sec/sNN.jpg`.
+3. Colab L4 (dosyalar `../konusan/hf_aktar.py` ile taşınır, izin kartı çıkmaz): `../konusan/README.md`'deki kurulum (`isci.py`, `indir.py`, `gorsel_sunucu.py`). Önce karakter kartı ve mekân, sonra çekimler (çekim başına 4 aday). Seçilenler `sec/sNN.jpg`.
 4. `klip_is.py CEKIM:GORSEL:TOHUM ...` klip işlerini yollar (LTX-2.5 tarifleri `isler25.py`); `../konusan/video_sunucu.py` ("ses" verilmeyince) klibi doğal sesiyle üretir. **Bütün işleri sunucuyu açmadan önce koy:** ilk toplu tarif okuması 2 dk, sonradan eklenen her yeni tarif ~35 sn.
 5. `secim.json` (`{"01":{"klip":"k01_7","bas":3,"ses":1.0}}`; isteğe bağlı `ses_klip`/`ses_bas`, `zum`, `etiket`, `etiket_bitis`) → `render.sh`: `arka.py` (klipleri dizer) → `props.py` → `miks.py` (doğal ses, anlatımın altında kısılır) → Remotion `src/indexKisa.tsx` (`arka` alanı doluysa `Kisa.tsx` çizim yerine o videoyu kullanır).
 
