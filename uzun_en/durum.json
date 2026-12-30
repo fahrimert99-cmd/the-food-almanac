@@ -1,5 +1,5 @@
 {
-  "aktif": "pistachios-cholesterol-blood-sugar",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -507,7 +507,7 @@
     },
     "pistachios-cholesterol-blood-sugar": {
       "slot": "2027-05-03T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-30T00:06:48Z",
       "sahne_deneme": 0
     }
