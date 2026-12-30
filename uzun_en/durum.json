@@ -1,5 +1,5 @@
 {
-  "aktif": "cutting-mold-off-food",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -513,7 +513,7 @@
     },
     "cutting-mold-off-food": {
       "slot": "2027-05-05T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-30T13:31:54Z",
       "sahne_deneme": 0
     }
