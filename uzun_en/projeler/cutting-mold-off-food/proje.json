@@ -1,0 +1,533 @@
+{
+  "slug": "cutting-mold-off-food",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Moldy Bread or Cheese: Can You Cut It Off?",
+  "yorum": "What is the food you are most tempted to trim and keep: bread, cheese, fruit or something else? What did your family do with a moldy spot when you were growing up?",
+  "aciklama_giris": "You spot a fuzzy patch on the bread or the cheddar. Can you cut it off and eat the rest? It depends on the food. USDA guidance allows trimming hard cheese and firm vegetables with a wide margin, but says to throw out bread, soft cheese, soft fruit, yogurt and jam.\n\nWe look at why, what lab studies found about how far mold toxins travel, why sniffing is a bad test, what to do after an accidental bite, and why food safety matters more after 65.",
+  "kaynaklar": [
+    "Ollinger N, Malachova A, Sulyok M, Krska R, Weghuber J. Mycotoxin contamination in moldy slices of bread is mostly limited to the immediate vicinity of the visible infestation. Food Chemistry: X. 2024. DOI 10.1016/j.fochx.2024.101563. PMID 38984293.",
+    "Washington State University Extension, Lewis County Master Food Preservers. Food Safety and Preservation: Molds on Food (includes the USDA Food Safety and Inspection Service table).",
+    "World Health Organization. Mycotoxins. Fact sheet.",
+    "German Federal Institute for Risk Assessment (BfR). Mould in foods: health risks and how to avoid them. Frequently asked questions.",
+    "Coton M, Auffret A, Poirier E, Debaets S, Coton E, Dantigny P. A study of ochratoxin A and citrinin production and migration in Comté cheese inoculated with a Penicillium verrucosum isolate. Food Microbiology. 2019;82:551-559. DOI 10.1016/j.fm.2019.03.026.",
+    "Rychlik M, Schieberle P. Model studies on the diffusion behaviour of the mycotoxin patulin in apples, tomatoes and wheat bread. European Food Research and Technology. 2001;212:274-278. DOI 10.1007/s002170000255.",
+    "Cleveland Clinic. What happens if you eat moldy food? Health Essentials, 2021.",
+    "Centers for Disease Control and Prevention. People at increased risk for food poisoning.",
+    "Scallan E, Crim SM, Runkle A, et al. Bacterial enteric infections among older adults in the United States: Foodborne Diseases Active Surveillance Network, 1996-2012. Foodborne Pathogens and Disease. 2015;12(6):492-499. DOI 10.1089/fpd.2014.1915.",
+    "Centers for Disease Control and Prevention. Symptoms of food poisoning."
+  ],
+  "kapak": {
+    "satirlar": [
+      "CUT OFF",
+      "THE MOLD?"
+    ],
+    "vurgu": "1 INCH",
+    "serit": "HARD CHEESE, NOT BREAD",
+    "gorsel": "a large wedge of orange cheddar cheese and a thick slice of bread seen very close, each with one fuzzy green-blue mold spot, a kitchen knife resting across the cheese, tightly grouped and overlapping, bright and vivid"
+  },
+  "etiketler": [
+    "moldy bread",
+    "mold on cheese",
+    "can you cut mold off cheese",
+    "ate mold by accident",
+    "mycotoxins",
+    "food safety",
+    "food safety after 60",
+    "moldy fruit",
+    "usda food safety",
+    "food myths"
+  ],
+  "seslendirme_duzelt": {
+    "BfR": "B F R",
+    "USDA": "U S D A",
+    "CDC": "C D C",
+    "Comté": "con tay"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "The spot you can see",
+      "metin": "If you pinch mold off bread and eat the rest, know this. In a lab test of five breads, one mold toxin turned up over an inch away.",
+      "gorsel": "a slice of sandwich bread on a wooden board with one small fuzzy green mold spot, two fingers reaching to pinch it off",
+      "etiket": "Ollinger et al. · Food Chem X · 2024",
+      "baslik": {
+        "satirlar": [
+          "BEYOND",
+          "THE SPOT"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "metin": "Yet with some cheeses, trimming is considered fine. What decides it is mostly texture.",
+      "gorsel": "a firm wedge of cheddar cheese beside a soft white scoop of cottage cheese in a small bowl, a knife between them"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what to trim, what to toss, and what to do after an accidental bite.",
+      "gorsel": "a kitchen table with bread, cheddar, peaches, carrots and a jar of jam arranged in two neat groups"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what that fuzzy patch really is, because the part you see is only part of the story.",
+      "gorsel": "an antique brass magnifying glass held over a fuzzy mold spot on a slice of bread, fine engraved detail"
+    },
+    {
+      "id": 5,
+      "bolum": "What mold really is",
+      "tip": "kart",
+      "metin": "Mold is a fungus, and many kinds grow in three layers. Not all of them are easy to see.",
+      "kart": {
+        "ust": "THE BASICS",
+        "baslik": "More than a fuzzy spot",
+        "alt": "Threads · Stalks · Spores"
+      }
+    },
+    {
+      "id": 6,
+      "metin": "At the bottom are threads, a bit like tiny roots, that reach into the food. Above them rise little stalks, and at the tips sit spores, which give mold its color.",
+      "gorsel": "greatly magnified engraving of mold with fine branching root-like threads reaching down into porous bread, slender stalks rising above with round spore heads",
+      "baslik": {
+        "satirlar": [
+          "HIDDEN",
+          "THREADS"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "metin": "Those spores drift through the air much like dandelion seeds. When they land on damp food, they can settle in and grow, even in the refrigerator for some kinds. Some also put up with salt and sugar.",
+      "gorsel": "a dandelion releasing seeds beside an open kitchen window, tiny round spores drifting toward a loaf of bread on the counter"
+    },
+    {
+      "id": 8,
+      "metin": "Some molds also make mycotoxins, which are natural poisons. When growth is heavy, the threads have likely gone deep, and the toxins can sometimes spread well through the food.",
+      "gorsel": "a halved loaf of bread with heavy blue-green mold on one end and fine threads reaching into the soft crumb",
+      "baslik": {
+        "satirlar": [
+          "MYCOTOXINS"
+        ],
+        "not": "natural toxins made by some molds"
+      }
+    },
+    {
+      "id": 9,
+      "metin": "According to the World Health Organization, the effects depend on the toxin and on how much you take in, ranging from acute poisoning to long-term harm. Some effects appear quickly, while others are tied to longer exposure.",
+      "gorsel": "a row of glass laboratory flasks and a brass balance scale holding a few grains and dried figs"
+    },
+    {
+      "id": 10,
+      "metin": "For example, aflatoxins, found in crops such as corn and peanuts, can cause liver cancer in people. Another, ochratoxin A, is known for harming the kidneys in animal studies.",
+      "gorsel": "ears of corn and a heap of peanuts in their shells on a burlap sack, engraved in fine detail"
+    },
+    {
+      "id": 11,
+      "metin": "That doesn't mean one accidental nibble will do this to you. It does explain why food safety experts don't treat every moldy spot as a harmless blemish.",
+      "gorsel": "a calm kitchen scene with a cup of tea beside a plate holding one slice of bread set aside"
+    },
+    {
+      "id": 12,
+      "bolum": "The bread test",
+      "tip": "kart",
+      "metin": "So how far does the trouble really travel? Researchers in Austria and their colleagues grew mold on bread on purpose, then went looking.",
+      "kart": {
+        "ust": "THE EXPERIMENT",
+        "baslik": "How far do toxins go?",
+        "alt": "Ollinger and colleagues · 2024"
+      }
+    },
+    {
+      "id": 13,
+      "metin": "They used five kinds of bread, from wheat and rye slices to a gluten-free corn bread, and planted chosen molds on them in the lab. The toast breads contained preservatives, and mold still grew there, just more slowly.",
+      "gorsel": "five different breads lined up on a laboratory bench: wheat toast, rye slices, a whole loaf, a sourdough slice and a golden corn bread",
+      "etiket": "Ollinger et al. · Food Chem X · 2024"
+    },
+    {
+      "id": 14,
+      "metin": "After one to two weeks, they sampled the moldy spot, the bread right underneath it, and a point a little over an inch off to the side.",
+      "gorsel": "a slice of bread with one round mold patch, three small neat squares removed at the patch, beneath it and far to the side, steel tweezers nearby"
+    },
+    {
+      "id": 15,
+      "metin": "The reassuring part is that most of the compounds they measured stayed put, in the moldy spot and directly below it. So the patch you see does mark where much of the trouble sits.",
+      "gorsel": "a stack of bread slices with a mold patch on top and a faint shaded column running straight down beneath it",
+      "baslik": {
+        "satirlar": [
+          "MOST STAYED",
+          "CLOSE"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "metin": "The catch was a toxin called citrinin. It showed up in almost every area they tested, including places well away from the visible growth. It came from certain molds they had planted.",
+      "gorsel": "a bread slice with one small mold patch and many tiny amber dots scattered across the whole crumb",
+      "baslik": {
+        "satirlar": [
+          "THE",
+          "EXCEPTION"
+        ],
+        "not": "citrinin traveled far beyond the spot"
+      }
+    },
+    {
+      "id": 17,
+      "metin": "On some whole loaves, extra mold spots also appeared that the researchers hadn't planted. They suggested those spores may have come from the bakery, the packaging or the air. The authors concluded that eating partly moldy bread is not advisable.",
+      "gorsel": "a whole rustic loaf on a board with several small faint mold patches of different shades on its crust"
+    },
+    {
+      "id": 18,
+      "metin": "This was a small laboratory study with a handful of molds, so it can't tell you what's on your own loaf. That uncertainty is exactly the problem, since you can't identify a toxin by looking. And for most of these compounds, there's no official safe limit.",
+      "gorsel": "an antique microscope beside a few small glass dishes each holding a different fuzzy mold colony"
+    },
+    {
+      "id": 19,
+      "bolum": "Cheese and fruit",
+      "tip": "kart",
+      "metin": "Cheese and fruit behave differently from bread. In the practical part, there's one cheese shape that loses the right to be trimmed.",
+      "kart": {
+        "ust": "DOES IT SPREAD?",
+        "baslik": "Cheese and fruit",
+        "alt": "What lab studies found"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "In 2019, French researchers put a toxin-producing mold on Comté, a firm cheese, and tracked two toxins as it grew. One of them was citrinin, the same troublemaker from the bread study.",
+      "gorsel": "a thick wedge of pale yellow firm cheese with a patch of mold on its upper face, on a marble laboratory slab",
+      "etiket": "Coton et al. · Food Microbiol · 2019"
+    },
+    {
+      "id": 21,
+      "metin": "The highest levels were near the top. But depending on how long the mold grew, toxins were found as deep as about six tenths of an inch.",
+      "gorsel": "a tall open block of firm cheese with mold on top and a soft amber shading fading downward into the paste",
+      "baslik": {
+        "satirlar": [
+          "UNDER THE",
+          "SURFACE"
+        ],
+        "not": "toxins reached about 0.6 inch in one cheese test"
+      }
+    },
+    {
+      "id": 22,
+      "tip": "grafik",
+      "metin": "Temperature mattered too. In a warm room, both toxins appeared within seven days. In a cool setting, one took fourteen days and the other twenty-eight.",
+      "grafik": {
+        "baslik": "Days until toxins appeared",
+        "alt": "Comté cheese with one mold strain: room warmth vs cool storage",
+        "cubuklar": [
+          {
+            "etiket": "68°F both",
+            "deger": 7,
+            "metin": "7 days"
+          },
+          {
+            "etiket": "46°F citrinin",
+            "deger": 14,
+            "metin": "14 days"
+          },
+          {
+            "etiket": "46°F ochratoxin",
+            "deger": 28,
+            "metin": "28 days"
+          }
+        ],
+        "kaynak": "Coton et al., Food Microbiology 2019 · laboratory test, one mold strain"
+      }
+    },
+    {
+      "id": 23,
+      "metin": "So cold slows mold down, but it doesn't stop it. The cool cheese also built up far less citrinin than the warm one. A forgotten block at the back of the fridge still deserves a careful look.",
+      "gorsel": "an open refrigerator shelf with a forgotten block of cheese pushed to the back behind a milk bottle and some jars"
+    },
+    {
+      "id": 24,
+      "metin": "Fruit depends on texture. An older German study tracked patulin, a mold toxin linked with rotting apples, in both apples and tomatoes. In people, patulin has been tied to nausea and vomiting.",
+      "gorsel": "a red apple with a soft brown rotting patch beside a ripe tomato with a small fuzzy spot",
+      "etiket": "Rychlik and Schieberle · Eur Food Res Technol · 2001"
+    },
+    {
+      "id": 25,
+      "metin": "In apples, it wasn't detected more than about eight tenths of an inch from the rotten area. In tomatoes, it had worked its way through the whole fruit.",
+      "gorsel": "an apple half and a tomato half side by side, the apple shaded only near one spot, the tomato shaded evenly throughout",
+      "baslik": {
+        "satirlar": [
+          "APPLE VS",
+          "TOMATO"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "metin": "Same toxin, very different journeys. A juicy, soft food can let things move in ways a dense one doesn't. The researchers pointed to differences in texture to explain it.",
+      "gorsel": "a ripe peach, a cucumber and a tomato beside a dense head of cabbage and a bunch of carrots"
+    },
+    {
+      "id": 27,
+      "bolum": "Trim or toss",
+      "tip": "kart",
+      "metin": "Now the practical part. United States Department of Agriculture guidance sorts foods by how easily mold can get inside.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Trim or toss?",
+        "alt": "Based on the USDA food safety table"
+      }
+    },
+    {
+      "id": 28,
+      "metin": "Hard cheese, such as cheddar or Parmesan, can be kept. Cut off at least one inch around and below the mold spot.",
+      "gorsel": "a knife cutting a generous thick margin around a small mold spot on a large block of cheddar cheese",
+      "baslik": {
+        "satirlar": [
+          "HARD CHEESE",
+          "TRIM IT"
+        ],
+        "vurgu": "1 INCH",
+        "not": "around and below the spot"
+      }
+    },
+    {
+      "id": 29,
+      "metin": "Keep the knife out of the mold itself, so you don't drag it into clean food. Then wrap the cheese in fresh wrap, and check it again the next time you take it out.",
+      "gorsel": "a trimmed block of cheese being folded into a clean sheet of fresh wrapping paper, a washed knife beside it"
+    },
+    {
+      "id": 30,
+      "metin": "The same one inch rule covers firm produce, like carrots, cabbage and bell peppers. Their dense flesh makes it harder for mold to work its way in. This is for small spots. If mold covers the food, throw it out.",
+      "gorsel": "whole carrots, a green cabbage and a red bell pepper on a cutting board with a kitchen knife"
+    },
+    {
+      "id": 31,
+      "metin": "Here is that shape I mentioned. Shredded, sliced or crumbled cheese should be thrown out, even if it's a hard variety. The cutting tool can spread contamination.",
+      "gorsel": "a bowl of shredded cheese, a fan of sliced cheese and a pile of crumbled cheese beside a metal grater",
+      "baslik": {
+        "satirlar": [
+          "SHREDDED",
+          "OR SLICED?"
+        ],
+        "vurgu": "TOSS"
+      }
+    },
+    {
+      "id": 32,
+      "metin": "Soft cheeses go too. That includes cottage cheese, cream cheese and fresh goat cheese. Their moisture means contamination can sit below the surface, possibly along with bacteria.",
+      "gorsel": "a tub of cottage cheese, a block of cream cheese and a small round of fresh goat cheese on a slate board"
+    },
+    {
+      "id": 33,
+      "metin": "What about cheese that's supposed to be moldy? The molds used to make blue cheese or Brie are part of the recipe. The worry is mold that doesn't belong.",
+      "gorsel": "a wedge of blue-veined cheese and a round of white-rinded Brie on a wooden cheese board with a small knife",
+      "baslik": {
+        "satirlar": [
+          "MADE WITH",
+          "MOLD"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "metin": "If a strange mold shows up on Brie or Camembert, discard it. A surface spot on a firmer blue cheese, like Stilton, can be trimmed with that same one inch margin.",
+      "gorsel": "a round of Brie with an odd dark fuzzy patch next to a firm wedge of Stilton with a small surface spot"
+    },
+    {
+      "id": 35,
+      "metin": "Bread and baked goods are a throw-out. They're porous, so mold can reach well below what you see. That goes for muffins and cake as well. Pinching off the spot and toasting the rest is not a rescue.",
+      "gorsel": "a moldy loaf of bread, a blueberry muffin and a slice of cake heading into a paper bag on a kitchen counter",
+      "baslik": {
+        "satirlar": [
+          "BREAD",
+          "TOSS IT"
+        ]
+      }
+    },
+    {
+      "id": 36,
+      "metin": "Soft fruits and vegetables, like peaches, cucumbers and tomatoes, should go as well. Apples aren't named in the table's examples, so if you're unsure, throw it out.",
+      "gorsel": "soft ripe peaches, a cucumber and tomatoes with small fuzzy spots, one red apple set apart"
+    },
+    {
+      "id": 37,
+      "metin": "Yogurt and sour cream are discards. So is jam or jelly, even though scooping off the top is a very common habit. The mold could be producing a toxin.",
+      "gorsel": "an open jar of berry jam with a fuzzy patch on top, a spoon beside it, and a small bowl of yogurt",
+      "baslik": {
+        "satirlar": [
+          "DON'T JUST",
+          "SCOOP IT"
+        ]
+      }
+    },
+    {
+      "id": 38,
+      "metin": "Also discard moldy lunch meats, bacon, hot dogs, cooked leftovers, peanut butter and nuts. Hard salami and dry-cured country ham are exceptions, where surface mold can be scrubbed off. Peanut butter made without preservatives is especially at risk.",
+      "gorsel": "a dry-cured salami with a thin white coating and a stiff scrub brush, apart from a jar of peanut butter and a covered dish of leftovers"
+    },
+    {
+      "id": 39,
+      "metin": "Not every authority draws the line in the same place. Germany's federal risk agency, the BfR, is stricter and advises throwing out moldy cheese, fruit and bread alike. It allows generous trimming only for air-dried sausage and whole ham.",
+      "gorsel": "a covered kitchen trash bin beside a cutting board with cheese, fruit and bread, a brass balance scale behind",
+      "baslik": {
+        "satirlar": [
+          "STRICTER",
+          "ADVICE"
+        ],
+        "not": "BfR: discard rather than trim"
+      }
+    },
+    {
+      "id": 40,
+      "bolum": "Traps to avoid",
+      "tip": "kart",
+      "metin": "Two habits feel sensible but can let you down. One involves your nose, the other your stove.",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "Two common traps",
+        "alt": "Sniffing and cooking"
+      }
+    },
+    {
+      "id": 41,
+      "metin": "First, don't sniff a moldy item. Breathing it in can cause respiratory trouble. And a normal smell can't tell you whether a toxin is there.",
+      "gorsel": "a jar of sauce with a fuzzy patch held at arm's length, its lid being closed firmly",
+      "baslik": {
+        "satirlar": [
+          "SKIP THE",
+          "SNIFF TEST"
+        ]
+      }
+    },
+    {
+      "id": 42,
+      "metin": "Second, heat is not a fix. The German agency notes that most mold toxins survive cooking and frying. You may kill the mold and still keep the poison. Marinating in something acidic won't remove them either.",
+      "gorsel": "a cast iron skillet on a stove with a slice of bread frying, rising steam drawn in fine lines",
+      "baslik": {
+        "satirlar": [
+          "HEAT WON'T",
+          "FIX IT"
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "metin": "When you throw something out, wrap it or seal it in a small bag first. Then clean the spot where it sat and check the foods that touched it. Mold spreads quickly among fruits and vegetables, so look those over closely.",
+      "gorsel": "a moldy item sealed in a small paper bag next to a clean cloth wiping an empty refrigerator shelf"
+    },
+    {
+      "id": 44,
+      "metin": "Every few months, wash the inside of the fridge with one tablespoon of baking soda in a quart of water. Rinse and dry. Keep sponges and dishcloths fresh.",
+      "gorsel": "a box of baking soda, a glass measuring jug of water, a sponge and a folded dishcloth beside an open refrigerator"
+    },
+    {
+      "id": 45,
+      "metin": "To head mold off, buy amounts you'll use soon, keep foods covered, and use leftovers within three to four days. Don't leave perishable foods out for more than two hours.",
+      "gorsel": "neat covered glass containers of leftovers and a small loaf of bread arranged in a tidy refrigerator"
+    },
+    {
+      "id": 46,
+      "bolum": "If you already ate some",
+      "tip": "kart",
+      "metin": "Maybe you're watching this with half a sandwich gone. Here's what to do.",
+      "kart": {
+        "ust": "ACCIDENTAL BITE",
+        "baslik": "Ate mold? Stay calm",
+        "alt": "Watch for symptoms"
+      }
+    },
+    {
+      "id": 47,
+      "metin": "A dietitian quoted by Cleveland Clinic says you'll most likely be okay. Stop eating it, note what it was, and pay attention to how you feel for the rest of the day.",
+      "gorsel": "a half-eaten sandwich set down on a plate, a glass of water and a small notebook with blank pages beside it",
+      "etiket": "Cleveland Clinic · Health Essentials · 2021"
+    },
+    {
+      "id": 48,
+      "metin": "Get medical help right away for trouble breathing. The same advice applies to nausea, fever or diarrhea. Mold can also set off allergic reactions, sometimes after a delay.",
+      "gorsel": "a doctor's stethoscope, a glass thermometer and an old-fashioned telephone on a small table",
+      "baslik": {
+        "satirlar": [
+          "GET HELP",
+          "IF..."
+        ],
+        "not": "trouble breathing, nausea, fever or diarrhea"
+      }
+    },
+    {
+      "id": 49,
+      "bolum": "Why age matters",
+      "metin": "There's one more reason to be careful later in life. According to the CDC, adults 65 and older are at higher risk from food poisoning. That matters even if you feel well and have trimmed bread for decades.",
+      "gorsel": "a cheerful couple in their sixties seen from behind, checking food together at an open refrigerator",
+      "baslik": {
+        "satirlar": [
+          "AFTER 65"
+        ],
+        "not": "higher risk from food poisoning"
+      }
+    },
+    {
+      "id": 50,
+      "metin": "As we age, the immune system and organs don't spot and clear harmful germs as well as they once did. And moist moldy foods may carry bacteria along with the mold.",
+      "gorsel": "greatly magnified engraving of rod-shaped bacteria beside fine mold threads on the surface of a soft cheese",
+      "etiket": "CDC · People at increased risk"
+    },
+    {
+      "id": 51,
+      "metin": "A large U.S. surveillance study of bacterial infections in adults 65 and older found that about half of lab-confirmed cases were hospitalized. These were germs such as Salmonella and Listeria, not mold.",
+      "gorsel": "a quiet hospital room with an empty neatly made bed, a chair and a window, fine engraved lines",
+      "etiket": "Scallan et al. · Foodborne Pathog Dis · 2015",
+      "baslik": {
+        "satirlar": [
+          "ABOUT HALF",
+          "HOSPITALIZED"
+        ],
+        "not": "lab-confirmed bacterial infections, age 65+"
+      }
+    },
+    {
+      "id": 52,
+      "metin": "So watch for bloody diarrhea, diarrhea lasting more than three days, fever over 102 degrees, nonstop vomiting, or dizziness or very little urine. Those mean call a doctor, not wait it out.",
+      "gorsel": "a glass thermometer, a tall glass of water and a telephone on a bedside table with a folded blanket"
+    },
+    {
+      "id": 53,
+      "metin": "If your immune system is weakened by illness or medicine, ask your doctor or pharmacist how careful you should be. Throwing a doubtful food away is usually the better bargain.",
+      "gorsel": "a consultation desk with a stethoscope, a few plain pill bottles and a bowl of fresh fruit"
+    },
+    {
+      "id": 54,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "Texture decides",
+        "alt": "Dense: trim wide · Soft: toss"
+      }
+    },
+    {
+      "id": 55,
+      "metin": "Mold is more than the fuzz on top. In the bread test, most compounds stayed close, but one toxin spread far, and you can't see which one you have.",
+      "gorsel": "a slice of bread with a mold spot and fine threads and tiny amber dots spreading beneath the surface"
+    },
+    {
+      "id": 56,
+      "metin": "Hard cheese and firm vegetables can be trimmed with a full inch to spare. Bread, soft cheese, soft fruit, yogurt and jam go in the trash.",
+      "gorsel": "a trimmed cheddar block and carrots on one side, a covered bin with bread, a peach and a jam jar on the other"
+    },
+    {
+      "id": 57,
+      "metin": "Don't sniff it, don't count on cooking it, and after 65, be quicker to let a doubtful food go. A few slices of bread cost far less than a bad week.",
+      "gorsel": "a tidy kitchen counter in morning light with fresh bread, a wrapped wedge of cheese and a bowl of fresh fruit"
+    },
+    {
+      "id": 58,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
