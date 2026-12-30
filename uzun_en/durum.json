@@ -507,11 +507,9 @@
     },
     "pistachios-cholesterol-blood-sugar": {
       "slot": "2027-05-03T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-30T00:06:48Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-30T00:28:49Z",
-      "gorsel_bekle": "2026-12-30T12:56:44Z"
+      "sahne_deneme": 0
     }
   }
 }
