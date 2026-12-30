@@ -1,0 +1,562 @@
+{
+  "slug": "cottage-cheese-muscle",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is 1 Cup of Cottage Cheese Good for Muscle After 60?",
+  "yorum": "Do you eat cottage cheese, and if so, when: at breakfast, lunch or before bed? And have you ever checked the sodium line on your tub?",
+  "aciklama_giris": "Cottage cheese is having a protein moment. A cup of 2 percent has about 25 grams of protein, which is useful after 60, but also about 725 milligrams of sodium. The famous bedtime studies in older men mostly used casein drinks, not cottage cheese, and two longer strength training trials in older men found no extra muscle from bedtime protein.\n\nIn this video: what one cup really contains, what the casein trials showed, why your daily protein total and strength exercise matter most, how to pick a tub in a US store, and who should check with a doctor first.",
+  "kaynaklar": [
+    "Kouw IWK, Holwerda AM, Trommelen J, et al. Protein ingestion before sleep increases overnight muscle protein synthesis rates in healthy older men: a randomized controlled trial. Journal of Nutrition. 2017;147(12):2252-2261. doi:10.3945/jn.117.254532. PMID 28855419.",
+    "U.S. Department of Agriculture, FoodData Central. Cheese, cottage, lowfat, 2% milkfat (FDC ID 328841).",
+    "Academy of Nutrition and Dietetics, EatRight. What to look for in cottage cheese.",
+    "Holwerda AM, Kouw IWK, Trommelen J, et al. Physical activity performed in the evening increases the overnight muscle protein synthetic response to presleep protein ingestion in older men. Journal of Nutrition. 2016;146(7):1307-1314. doi:10.3945/jn.116.230086.",
+    "Holwerda AM, Overkamp M, Paulussen KJM, et al. Protein supplementation after exercise and before sleep does not further augment muscle mass and strength gains during resistance exercise training in active older men. Journal of Nutrition. 2018;148(11):1723-1732. doi:10.1093/jn/nxy169. PMID 30247714.",
+    "Klemp AO, Ormsbee MJ, Yeh M, et al. Neither pre-sleep nor post-exercise protein consumption influences resistance exercise training adaptations in older adults. Journal of the International Society of Sports Nutrition. 2025;22(1). doi:10.1080/15502783.2025.2519511. PMID 40539259.",
+    "Leyh SM, Willingham BD, Baur DA, Panton LB, Ormsbee MJ. Pre-sleep protein in casein supplement or whole-food form has no impact on resting energy expenditure or hunger in women. British Journal of Nutrition. 2018;120(9):988-994. doi:10.1017/S0007114518002416.",
+    "Bauer J, Biolo G, Cederholm T, et al. Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. Journal of the American Medical Directors Association. 2013;14(8):542-559. doi:10.1016/j.jamda.2013.05.021.",
+    "U.S. Department of Health and Human Services and U.S. Department of Agriculture. Dietary Guidelines for Americans, 2025-2030 (realfood.gov).",
+    "Nunes EA, Colenso-Semple L, McKellar SR, et al. Systematic review and meta-analysis of protein intake to support muscle mass and function in healthy adults. Journal of Cachexia, Sarcopenia and Muscle. 2022;13(2):795-810. doi:10.1002/jcsm.12922.",
+    "Moore DR, Churchward-Venne TA, Witard O, et al. Protein ingestion to stimulate myofibrillar protein synthesis requires greater relative protein intakes in healthy older versus younger men. Journals of Gerontology Series A. 2015;70(1):57-62. doi:10.1093/gerona/glu103.",
+    "Fiatarone MA, O'Neill EF, Ryan ND, et al. Exercise training and nutritional supplementation for physical frailty in very elderly people. New England Journal of Medicine. 1994. PMID 8190152.",
+    "Centers for Disease Control and Prevention. Older Adult Activity: An Overview.",
+    "American Heart Association. How much sodium should I eat per day?",
+    "U.S. Food and Drug Administration. Sodium in Your Diet; and 21 CFR 101.61, nutrient content claims for sodium.",
+    "National Institute of Diabetes and Digestive and Kidney Diseases. Healthy eating for adults with chronic kidney disease; and Eating, diet and nutrition for lactose intolerance.",
+    "American Parkinson Disease Association. Levodopa dosing and food intake.",
+    "University of Guelph. Dairy Science and Technology eBook: Milk structure and composition."
+  ],
+  "kapak": {
+    "satirlar": [
+      "1 CUP",
+      "MUSCLE?"
+    ],
+    "vurgu": "25 g",
+    "vurgu_alt": "protein",
+    "gorsel": "a very large close-up bowl heaped with creamy white cottage cheese, a silver spoon lifting a generous scoop, a small iron dumbbell tucked tightly behind the bowl, bright and appetizing"
+  },
+  "kahraman": "cottage cheese",
+  "etiketler": [
+    "cottage cheese",
+    "cottage cheese protein",
+    "protein for seniors",
+    "cottage cheese before bed",
+    "muscle after 60",
+    "sarcopenia",
+    "casein protein",
+    "healthy aging",
+    "sodium",
+    "strength training for seniors"
+  ],
+  "seslendirme_duzelt": {
+    "CDC": "C D C",
+    "FDA": "F D A"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Cottage cheese and muscle",
+      "metin": "If cottage cheese is your new bedtime snack, know this. In a trial of older men, 40 grams of casein before sleep raised overnight muscle building about a third above placebo.",
+      "gorsel": "a generous bowl of cottage cheese with a spoon on a wooden nightstand, a glowing oil lamp and a crescent moon in the window behind it",
+      "etiket": "Kouw et al. · J Nutr · 2017",
+      "baslik": {
+        "satirlar": [
+          "BEFORE",
+          "SLEEP"
+        ],
+        "not": "48 men, average age 72"
+      }
+    },
+    {
+      "id": 2,
+      "metin": "But they drank casein, a purified milk protein, not cottage cheese. And half that dose did not clearly work.",
+      "gorsel": "a tall glass of milky protein drink standing next to a small bowl of cottage cheese on a plain kitchen table, side by side"
+    },
+    {
+      "id": 3,
+      "metin": "Soon you'll know what one cup really gives you.",
+      "gorsel": "a measuring cup filled to the brim with cottage cheese beside an open tub of cottage cheese and a silver spoon"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. You may have seen cottage cheese praised lately as a protein food. So let's start with what is actually inside that cup.",
+      "gorsel": "a country pantry shelf with a ceramic crock of cottage cheese, a glass milk bottle and a wooden spoon in morning light"
+    },
+    {
+      "id": 5,
+      "metin": "Cottage cheese begins as milk. The milk is soured, it sets into soft curds, and the watery whey is drained away. What stays behind is rich in protein. Some styles are then mixed with cream, and the finished tub is often quite salty.",
+      "gorsel": "a dairy workbench with a cloth-lined strainer full of fresh cottage cheese curds, pale whey dripping into a bowl below"
+    },
+    {
+      "id": 6,
+      "metin": "Most of the protein in milk is casein, close to 80 percent. Casein forms the curd. It digests slowly, which is why researchers became curious about taking it before a long night without food.",
+      "gorsel": "a large magnifying glass held over soft white cottage cheese curds in a shallow dish, fine engraved texture, a pocket watch beside it",
+      "baslik": {
+        "satirlar": [
+          "SLOW",
+          "PROTEIN"
+        ],
+        "not": "casein makes up most milk protein"
+      }
+    },
+    {
+      "id": 7,
+      "metin": "Now the numbers. One cup of 2 percent cottage cheese, about 226 grams, has roughly 25 grams of protein, going by United States Department of Agriculture data.",
+      "gorsel": "a one cup measure heaped with cottage cheese resting on an antique brass kitchen scale with a blank dial",
+      "etiket": "USDA FoodData Central",
+      "baslik": {
+        "satirlar": [
+          "ONE CUP"
+        ],
+        "vurgu": "25 g",
+        "not": "protein, 2 percent milkfat"
+      }
+    },
+    {
+      "id": 8,
+      "metin": "That same cup also carries about 725 milligrams of sodium. That is almost a third of the 2,300 milligram daily limit, from one bowl. Some brands run higher still.",
+      "gorsel": "a bowl of cottage cheese next to a glass salt shaker and a small mound of coarse salt on a dark wooden board",
+      "baslik": {
+        "satirlar": [
+          "THE SALT",
+          "CATCH"
+        ],
+        "vurgu": "725 mg",
+        "not": "sodium in the same cup"
+      }
+    },
+    {
+      "id": 9,
+      "metin": "You also get some calcium, a little over 200 milligrams per cup. And the whole bowl comes to roughly 190 calories. It is a lot of protein for a modest number of calories.",
+      "gorsel": "a simple breakfast bowl of cottage cheese topped with sliced peaches and blueberries, a small spoon and a folded linen napkin"
+    },
+    {
+      "id": 10,
+      "bolum": "The bedtime protein study",
+      "tip": "kart",
+      "metin": "So where did the bedtime idea come from? Mostly from a research group at Maastricht University in the Netherlands.",
+      "kart": {
+        "ust": "THE EXPERIMENT",
+        "baslik": "Protein before sleep",
+        "alt": "Older men · Maastricht University · 2017"
+      }
+    },
+    {
+      "id": 11,
+      "metin": "They studied 48 healthy older men, with an average age of 72. Before bed, each man got one of four drinks: 40 grams of casein, 20 grams, 20 grams with added leucine, or a placebo.",
+      "gorsel": "four plain glasses of pale drink arranged in a row on a laboratory bench, a brass lamp glowing beside them at night",
+      "etiket": "Kouw et al. · J Nutr · 2017",
+      "baslik": {
+        "satirlar": [
+          "FOUR",
+          "DRINKS"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "metin": "Leucine is one of the building blocks of protein, and it helps switch on muscle building. Then, overnight, the team measured how fast new muscle protein was being made. Neither the men nor the researchers knew who had which drink.",
+      "gorsel": "a quiet night-time research room with an empty made bed, a side table with a glass and a rack of small capped sample tubes"
+    },
+    {
+      "id": 13,
+      "tip": "grafik",
+      "metin": "Here is what they found. Only the 40 gram dose was clearly better than placebo, about a third higher. The two smaller servings landed in between, and were not clearly different.",
+      "grafik": {
+        "baslik": "Overnight muscle building",
+        "alt": "Muscle protein made, percent per hour, by bedtime drink",
+        "cubuklar": [
+          {
+            "etiket": "Placebo",
+            "deger": 0.033,
+            "metin": "0.033"
+          },
+          {
+            "etiket": "20 g casein",
+            "deger": 0.037,
+            "metin": "0.037"
+          },
+          {
+            "etiket": "20 g + leucine",
+            "deger": 0.039,
+            "metin": "0.039"
+          },
+          {
+            "etiket": "40 g casein",
+            "deger": 0.044,
+            "metin": "0.044"
+          }
+        ],
+        "kaynak": "Kouw et al., Journal of Nutrition 2017 · 48 older men"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "An earlier study by the same group added a clue. In 23 older men who took 40 grams of casein at bedtime, those who had exercised that evening built muscle protein about 30 percent faster overnight.",
+      "gorsel": "a pair of well-worn walking shoes and two small iron dumbbells by a door, evening light falling across the floorboards",
+      "etiket": "Holwerda et al. · J Nutr · 2016",
+      "baslik": {
+        "satirlar": [
+          "EXERCISE",
+          "FIRST"
+        ],
+        "not": "evening activity boosted the response"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "Notice what this measured. It was one night of muscle building, not stronger legs or an easier climb up the stairs months later. A promising overnight signal does not always turn into real gains. For that, we need longer trials.",
+      "gorsel": "a wooden staircase inside an old farmhouse with a smooth handrail, a paper calendar with blank squares hanging on the wall"
+    },
+    {
+      "id": 16,
+      "metin": "And to match 40 grams from cottage cheese, you would need a bit more than a cup and a half. That means more than 1,100 milligrams of sodium, right before bed.",
+      "gorsel": "two heaping bowls of cottage cheese side by side on a night-time kitchen table with a crescent moon outside the window",
+      "baslik": {
+        "satirlar": [
+          "40 GRAMS?"
+        ],
+        "not": "more than a cup and a half"
+      }
+    },
+    {
+      "id": 17,
+      "bolum": "Months of training",
+      "tip": "kart",
+      "metin": "What happens when older people keep a bedtime protein habit for months, while lifting weights? This is the honest part.",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "Twelve weeks later",
+        "alt": "Does bedtime protein add muscle?"
+      }
+    },
+    {
+      "id": 18,
+      "metin": "In a 2018 trial, 41 men with an average age of 70 did strength training for 12 weeks. Half took a 21 gram protein drink after workouts and before bed. The others took a placebo.",
+      "gorsel": "a simple gymnasium with a leg press bench, a row of iron weights and two plain drinking glasses on a stool",
+      "etiket": "Holwerda et al. · J Nutr · 2018",
+      "baslik": {
+        "satirlar": [
+          "12 WEEKS"
+        ],
+        "not": "41 older men"
+      }
+    },
+    {
+      "id": 19,
+      "metin": "Both groups got stronger, and both added muscle. The protein drink gave no extra benefit. These were already fairly active men, so the training did the heavy lifting.",
+      "gorsel": "two matching sets of iron dumbbells resting on a wooden bench, equal in size, bright window light behind them"
+    },
+    {
+      "id": 20,
+      "metin": "A small 2025 trial agreed. Thirty untrained older men trained for 12 weeks. A 40 gram protein dose, either before sleep or after exercise, added nothing beyond the training itself.",
+      "gorsel": "a chalk-dusted barbell on a rack beside a plain glass of milky drink and a small towel in a quiet training room",
+      "etiket": "Klemp et al. · J Int Soc Sports Nutr · 2025"
+    },
+    {
+      "id": 21,
+      "metin": "Those men were already eating a reasonable amount of protein. That may be why timing added little. Both trials were small and only in men, so we know less about older women.",
+      "gorsel": "a family dinner table set with a grilled fish, a bowl of beans, eggs and a small dish of cottage cheese"
+    },
+    {
+      "id": 22,
+      "metin": "And cottage cheese itself at bedtime? We found one small trial, in just ten women in their early twenties. It tracked calories burned and appetite, not muscle, and found no difference from placebo.",
+      "gorsel": "a small bowl of cottage cheese beside a bedside candle and a closed book with a blank cover",
+      "etiket": "Leyh et al. · Br J Nutr · 2018",
+      "baslik": {
+        "satirlar": [
+          "MUSCLE NOT",
+          "MEASURED"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "metin": "So there is nothing magic about the bedtime bowl. It can help fill a protein gap. In a few minutes, you'll also see one label phrase that can cut the salt by more than half.",
+      "gorsel": "an open tub of cottage cheese with a plain unmarked side, a silver spoon laid across the rim on a checked cloth"
+    },
+    {
+      "id": 24,
+      "bolum": "Your daily protein total",
+      "tip": "kart",
+      "metin": "What matters most is the whole day. After 60, muscle responds less eagerly to food, so the target goes up.",
+      "kart": {
+        "ust": "THE BIG PICTURE",
+        "baslik": "The daily total",
+        "alt": "Protein across the whole day"
+      }
+    },
+    {
+      "id": 25,
+      "metin": "An international expert panel called PROT-AGE advises people over 65 to get at least 1.0 to 1.2 grams of protein per kilogram of body weight each day.",
+      "gorsel": "a balance scale with brass weights, one pan holding eggs, a wedge of cheese and a small bowl of cottage cheese",
+      "etiket": "Bauer et al. · J Am Med Dir Assoc · 2013",
+      "baslik": {
+        "satirlar": [
+          "OVER 65"
+        ],
+        "vurgu": "1.0–1.2",
+        "not": "grams per kilogram, per day"
+      }
+    },
+    {
+      "id": 26,
+      "metin": "For someone who weighs 154 pounds, that is about 70 to 84 grams a day. One cup of cottage cheese covers roughly a third of it.",
+      "gorsel": "a dinner plate divided into three equal portions of food, one third holding a mound of cottage cheese, the others fish and lentils",
+      "baslik": {
+        "satirlar": [
+          "154 POUNDS"
+        ],
+        "vurgu": "70–84 g",
+        "not": "protein per day"
+      }
+    },
+    {
+      "id": 27,
+      "metin": "The newest Dietary Guidelines for Americans go higher, suggesting 1.2 to 1.6 grams per kilogram for adults, well above the older minimum of 0.8. Your own best number depends on your health, especially your kidneys.",
+      "gorsel": "a market basket filled with chicken, fish, eggs, dried beans, nuts and a tub of cottage cheese on a wooden counter",
+      "etiket": "Dietary Guidelines for Americans · 2025–2030"
+    },
+    {
+      "id": 28,
+      "metin": "Does more protein really help? A review of 74 trials found that extra protein, combined with strength training, added small gains in lean mass. In people 65 and older, that showed at about 1.2 to 1.6 grams per kilogram.",
+      "gorsel": "a tall stack of bound research journals with blank spines next to an iron dumbbell and a bowl of cottage cheese",
+      "etiket": "Nunes et al. · J Cachexia Sarcopenia Muscle · 2022",
+      "baslik": {
+        "satirlar": [
+          "74 TRIALS"
+        ],
+        "not": "small gains, with strength training"
+      }
+    },
+    {
+      "id": 29,
+      "metin": "Spreading it out may matter too. In a lab analysis, older men needed a bigger serving than younger men to get the most muscle building from one meal.",
+      "gorsel": "three small plates in a row for morning, midday and evening, each with a protein food, the first holding cottage cheese with fruit",
+      "etiket": "Moore et al. · J Gerontol A · 2015"
+    },
+    {
+      "id": 30,
+      "metin": "On average it was about 0.4 grams per kilogram, or close to 28 grams for that 154 pound person. It is an estimate from pooled lab studies in men, not a strict rule.",
+      "gorsel": "a kitchen table with a measured bowl of cottage cheese, two boiled eggs and a slice of whole grain toast",
+      "baslik": {
+        "satirlar": [
+          "PER MEAL"
+        ],
+        "vurgu": "≈ 28 g",
+        "not": "for a 154 pound older adult"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "Look at your own day. If breakfast is mostly toast or cereal, and most of your protein arrives at dinner, a cup of cottage cheese in the morning is an easy way to even things out. So bedtime is only one option.",
+      "gorsel": "a sunny breakfast nook with a bowl of cottage cheese and strawberries, a cup of coffee and a window over a garden"
+    },
+    {
+      "id": 32,
+      "bolum": "Strength comes first",
+      "tip": "kart",
+      "metin": "Still, food alone does not build muscle well. The signal that tells muscle to grow comes mainly from using it.",
+      "kart": {
+        "ust": "INSIDE YOUR BODY",
+        "baslik": "Strength comes first",
+        "alt": "Muscle needs a reason to stay"
+      }
+    },
+    {
+      "id": 33,
+      "metin": "One classic study makes this vivid. Researchers enrolled 100 frail nursing home residents with an average age of 87, and tested ten weeks of strength exercise, a nutrition drink, both, or neither.",
+      "gorsel": "a bright sunroom in a care home with wooden armchairs, light ankle weights on a low table and potted plants by the window",
+      "etiket": "Fiatarone et al. · N Engl J Med · 1994"
+    },
+    {
+      "id": 34,
+      "metin": "In the exercise groups, strength rose by about 113 percent. Without exercise, it barely changed, about 3 percent. The nutrition drink on its own did not move the main results.",
+      "gorsel": "a sturdy wooden chair beside a pair of small iron weights, long morning shadows on a plank floor",
+      "baslik": {
+        "satirlar": [
+          "STRENGTH",
+          "UP"
+        ],
+        "vurgu": "113%",
+        "not": "with exercise, average age 87"
+      }
+    },
+    {
+      "id": 35,
+      "metin": "It is never a matter of food or exercise. Protein supplies the bricks, and strength training tells the body to build. You want both. That study was done in very frail people, and even they gained strength.",
+      "gorsel": "a neat stack of red bricks and a trowel beside a bowl of cottage cheese and an iron dumbbell on a workbench"
+    },
+    {
+      "id": 36,
+      "metin": "The CDC advises adults 65 and older to do muscle strengthening on at least two days a week, along with balance work and about 150 minutes of moderate activity.",
+      "gorsel": "a tidy home exercise corner with a sturdy chair, a coiled resistance band, small dumbbells and a pair of walking shoes",
+      "etiket": "Centers for Disease Control and Prevention",
+      "baslik": {
+        "satirlar": [
+          "2 DAYS",
+          "A WEEK"
+        ],
+        "not": "muscle strengthening, at least"
+      }
+    },
+    {
+      "id": 37,
+      "metin": "That can be rising from a chair without using your hands, pushing against a wall, or working with bands. If you have heart, joint or balance problems, ask your doctor where to start.",
+      "gorsel": "a plain wooden chair placed against a kitchen wall with a soft rolled resistance band on its seat"
+    },
+    {
+      "id": 38,
+      "bolum": "Choosing a tub",
+      "tip": "kart",
+      "metin": "Now to the grocery aisle. Cottage cheese tubs vary a lot, and the back of the label tells you more than the front.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "How to pick a tub",
+        "alt": "Salt · serving size · fat · sugar"
+      }
+    },
+    {
+      "id": 39,
+      "metin": "First, sodium. A half cup of regular 2 percent cottage cheese can give you 18 percent of your daily value. The FDA calls 20 percent or more high, and 5 percent or less low.",
+      "gorsel": "a half cup scoop of cottage cheese in a small dish with a pinch bowl of salt and reading glasses nearby",
+      "etiket": "Academy of Nutrition and Dietetics",
+      "baslik": {
+        "satirlar": [
+          "HALF CUP"
+        ],
+        "vurgu": "18%",
+        "not": "of the daily sodium value"
+      }
+    },
+    {
+      "id": 40,
+      "metin": "Here is the phrase to look for: low sodium. By FDA rules, that means no more than 140 milligrams per standard serving, far less than most regular tubs.",
+      "gorsel": "a shopper's hand holding a plain unmarked tub of cottage cheese in front of a refrigerated dairy shelf",
+      "etiket": "21 CFR 101.61",
+      "baslik": {
+        "satirlar": [
+          "LOW SODIUM"
+        ],
+        "vurgu": "140 mg",
+        "not": "or less per serving"
+      }
+    },
+    {
+      "id": 41,
+      "metin": "Reduced sodium is different. It only means at least 25 percent less than a comparable food, so it can still be fairly salty. Compare the milligrams yourself.",
+      "gorsel": "two plain tubs of cottage cheese side by side on a counter with a large magnifying glass between them"
+    },
+    {
+      "id": 42,
+      "metin": "Why care so much? Americans average over 3,100 milligrams of sodium a day. The American Heart Association sets a 2,300 limit and calls 1,500 ideal for most adults, because sodium affects blood pressure.",
+      "gorsel": "a sphygmomanometer cuff coiled beside a bowl of cottage cheese and a glass salt shaker on a doctor's desk",
+      "etiket": "American Heart Association"
+    },
+    {
+      "id": 43,
+      "metin": "Second, check the serving size. The label usually counts a half cup, but single snack cups often hold 5 to 6 ounces. Protein and sodium rise together.",
+      "gorsel": "a small single-serve pot of cottage cheese next to a half cup measure and a larger family tub"
+    },
+    {
+      "id": 44,
+      "metin": "Third, choose your fat level. Fat-free, 1 percent and 2 percent have less saturated fat than 4 percent. And flavored or fruit cups may add sugar, so plain is the safer pick.",
+      "gorsel": "a plain bowl of cottage cheese with fresh raspberries and sliced pear arranged beside it on a marble board"
+    },
+    {
+      "id": 45,
+      "metin": "If you want probiotics, look for the words live and active cultures. Not every cottage cheese has them.",
+      "gorsel": "a ceramic bowl of cottage cheese with a wooden spoon beside a glass jar of cultured milk on a windowsill"
+    },
+    {
+      "id": 46,
+      "metin": "To use it, try it with fruit, stir it into scrambled eggs, or top it with tomatoes, cucumber and black pepper. Herbs and lemon add flavor without more salt. If a full cup feels like a lot, a half cup still counts toward your day.",
+      "gorsel": "a plate of cottage cheese topped with tomato and cucumber slices and cracked pepper, a halved lemon and fresh dill beside it",
+      "baslik": {
+        "satirlar": [
+          "EASY WAYS",
+          "TO EAT IT"
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "bolum": "Who should be careful",
+      "tip": "kart",
+      "metin": "A few people should check before adding a daily cup.",
+      "kart": {
+        "ust": "SAFETY FIRST",
+        "baslik": "Who should ask first",
+        "alt": "Kidneys · blood pressure · medicines"
+      }
+    },
+    {
+      "id": 48,
+      "metin": "If you have chronic kidney disease, you may need to limit protein and sodium, and dialysis changes the picture again. Ask your doctor or a renal dietitian what fits you.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook and a small bowl of cottage cheese",
+      "etiket": "National Institute of Diabetes and Digestive and Kidney Diseases"
+    },
+    {
+      "id": 49,
+      "metin": "If you have high blood pressure or heart failure, or you were told to cut salt, choose a low sodium tub, or have a smaller serving.",
+      "gorsel": "a small modest serving of cottage cheese in a teacup-sized bowl beside a red heart symbol drawn as a paper ornament"
+    },
+    {
+      "id": 50,
+      "metin": "If you take levodopa for Parkinson's disease, protein can reduce how well a dose works in some people. Don't cut protein or change timing on your own. Talk with your care team.",
+      "gorsel": "a weekly pill organizer and a glass of water beside a bowl of cottage cheese on a kitchen table"
+    },
+    {
+      "id": 51,
+      "metin": "If lactose upsets your stomach, lactose-free dairy products can help. And if you have a true milk allergy, cottage cheese is not for you. Fish, eggs, soy and beans can carry the load.",
+      "gorsel": "an arrangement of a grilled fish fillet, boiled eggs, tofu cubes and a bowl of beans on a wooden table",
+      "baslik": {
+        "satirlar": [
+          "OTHER",
+          "PROTEINS"
+        ]
+      }
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "A good tool, not magic",
+        "alt": "Protein all day · strength training"
+      }
+    },
+    {
+      "id": 53,
+      "metin": "A cup of 2 percent cottage cheese gives you about 25 grams of protein and about 725 milligrams of sodium. It is a handy food, not a special one.",
+      "gorsel": "a full bowl of cottage cheese at the center of a wooden table with a spoon and a small salt shaker",
+      "baslik": {
+        "satirlar": [
+          "ONE CUP"
+        ],
+        "not": "25 grams protein, 725 mg sodium"
+      }
+    },
+    {
+      "id": 54,
+      "metin": "Bedtime casein raised overnight muscle building in older men at 40 grams. Two longer trials in older men found no extra muscle from it, so your daily total and strength training matter most.",
+      "gorsel": "an iron dumbbell beside a bowl of cottage cheese under a crescent moon seen through an open window"
+    },
+    {
+      "id": 55,
+      "metin": "Pick a plain, lower sodium tub, enjoy it whenever it suits you, and stand up from that chair a few extra times this week.",
+      "gorsel": "a cheerful kitchen scene with cottage cheese and berries on the table and a sturdy chair pulled out beside it"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
