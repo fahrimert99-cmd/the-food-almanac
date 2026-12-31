@@ -13,7 +13,7 @@ if 'ses' in AD:
         s=S.get(x['no'],{})
         if x['tur']!='K' or not s.get('klip'): continue
         k=pcm(f"{C}klip/{s.get('ses_klip',s['klip'])}.mp4",'highpass=f=70,lowpass=f=13000'); b=s.get('ses_bas',s.get('bas',3)); k=k[round(b/24*SR):round((b+x['k1']-x['k0'])/24*SR)].copy()
-        r=20*np.log10(np.sqrt((k**2).mean())+1e-7); t=20*np.log10(np.abs(k).max()+1e-7); g=min(s.get('db',-30)-r,16,-3-t); m=round(.3*SR); k[:m]*=np.linspace(0,1,m)[:,None]; k[-m:]*=np.linspace(1,0,m)[:,None]; q=round(x['k0']/24*SR); D[q:q+len(k)]+=k*10**(g/20); print(x['no'],'doğal ses',round(r),'->',round(r+g),'dB')
+        r=20*np.log10(np.sqrt((k**2).mean())+1e-7); t=20*np.log10(np.abs(k).max()+1e-7); g=min(s.get('db',-30)-r,22,-3-t); m=round(.3*SR); k[:m]*=np.linspace(0,1,m)[:,None]; k[-m:]*=np.linspace(1,0,m)[:,None]; q=round(x['k0']/24*SR); D[q:q+len(k)]+=k*10**(g/20); print(x['no'],'doğal ses',round(r),'->',round(r+g),'dB')
     yaz(C+'anlatim.wav',A[:n]); yaz(C+'dogal.wav',D[:n]); mz,ms=H.muzik(TOP,Z['bolum'],[]); O.wav_yaz(C+'muzik.wav',mz,ms); H.karisim(C+'anlatim.wav',C+'muzik.wav',C+'karisim.wav')
     subprocess.run(FF+['-i',C+'karisim.wav','-i',C+'dogal.wav','-i',C+'anlatim.wav','-filter_complex',f'[2:a]aresample=48000[k];[1:a][k]sidechaincompress=threshold=0.02:ratio=3:attack=15:release=300[d];[0:a]aresample=48000,aformat=channel_layouts=stereo[a];[a][d]amix=inputs=2:normalize=0,loudnorm=I=-15:TP=-1.5:LRA=9,aresample=48000,afade=t=out:st={TOP-2.5}:d=2.5[o]','-map','[o]','-c:a','pcm_s16le',C+'son.wav'],check=True)
 if 'props' in AD:
@@ -36,7 +36,7 @@ if 'render' in AD:   # PARCA parca, ayni anda ES tane; var olan parcayi yeniden 
         if r.returncode==0: os.rename(f'{R}out/_p{i:02d}.mp4',R+o)
         return i,(r.stdout+r.stderr)[-300:] or 'tamam'
     with cf.ThreadPoolExecutor(ES) as ex:
-        for x in ex.map(bir,range(P)): print(*x,flush=True)
+        for x in ex.map(bir,[int(q) for q in os.environ['YALNIZ'].split(',')] if os.environ.get('YALNIZ') else range(P)): print(*x,flush=True)
 if 'bitir' in AD:
     F=sorted(f for f in os.listdir(R+'out') if f.startswith('p') and f.endswith('.mp4')); open(C+'liste.txt','w').write(''.join(f"file '{R}out/{f}'\n" for f in F))
     subprocess.run(FF+['-f','concat','-safe','0','-i',C+'liste.txt','-i',C+'son.wav','-map','0:v','-map','1:a','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart','-shortest',C+'gobeklitepe.mp4'],check=True)
