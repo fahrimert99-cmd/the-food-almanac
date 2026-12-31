@@ -1,0 +1,76 @@
+{
+ "slug": "gobeklitepe",
+ "baslik": "Göbeklitepe'de Bir Gün",
+ "ust_yazi": "Yaklaşık 11 bin yıl önce",
+ "baslik_cekim": [
+  "08",
+  "10"
+ ],
+ "dil": "tr",
+ "ses": {
+  "motor": "eleven",
+  "ses": "JBFqnCBsd6RMkjVDRZzb",
+  "model": "eleven_v4",
+  "hiz": 1.05,
+  "harf_sn": 13.5
+ },
+ "bolum_yazilari": [
+  null,
+  "Şafak",
+  "Taş ocağı",
+  "Taşıma",
+  "Taşların içi",
+  "Şölen",
+  null
+ ],
+ "muzik": {
+  "tur": "gizem",
+  "duzey": -20,
+  "davul": [
+   null,
+   null,
+   "agir",
+   "yuruyus",
+   "kalp",
+   "solen",
+   null
+  ]
+ },
+ "gorsel_onek": "Photorealistic horizontal still frame, realistic documentary photography, natural available light, true-to-life color, 50mm lens, observational framing, low-key, dark and moody lighting, natural colors, warm color temperature, color palette #120e08, #4b362d, #928e8d, #d1d2d1, #746457. The subject is large and clear, the background stays calm. No text, no letters, no numbers, no logos. ",
+ "kartlar": {
+  "T": {
+   "ad": "Taşçı",
+   "boy": [
+    1024,
+    1024
+   ],
+   "tarif": "Chest-up portrait of a 38 year old man of the early Neolithic with shoulder-length dark brown wavy hair, a short dark beard, brown sun-weathered skin and dark eyes, wearing a simple sleeveless tunic of brown animal hide with the seams sewn with sinew. Limestone dust on his skin. Calm serious look, lips closed. Plain dark background."
+  },
+  "N": {
+   "ad": "Tahıl öğüten kadın",
+   "boy": [
+    1024,
+    1024
+   ],
+   "tarif": "Chest-up portrait of a 65 year old woman of the early Neolithic with long grey hair in one loose braid, deep wrinkles and brown sun-weathered skin, wearing a simple dark brown animal hide garment and a string of small bone beads. Calm look, lips closed. Plain dark background."
+  },
+  "M": {
+   "ad": "Tepe ve taş ocağı",
+   "boy": [
+    1920,
+    1088
+   ],
+   "tarif": "A wide bare hilltop of flat pale limestone bedrock in low warm evening light, ten thousand years ago. In the middle distance a low round ring of rough dry stone walls without a roof, and inside it two tall slim pale limestone pillars, shaped like a capital T, stand upright. In the foreground a shallow rectangular cut in the flat pale bedrock with stone chips. Behind the hill a vast empty dry plain down to far mountains. Untouched prehistoric landscape: no houses, no roofs, no roads, no fences. Nobody there."
+  },
+  "Y": {
+   "ad": "Yapının içi",
+   "boy": [
+    1920,
+    1088
+   ],
+   "tarif": "Interior of a large round enclosure of rough dry stone walls with a stone bench along the wall, two colossal smooth pale limestone pillars shaped like a capital T stand upright in the middle, each made of a tall slim rectangular shaft and a wide flat rectangular head on top, smaller T-shaped pillars set into the wall. A small fire on the bedrock floor, night. Nobody there."
+  }
+ },
+ "yayinlanmaz": true,
+ "not": "Ornek proje: ses ElevenLabs ucretsiz plani, ticari kanalda yayinlanamaz. Konu Turkce tarih; iki kanala da uygun degil."
+}

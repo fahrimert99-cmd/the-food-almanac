@@ -1,0 +1,52 @@
+name: Belgesel - YouTube yukleme
+# belgesel/ hattinda uretilen filmi BU DEPONUN kanalina (belgesel/kanal.json) yukler. Tetik: main'deki belgesel/yukle.json degisince ya da elle.
+#   mod=kontrol : yalnizca token'in hangi kanala bagli oldugunu gosterir    mod=yukle : filmi gizli yukler ("yayin" doluysa o saatte acilir)
+# Token baska kanala bagliysa hicbir sey yuklenmez. Film gizli Hugging Face aktarim deposundan alinir (secret: HF_TOKEN).
+on:
+  push:
+    branches: [main]
+    paths: ["belgesel/yukle.json"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: belgesel-yukle
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  yukle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Ayar
+        id: a
+        run: |
+          pip install -q google-api-python-client google-auth
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, re
+          a = json.load(open("belgesel/yukle.json"))
+          assert a["mod"] in ("kontrol", "yukle") and re.fullmatch(r"[a-z0-9-]+", a["proje"]) and re.fullmatch(r"[0-9T:Z.+-]*", a.get("yayin", ""))
+          for k in ("mod", "proje", "yayin"): print(f"{k}={a.get(k, '')}")
+          PY
+      - name: Kanal kontrolu
+        run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --kontrol
+      - name: Yukle
+        if: steps.a.outputs.mod == 'yukle'
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          P: ${{ steps.a.outputs.proje }}
+          Y: ${{ steps.a.outputs.yayin }}
+        run: |
+          [ -n "$HF_TOKEN" ] || { echo "::error::HF_TOKEN secret'i yok: film aktarim deposundan alinamiyor"; exit 1; }
+          python3 belgesel/araclar/yedek.py --proje "$P" al video
+          python3 belgesel/araclar/yukle.py --proje "$P" --video ~/belgesel_is/"$P/$P.mp4" --srt ~/belgesel_is/"$P/$P.srt" --kapak "belgesel/projeler/$P/kapak.jpg" --yayin "$Y"

@@ -1,4 +1,5 @@
-"""gizem_muzik.py : kodla uretilen gizemli belgesel muzigi (telif yok). uret(toplam, bolum_baslari) -> (stereo dizi, 44100)
+"""muzik.py : kodla uretilen gizemli belgesel muzigi (telif yok, ~2 dk surer). uret(toplam, bolum_baslari, davul) -> (stereo dizi, 44100)
+davul: bolum basina None | "agir" | "yuruyus" | "kalp" | "solen". Hazir bir muzik dosyasi kullanmak icin proje.json -> muzik.dosya
 Katmanlar: derin ugultu (Re), hicaz renkli yavas akorlar, ney benzeri ezgi, tel (Karplus-Strong), cerceve davul, bolum girislerinde kabaris + derin vurus, 5 sn'lik yanki."""
 import numpy as np
 from scipy.signal import fftconvolve,butter,sosfilt
@@ -28,11 +29,12 @@ def yanki(x,sure=5.2,rng=None):
 EZGI=[[(69,1.6),(70,.7),(69,.6),(67,.7),(66,1.5),(63,.7),(62,3.0)],[(62,1.4),(63,.6),(66,.9),(67,2.6)],[(74,2.0),(72,.6),(70,.7),(69,2.8)],[(67,1.1),(66,.6),(67,.5),(69,2.4),(67,.7),(66,.7),(63,.8),(62,2.8)],
       [(69,2.6),(67,.6),(70,.8),(69,3.0)],[(66,1.2),(67,.6),(66,.6),(63,1.0),(62,3.4)],[(62,1.0),(66,.8),(69,1.2),(70,.7),(69,3.2)]]
 AKOR=[[38,45,50,54],[38,46,51,55],[36,43,48,51],[38,45,50,57],[43,50,55,58],[39,46,51,55],[38,45,52,57],[38,45,50,54]]
-PLAN=[ # bolum basina: ugultu, pad, ney arasi sn, tel arasi sn, davul turu
+PLAN0=[ # bolum basina: ugultu, pad, ney arasi sn, tel arasi sn, davul turu
  dict(u=1.0,p=.75,ney=17,tel=9,d=None),dict(u=.75,p=.9,ney=21,tel=6.5,d=None),dict(u=.95,p=.7,ney=26,tel=8,d='agir'),dict(u=1.05,p=.8,ney=30,tel=9,d='yuruyus'),dict(u=1.15,p=.9,ney=18,tel=11,d='kalp'),dict(u=.85,p=.9,ney=20,tel=6,d='solen'),dict(u=.9,p=1.0,ney=15,tel=10,d=None)]
-def uret(top,B,tohum=11):
+def uret(top,B,davullar=None,tohum=11):
+    PLAN=[dict(PLAN0[i%len(PLAN0)],d=(davullar or [None]*len(B))[i] if davullar else PLAN0[i%len(PLAN0)]["d"]) for i in range(len(B))]
     rng=np.random.default_rng(tohum); n=int(top*SR); K=np.zeros((n,2)); W=np.zeros((n,2)); t=np.arange(n)/SR; S=list(B)+[top]
-    ug=np.interp(t,[x for i,b in enumerate(B) for x in (b+4 if i else 0,S[i+1]-3)],[q['u'] for q in PLAN[:len(B)] for _ in (0,1)]); pg=np.interp(t,[x for i,b in enumerate(B) for x in (b+4 if i else 0,S[i+1]-3)],[q['p'] for q in PLAN[:len(B)] for _ in (0,1)])
+    ug=np.interp(t,[x for i,b in enumerate(B) for x in (b+4 if i else 0,S[i+1]-3)],[q['u'] for q in PLAN for _ in (0,1)]); pg=np.interp(t,[x for i,b in enumerate(B) for x in (b+4 if i else 0,S[i+1]-3)],[q['p'] for q in PLAN for _ in (0,1)])
     for c in (0,1):   # ugultu: hafif akortsuz tellerden kalin zemin
         x=np.zeros(n)
         for p,g in ((26,.55),(38,.5),(45,.2),(50,.10)):

@@ -1,4 +1,4 @@
-// Yatay belgesel: durağan görsel (yavaş kamera hareketi) + canlı klip + bölüm yazısı. Çalışma kopyasında remotion/src altına konur; giriş: indexBelgesel.tsx
+// Yatay belgesel: durağan görsel (yavaş kamera hareketi) + canlı klip + bölüm yazısı.
 import React from "react";
 import { AbsoluteFill, Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { INTER } from "./fontlar";

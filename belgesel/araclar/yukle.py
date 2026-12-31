@@ -1,0 +1,49 @@
+"""yukle.py --proje SLUG [--kontrol] [--kuru] : bitmis filmi YouTube'a yukler. Is akisi: .github/workflows/belgesel_yukle.yml (tetik: belgesel/yukle.json).
+Guvenlik: token'in kanali kanal.json -> kanal_id ile AYNI degilse yuklemez; "yayinlanmaz": true projeyi yuklemez; ayni baslik kanalda varsa yuklemez; hep "private" yukler
+(yukle.json -> "yayin": "2027-01-12T19:00:00Z" verilirse o saatte kendiliginden acilir). Yapay icerik beyani her zaman acik.
+Ortam: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"""
+import datetime,os,re,sys,time
+import ortak as O
+P,a=O.arguman(__doc__,('--video',{}),('--srt',{}),('--kapak',{}),('--yayin',dict(default='')),('--kontrol',dict(action='store_true')),('--kuru',dict(action='store_true'))); K=P.kanal; Y=P.a.get('youtube',{})
+def ozet(s):
+    print(s); f=os.environ.get('GITHUB_STEP_SUMMARY')
+    if f: open(f,'a').write(s+'\n\n')
+def aciklama():
+    p=[Y.get('aciklama','').strip()]
+    if Y.get('kaynaklar'): p.append(K.get('kaynak_basligi','Sources')+'\n'+'\n'.join(f'{i}. {k}' for i,k in enumerate(Y['kaynaklar'],1)))
+    if P.J and os.path.exists(P.yol+'zaman.json'):   # bolumler (YouTube: ilki 0:00, en az 3 bolum)
+        Z=P.zaman(); ad=P.a.get('bolum_yazilari') or []; B=[(0,P.a['baslik'])]+[(int(t),n) for t,n in zip(Z['bolum'],ad) if n and t>9]
+        if len(B)>=3: p.append('\n'.join(f'{t//60}:{t%60:02d} {n}' for t,n in B))
+    p.append(K['uyari']); e=[re.sub(r'\W','',x).lower() for x in Y.get('etiketler',[])[:3]]; p.append(' '.join('#'+x for x in e if x)); return re.sub('[<>]','','\n\n'.join(x for x in p if x))[:4900]
+baslik=(Y.get('baslik') or P.a['baslik'])[:100]; yayin=a.yayin.strip()
+if yayin:
+    t=datetime.datetime.fromisoformat(yayin.replace('Z','+00:00'))
+    if t<datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(minutes=30): sys.exit('yayin saati en az 30 dk ileride olmali: '+yayin)
+govde=dict(snippet=dict(title=baslik,description=aciklama(),tags=Y.get('etiketler',[]),categoryId=str(K.get('kategori','27')),defaultLanguage=P.a.get('dil','en'),defaultAudioLanguage=P.a.get('dil','en')),status=dict(privacyStatus='private',selfDeclaredMadeForKids=False,containsSyntheticMedia=True,**({'publishAt':yayin} if yayin else {})))
+if a.kuru: print('kanal:',K['ad'],K['kanal_id']); print(__import__('json').dumps(govde,ensure_ascii=False,indent=1)); sys.exit()
+from google.oauth2.credentials import Credentials
+from googleapiclient.discovery import build
+from googleapiclient.errors import HttpError
+from googleapiclient.http import MediaFileUpload
+yt=build('youtube','v3',credentials=Credentials(None,refresh_token=os.environ['YT_REFRESH_TOKEN'],token_uri='https://oauth2.googleapis.com/token',client_id=os.environ['YT_CLIENT_ID'],client_secret=os.environ['YT_CLIENT_SECRET']))
+k=(yt.channels().list(part='snippet,statistics,contentDetails',mine=True).execute().get('items') or [None])[0]
+if not k: sys.exit('token bir kanala bagli degil')
+ozet(f"### Kanal: {k['snippet']['title']} {k['snippet'].get('customUrl','')} · {k['statistics'].get('subscriberCount','?')} abone · {k['statistics'].get('videoCount','?')} video")
+if k['id']!=K['kanal_id']: sys.exit(f"KANAL ESLESMIYOR: token {k['snippet']['title']} ({k['id']}), beklenen {K['ad']} ({K['kanal_id']}). Hicbir sey yuklenmedi.")
+ozet('Kanal eslesti: '+K['ad'])
+if a.kontrol: ozet('Kontrol modu: hicbir sey yuklenmedi.'); sys.exit()
+if P.a.get('yayinlanmaz'): sys.exit('bu proje yayinlanmaz olarak isaretli (proje.json)')
+if not a.video or not os.path.exists(a.video): sys.exit('video yok')
+for v in yt.playlistItems().list(part='snippet',playlistId=k['contentDetails']['relatedPlaylists']['uploads'],maxResults=50).execute().get('items',[]):
+    if v['snippet']['title']==baslik: ozet('Bu baslikla video zaten var, yuklenmedi: https://youtu.be/'+v['snippet']['resourceId']['videoId']); sys.exit()
+q=yt.videos().insert(part='snippet,status',body=govde,media_body=MediaFileUpload(a.video,chunksize=16<<20,resumable=True,mimetype='video/mp4')); r=None; n=0
+while r is None:
+    try: d,r=q.next_chunk(); print('yukleniyor',int(d.progress()*100) if d else 100,'%',flush=True)
+    except HttpError as e:
+        if e.resp.status<500 or n>5: raise
+        n+=1; time.sleep(2**n)
+vid=r['id']; ozet(f"Yuklendi (gizli{', yayin '+yayin if yayin else ''}): https://youtu.be/{vid} · https://studio.youtube.com/video/{vid}/edit")
+for ad,is_ in (('kapak',lambda: yt.thumbnails().set(videoId=vid,media_body=MediaFileUpload(a.kapak)).execute() if a.kapak and os.path.exists(a.kapak) else ozet('Kapak dosyasi yok, Studio\'dan ekle')),
+               ('altyazi',lambda: yt.captions().insert(part='snippet',body=dict(snippet=dict(videoId=vid,language=P.a.get('dil','en'),name='')),media_body=MediaFileUpload(a.srt,mimetype='application/octet-stream')).execute() if a.srt and os.path.exists(a.srt) else None)):
+    try: is_()
+    except Exception as e: ozet(f'{ad} eklenemedi: {str(e)[:150]}')
