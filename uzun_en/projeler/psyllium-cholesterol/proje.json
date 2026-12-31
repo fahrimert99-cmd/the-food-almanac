@@ -1,0 +1,418 @@
+{
+  "slug": "psyllium-cholesterol",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Can 10 Grams of Psyllium a Day Lower Your LDL?",
+  "yorum": "Have you ever tried psyllium husk? How did you take it, and did your doctor or pharmacist give you any tips about timing it with your medicines?",
+  "aciklama_giris": "Across 28 randomized trials, about 10 grams of psyllium a day lowered LDL cholesterol by roughly 13 mg/dL. It is a real but modest effect, and it is not a replacement for prescribed medicine.\n\nThis video covers what the trials found, how the gel-forming fiber may work, what studies show for blood sugar and regularity, the limits of the evidence, and how to take it safely: enough water, a slow start and spacing it from medicines.",
+  "kaynaklar": [
+    "Jovanovski E, Yashpal S, Komishon A, et al. Effect of psyllium (Plantago ovata) fiber on LDL cholesterol and alternative lipid targets, non-HDL cholesterol and apolipoprotein B: a systematic review and meta-analysis of randomized controlled trials. Am J Clin Nutr. 2018;108(5):922-932. doi:10.1093/ajcn/nqy115",
+    "Anderson JW, Allgood LD, Lawrence A, et al. Cholesterol-lowering effects of psyllium intake adjunctive to diet therapy in men and women with hypercholesterolemia: meta-analysis of 8 controlled trials. Am J Clin Nutr. 2000;71(2):472-479. doi:10.1093/ajcn/71.2.472",
+    "Davidson MH, Maki KC, Kong JC, et al. Long-term effects of consuming foods containing psyllium seed husk on serum lipids in subjects with hypercholesterolemia. Am J Clin Nutr. 1998;67(3):367-376. doi:10.1093/ajcn/67.3.367",
+    "Everson GT, Daggy BP, McKinley C, Story JA. Effects of psyllium hydrophilic mucilloid on LDL-cholesterol and bile acid synthesis in hypercholesterolemic men. J Lipid Res. 1992;33(8):1183-1192.",
+    "Abraham ZD, Mehta T. Three-week psyllium-husk supplementation: effect on plasma cholesterol concentrations, fecal steroid excretion, and carbohydrate absorption in men. Am J Clin Nutr. 1988;47(1):67-74. PMID: 2827455",
+    "McRorie JW Jr, McKeown NM. Understanding the physics of functional fibers in the gastrointestinal tract. J Acad Nutr Diet. 2017;117(2):251-264. doi:10.1016/j.jand.2016.09.021",
+    "Gibb RD, McRorie JW Jr, Russell DA, Hasselblad V, D'Alessio DA. Psyllium fiber improves glycemic control proportional to loss of glycemic control. Am J Clin Nutr. 2015;102(6):1604-1614. doi:10.3945/ajcn.115.106989",
+    "van der Schoot A, Drysdale C, Whelan K, Dimidi E. The effect of fiber supplementation on chronic constipation in adults: an updated systematic review and meta-analysis of randomized controlled trials. Am J Clin Nutr. 2022;116(4):953-969. doi:10.1093/ajcn/nqac184",
+    "U.S. Food and Drug Administration. 21 CFR 101.81: Health claims: soluble fiber from certain foods and risk of coronary heart disease.",
+    "Summary of the 2018 AHA/ACC cholesterol guideline. Cholesterol Management: ACC/AHA Updates Guideline. American Family Physician. 2019.",
+    "National Institute of Diabetes and Digestive and Kidney Diseases. Eating, Diet, and Nutrition for Constipation.",
+    "DailyMed, U.S. National Library of Medicine. Drug label for a store-brand psyllium natural fiber powder: warnings and directions.",
+    "MedlinePlus, U.S. National Library of Medicine. Blond Psyllium, and Psyllium drug information.",
+    "Memorial Sloan Kettering Cancer Center. Psyllium: patient medication information.",
+    "National Health Service (UK). Ispaghula husk."
+  ],
+  "kapak": {
+    "satirlar": ["PSYLLIUM", "LOWERS LDL?"],
+    "vurgu": "–13",
+    "vurgu_alt": "mg/dL",
+    "gorsel": "a very large wooden spoon heaped with pale beige psyllium husk flakes, overlapping a tall clear glass of water with psyllium swirling into a soft gel, a red heart symbol tucked just behind, tightly grouped, close up, bright and appetizing"
+  },
+  "kahraman": "psyllium",
+  "etiketler": [
+    "psyllium husk cholesterol",
+    "psyllium husk benefits",
+    "psyllium husk",
+    "lower ldl cholesterol",
+    "when to take psyllium husk",
+    "fiber supplement for seniors",
+    "soluble fiber",
+    "blood sugar",
+    "constipation",
+    "heart health after 60"
+  ],
+  "seslendirme_duzelt": {
+    "HbA1c": "H B A 1 C",
+    "LDL": "L D L",
+    "HDL": "H D L",
+    "PKU": "P K U",
+    "psyllium": "sillium"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Ten grams and your LDL",
+      "metin": "If your LDL cholesterol runs high, here is a number to know. Across 28 trials, about 10 grams of psyllium a day lowered it by about 13 milligrams per deciliter.",
+      "gorsel": "a heaped wooden spoon of pale beige psyllium flakes beside a tall glass of water and a red heart symbol on a kitchen table",
+      "etiket": "Jovanovski et al. · Am J Clin Nutr · 2018",
+      "baslik": {"satirlar": ["ABOUT 10 GRAMS", "A DAY"], "vurgu": "–13", "not": "mg/dL LDL, average across 28 trials"}
+    },
+    {
+      "id": 2,
+      "metin": "But the kind of fiber matters, and taking it the wrong way can make it dangerous.",
+      "gorsel": "a dry spoonful of psyllium flakes held just above an empty drinking glass, a full water pitcher standing apart at the side"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know how much was studied, how much water to use, and how to space it from medicines.",
+      "gorsel": "a glass of water, a small bowl of psyllium, an antique pocket watch with a blank face and a small brown pill bottle grouped on a wooden tray",
+      "baslik": {"satirlar": ["HOW MUCH", "HOW TO TAKE IT"]}
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what psyllium actually is, and why it behaves differently from many other fibers.",
+      "gorsel": "a tall slender psyllium plant with small seed heads growing in a sunny field, a small heap of pale husk flakes on a stone in front"
+    },
+    {
+      "id": 5,
+      "bolum": "What psyllium actually is",
+      "tip": "kart",
+      "metin": "Psyllium husk is the thin outer coating of the seeds of a plant called Plantago ovata.",
+      "kart": {"ust": "THE BASICS", "baslik": "A husk that turns to gel", "alt": "The outer coat of Plantago ovata seeds"}
+    },
+    {
+      "id": 6,
+      "metin": "You may know it as the main ingredient in Metamucil and many store-brand fiber powders. It is also sold as plain husk and in capsules. Many people first meet it as a remedy for constipation.",
+      "gorsel": "an open glass jar of psyllium powder, a shallow dish of whole husk flakes and a few plain capsules arranged on a pantry shelf"
+    },
+    {
+      "id": 7,
+      "metin": "Stir it into water and something striking happens. Within a short while, the liquid thickens into a soft, slippery gel.",
+      "gorsel": "three clear glasses in a row showing psyllium in water going from cloudy liquid to thick soft gel, a long spoon resting in the last one",
+      "baslik": {"satirlar": ["WATER IN,", "GEL OUT"]}
+    },
+    {
+      "id": 8,
+      "metin": "That gel is the key. Much of psyllium holds its water as it travels, instead of being broken down quickly by gut bacteria. So it can still be holding water far along the way.",
+      "gorsel": "textbook engraving of a gently coiled intestine with a ribbon of soft golden psyllium gel passing smoothly along inside",
+      "etiket": "McRorie and McKeown · J Acad Nutr Diet · 2017"
+    },
+    {
+      "id": 9,
+      "metin": "Fiber is often split into soluble and insoluble. But a 2017 review argued that being soluble isn't enough. For cholesterol, the fiber needs to form a thick gel.",
+      "gorsel": "two glasses side by side, one with thin clear liquid and one holding thick psyllium gel clinging to a lifted spoon",
+      "baslik": {"satirlar": ["THICKNESS", "MATTERS"]}
+    },
+    {
+      "id": 10,
+      "metin": "Thin soluble fibers, the kind that vanish into a drink, haven't shown the same effect. So one fiber powder can't simply stand in for another. The ingredient on the jar matters.",
+      "gorsel": "several different open jars of fine and coarse fiber powders on a counter, the jar of psyllium flakes standing at the front beside a measuring spoon"
+    },
+    {
+      "id": 11,
+      "bolum": "What the trials found",
+      "tip": "kart",
+      "metin": "So what happens to cholesterol when people actually take it? Researchers have run many randomized trials.",
+      "kart": {"ust": "THE EVIDENCE", "baslik": "28 trials, pooled", "alt": "1,924 adults · about 10 grams a day"}
+    },
+    {
+      "id": 12,
+      "metin": "In 2018, Jovanovski and colleagues pooled 28 randomized trials with 1,924 adults. Each trial lasted at least three weeks.",
+      "gorsel": "a long library table covered with neat stacks of bound journals, a brass magnifying glass and a small bowl of psyllium flakes",
+      "etiket": "Jovanovski et al. · Am J Clin Nutr · 2018"
+    },
+    {
+      "id": 13,
+      "tip": "grafik",
+      "metin": "Compared with control groups, LDL fell about 13 milligrams per deciliter. Non-HDL cholesterol, which counts all the harmful kinds together, fell about 15. A related particle marker called apo B fell about 5.",
+      "grafik": {
+        "baslik": "Average drop with psyllium (mg/dL)",
+        "alt": "Compared with control, median dose about 10.2 g a day",
+        "cubuklar": [
+          {"etiket": "LDL", "deger": 13, "metin": "−13"},
+          {"etiket": "Non-HDL", "deger": 15, "metin": "−15"},
+          {"etiket": "Apo B", "deger": 5, "metin": "−5"}
+        ],
+        "kaynak": "Jovanovski et al., Am J Clin Nutr 2018 · 28 trials, 1,924 adults"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "To picture it, imagine an LDL of 160. An average drop of 13 would bring it to about 147. That's an example, not a promise, because people respond differently.",
+      "gorsel": "an antique brass balance scale with a slightly lowered pan, a small sack of psyllium husk flakes resting beside it on a wooden bench",
+      "baslik": {"satirlar": ["AN EXAMPLE"], "vurgu": "160→147", "not": "an average effect, not a promise"}
+    },
+    {
+      "id": 15,
+      "metin": "An earlier analysis looked at 8 trials in people with high cholesterol who were already on a low fat diet. Psyllium at about 10 grams a day lowered LDL 7 percent more than a placebo fiber.",
+      "gorsel": "a simple healthy dinner plate with baked fish, beans and vegetables, a small glass of psyllium drink standing beside it",
+      "etiket": "Anderson et al. · Am J Clin Nutr · 2000",
+      "baslik": {"satirlar": ["ON TOP OF", "A LOW FAT DIET"], "vurgu": "–7%", "not": "LDL compared with placebo"}
+    },
+    {
+      "id": 16,
+      "metin": "And does it last? In a 24 week trial of 286 adults with high LDL, those eating foods with about 10 grams of psyllium husk a day finished about 5 percent lower than the control group.",
+      "gorsel": "a breakfast table with a bowl of bran flakes sprinkled with psyllium, a slice of wholegrain bread and a calendar page left completely blank",
+      "etiket": "Davidson et al. · Am J Clin Nutr · 1998",
+      "baslik": {"satirlar": ["24 WEEKS"], "vurgu": "–5.3%", "not": "LDL versus control at 10.2 g a day"}
+    },
+    {
+      "id": 17,
+      "metin": "That trial also tested about 3 and 7 grams a day. The clear result it reported was for the largest amount, so how much you take seems to matter.",
+      "gorsel": "three wooden spoons in a row holding a small, a medium and a generous heap of psyllium husk flakes on a linen cloth",
+      "baslik": {"satirlar": ["THE AMOUNT", "COUNTS"]}
+    },
+    {
+      "id": 18,
+      "metin": "The Food and Drug Administration lets certain psyllium foods say they may reduce the risk of heart disease, as part of a diet low in saturated fat and cholesterol.",
+      "gorsel": "a supermarket shelf of plain unmarked cereal boxes and jars of psyllium, a shopping basket with oats and apples below",
+      "etiket": "FDA · 21 CFR 101.81"
+    },
+    {
+      "id": 19,
+      "metin": "That rule is built around 7 grams a day of soluble fiber from psyllium husk. Soluble fiber is only part of the husk, so read the product's facts panel carefully.",
+      "gorsel": "reading glasses and a magnifying glass lying beside an open jar of psyllium flakes and a level measuring teaspoon",
+      "baslik": {"satirlar": ["CHECK THE", "SERVING"], "vurgu": "7 g", "not": "soluble fiber a day in the FDA rule"}
+    },
+    {
+      "id": 20,
+      "bolum": "How the gel may work",
+      "tip": "kart",
+      "metin": "Why would a fiber you don't even absorb change the cholesterol in your bloodstream? The answer seems to involve bile.",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "The bile connection", "alt": "How a gel in the gut may reach your LDL"}
+    },
+    {
+      "id": 21,
+      "metin": "Your liver makes bile acids out of cholesterol. Bile goes into the small intestine to help you digest fat, and most of those acids are later reclaimed and reused.",
+      "gorsel": "textbook engraving of a liver and small gallbladder above a loop of intestine, a graceful circular arrow of golden droplets linking them",
+      "baslik": {"satirlar": ["CHOLESTEROL", "BECOMES BILE"]}
+    },
+    {
+      "id": 22,
+      "metin": "The leading idea is that the psyllium gel disturbs this recycling. The liver then has to make more bile, and it pulls more cholesterol out of circulation to do it.",
+      "gorsel": "textbook engraving of small golden droplets caught inside a soft cloud of psyllium gel drifting along an open loop of intestine",
+      "baslik": {"satirlar": ["THE LIVER", "PULLS MORE"]}
+    },
+    {
+      "id": 23,
+      "metin": "A 1992 crossover trial tested this in 20 men with raised cholesterol. LDL started at 184. It was 179 on a placebo fiber and 169 on psyllium, taken at 15 grams a day.",
+      "gorsel": "an antique laboratory bench with glass flasks, a brass balance and two small dishes, one holding psyllium flakes and one holding white powder",
+      "etiket": "Everson et al. · J Lipid Res · 1992",
+      "baslik": {"satirlar": ["20 MEN", "40 DAYS EACH"], "vurgu": "169", "not": "LDL on psyllium, versus 179 on placebo"}
+    },
+    {
+      "id": 24,
+      "metin": "Bile acid production rose in the men whose LDL fell by more than 10 percent, which fits the idea.",
+      "gorsel": "textbook engraving of a liver with a steady stream of golden droplets flowing from it toward a waiting loop of intestine"
+    },
+    {
+      "id": 25,
+      "metin": "Still, an even smaller study of 7 men saw LDL fall without finding more of these compounds leaving the body. So the exact mechanism isn't fully settled.",
+      "gorsel": "a quiet study desk with an open notebook of blank pages, a fountain pen, round spectacles and a small jar of psyllium",
+      "etiket": "Abraham and Mehta · Am J Clin Nutr · 1988",
+      "baslik": {"satirlar": ["NOT FULLY", "SETTLED"]}
+    },
+    {
+      "id": 26,
+      "metin": "In the practical part, there's one timing detail that protects your prescriptions from that same gel. First, let's look at two other things psyllium may do.",
+      "gorsel": "a brown pill bottle and a few plain tablets on one side of a wooden tray, a glass of psyllium gel set well apart on the other"
+    },
+    {
+      "id": 27,
+      "bolum": "Blood sugar and regularity",
+      "tip": "kart",
+      "metin": "The same thick gel may slow how quickly sugar from a meal is absorbed.",
+      "kart": {"ust": "BEYOND CHOLESTEROL", "baslik": "Sugar and regularity", "alt": "Two other places the gel has been tested"}
+    },
+    {
+      "id": 28,
+      "metin": "A 2015 analysis of 35 randomized studies found that in people with type 2 diabetes, psyllium taken before meals for several weeks lowered fasting glucose about 37 milligrams per deciliter.",
+      "gorsel": "a blank-screened glucose meter beside a glass of psyllium drink and a plate with wholegrain bread and vegetables",
+      "etiket": "Gibb et al. · Am J Clin Nutr · 2015",
+      "baslik": {"satirlar": ["TYPE 2", "DIABETES"], "vurgu": "–37", "not": "mg/dL fasting glucose"}
+    },
+    {
+      "id": 29,
+      "metin": "HbA1c, a measure of average blood sugar over about three months, was lower by nearly 1 point. Note that some of the authors worked for the company that makes Metamucil.",
+      "gorsel": "a rack of small capped sample tubes, a brass microscope and a dish of psyllium husk on a laboratory bench",
+      "baslik": {"satirlar": ["HbA1c"], "vurgu": "–0.97", "not": "points; industry scientists were among the authors"}
+    },
+    {
+      "id": 30,
+      "metin": "In people with normal blood sugar, there was no meaningful lowering, and in prediabetes only a modest one. It isn't a general sugar blocker. So if your sugar numbers are normal, don't expect a big change.",
+      "gorsel": "a fruit bowl, a slice of bread and a sugar bowl beside a small glass of psyllium drink on a sunny kitchen counter"
+    },
+    {
+      "id": 31,
+      "metin": "If you take insulin or other glucose medicines, talk with your doctor before starting, because your numbers may change and your plan may need watching. Please don't adjust a dose on your own.",
+      "gorsel": "a glucose meter with a blank screen, a small notebook of empty pages and a jar of psyllium on a bedside table in morning light"
+    },
+    {
+      "id": 32,
+      "metin": "Then there's regularity. A 2022 analysis pooled 16 trials with 1,251 adults who had chronic constipation, the kind that keeps coming back.",
+      "gorsel": "a cozy morning kitchen with a tall glass of water, a bowl of prunes and a spoonful of psyllium beside a teapot",
+      "etiket": "van der Schoot et al. · Am J Clin Nutr · 2022"
+    },
+    {
+      "id": 33,
+      "tip": "grafik",
+      "metin": "With fiber supplements of various kinds, 66 percent of people responded, compared with 41 percent in control groups. Psyllium was one of the types that clearly increased how often people went.",
+      "grafik": {
+        "baslik": "Who responded (chronic constipation)",
+        "alt": "All fiber supplements pooled, not psyllium alone",
+        "cubuklar": [
+          {"etiket": "Fiber", "deger": 66, "metin": "66%"},
+          {"etiket": "Control", "deger": 41, "metin": "41%"}
+        ],
+        "kaynak": "van der Schoot et al., Am J Clin Nutr 2022 · 16 trials, 1,251 adults"
+      }
+    },
+    {
+      "id": 34,
+      "metin": "Results looked best above 10 grams a day, over at least four weeks. The trade-off was more gas, and the studies varied quite a lot.",
+      "gorsel": "a wall calendar with empty squares hanging above a kitchen shelf holding a jar of psyllium and a glass of water",
+      "baslik": {"satirlar": ["GIVE IT TIME"], "vurgu": "4 WEEKS", "not": "or longer, in the constipation trials"}
+    },
+    {
+      "id": 35,
+      "bolum": "The honest part",
+      "tip": "kart",
+      "metin": "Now for the limits, because a modest, useful tool can easily be oversold. Here is what the research leaves open.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "Helpful, not a cure", "alt": "What the trials can't tell you"}
+    },
+    {
+      "id": 36,
+      "metin": "These trials measured cholesterol in blood samples. They didn't show whether psyllium itself prevents heart attacks or strokes. Lower LDL is encouraging, but that's a separate question.",
+      "gorsel": "a red heart symbol and a row of small capped sample tubes beside a dish of psyllium husk on a plain table",
+      "baslik": {"satirlar": ["CHOLESTEROL,", "NOT OUTCOMES"]}
+    },
+    {
+      "id": 37,
+      "metin": "It is also much gentler than medicine. Cholesterol guidelines expect a moderate dose statin to lower LDL by 30 to 49 percent. Psyllium's effect is a fraction of that.",
+      "gorsel": "an antique balance scale with a large weight in one pan and a small heap of psyllium flakes in the other",
+      "etiket": "AHA/ACC cholesterol guideline · 2018",
+      "baslik": {"satirlar": ["NOT A", "STATIN SWAP"]}
+    },
+    {
+      "id": 38,
+      "metin": "So please don't stop or cut back a prescription because you added fiber. If you're curious whether psyllium could work alongside it, that's a good question for your doctor.",
+      "gorsel": "a doctor's desk with a coiled stethoscope, a brown pill bottle and a small jar of psyllium side by side"
+    },
+    {
+      "id": 39,
+      "metin": "Age matters too. The pooled trials mixed adults of many ages, and I didn't find a large trial done only in people over 60. Guidelines put a heart healthy lifestyle first at every age, and fiber is one piece of it.",
+      "gorsel": "an older couple seen from behind walking through a sunny garden path, a basket holding vegetables and a jar of psyllium on a bench",
+      "baslik": {"satirlar": ["OVER 60?"], "not": "no large age-specific trial found"}
+    },
+    {
+      "id": 40,
+      "metin": "And food fiber still counts. Federal health experts say adults need about 22 to 34 grams of fiber a day, depending on age and sex, and some older adults fall short.",
+      "gorsel": "a generous spread of oats, beans, lentils, apples, pears and leafy greens on a farmhouse table with a small jar of psyllium",
+      "etiket": "NIH · NIDDK",
+      "baslik": {"satirlar": ["FOOD FIBER", "FIRST"], "vurgu": "22–34 g", "not": "daily fiber for adults"}
+    },
+    {
+      "id": 41,
+      "bolum": "How to take it safely",
+      "tip": "kart",
+      "metin": "If you and your doctor decide to try it, a few habits make a real difference for safety.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Water first, then timing", "alt": "Practical steps and safety notes"}
+    },
+    {
+      "id": 42,
+      "metin": "First, water. Mix each dose into at least 8 ounces, a full cup, more for a bigger dose, and drink it right away, before it thickens. Have the glass ready before you open the jar.",
+      "gorsel": "a full tall glass of water with psyllium just stirred in, a water pitcher behind it and a spoon lifted from the glass",
+      "baslik": {"satirlar": ["EVERY DOSE"], "vurgu": "8 OZ", "not": "of water or other fluid, at least"}
+    },
+    {
+      "id": 43,
+      "metin": "This isn't a small detail. Without enough fluid, psyllium can swell and block the throat or food pipe and cause choking. Never swallow the powder dry. Capsules need plenty of water too, and should be swallowed whole.",
+      "gorsel": "a small dry mound of psyllium powder on a saucer next to a large full glass of water, strong clear side light"
+    },
+    {
+      "id": 44,
+      "metin": "If you have chest pain, vomiting, or trouble swallowing or breathing after taking it, get medical care immediately. Don't wait to see whether it passes.",
+      "gorsel": "an old-fashioned telephone on a kitchen counter beside a glass of water and a closed jar of psyllium",
+      "baslik": {"satirlar": ["GET CARE", "RIGHT AWAY"]}
+    },
+    {
+      "id": 45,
+      "metin": "Don't use it if you have trouble swallowing. Check with a doctor first if you have belly pain, nausea, a past bowel blockage, or a change in bowel habits lasting over two weeks. Bleeding also needs medical attention.",
+      "gorsel": "a doctor's leather bag, a stethoscope and a blank notepad beside a sealed jar of psyllium on a wooden desk"
+    },
+    {
+      "id": 46,
+      "metin": "If you've been told to limit fluids, for example for heart or kidney trouble, ask before using it. And some people are allergic, so try not to breathe in the powder. Some products contain phenylalanine, which matters for people with PKU.",
+      "gorsel": "a measuring jug of water with a level of liquid beside a spoon of psyllium powder held low over a bowl",
+      "baslik": {"satirlar": ["ON A FLUID", "LIMIT? ASK"]}
+    },
+    {
+      "id": 47,
+      "metin": "Second, start low and go slowly. A smaller amount for the first days, then a gradual increase, gives your gut time to adjust and may mean less gas and bloating.",
+      "gorsel": "a row of measuring spoons from tiny to large, each holding psyllium husk, arranged on a linen cloth",
+      "baslik": {"satirlar": ["START LOW,", "GO SLOW"]}
+    },
+    {
+      "id": 48,
+      "metin": "The studied amount is about 10 grams a day, and products differ. One store-brand label lists 6 grams of psyllium in a teaspoon dose, taken one to three times daily.",
+      "gorsel": "two small glasses of psyllium drink, one beside a morning cup and one beside a lunch plate, with a teaspoon between them",
+      "baslik": {"satirlar": ["SPLIT IT UP"], "not": "grams per spoon differ by product"}
+    },
+    {
+      "id": 49,
+      "metin": "Third, timing. No clearly best hour has been proven. Taking it with or around meals is a sensible habit, and Britain's health service advises against taking it close to bedtime.",
+      "gorsel": "a lunch plate with vegetables and a glass of psyllium drink under a bright window, an antique clock with a blank face",
+      "etiket": "NHS · Ispaghula husk",
+      "baslik": {"satirlar": ["AROUND MEALS,", "NOT AT BEDTIME"]}
+    },
+    {
+      "id": 50,
+      "metin": "Now the detail I promised. The gel can change how some medicines are absorbed, so leave a gap. Advice is often about two hours, and some medicines need longer, so ask your pharmacist.",
+      "gorsel": "a weekly pill organizer with plain compartments and a glass of psyllium drink placed far apart, an hourglass standing between them",
+      "baslik": {"satirlar": ["LEAVE A GAP"], "vurgu": "2 HOURS", "not": "common advice; some medicines need longer"}
+    },
+    {
+      "id": 51,
+      "metin": "Medicines named in government drug information include lithium, carbamazepine for seizures, digoxin for the heart, and metformin for diabetes. That list isn't complete.",
+      "gorsel": "a pharmacist's wooden counter with several plain brown medicine bottles, a mortar and pestle and a small jar of psyllium",
+      "etiket": "MedlinePlus",
+      "baslik": {"satirlar": ["ASK YOUR", "PHARMACIST"]}
+    },
+    {
+      "id": 52,
+      "metin": "Finally, government drug information says not to take psyllium for more than a week unless your doctor says so. Cholesterol care is long term, so agree on a plan and ask when to recheck your numbers.",
+      "gorsel": "a blank appointment diary, round spectacles and a jar of psyllium on a desk beside a potted plant"
+    },
+    {
+      "id": 53,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Modest, real, take with care", "alt": "Psyllium and your LDL"}
+    },
+    {
+      "id": 54,
+      "metin": "About 10 grams of psyllium a day lowered LDL by around 13 milligrams per deciliter across 28 trials. That's useful, but much smaller than what a statin typically does. Your own result may be larger or smaller.",
+      "gorsel": "a heaped spoon of psyllium beside a red heart symbol and a tall glass of water on a clean table",
+      "baslik": {"satirlar": ["LDL"], "vurgu": "–13", "not": "mg/dL on average"}
+    },
+    {
+      "id": 55,
+      "metin": "It may also help blood sugar in type 2 diabetes and ease constipation. The thick gel appears to be what matters, so other fiber powders aren't automatically the same.",
+      "gorsel": "a spoon lifting thick psyllium gel from a glass, a glucose meter with a blank screen and a bowl of fruit behind",
+      "baslik": {"satirlar": ["THE GEL", "DOES THE WORK"]}
+    },
+    {
+      "id": 56,
+      "metin": "Take every dose with a full glass of fluid, build up slowly, keep it apart from your medicines, and ask your doctor or pharmacist whether it suits you. Keep taking what you've been prescribed.",
+      "gorsel": "a tidy kitchen tray with a full glass of water, a measuring spoon of psyllium and a small pill bottle set apart",
+      "baslik": {"satirlar": ["FULL GLASS.", "SLOW START."]}
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
