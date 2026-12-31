@@ -3,7 +3,7 @@
 Kullanıcının isteği (31 Aralık 2026). `cekim.txt` tek kaynak: her satır bir çekim (K klip, G durağan). `python3 tablo.py` → `cekim.json` ve onay sayfası `senaryo.html`.
 Ses ElevenLabs `eleven_v4` (~8.000 harf). YouTube'a yükleme ve takvim için ayrıca sorulur.
 
-**Durum (31 Aralık 2026):** video bitti (10 dk 6 sn, 20 klip + 78 görsel, L4), 3. onay bekleniyor. Yedekler gizli `almanac-aktarim` deposunda: `gobeklitepe_ses.tar`, `gobeklitepe_gorsel.tar`, `gobeklitepe_klip.tar`. Seçilen klipler `secim.json`.
+**Durum (31 Aralık 2026):** video bitti ve kullanıcı onayladı (10 dk 6 sn, 20 klip + 78 görsel, L4); hiçbir yere yüklenmedi. Yedekler gizli `almanac-aktarim` deposunda: `Gobeklitepede_Bir_Gun.mp4`, `gobeklitepe.srt`, `gobeklitepe_ses.tar`, `gobeklitepe_gorsel.tar`, `gobeklitepe_klip.tar`. Seçilen klipler `secim.json`.
 
 1. Seslendirme bitti (10 dk 6 sn), yeniden okutma: `ses/` ve `zaman.json`, gizli `almanac-aktarim` deposunda `gobeklitepe_ses.tar`. `CALISMA` altına aç.
 2. Makine açılınca: girdi klasörü = `cekim.json`, `isle.py`, `y/` (`../../konusan` betikleri), `sh_a..d` (`../../gercekci_kisa/toplu`; `/content/y/` yolu `/content/is/y/` olur, `sh_d` klip işleri yazılana dek `.bekle`).
