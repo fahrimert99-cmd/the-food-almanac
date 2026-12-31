@@ -23,3 +23,6 @@ client_secret.json
 
 # Yerel artıklar
 .foodcode-paylasim/
+
+# Belgesel hattı: kapaklar repoda tutulur (büyük dosyalar ~/belgesel_is altında kalır)
+!belgesel/projeler/**/kapak.jpg

@@ -1,0 +1,24 @@
+{
+ "ad": "The Food Almanac",
+ "handle": "@FoodAlmanacTV",
+ "kanal_id": "UCBkDZBfMUlQiasKTlg7bHPg",
+ "ticari": true,
+ "kategori": "27",
+ "kaynak_basligi": "Sources",
+ "uyari": "Visuals are AI-generated and the narration uses a synthetic voice. This film is a dramatised reconstruction based on the sources above. For education only, not medical advice.",
+ "varsayilan": {
+  "dil": "en",
+  "ses": {
+   "motor": "kokoro",
+   "ses": "am_michael",
+   "hiz": 1.0,
+   "harf_sn": 15.0
+  },
+  "aday": 4,
+  "gorsel_onek": "Photorealistic horizontal still frame, realistic documentary photography, natural available light, true-to-life color, 50mm lens, observational framing, low-key, dark and moody lighting, natural colors, warm color temperature. The subject is large and clear, the background stays calm. No text, no letters, no numbers, no logos.",
+  "muzik": {
+   "tur": "gizem",
+   "duzey": -20
+  }
+ }
+}
