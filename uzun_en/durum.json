@@ -1,5 +1,5 @@
 {
-  "aktif": "cottage-cheese-muscle",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -519,7 +519,7 @@
     },
     "cottage-cheese-muscle": {
       "slot": "2027-05-07T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-30T14:12:04Z",
       "sahne_deneme": 0
     }
