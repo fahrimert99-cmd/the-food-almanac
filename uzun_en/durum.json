@@ -1,5 +1,5 @@
 {
-  "aktif": "cooking-rice-arsenic",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -561,7 +561,7 @@
     },
     "cooking-rice-arsenic": {
       "slot": "2027-05-24T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-31T17:01:40Z",
       "sahne_deneme": 0
     }
