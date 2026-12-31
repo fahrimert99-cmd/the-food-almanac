@@ -1,5 +1,5 @@
 {
-  "aktif": "sea-salt-vs-table-salt",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -549,7 +549,7 @@
     },
     "sea-salt-vs-table-salt": {
       "slot": "2027-05-19T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-31T12:37:03Z",
       "sahne_deneme": 0
     }
