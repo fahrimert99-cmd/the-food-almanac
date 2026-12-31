@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "whey-protein-after-60",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -563,6 +563,12 @@
       "slot": "2027-05-24T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-31T17:01:40Z",
+      "sahne_deneme": 0
+    },
+    "whey-protein-after-60": {
+      "slot": "2027-05-26T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-31T17:44:06Z",
       "sahne_deneme": 0
     }
   }
