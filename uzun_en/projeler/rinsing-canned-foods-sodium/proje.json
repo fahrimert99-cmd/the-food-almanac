@@ -1,0 +1,396 @@
+{
+  "slug": "rinsing-canned-foods-sodium",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Does Rinsing Canned Beans Wash Away the Salt?",
+  "yorum": "Do you drain and rinse your canned beans, or pour in the whole can? And which canned food do you keep in the pantry all year?",
+  "aciklama_giris": "Rinsing canned beans does remove some sodium, but not all of it. In one university test, draining and rinsing lowered sodium by about 41 percent, and most of that came from draining alone. Canned corn, peas and green beans gave up much less.\n\nWe cover what the tests measured, what \"no salt added\", \"reduced sodium\" and \"low sodium\" mean on a US label, how canned compares with frozen and fresh for nutrients and price, what dried beans cost, and what it all means for blood pressure.",
+  "kaynaklar": [
+    "Duyff RL, Mount JR, Jones JB. Sodium Reduction in Canned Beans After Draining, Rinsing. Journal of Culinary Science & Technology. 2011;9(2):106-112. doi:10.1080/15428052.2011.582405",
+    "Pulse Canada. Draining and rinsing canned beans (summary of Jones JB, Mount JR, Institute of Food Technologists conference poster, 2009).",
+    "Haytowitz DB. Effect of draining and rinsing on the sodium and water soluble vitamin content of canned vegetables. USDA Nutrient Data Laboratory. FASEB Journal. 2011;25:609.3 (conference abstract).",
+    "U.S. Food and Drug Administration. Sodium in Your Diet. fda.gov (consumer guidance page).",
+    "Miller SR, Knudson WA. Nutrition and Cost Comparisons of Select Canned, Frozen, and Fresh Fruits and Vegetables. American Journal of Lifestyle Medicine. 2014. doi:10.1177/1559827614522942 (funded by the Can Manufacturers Institute).",
+    "USDA Economic Research Service. Charts of Note: average retail prices of vegetables per cup equivalent, 2016 data. Published 21 August 2018.",
+    "American Heart Association. How Much Sodium Should I Eat Per Day? heart.org.",
+    "Gupta DK, Lewis CE, Varady KA, et al. Effect of Dietary Sodium on Blood Pressure: A Crossover Trial. JAMA. 2023;330(23):2258-2266. doi:10.1001/jama.2023.23651",
+    "Filippini T, Malavolti M, Whelton PK, et al. Blood Pressure Effects of Sodium Reduction: Dose-Response Meta-Analysis of Experimental Studies. Circulation. 2021;143(16):1542-1567. PMID 33586450.",
+    "MedlinePlus, National Library of Medicine. Potassium in diet. medlineplus.gov/ency/article/002413.htm",
+    "U.S. Food and Drug Administration. Final guidance on the alternate name \"potassium salt\" for potassium chloride in food labeling. December 2020. fda.gov."
+  ],
+  "kapak": {
+    "satirlar": ["RINSE", "BEANS?"],
+    "vurgu": "–41%",
+    "vurgu_alt": "sodium",
+    "gorsel": "a large metal colander heaped with glossy red, black and white beans under a bright stream of tap water, an open tin can with a blank side tucked behind it and a sphygmomanometer cuff leaning against it, tightly grouped, close up"
+  },
+  "kahraman": "beans",
+  "etiketler": [
+    "rinsing canned beans",
+    "canned beans sodium",
+    "are canned vegetables healthy",
+    "no salt added vs low sodium",
+    "reduce sodium",
+    "blood pressure diet",
+    "canned vs frozen vegetables",
+    "sodium in canned food",
+    "heart healthy eating after 60",
+    "food labels"
+  ],
+  "seslendirme_duzelt": {
+    "USDA": "U S D A",
+    "FDA": "F D A"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "What rinsing really removes",
+      "metin": "If you rinse canned beans to get rid of salt, this matters. In a university test, draining and rinsing cut their sodium by about 41 percent.",
+      "gorsel": "red kidney beans tumbling in a metal colander under a stream of tap water in a bright kitchen sink",
+      "etiket": "Duyff et al. · J Culin Sci Technol · 2011",
+      "baslik": {"satirlar": ["RINSED BEANS"], "vurgu": "–41%", "not": "sodium, drained and rinsed"}
+    },
+    {
+      "id": 2,
+      "metin": "But most of that happened before the tap was turned on. And some vegetables gave up far less.",
+      "gorsel": "an open tin can pouring beans and cloudy liquid into a colander set over a white bowl"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what to do at the sink, and what to read on the can.",
+      "gorsel": "a pantry shelf with plain unmarked tin cans, a bowl of beans and a pair of reading glasses"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with why there is salt in the can at all.",
+      "gorsel": "a wooden kitchen table with an open can of beans, a small dish of coarse salt and a spoon"
+    },
+    {
+      "id": 5,
+      "metin": "Salt helps canned food keep its flavor and texture. The part of salt that matters for blood pressure is sodium, and it is measured in milligrams. You will find it listed per serving on the label.",
+      "gorsel": "a small heap of coarse salt crystals beside a brass kitchen scale holding a spoonful of beans"
+    },
+    {
+      "id": 6,
+      "metin": "The beans sit in salted liquid. Some of the sodium stays in that liquid, and some soaks into the food itself. That is why water can only do part of the job.",
+      "gorsel": "a tall clear glass jar showing beans resting in cloudy liquid, drawn as a textbook engraving",
+      "baslik": {"satirlar": ["IN THE LIQUID", "AND IN THE BEAN"]}
+    },
+    {
+      "id": 7,
+      "bolum": "The bean test",
+      "tip": "kart",
+      "metin": "So how much can you actually remove? Researchers at a university in the United States measured it.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "Drain, rinse, measure", "alt": "Five kinds of canned beans"}
+    },
+    {
+      "id": 8,
+      "metin": "They tested several brands of five popular types: red kidney, garbanzo, pinto, black and Great Northern. Each was measured as canned, after draining, and after rinsing. This was a food laboratory measurement, so no one had to eat anything.",
+      "gorsel": "five small white bowls in a row holding red kidney beans, chickpeas, speckled pinto beans, black beans and white beans"
+    },
+    {
+      "id": 9,
+      "metin": "Draining meant two minutes in a colander. Rinsing meant ten seconds under the tap, followed by two more minutes of draining. Nothing fancy, just steps anyone can copy at home.",
+      "gorsel": "a colander of black beans draining over a sink beside an antique sand timer on the counter",
+      "baslik": {"satirlar": ["DRAIN 2 MIN", "RINSE 10 SEC"]}
+    },
+    {
+      "id": 10,
+      "tip": "grafik",
+      "metin": "A half cup serving started at 503 milligrams of sodium. Draining brought it to 321. Rinsing as well brought it to 295.",
+      "grafik": {
+        "baslik": "Sodium per half cup of canned beans",
+        "alt": "Average of five bean types, milligrams",
+        "cubuklar": [
+          {"etiket": "As canned", "deger": 503, "metin": "503 mg"},
+          {"etiket": "Drained", "deger": 321, "metin": "321 mg"},
+          {"etiket": "Drained + rinsed", "deger": 295, "metin": "295 mg"}
+        ],
+        "kaynak": "Duyff, Mount and Jones · J Culin Sci Technol · 2011"
+      }
+    },
+    {
+      "id": 11,
+      "metin": "Look at where the drop comes from. Draining removed 182 milligrams. On average, the rinse added only about 26 more. So if you do just one thing, pour off that liquid and give it time.",
+      "gorsel": "a white bowl full of cloudy canning liquid next to a colander of drained pinto beans",
+      "baslik": {"satirlar": ["DRAINING DOES", "MOST OF IT"]}
+    },
+    {
+      "id": 12,
+      "metin": "Altogether, you save about 208 milligrams in that half cup. That is roughly 9 percent of the daily limit of 2,300 milligrams. Useful, but more than half of the sodium is still there.",
+      "gorsel": "a half cup measure filled with rinsed beans beside a tiny mound of salt on a dark slate board",
+      "baslik": {"satirlar": ["ABOUT"], "vurgu": "208 MG", "not": "saved per half cup"}
+    },
+    {
+      "id": 13,
+      "metin": "Two cautions. A canned bean company helped pay for a published summary of this work. And the extra drop from rinsing was too small to be statistically certain.",
+      "gorsel": "a magnifying glass resting on a small stack of blank papers beside a few scattered beans"
+    },
+    {
+      "id": 14,
+      "bolum": "Vegetables lose less",
+      "tip": "kart",
+      "metin": "Now for vegetables. A United States government food laboratory ran a similar test, and the results were more modest.",
+      "kart": {"ust": "THE SECOND TEST", "baslik": "Corn, peas, green beans", "alt": "USDA Nutrient Data Laboratory · 2011"}
+    },
+    {
+      "id": 15,
+      "metin": "The USDA team bought several brands of canned corn, peas and green beans in Virginia. They drained them, then rinsed them with plenty of lukewarm water. Sodium was measured at each step, so the steps could be compared.",
+      "gorsel": "three colanders holding golden corn kernels, round green peas and cut green beans beside a water pitcher",
+      "etiket": "Haytowitz · USDA · 2011"
+    },
+    {
+      "id": 16,
+      "tip": "grafik",
+      "metin": "Comparing the whole can with the rinsed vegetables, corn lost about 20 percent of its sodium, peas about 11 percent, and green beans only about 9 percent. That is well short of what the beans gave up.",
+      "grafik": {
+        "baslik": "Sodium removed by draining and rinsing",
+        "alt": "Compared with the whole can contents",
+        "cubuklar": [
+          {"etiket": "Corn", "deger": 20, "metin": "−20%"},
+          {"etiket": "Peas", "deger": 11, "metin": "−11%"},
+          {"etiket": "Green beans", "deger": 9, "metin": "−9%"}
+        ],
+        "kaynak": "Haytowitz, USDA 2011 · conference abstract · few brands"
+      }
+    },
+    {
+      "id": 17,
+      "metin": "In plain amounts, for every 100 grams, or about three and a half ounces, that was about 42 milligrams for corn, 30 for peas and 21 for green beans.",
+      "gorsel": "small separate piles of corn, peas and green beans on a brass kitchen scale with a blank dial"
+    },
+    {
+      "id": 18,
+      "metin": "Draining and rinsing also wash out a little nutrition. Vitamin C fell by between 5 and 28 percent. Corn and green beans are not important sources of it, and most minerals changed only slightly.",
+      "gorsel": "water running through a colander of peas and corn, with a few sliced oranges on the counter nearby",
+      "baslik": {"satirlar": ["A SMALL", "TRADE"]}
+    },
+    {
+      "id": 19,
+      "metin": "So rinsing is worth doing, but it is not a reset button. In the next part, you'll see a label choice that can matter more than the tap.",
+      "gorsel": "two plain tin cans side by side on a counter with a bowl of white beans between them"
+    },
+    {
+      "id": 20,
+      "bolum": "Reading the label",
+      "tip": "kart",
+      "metin": "Those label phrases sound alike. The FDA gives each of them a different meaning.",
+      "kart": {"ust": "IN THE STORE", "baslik": "Four phrases, four meanings", "alt": "What US labels promise"}
+    },
+    {
+      "id": 21,
+      "metin": "No salt added means no salt went in during processing. It does not mean sodium free. The food can still carry some sodium of its own.",
+      "gorsel": "a plain tin can of green beans opened on a table beside an empty salt shaker lying down",
+      "baslik": {"satirlar": ["NO SALT", "ADDED"], "not": "not the same as sodium free"}
+    },
+    {
+      "id": 22,
+      "metin": "Reduced sodium means at least 25 percent less than the regular version of that product. It is a comparison, not a promise that the number is small.",
+      "gorsel": "two plain tin cans of different heights with a small bowl of beans set in front",
+      "baslik": {"satirlar": ["REDUCED", "SODIUM"], "vurgu": "25%", "not": "less than the regular product"}
+    },
+    {
+      "id": 23,
+      "metin": "Here is an example. If a regular serving had 503 milligrams, a reduced sodium one could still have about 377. That is more than the rinsed beans in the test.",
+      "gorsel": "two white bowls of beans with a small mound of salt in front of each, one mound slightly larger"
+    },
+    {
+      "id": 24,
+      "metin": "Low sodium is stricter. It means 140 milligrams or less per serving. Very low sodium means 35 or less.",
+      "gorsel": "a single bowl of white beans with a very tiny pinch of salt on a spoon beside it",
+      "baslik": {"satirlar": ["LOW SODIUM"], "vurgu": "140 MG", "not": "or less per serving"}
+    },
+    {
+      "id": 25,
+      "metin": "The quickest check is the percent Daily Value on the back. The FDA calls 5 percent or less low, and 20 percent or more high. Check the serving size too, because a whole can often holds more than one.",
+      "gorsel": "a hand holding reading glasses over a plain tin can beside a measuring cup of beans",
+      "baslik": {"satirlar": ["5 LOW", "20 HIGH"], "not": "percent Daily Value per serving"}
+    },
+    {
+      "id": 26,
+      "metin": "Here is that label choice. A low sodium can, at 140 milligrams or less, has under half the sodium of that rinsed half cup. Season it yourself, and you decide how much goes in.",
+      "gorsel": "a skillet of beans with garlic cloves, a halved lemon, cracked pepper and fresh rosemary on a stove"
+    },
+    {
+      "id": 27,
+      "bolum": "Canned, frozen or dried",
+      "tip": "kart",
+      "metin": "Is canned food second rate anyway? Let's compare the nutrients and the price.",
+      "kart": {"ust": "THE COMPARISON", "baslik": "Is canned food worse?", "alt": "Nutrients and cost per cup"}
+    },
+    {
+      "id": 28,
+      "metin": "Michigan researchers compared eight vegetables in canned, frozen and fresh form, using USDA data. They scored vitamins and minerals for each calorie. The can makers' trade group funded the work.",
+      "gorsel": "canned, frozen and fresh green beans in three dishes beside carrots, spinach and ears of corn",
+      "etiket": "Miller & Knudson · Am J Lifestyle Med · 2014"
+    },
+    {
+      "id": 29,
+      "metin": "Overall, the nutrient scores were broadly similar. Fresh spinach and turnip greens came out ahead. Canned green beans and carrots actually scored higher than fresh. For the other vegetables, the forms were comparable.",
+      "gorsel": "a market basket with fresh spinach, carrots and green beans beside two plain tin cans"
+    },
+    {
+      "id": 30,
+      "metin": "Canning does cost some heat sensitive vitamins, such as vitamin C. Fiber and many minerals hold up well. And fresh produce also loses vitamin C while it waits in your kitchen.",
+      "gorsel": "a slightly wilted bunch of greens in a refrigerator drawer next to a plain can of beans",
+      "baslik": {"satirlar": ["EACH FORM", "LOSES SOMETHING"]}
+    },
+    {
+      "id": 31,
+      "tip": "grafik",
+      "metin": "Price is where cans stood out. An edible cup of green beans cost 67 cents canned, 1 dollar and 22 cents frozen, and 3 dollars and 23 cents fresh.",
+      "grafik": {
+        "baslik": "Green beans: price per edible cup",
+        "alt": "US average prices from 2008",
+        "cubuklar": [
+          {"etiket": "Canned", "deger": 0.67, "metin": "$0.67"},
+          {"etiket": "Frozen", "deger": 1.22, "metin": "$1.22"},
+          {"etiket": "Fresh", "deger": 3.23, "metin": "$3.23"}
+        ],
+        "kaynak": "Miller & Knudson, Am J Lifestyle Med 2014 · industry funded"
+      }
+    },
+    {
+      "id": 32,
+      "metin": "Canned was cheapest for seven of the eight vegetables. Asparagus was the exception. Those prices are old, so compare the shelf tags where you shop. Cans also keep much longer than fresh vegetables.",
+      "gorsel": "a bundle of asparagus beside a stack of plain tin cans and a few coins on a counter"
+    },
+    {
+      "id": 33,
+      "metin": "Dried beans can be cheaper still. In USDA price data from 2016, dried pinto beans cost about 17 cents a cup, the lowest of 92 vegetables and legumes. Prices move, but it shows how little dried beans can cost.",
+      "gorsel": "a burlap sack spilling dried speckled pinto beans beside a few copper coins",
+      "etiket": "USDA Economic Research Service · 2018",
+      "baslik": {"satirlar": ["DRIED PINTOS"], "vurgu": "17¢", "not": "per cup, 2016 prices"}
+    },
+    {
+      "id": 34,
+      "metin": "Cook them yourself and the only added salt is the salt you add. You can cook a big batch and freeze portions for later. A can saves time and effort, which also counts. Both are good ways to get beans onto your plate.",
+      "gorsel": "a heavy pot of simmering beans on a stove with a bay leaf, an onion and a wooden spoon"
+    },
+    {
+      "id": 35,
+      "bolum": "What it means for blood pressure",
+      "tip": "kart",
+      "metin": "Now the part many people care about. What does this add up to for your blood pressure?",
+      "kart": {"ust": "INSIDE YOUR BODY", "baslik": "Sodium and blood pressure", "alt": "What the trials show"}
+    },
+    {
+      "id": 36,
+      "metin": "The American Heart Association advises no more than 2,300 milligrams of sodium a day, and ideally 1,500 for most adults. Americans average over 3,100.",
+      "gorsel": "a sphygmomanometer cuff on a kitchen table beside a salt shaker and a bowl of beans",
+      "baslik": {"satirlar": ["DAILY SODIUM"], "vurgu": "1,500", "not": "milligrams, the ideal goal"}
+    },
+    {
+      "id": 37,
+      "metin": "In a 2023 trial, 213 adults aged 50 to 75 ate a high sodium diet for one week and a low sodium diet for another week. Some had high blood pressure and some did not.",
+      "gorsel": "two place settings on a long table, one with a large salt cellar and one with fresh vegetables and beans",
+      "etiket": "Gupta et al. · JAMA · 2023"
+    },
+    {
+      "id": 38,
+      "metin": "Systolic pressure, the top number, was about 8 points lower on the low sodium week than on the high one. Compared with their usual food, the typical drop was about 6 points. The effect was similar with or without blood pressure medicine.",
+      "gorsel": "an antique blood pressure gauge with a blank dial and coiled tubing on a doctor's desk",
+      "baslik": {"satirlar": ["TOP NUMBER"], "vurgu": "–8", "not": "mm Hg, low versus high sodium week"}
+    },
+    {
+      "id": 39,
+      "metin": "That was a very large change across the whole diet, with the low week planned around 500 milligrams a day. Rinsing a can of beans is a far smaller step. Nobody has shown that rinsing alone lowers blood pressure.",
+      "gorsel": "a tiny pinch of salt next to a very large heap of salt, with a single bean for scale"
+    },
+    {
+      "id": 40,
+      "metin": "Still, small steps add up. A review of 85 trials, each at least four weeks long, found that blood pressure tended to fall steadily as sodium fell, with a larger effect in people whose pressure was high.",
+      "gorsel": "a gentle staircase of small salt mounds descending across a slate board beside a bowl of beans",
+      "etiket": "Filippini et al. · Circulation · 2021"
+    },
+    {
+      "id": 41,
+      "metin": "And the heart association says cutting 1,000 milligrams a day can improve blood pressure for most people. Our rinsed half cup saves about a fifth of that.",
+      "gorsel": "five half cup measures in a row, one filled with rinsed beans and four left empty",
+      "baslik": {"satirlar": ["ONE PIECE", "OF THE PUZZLE"]}
+    },
+    {
+      "id": 42,
+      "metin": "The bigger pieces are usually elsewhere. More than 70 percent of the sodium Americans eat comes from packaged, prepared and restaurant foods, not the salt shaker. Bread, cold cuts, pizza and canned soup are good places to look.",
+      "gorsel": "a loaf of bread, sliced deli meat, a bowl of soup and a slice of pizza arranged on a table",
+      "baslik": {"satirlar": ["WHERE SODIUM", "HIDES"], "vurgu": "70%+", "not": "packaged and restaurant food"}
+    },
+    {
+      "id": 43,
+      "bolum": "Five things to do",
+      "tip": "kart",
+      "metin": "Here is how to put all of this to work, in five simple steps.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Five steps for canned food", "alt": "At the store and at the sink"}
+    },
+    {
+      "id": 44,
+      "metin": "One. Compare cans. Look at the sodium per serving, and pick low sodium or no salt added when it suits you. Brands differ. In the USDA test, canned peas ranged from 210 to 328 milligrams per 100 grams.",
+      "gorsel": "two plain cans of beans held side by side above a grocery basket with fresh vegetables"
+    },
+    {
+      "id": 45,
+      "metin": "Two. Drain fully. Give the colander a couple of minutes and a shake, because this is where most of the saving happened.",
+      "gorsel": "a colander of chickpeas and beans dripping into a sink, lifted slightly by two handles",
+      "baslik": {"satirlar": ["DRAIN", "FIRST"]}
+    },
+    {
+      "id": 46,
+      "metin": "Three. Then rinse under the tap for at least ten seconds. It takes very little effort and may remove a bit more.",
+      "gorsel": "clear tap water splashing over white beans in a colander with tiny droplets catching the light"
+    },
+    {
+      "id": 47,
+      "metin": "Four. Add flavor without reaching for the salt. Try garlic, onion, lemon, vinegar, black pepper or herbs. A spoonful of olive oil helps carry the flavors through the whole bowl.",
+      "gorsel": "a bowl of bean salad with chopped onion, a lemon wedge, garlic, pepper mill and parsley"
+    },
+    {
+      "id": 48,
+      "metin": "Five. Watch the whole meal. A rinsed bean salad next to a salty deli sandwich and canned soup still adds up to a salty lunch. Check the bread, the meat and the soup too.",
+      "gorsel": "a lunch tray with a small bean salad, a thick deli sandwich and a steaming bowl of soup"
+    },
+    {
+      "id": 49,
+      "metin": "A safety note. Some lower sodium foods and salt substitutes use potassium chloride, which a label may call potassium salt.",
+      "gorsel": "a small unmarked shaker and a plain can on a table beside a pharmacy bottle with a blank side",
+      "baslik": {"satirlar": ["CHECK FOR", "POTASSIUM"]}
+    },
+    {
+      "id": 50,
+      "metin": "If you have kidney disease, or take an ACE inhibitor, an ARB or a potassium sparing water pill, ask your doctor or pharmacist before using them. Beans also contain potassium, so ask if you've been told to limit it.",
+      "gorsel": "a pharmacy counter with a stethoscope, small pill bottles with blank sides and a bowl of beans"
+    },
+    {
+      "id": 51,
+      "metin": "And if you have been given a sodium limit for heart failure or another condition, follow that plan. Rinsing is a helper, not a replacement for medicine or advice.",
+      "gorsel": "a doctor's desk with a stethoscope, a closed notebook and a blood pressure cuff"
+    },
+    {
+      "id": 52,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Rinsing helps, partly", "alt": "Drain · Rinse · Read the label"}
+    },
+    {
+      "id": 53,
+      "metin": "In the bean test, draining and rinsing removed about 41 percent of the sodium, mostly through draining. Corn, peas and green beans lost about 9 to 20 percent. Either way, much of the sodium stays behind.",
+      "gorsel": "a colander of mixed beans beside small bowls of corn, peas and green beans on a wooden table"
+    },
+    {
+      "id": 54,
+      "metin": "No salt added, reduced sodium and low sodium are three different promises. The number on the back of the can settles it.",
+      "gorsel": "three plain tin cans in a row with a pair of round eyeglasses and a few beans"
+    },
+    {
+      "id": 55,
+      "metin": "And canned food is a sensible, affordable choice. A bowl of rinsed beans with your favorite herbs is a very good place to start. If cans are what get vegetables onto your plate, keep using them.",
+      "gorsel": "a warm bowl of seasoned beans with fresh herbs and a spoon on a sunny kitchen table"
+    },
+    {
+      "id": 56,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
