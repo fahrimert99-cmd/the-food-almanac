@@ -1,0 +1,383 @@
+{
+  "slug": "cooking-rice-arsenic",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Can Cooking Rice Differently Remove Arsenic?",
+  "yorum": "How do you usually cook your rice: rinsed, in a rice cooker, or boiled like pasta? And how often is it on your plate in a typical week?",
+  "aciklama_giris": "Rice takes up more arsenic from the soil than grains like wheat or barley. The way you cook it can change how much ends up on your plate, but rinsing alone does very little. In laboratory tests, cooking rice in extra water and draining it, or parboiling it first, removed a large share of the inorganic arsenic.\n\nIn this video we cover why rice is different, what FDA and University of Sheffield researchers found, the nutrients you may lose, brown versus white rice, and how much this matters if you eat rice only now and then.",
+  "kaynaklar": [
+    "Menon M, Dong W, Chen X, Hufton J, Rhodes EJ. Improved rice cooking approach to maximise arsenic removal while preserving nutrient elements. Science of the Total Environment. 2021;755:143341. doi:10.1016/j.scitotenv.2020.143341",
+    "Williams PN, Villada A, Deacon C, et al. Greatly enhanced arsenic shoot assimilation in rice leads to elevated grain levels compared to wheat and barley. Environmental Science & Technology. 2007;41:6854-6859. doi:10.1021/es070627i",
+    "Ma JF, Yamaji N, Mitani N, et al. Transporters of arsenite in rice and their role in arsenic accumulation in rice grain. PNAS. 2008;105:9931-9935. doi:10.1073/pnas.0802361105",
+    "Raab A, Baskaran C, Feldmann J, Meharg AA. Cooking rice in a high water to rice ratio reduces inorganic arsenic content. Journal of Environmental Monitoring. 2009;11:41-44. doi:10.1039/b816906c",
+    "Gray PJ, Conklin SD, Todorov TI, Kasko SM. Cooking rice in excess water reduces both arsenic and enriched vitamins in the cooked grain. Food Additives & Contaminants Part A. 2016;33:78-85. doi:10.1080/19440049.2015.1103906",
+    "U.S. Food and Drug Administration. What You Can Do to Limit Exposure to Arsenic. Content current as of April 2022.",
+    "Menon M, Nicholls A, Smalley A, Rhodes E. A comparison of the effects of two cooking methods on arsenic species and nutrient elements in rice. Science of the Total Environment. 2024;914:169653. doi:10.1016/j.scitotenv.2023.169653",
+    "Su LJ, Chiang TC, O'Connor SN. Arsenic in brown rice: do the benefits outweigh the risks? Frontiers in Nutrition. 2023. doi:10.3389/fnut.2023.1209574",
+    "Food Safety Magazine. Consumer Reports finds inorganic arsenic in all rice tested, calls on FDA to set limits. July 2026.",
+    "U.S. Food and Drug Administration. FDA proposes limit for inorganic arsenic in infant rice cereal (press announcement with risk assessment estimates). 2016.",
+    "U.S. Food and Drug Administration. FDA issues final guidance for industry on action level for inorganic arsenic in infant rice cereals. August 2020.",
+    "IARC Monographs on the Evaluation of Carcinogenic Risks to Humans, Volume 100C: Arsenic, Metals, Fibres, and Dusts. 2012.",
+    "Zhang R, Zhang X, Wu K, et al. Rice consumption and cancer incidence in US men and women. International Journal of Cancer. 2016;138:555-564. doi:10.1002/ijc.29704",
+    "Muraki I, Wu H, Imamura F, et al. Rice consumption and risk of cardiovascular disease: results from a pooled analysis of 3 U.S. cohorts. American Journal of Clinical Nutrition. 2015;101:164-172. doi:10.3945/ajcn.114.087551",
+    "Centers for Disease Control and Prevention. Bacillus cereus food poisoning associated with fried rice at two child day care centers, Virginia, 1993. MMWR."
+  ],
+  "kapak": {
+    "satirlar": ["RICE", "ARSENIC?"],
+    "vurgu": "–50%",
+    "gorsel": "a very large bowl heaped with fluffy white rice seen close up, a steaming saucepan of rice overlapping behind it and a metal strainer tucked at the back, tightly grouped, bright and appetizing"
+  },
+  "kahraman": "rice",
+  "etiketler": [
+    "arsenic in rice",
+    "how to cook rice",
+    "should you rinse rice",
+    "remove arsenic from rice",
+    "brown rice arsenic",
+    "white rice vs brown rice",
+    "rice cooking method",
+    "food safety",
+    "nutrition science",
+    "healthy aging"
+  ],
+  "seslendirme_duzelt": {
+    "FDA": "F D A"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Arsenic in your rice pot",
+      "metin": "If you cook rice by simply letting it soak up the water, the arsenic stays in. In University of Sheffield tests, another method removed more than half from white and brown rice.",
+      "gorsel": "a steaming saucepan of white rice on a kitchen stove, its lid tilted, a wooden spoon resting beside it",
+      "etiket": "Menon et al. · Sci Total Environ · 2024",
+      "baslik": {"satirlar": ["ARSENIC"], "vurgu": "OVER HALF", "not": "removed in lab tests"}
+    },
+    {
+      "id": 2,
+      "metin": "But the trick is not rinsing, and brown rice behaves differently from white.",
+      "gorsel": "a bowl of white rice and a bowl of brown rice side by side under a running kitchen tap",
+      "baslik": {"satirlar": ["NOT", "RINSING"]}
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know the steps, what nutrients you give up, and whether this even matters for you.",
+      "gorsel": "a plate of rice with vegetables beside a saucepan, a measuring cup and a metal strainer on a wooden table"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with why rice, more than other grains, picks up arsenic in the first place.",
+      "gorsel": "ripe rice stalks heavy with grain growing in a flooded paddy field under a wide calm sky"
+    },
+    {
+      "id": 5,
+      "bolum": "Why rice is different",
+      "tip": "kart",
+      "metin": "Arsenic is a natural element. It's found in soil and water, and plants take some of it in. Nobody adds it to your rice on purpose. It comes along with the place where the crop grows.",
+      "kart": {"ust": "THE BASICS", "baslik": "Why rice takes up arsenic", "alt": "Soil · Water · Roots"}
+    },
+    {
+      "id": 6,
+      "metin": "The form that worries scientists is called inorganic arsenic. The World Health Organization's cancer research agency classes it as a cause of cancer in people.",
+      "gorsel": "an antique brass microscope beside a small glass dish of rice grains and a few soil samples in jars",
+      "baslik": {"satirlar": ["INORGANIC", "ARSENIC"]}
+    },
+    {
+      "id": 7,
+      "metin": "Rice is usually grown in flooded fields. Under water, the soil runs low in oxygen, and that changes arsenic into a form that dissolves and moves easily.",
+      "gorsel": "a cross section of a flooded rice paddy showing young rice plants, still water and dark soil with fine roots"
+    },
+    {
+      "id": 8,
+      "metin": "The roots then do the rest. A study from Japan and Britain found that this form of arsenic slips into rice through the same channels the plant uses to take up silicon, which strengthens its stems. Rice is very good at pulling in silicon, so arsenic gets an easy ride.",
+      "gorsel": "fine rice plant roots in wet soil with tiny golden particles entering them, drawn as a textbook engraving",
+      "etiket": "Ma et al. · PNAS · 2008",
+      "baslik": {"satirlar": ["SAME DOOR", "AS SILICON"]}
+    },
+    {
+      "id": 9,
+      "metin": "How big is the difference? Researchers surveyed 173 matched samples of soil and plants from farms growing rice, wheat or barley.",
+      "gorsel": "three small bundles of rice, wheat and barley stalks laid out in a row on a laboratory bench",
+      "etiket": "Williams et al. · Environ Sci Technol · 2007"
+    },
+    {
+      "id": 10,
+      "metin": "Arsenic moved from soil into the grain about ten times more readily in rice than in wheat or barley. Those other grains grow in drier soil with more air in it, where arsenic behaves differently. Flooded paddies are the heart of the problem.",
+      "gorsel": "a tall heap of rice grains beside two much smaller heaps of wheat and barley kernels on a wooden board",
+      "baslik": {"satirlar": ["RICE VS", "WHEAT"], "vurgu": "10×", "not": "soil-to-grain transfer"}
+    },
+    {
+      "id": 11,
+      "bolum": "Rinsing and boiling",
+      "tip": "kart",
+      "metin": "So can you wash it out in your own kitchen? Let's look at the two things people try most.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "Rinsing versus extra water", "alt": "What lab tests found"}
+    },
+    {
+      "id": 12,
+      "metin": "First, rinsing. Scientists at the Food and Drug Administration found that rinsing rice before cooking had only a minimal effect on the arsenic in the cooked grain. They compared rinsed and unrinsed rice of several kinds, cooked in different amounts of water.",
+      "gorsel": "white rice in a metal strainer being rinsed under a kitchen tap, cloudy water running into the sink",
+      "etiket": "Gray et al. · Food Addit Contam · 2016",
+      "baslik": {"satirlar": ["RINSING"], "not": "minimal effect on arsenic"}
+    },
+    {
+      "id": 13,
+      "metin": "An earlier test from the University of Aberdeen agreed. Rinsing took about 10 percent from basmati rice, and less from other kinds.",
+      "gorsel": "a small bowl of long slender basmati rice grains beside a glass of cloudy rinsing water",
+      "etiket": "Raab et al. · J Environ Monit · 2009"
+    },
+    {
+      "id": 14,
+      "metin": "And rinsing has a cost. Much white rice sold in America is enriched, with iron and B vitamins added to the grain. Rinsing washes some of them away. The FDA names iron, folate, thiamine and niacin.",
+      "gorsel": "white rice grains in a sieve with small golden particles washing off them down into a kitchen sink",
+      "baslik": {"satirlar": ["ENRICHED", "RICE"]}
+    },
+    {
+      "id": 15,
+      "metin": "The Aberdeen team also tried the usual way of cooking, with a little water that's fully absorbed, about two and a half cups per cup of rice. It removed no arsenic at all. If you follow the package directions or use a rice cooker, this is probably close to what you do.",
+      "gorsel": "a covered saucepan of rice on a low flame with a measuring cup of water beside it",
+      "baslik": {"satirlar": ["ABSORBED", "WATER"], "vurgu": "0", "not": "arsenic removed"}
+    },
+    {
+      "id": 16,
+      "metin": "When they used much more water, six cups per cup of rice, and drained it off, inorganic arsenic fell by about 45 percent in long-grain and basmati rice.",
+      "gorsel": "a large pot of boiling water with rice swirling in it, a colander waiting in the sink beside it",
+      "baslik": {"satirlar": ["6 CUPS", "OF WATER"], "vurgu": "–45%"}
+    },
+    {
+      "id": 17,
+      "metin": "The FDA says much the same. Cooking rice like pasta, in plenty of water that you pour off, can cut inorganic arsenic by 40 to 60 percent, depending on the type of rice. The grains tumble freely in the pot, and part of the arsenic leaves with the water you throw away.",
+      "gorsel": "hands draining a pot of cooked rice through a colander, steam rising over the sink",
+      "etiket": "FDA",
+      "baslik": {"satirlar": ["COOK IT LIKE", "PASTA"], "vurgu": "40–60%"}
+    },
+    {
+      "id": 18,
+      "tip": "grafik",
+      "metin": "In the FDA scientists' tests, average inorganic arsenic fell by 40 percent in long-grain white rice, 50 percent in brown rice, and 60 percent in parboiled rice.",
+      "grafik": {
+        "baslik": "Arsenic removed by extra water",
+        "alt": "Average drop in inorganic arsenic",
+        "cubuklar": [
+          {"etiket": "White", "deger": 40, "metin": "−40%"},
+          {"etiket": "Brown", "deger": 50, "metin": "−50%"},
+          {"etiket": "Parboiled", "deger": 60, "metin": "−60%"}
+        ],
+        "kaynak": "Gray et al., Food Addit Contam 2016 · laboratory cooking test"
+      }
+    },
+    {
+      "id": 19,
+      "metin": "There's a catch, though. The same water that carries off arsenic can carry off nutrients too. For enriched white and parboiled rice, the FDA says iron, folate, niacin and thiamine can fall by 50 to 70 percent. A team in England went looking for a way around that.",
+      "gorsel": "a colander of cooked rice over a sink with cloudy drained water swirling away"
+    },
+    {
+      "id": 20,
+      "bolum": "The Sheffield method",
+      "tip": "kart",
+      "metin": "Researchers at the University of Sheffield tested a middle path, called parboiling with absorption.",
+      "kart": {"ust": "A MIDDLE PATH", "baslik": "Parboil, drain, then absorb", "alt": "University of Sheffield"}
+    },
+    {
+      "id": 21,
+      "metin": "They cooked three kinds of white rice and three kinds of brown rice four different ways: unwashed, washed, pre-soaked, and parboiled first. Then they measured what was left. Parboiling here means a short first boil, after which that water gets poured out.",
+      "gorsel": "several small saucepans of white and brown rice lined up on a laboratory bench with glass flasks behind them",
+      "baslik": {"satirlar": ["FOUR WAYS", "TO COOK"]}
+    },
+    {
+      "id": 22,
+      "metin": "Parboiling first won. It removed about 73 percent of the inorganic arsenic from white rice and about 54 percent from brown rice. The other three treatments lowered arsenic only in the white rice, not in the brown.",
+      "gorsel": "a bowl of fluffy white rice and a bowl of nutty brown rice on a wooden table, a spoon between them",
+      "etiket": "Menon et al. · Sci Total Environ · 2021",
+      "baslik": {"satirlar": ["PARBOIL", "AND ABSORB"], "vurgu": "–73%", "not": "white rice; brown 54 percent"}
+    },
+    {
+      "id": 23,
+      "metin": "On minerals, the news was fairly good. Zinc did not drop significantly, and losses of the others were similar to or smaller than those reported for cooking in lots of water.",
+      "gorsel": "a bowl of rice surrounded by small glass dishes of mineral powders on a chemist's bench",
+      "baslik": {"satirlar": ["MINERALS"], "not": "mostly held up"}
+    },
+    {
+      "id": 24,
+      "metin": "But the team measured minerals, not the B vitamins added to enriched white rice. So we don't know how well those survive this method.",
+      "gorsel": "a sack of white rice spilling grains onto a table beside a few small unmarked glass vials"
+    },
+    {
+      "id": 25,
+      "metin": "And the story didn't end there. In a 2024 follow-up, the same lab compared this method with plain extra water.",
+      "gorsel": "two identical saucepans of rice on a stove side by side, one full of water and one half drained",
+      "etiket": "Menon et al. · Sci Total Environ · 2024"
+    },
+    {
+      "id": 26,
+      "metin": "This time the two tied, each removing 54 to 58 percent from white and brown rice. For parboiled rice from the store, extra water did better, about 50 percent against 39.",
+      "gorsel": "two bowls of cooked rice balanced on the two pans of an old brass weighing scale",
+      "baslik": {"satirlar": ["A CLOSE", "RACE"], "vurgu": "54–58%", "not": "both methods, 2024"}
+    },
+    {
+      "id": 27,
+      "metin": "So don't count on the biggest number every time. A fair expectation is that either method removes roughly half. In the practical part, I'll give you the exact steps.",
+      "gorsel": "a bowl of cooked rice divided in two neat halves with a wooden spoon on a kitchen table",
+      "baslik": {"satirlar": ["EXPECT", "ABOUT HALF"]}
+    },
+    {
+      "id": 28,
+      "metin": "One more thing from that follow-up. When the cooking water itself carried arsenic, the rice ended up with more. If you use a private well, have the water tested.",
+      "gorsel": "an old stone well with a bucket of clear water beside a small sack of rice",
+      "baslik": {"satirlar": ["CHECK YOUR", "WELL WATER"]}
+    },
+    {
+      "id": 29,
+      "bolum": "Brown versus white",
+      "tip": "kart",
+      "metin": "Now to a surprise for many health-minded cooks: the question of brown rice.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "Brown rice holds more", "alt": "And why that isn't the whole story"}
+    },
+    {
+      "id": 30,
+      "metin": "Brown rice keeps its bran and germ, the outer layers that are polished off to make white rice. Arsenic collects in exactly those layers. So the very parts that make it a whole grain also hold more arsenic.",
+      "gorsel": "a large textbook engraving of one brown rice grain opened to show its outer bran layers and germ"
+    },
+    {
+      "id": 31,
+      "metin": "A 2023 review citing FDA figures puts average inorganic arsenic at 154 parts per billion in brown rice and 92 in white. Those are averages, so any single bag could be higher or lower.",
+      "gorsel": "a mound of brown rice next to a smaller mound of white rice on a slate board",
+      "etiket": "Su et al. · Front Nutr · 2023",
+      "baslik": {"satirlar": ["BROWN VS", "WHITE"], "vurgu": "154 v 92", "not": "parts per billion"}
+    },
+    {
+      "id": 32,
+      "metin": "The type matters too. In testing Consumer Reports published in 2026, basmati and sushi rice averaged the lowest levels, around 55 parts per billion. Ordinary long and short grain rice averaged about 101. All 52 rice products in that testing contained some inorganic arsenic.",
+      "gorsel": "several small bowls of different rice varieties, long, short and round grains, arranged in a row",
+      "etiket": "Consumer Reports · 2026",
+      "baslik": {"satirlar": ["RICE TYPES"], "not": "basmati and sushi rice lowest"}
+    },
+    {
+      "id": 33,
+      "metin": "Brown rice also brings fiber and minerals that polishing removes. You don't have to give it up. Just cook it with plenty of water, and rotate it with other grains.",
+      "gorsel": "a bowl of brown rice beside small bowls of barley, quinoa and oats on a linen cloth"
+    },
+    {
+      "id": 34,
+      "bolum": "How much it matters",
+      "tip": "kart",
+      "metin": "So how worried should you be if rice shows up on your plate now and then?",
+      "kart": {"ust": "PERSPECTIVE", "baslik": "How big is the risk?", "alt": "What the large studies show"}
+    },
+    {
+      "id": 35,
+      "metin": "The FDA estimated that arsenic in rice and rice foods adds about four cases of lung and bladder cancer over a lifetime for every 100,000 Americans. That estimate was based on how much rice people were eating when the agency studied it.",
+      "gorsel": "a large crowd of tiny silhouettes filling a town square with a bowl of rice in the foreground",
+      "etiket": "FDA risk assessment",
+      "baslik": {"satirlar": ["LIFETIME", "RISK"], "vurgu": "4", "not": "extra cases per 100,000"}
+    },
+    {
+      "id": 36,
+      "metin": "That's far less than 1 percent of those cancers in the country. It's an average across the population, so someone who eats rice every day would carry more than the average.",
+      "gorsel": "one bowl of rice on a small table beside a tall stack of many empty rice bowls"
+    },
+    {
+      "id": 37,
+      "metin": "Studies of real people are reassuring. Researchers followed about 200,000 American health professionals for up to 26 years. They asked about diet again and again, and recorded more than 31,000 cancers.",
+      "gorsel": "a long winding path through a landscape with a bowl of rice on a stone marker in the foreground",
+      "etiket": "Zhang et al. · Int J Cancer · 2016"
+    },
+    {
+      "id": 38,
+      "metin": "People eating five or more servings of rice a week were no more likely to develop cancer than those eating less than one.",
+      "gorsel": "five small bowls of rice in a row beside a single bowl of rice on a wooden shelf",
+      "baslik": {"satirlar": ["5 A WEEK", "VS UNDER 1"], "not": "no higher overall cancer risk"}
+    },
+    {
+      "id": 39,
+      "metin": "A second analysis of the same groups found no link between white or brown rice and heart disease or stroke.",
+      "gorsel": "a bowl of white rice and a bowl of brown rice beside a red heart symbol",
+      "etiket": "Muraki et al. · Am J Clin Nutr · 2015"
+    },
+    {
+      "id": 40,
+      "metin": "These studies observe habits, so they can't prove safety. They didn't measure arsenic, and most participants were of European background. A small risk, especially for bladder cancer, can't be ruled out. Still, it's good news that no clear harm showed up.",
+      "gorsel": "a pair of round eyeglasses resting on an open blank notebook next to a bowl of rice"
+    },
+    {
+      "id": 41,
+      "metin": "Infants and pregnancy are a different matter, because developing bodies are more sensitive. The FDA has set a limit for infant rice cereal and advises variety in grains. During pregnancy, the agency suggests a variety of foods, including different grains. For babies, iron-fortified oat, barley or multigrain cereals are other options.",
+      "gorsel": "a baby's small spoon and bowl of oat porridge next to a jar of rice on a sunny kitchen table",
+      "baslik": {"satirlar": ["BABIES AND", "PREGNANCY"]}
+    },
+    {
+      "id": 42,
+      "bolum": "How to cook it",
+      "tip": "kart",
+      "metin": "Here's how to put this to work, starting with the Sheffield method.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Parboil, drain, simmer", "alt": "The steps at home"}
+    },
+    {
+      "id": 43,
+      "metin": "One. For each cup of dry rice, bring four cups of fresh water to a boil. Add the rice and boil it for five minutes. Use a roomy saucepan, so it doesn't bubble over.",
+      "gorsel": "rice being poured from a measuring cup into a saucepan of boiling water on the stove",
+      "baslik": {"satirlar": ["BOIL"], "vurgu": "5 MIN", "not": "4 cups water per cup of rice"}
+    },
+    {
+      "id": 44,
+      "metin": "Two. Drain that water away. Add two cups of fresh water per cup of rice, cover, and cook on low to medium heat until it's absorbed.",
+      "gorsel": "a covered saucepan of rice simmering gently with a colander full of drained water nearby",
+      "baslik": {"satirlar": ["DRAIN, THEN", "SIMMER"]}
+    },
+    {
+      "id": 45,
+      "metin": "Three. If that's one step too many, simply boil rice like pasta, in six to ten cups of water per cup, and drain it when tender. Just remember that this also drains away much of what was added to enriched rice.",
+      "gorsel": "a big pot of rice boiling in plenty of water with a slotted spoon lifting some grains",
+      "baslik": {"satirlar": ["OR COOK LIKE", "PASTA"], "vurgu": "6–10", "not": "cups water per cup of rice"}
+    },
+    {
+      "id": 46,
+      "metin": "Four. Swap in other grains on some days, such as barley, bulgur, or farro. You've seen how much less arsenic wheat and barley pull from the soil.",
+      "gorsel": "bowls of cooked barley, bulgur and farro beside a small bowl of rice on a wooden table"
+    },
+    {
+      "id": 47,
+      "metin": "If you rely on enriched white rice for iron or folate, remember that draining takes much of it away, so don't count on drained rice for those nutrients.",
+      "gorsel": "a plate of drained white rice served with vegetables and grilled fish in a bright home kitchen"
+    },
+    {
+      "id": 48,
+      "metin": "If you have kidney disease, or a diet plan from your doctor, ask your doctor or pharmacist before changing which grains you eat.",
+      "gorsel": "a consultation desk with a stethoscope, a closed notebook and a small bowl of rice"
+    },
+    {
+      "id": 49,
+      "metin": "Five. Handle leftovers with care. Get cooked rice into the fridge within two hours. A germ in rice can make a toxin that reheating won't destroy. The CDC once traced a day care outbreak to fried rice made from rice left to cool at room temperature.",
+      "gorsel": "a shallow glass container of cooked rice going onto a shelf inside an open refrigerator",
+      "etiket": "CDC",
+      "baslik": {"satirlar": ["CHILL IT"], "vurgu": "2 HRS"}
+    },
+    {
+      "id": 50,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "More water, less arsenic", "alt": "Rinsing alone does little"}
+    },
+    {
+      "id": 51,
+      "metin": "Rice takes up more arsenic than other grains because of flooded fields and the way its roots work. Brown rice holds more than white.",
+      "gorsel": "rice stalks in a flooded field with a bowl of brown rice and white rice in front"
+    },
+    {
+      "id": 52,
+      "metin": "Rinsing does little. Plenty of water that you drain, or parboiling first, can remove about half, and sometimes more.",
+      "gorsel": "a colander of cooked rice draining over a sink beside a saucepan"
+    },
+    {
+      "id": 53,
+      "metin": "If you eat rice now and then, the added risk looks very small. If you eat it every day, the cooking method and some variety are worth the effort. Neither case calls for fear, and there's no need to throw out the bag in your pantry.",
+      "gorsel": "a warm family table with a serving bowl of rice among dishes of vegetables and grilled fish"
+    },
+    {
+      "id": 54,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
