@@ -1,6 +1,7 @@
 name: Belgesel - YouTube yukleme
 # belgesel/ hattinda uretilen filmi BU DEPONUN kanalina (belgesel/kanal.json) yukler. Tetik: main'deki belgesel/yukle.json degisince ya da elle.
 #   mod=kontrol : yalnizca token'in hangi kanala bagli oldugunu gosterir    mod=yukle : filmi gizli yukler ("yayin" doluysa o saatte acilir)
+#   mod=gizle   : belgesel/gizle.json listesindeki videolari ozel yapar ya da yeniden acar (silmez)
 # Token baska kanala bagliysa hicbir sey yuklenmez. Film gizli Hugging Face aktarim deposundan alinir (secret: HF_TOKEN).
 on:
   push:
@@ -35,11 +36,14 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, re
           a = json.load(open("belgesel/yukle.json"))
-          assert a["mod"] in ("kontrol", "yukle") and re.fullmatch(r"[a-z0-9-]+", a["proje"]) and re.fullmatch(r"[0-9T:Z.+-]*", a.get("yayin", ""))
+          assert a["mod"] in ("kontrol", "yukle", "gizle") and re.fullmatch(r"[a-z0-9-]+", a["proje"]) and re.fullmatch(r"[0-9T:Z.+-]*", a.get("yayin", ""))
           for k in ("mod", "proje", "yayin"): print(f"{k}={a.get(k, '')}")
           PY
       - name: Kanal kontrolu
         run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --kontrol
+      - name: Gizle
+        if: steps.a.outputs.mod == 'gizle'
+        run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --gizle
       - name: Yukle
         if: steps.a.outputs.mod == 'yukle'
         env:

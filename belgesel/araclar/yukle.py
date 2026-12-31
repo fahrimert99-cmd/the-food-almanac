@@ -1,10 +1,11 @@
 """yukle.py --proje SLUG [--kontrol] [--kuru] : bitmis filmi YouTube'a yukler. Is akisi: .github/workflows/belgesel_yukle.yml (tetik: belgesel/yukle.json).
 Guvenlik: token'in kanali kanal.json -> kanal_id ile AYNI degilse yuklemez; "yayinlanmaz": true projeyi yuklemez; ayni baslik kanalda varsa yuklemez; hep "private" yukler
 (yukle.json -> "yayin": "2027-01-12T19:00:00Z" verilirse o saatte kendiliginden acilir). Yapay icerik beyani her zaman acik.
+--gizle: belgesel/gizle.json -> "ozel" listesindeki videolari ozel yapar, "ac" listesindekileri yeniden herkese acar. Hicbir video silinmez.
 Ortam: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"""
 import datetime,os,re,sys,time
 import ortak as O
-P,a=O.arguman(__doc__,('--video',{}),('--srt',{}),('--kapak',{}),('--yayin',dict(default='')),('--kontrol',dict(action='store_true')),('--kuru',dict(action='store_true'))); K=P.kanal; Y=P.a.get('youtube',{})
+P,a=O.arguman(__doc__,('--video',{}),('--srt',{}),('--kapak',{}),('--yayin',dict(default='')),('--kontrol',dict(action='store_true')),('--gizle',dict(action='store_true')),('--kuru',dict(action='store_true'))); K=P.kanal; Y=P.a.get('youtube',{})
 def ozet(s):
     print(s); f=os.environ.get('GITHUB_STEP_SUMMARY')
     if f: open(f,'a').write(s+'\n\n')
@@ -32,6 +33,19 @@ ozet(f"### Kanal: {k['snippet']['title']} {k['snippet'].get('customUrl','')} · 
 if k['id']!=K['kanal_id']: sys.exit(f"KANAL ESLESMIYOR: token {k['snippet']['title']} ({k['id']}), beklenen {K['ad']} ({K['kanal_id']}). Hicbir sey yuklenmedi.")
 ozet('Kanal eslesti: '+K['ad'])
 if a.kontrol: ozet('Kontrol modu: hicbir sey yuklenmedi.'); sys.exit()
+if a.gizle:
+    G=O.oku(O.KOK+'/gizle.json'); ALAN=('privacyStatus','embeddable','license','publicStatsViewable','selfDeclaredMadeForKids','containsSyntheticMedia'); n=0; hata=0
+    for hedef,L in (('private',G.get('ozel',[])),('public',G.get('ac',[]))):
+        V={}
+        for i in range(0,len(L),50): V.update({v['id']:v for v in yt.videos().list(part='snippet,status',id=','.join(L[i:i+50])).execute().get('items',[])})
+        for i in L:
+            v=V.get(i)
+            if not v or v['snippet']['channelId']!=K['kanal_id']: ozet(f'- {i}: bu kanalda bulunamadi, atlandi'); continue
+            if v['status']['privacyStatus']==hedef and not v['status'].get('publishAt'): print(i,'zaten',hedef); continue
+            st={k:x for k,x in v['status'].items() if k in ALAN}; st['privacyStatus']=hedef
+            try: yt.videos().update(part='status',body=dict(id=i,status=st)).execute(); n+=1; ozet(f"- {i} {v['snippet']['title'][:60]}: {v['status']['privacyStatus']}{' (zamanli)' if v['status'].get('publishAt') else ''} -> {hedef}")
+            except Exception as e: hata+=1; ozet(f'- {i}: degistirilemedi: {str(e)[:120]}')
+    ozet(f'{n} video degisti, {hata} hata'); sys.exit(1 if hata else 0)
 if P.a.get('yayinlanmaz'): sys.exit('bu proje yayinlanmaz olarak isaretli (proje.json)')
 if not a.video or not os.path.exists(a.video): sys.exit('video yok')
 for v in yt.playlistItems().list(part='snippet',playlistId=k['contentDetails']['relatedPlaylists']['uploads'],maxResults=50).execute().get('items',[]):
