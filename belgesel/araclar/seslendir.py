@@ -1,6 +1,6 @@
 """seslendir.py --proje SLUG [--bolum 0,3] : dis ses. cekim.json -> CALISMA/ses/bN.{mp3|wav} + bN.json (harf zamanlari). Metni degismeyen bolumu yeniden okutmaz.
 Motorlar (proje.json / kanal.json -> ses.motor):
-  kokoro  ucretsiz, ticari kullanim serbest (Apache 2.0). Yalnizca Ingilizce harf zamani verir. pip install "kokoro>=0.9" soundfile ; dosyalar Hugging Face'ten iner
+  kokoro  ucretsiz, ticari kullanim serbest (Apache 2.0). Yalnizca Ingilizce harf zamani verir. pip install "kokoro>=0.9" soundfile ; dosyalar Hugging Face'ten iner. Yabanci adlar: ses.telaffuz {"Göbekli Tepe": "ɡəbˈɛkli tˈɛpA"}
   eleven  ElevenLabs (anahtari ortam ekler ya da ELEVENLABS_API_KEY). UCRETSIZ PLANDA TICARI KULLANIM YOK: kanal.json -> "ticari": true iken yalnizca "yayinlanmaz": true projede calisir"""
 import base64,hashlib,json,os,re,subprocess,sys
 import ortak as O
@@ -23,7 +23,9 @@ def kokoro(m,yol):
             return f
         km.hf_hub_download=kp.hf_hub_download=al; _k['p']=kp.KPipeline(lang_code=V['ses'][0],repo_id='hexgrad/Kokoro-82M')
     S=[None]*len(m); E=[None]*len(m); Y=[]; t=0.0; i=0
-    for r in _k['p'](m,voice=V['ses'],speed=V.get('hiz',1.0)):
+    g=m
+    for w,f_ in (V.get('telaffuz') or {}).items(): g=g.replace(w,f'[{w}](/{f_}/)')   # misaki yazimi: harf zamanlari ozgun metinde kalir
+    for r in _k['p'](g,voice=V['ses'],speed=V.get('hiz',1.0)):
         x=r.audio.numpy()
         for w in r.tokens or []:
             q=m.find(w.text,i)
