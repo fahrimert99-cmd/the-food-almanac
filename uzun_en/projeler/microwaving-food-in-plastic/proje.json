@@ -1,0 +1,570 @@
+{
+  "slug": "microwaving-food-in-plastic",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is It Safe to Microwave Food in Plastic?",
+  "yorum": "What do you usually reheat your leftovers in: plastic, glass or ceramic? Have you changed that habit over the years, and what made you do it?",
+  "aciklama_giris": "Heating food in a plastic container can release tiny plastic particles and chemicals. In a University of Nebraska laboratory study, three minutes of microwaving released millions of microplastics from each square centimeter of some containers. What that means for your health is much less certain, and the FDA says current evidence does not show that the levels found in food pose a risk.\n\nWe look at the lab measurements, what a microwave safe label does and does not test, the human studies on heart health and plastic chemicals, and simple swaps such as glass or ceramic, along with how to reheat leftovers safely.",
+  "kaynaklar": [
+    "Hussain KA, et al. Assessing the release of microplastics and nanoplastics from plastic containers and reusable food pouches: implications for human health. Environmental Science & Technology. 2023;57(26):9782-9792. doi:10.1021/acs.est.3c01942.",
+    "Harvard Health Publishing. Microwaving food in plastic: dangerous or not? Harvard Medical School. 2017.",
+    "US Food and Drug Administration. Microplastics and Nanoplastics in Foods. Content current as of July 2024.",
+    "Yang CZ, Yaniger SI, Jordan VC, Klein DJ, Bittner GD. Most plastic products release estrogenic chemicals: a potential health problem that can be solved. Environmental Health Perspectives. 2011;119(7):989-996. doi:10.1289/ehp.1003220.",
+    "US Food and Drug Administration. Bisphenol A (BPA): Use in Food Contact Application. Content current as of April 2023.",
+    "European Food Safety Authority. Bisphenol A: re-evaluation of the tolerable daily intake. 2023.",
+    "Marfella R, Prattichizzo F, Sardu C, et al. Microplastics and nanoplastics in atheromas and cardiovascular events. New England Journal of Medicine. 2024;390(10):900-910. doi:10.1056/NEJMoa2309822.",
+    "Rudel RA, Gray JM, Engel CL, et al. Food packaging and bisphenol A and bis(2-ethylhexyl) phthalate exposure: findings from a dietary intervention. Environmental Health Perspectives. 2011;119(7):914-920. doi:10.1289/ehp.1003170.",
+    "Harray AJ, Lucas AD, Herrmann SE, et al. Low-plastic diet and urinary levels of plastic-associated phthalates and bisphenols: the randomized controlled PERTH Trial. Nature Medicine. 2026;32(5):1871-1883. doi:10.1038/s41591-026-04324-7.",
+    "Wu CF, Hsieh TJ, Chen BH, Liu CC, Wu MT. A crossover study of noodle soup consumption in melamine bowls and total melamine excretion in urine. JAMA Internal Medicine. 2013;173(4):317-319. doi:10.1001/jamainternmed.2013.1569.",
+    "German Federal Institute for Risk Assessment (BfR). Statement on the tolerable daily intake of bisphenol A. 2023.",
+    "US Food and Drug Administration. Melamine in Tableware: Questions and Answers.",
+    "US Food and Drug Administration. Microwave Oven Radiation.",
+    "US Food and Drug Administration. Questions and Answers on Lead-Glazed Traditional Pottery.",
+    "US Department of Agriculture, Food Safety and Inspection Service. Leftovers and Food Safety."
+  ],
+  "kapak": {
+    "satirlar": [
+      "PLASTIC IN",
+      "MICROWAVE?"
+    ],
+    "vurgu": "4M+",
+    "vurgu_alt": "particles",
+    "gorsel": "a very large clear plastic food container filled with steaming pasta and tomato sauce, seen close up, overlapping in front of an open microwave oven, tightly grouped, bright and appetizing"
+  },
+  "etiketler": [
+    "microwave plastic containers",
+    "is it safe to microwave plastic",
+    "microwave safe plastic",
+    "microplastics in food",
+    "glass vs plastic food storage",
+    "bpa free plastic",
+    "reheating leftovers",
+    "food science",
+    "healthy aging",
+    "kitchen safety"
+  ],
+  "seslendirme_duzelt": {
+    "BPA": "B P A",
+    "FDA": "F D A",
+    "USDA": "U S D A",
+    "DEHP": "D E H P"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "What comes out when heated",
+      "metin": "If you reheat leftovers in plastic, consider this. In a lab test, three minutes of microwaving some containers released millions of plastic particles per square centimeter.",
+      "gorsel": "a clear plastic food container of leftover pasta sitting inside an open microwave oven, soft steam rising, warm kitchen light",
+      "etiket": "Hussain et al. · Environ Sci Technol · 2023",
+      "baslik": {
+        "satirlar": [
+          "3 MINUTES",
+          "IN PLASTIC"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "metin": "Yet that big number isn't proof of harm. And the words microwave safe may not mean what you think.",
+      "gorsel": "the underside of an empty plastic food container held near a large brass magnifying glass on a wooden kitchen table"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know what not to heat, and which cheap swaps help.",
+      "gorsel": "a neat row of glass food containers and ceramic bowls filled with vegetables and rice on a sunny kitchen counter"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what was actually measured.",
+      "gorsel": "an old wooden laboratory bench with glass flasks, a plastic food container and a brass microscope in soft window light"
+    },
+    {
+      "id": 5,
+      "metin": "Researchers at the University of Nebraska tested two baby food containers made of polypropylene, and one reusable pouch made of polyethylene. Both plastics are approved for food use.",
+      "gorsel": "two small round plastic baby food containers and one soft reusable food pouch arranged side by side on a laboratory bench",
+      "etiket": "Hussain et al. · Environ Sci Technol · 2023"
+    },
+    {
+      "id": 6,
+      "metin": "They filled them with water or a mildly acidic liquid, standing in for food, and microwaved them at full power for three minutes in a 1,000 watt oven.",
+      "gorsel": "an open microwave oven holding a small plastic container of clear water, two glass flasks of liquid standing beside it",
+      "baslik": {
+        "satirlar": [
+          "FULL POWER"
+        ],
+        "vurgu": "3 MIN",
+        "not": "in a 1,000 watt microwave"
+      }
+    },
+    {
+      "id": 7,
+      "metin": "In some cases, each square centimeter gave off more than 4 million microplastic particles and about 2 billion even smaller ones, called nanoplastics. A square centimeter is about the size of a fingernail.",
+      "gorsel": "a round magnified circle showing many tiny irregular specks floating in clear water, beside a small plastic container",
+      "baslik": {
+        "satirlar": [
+          "PER SQUARE CM"
+        ],
+        "vurgu": "4 MILLION",
+        "not": "microplastics, plus about 2 billion nanoplastics"
+      }
+    },
+    {
+      "id": 8,
+      "metin": "Microwaving released more than the other conditions tested. But months of storage in the refrigerator or at room temperature also released particles, so heat is not the only factor. Overall, the tiniest particles outnumbered the larger ones about a thousand to one.",
+      "gorsel": "an open refrigerator shelf holding several closed plastic food containers of soup and cut vegetables",
+      "baslik": {
+        "satirlar": [
+          "STORAGE",
+          "COUNTS TOO"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "metin": "The team also exposed kidney cells in a dish to the collected particles. At the highest dose, only 23 percent of the cells were still alive after two days.",
+      "gorsel": "a shallow glass laboratory dish with a thin pink liquid under a brass microscope on a wooden bench"
+    },
+    {
+      "id": 10,
+      "metin": "That sounds alarming, so keep it in proportion. Cells in a dish are not a person. And these were baby containers, tested with stand-in liquids rather than real meals. The researchers also found that the amount released depends on the container and on what is inside it.",
+      "gorsel": "a shallow glass laboratory dish placed on one side of a wooden table and a home dinner plate with vegetables on the other",
+      "baslik": {
+        "satirlar": [
+          "CELLS ARE",
+          "NOT PEOPLE"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "bolum": "What microwave safe means",
+      "tip": "kart",
+      "metin": "So why are containers like these sold at all? That brings us to the label.",
+      "kart": {
+        "ust": "THE LABEL",
+        "baslik": "What \"microwave safe\" tests",
+        "alt": "And what it leaves out"
+      }
+    },
+    {
+      "id": 12,
+      "metin": "According to Harvard Health, containers approved for microwave use are tested with methods set by the Food and Drug Administration, and the agency reviews the results.",
+      "gorsel": "a stack of clean plastic food containers on an inspector's desk beside a laboratory flask and a magnifying glass",
+      "etiket": "Harvard Health · 2017"
+    },
+    {
+      "id": 13,
+      "metin": "The tests measure how much of certain chemicals move from the plastic into food, at temperatures the container is likely to reach in normal use.",
+      "gorsel": "a plastic container filled with olive oil and a thermometer standing in it, small round drops drawn near its inner wall",
+      "baslik": {
+        "satirlar": [
+          "CHEMICALS",
+          "INTO FOOD"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "metin": "The allowed amount is set far lower than the amount that harmed laboratory animals over a lifetime. Harvard describes a cushion of 100 to 1,000 times, adjusted for body weight.",
+      "gorsel": "an antique brass balance scale with a tiny weight on one pan and a tall stack of heavy weights on the other",
+      "baslik": {
+        "satirlar": [
+          "SAFETY MARGIN"
+        ],
+        "vurgu": "100–1,000×",
+        "not": "below the level that harmed lab animals"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "That is a real safeguard. But notice what it describes. It is about chemicals moving into food, not a count of plastic particles.",
+      "gorsel": "a plastic food container beside a magnified circle of tiny irregular specks, with a small brass magnifying glass",
+      "baslik": {
+        "satirlar": [
+          "NOT A",
+          "PARTICLE COUNT"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "metin": "The Food and Drug Administration also says there are not yet standard definitions for the sizes of these particles, and that significant research gaps remain.",
+      "gorsel": "a quiet research desk with stacked journals with blank covers, a brass microscope and an oil lamp",
+      "etiket": "FDA · Microplastics in Foods · 2024"
+    },
+    {
+      "id": 17,
+      "metin": "And a container without the words is not automatically dangerous. It may simply not have been assessed. The agency also notes that some plastics can melt from the heat of the food inside. In the practical part, we'll see which common tubs not to heat.",
+      "gorsel": "a plain unmarked plastic food container and an empty margarine tub standing on a kitchen counter"
+    },
+    {
+      "id": 18,
+      "bolum": "Chemicals in plastic",
+      "tip": "kart",
+      "metin": "Particles are only half the story. Plastics can also carry chemicals, and you may have heard of one called BPA.",
+      "kart": {
+        "ust": "BEYOND PARTICLES",
+        "baslik": "Chemicals in plastic",
+        "alt": "BPA, phthalates and \"BPA free\""
+      }
+    },
+    {
+      "id": 19,
+      "metin": "BPA is used to make some hard plastics and can linings. Phthalates are used to make plastics soft and flexible. Harvard notes that both may move into food during microwaving.",
+      "gorsel": "a hard plastic food box, a roll of soft cling wrap and an open metal can arranged on a kitchen table",
+      "etiket": "Harvard Health · 2017"
+    },
+    {
+      "id": 20,
+      "metin": "Fatty foods, such as meat and cheese, may take up more of these chemicals than other foods do. So a greasy leftover is a good candidate for a different dish before reheating.",
+      "gorsel": "a plastic container holding a cheesy baked casserole with pieces of meat, gently steaming beside a fork",
+      "baslik": {
+        "satirlar": [
+          "FATTY FOODS",
+          "TAKE UP MORE"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "metin": "What about containers marked BPA free? In a 2011 study, researchers tested 455 food-contact plastics. About 71 percent released something that acted like estrogen on cells in a dish, even before any heating.",
+      "gorsel": "rows of many different empty plastic food containers and bottles laid out on a long laboratory table",
+      "etiket": "Yang et al. · Environ Health Perspect · 2011"
+    },
+    {
+      "id": 22,
+      "metin": "Some BPA free products did this too. However, this was a cell test, not a study of people, and several authors had business interests in this field.",
+      "gorsel": "a blank plastic water bottle and a plastic food box beside a shallow glass laboratory dish and a magnifying glass",
+      "baslik": {
+        "satirlar": [
+          "BPA FREE",
+          "IS NOT ALL"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "metin": "Regulators do not fully agree about BPA itself. The American Food and Drug Administration says it is safe at the levels currently found in foods. The agency says it will update that view and act if the evidence calls for it.",
+      "gorsel": "an antique balance scale on a government office desk with an open metal food can on one side",
+      "etiket": "FDA · Bisphenol A · 2023"
+    },
+    {
+      "id": 24,
+      "metin": "In 2023, the European Food Safety Authority sharply lowered the daily amount it considers tolerable, and the European Union then moved to ban BPA from food contact materials. Not every European expert body agreed. Germany's risk assessment institute argued for a much higher limit.",
+      "gorsel": "an old globe showing the Atlantic Ocean beside a metal food can and a plastic container on a wooden desk",
+      "etiket": "EFSA · 2023",
+      "baslik": {
+        "satirlar": [
+          "EXPERTS",
+          "DISAGREE"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "bolum": "What it may mean for health",
+      "tip": "kart",
+      "metin": "Now the question that matters most. Does any of this actually harm people?",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "What we know about health",
+        "alt": "Strong signals, weak proof"
+      }
+    },
+    {
+      "id": 26,
+      "metin": "The study that drew the most attention came from Italy in 2024. It followed 257 patients, typically in their early seventies, who had surgery to clear a narrowed neck artery.",
+      "gorsel": "a calm hospital consultation room with a stethoscope, a closed folder and a small model of a tube-shaped vessel on the desk",
+      "etiket": "Marfella et al. · N Engl J Med · 2024"
+    },
+    {
+      "id": 27,
+      "metin": "Doctors examined the fatty buildup they removed. In 150 of those patients, about 58 percent, it contained polyethylene, a very common plastic.",
+      "gorsel": "a tube-shaped vessel drawn open like a textbook engraving, with a pale yellow fatty layer dotted with tiny specks",
+      "baslik": {
+        "satirlar": [
+          "PLASTIC IN",
+          "PLAQUE"
+        ],
+        "vurgu": "58%",
+        "not": "of 257 patients had polyethylene"
+      }
+    },
+    {
+      "id": 28,
+      "tip": "grafik",
+      "metin": "Over about three years, 20 percent of patients with plastic in that buildup had a heart attack, a stroke, or died. Without it, the figure was 7.5 percent.",
+      "grafik": {
+        "baslik": "Heart attack, stroke or death",
+        "alt": "Patients after neck artery surgery, about 34 months",
+        "cubuklar": [
+          {
+            "etiket": "Plastic found",
+            "deger": 20,
+            "metin": "20%"
+          },
+          {
+            "etiket": "No plastic found",
+            "deger": 7.5,
+            "metin": "7.5%"
+          }
+        ],
+        "kaynak": "Marfella et al., N Engl J Med 2024 · 257 surgery patients · observational"
+      }
+    },
+    {
+      "id": 29,
+      "metin": "After adjustment, the risk was about four and a half times higher. That is a large difference, but it cannot show that the plastic caused the events.",
+      "gorsel": "an antique balance scale holding a small red heart symbol on one pan and a heap of tiny specks on the other",
+      "baslik": {
+        "satirlar": [
+          "A LINK,",
+          "NOT PROOF"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "metin": "People with more plastic may have differed in other ways. The authors could not rule out contamination in the lab, and they never traced where the plastic came from.",
+      "gorsel": "a detective style desk with a magnifying glass, a plastic bottle, a plastic container and a cup of water",
+      "baslik": {
+        "satirlar": [
+          "SOURCE",
+          "UNKNOWN"
+        ]
+      }
+    },
+    {
+      "id": 31,
+      "metin": "So it says nothing specific about your microwave. These were also patients who already had significant artery disease, not the general public. The study is a reason to do more research, not a verdict on your kitchen.",
+      "gorsel": "a closed microwave oven on a tidy kitchen counter beside a bowl of fruit and a pair of reading glasses"
+    },
+    {
+      "id": 32,
+      "metin": "The Food and Drug Administration's current position is that the evidence does not show that the levels of these particles found in foods pose a risk to health.",
+      "gorsel": "a government office desk with a closed report folder, a brass lamp and a plate of fresh food",
+      "etiket": "FDA · Microplastics in Foods · 2024"
+    },
+    {
+      "id": 33,
+      "metin": "It also says there is not enough evidence that particles from plastic packaging move into food. Laboratory studies like the Nebraska one raise that question, and it is still being studied.",
+      "gorsel": "a plastic food container and a glass flask side by side under a large magnifying glass on a laboratory bench",
+      "baslik": {
+        "satirlar": [
+          "STILL BEING",
+          "STUDIED"
+        ]
+      }
+    },
+    {
+      "id": 34,
+      "metin": "Our fair reading is this. There is no proof that one reheated meal harms you. There is also no proof that a lifetime of exposure is harmless.",
+      "gorsel": "a calm winding path through soft hills disappearing into morning mist, a single wooden signpost with blank boards",
+      "baslik": {
+        "satirlar": [
+          "UNSURE,",
+          "NOT ALARMED"
+        ]
+      }
+    },
+    {
+      "id": 35,
+      "bolum": "Does cutting back help?",
+      "tip": "kart",
+      "metin": "Here is the encouraging part. Plastic chemical levels in the body can change surprisingly quickly.",
+      "kart": {
+        "ust": "THE EXPERIMENT",
+        "baslik": "Less plastic, lower levels",
+        "alt": "What two food trials found"
+      }
+    },
+    {
+      "id": 36,
+      "metin": "In a small American study, 20 people in five families ate fresh food for three days, with no canned food or plastic packaging, and stored leftovers in glass. A caterer prepared the meals without plastic utensils or nonstick cookware.",
+      "gorsel": "a family dinner table with fresh vegetables, roast chicken and several glass food containers, no people",
+      "etiket": "Rudel et al. · Environ Health Perspect · 2011"
+    },
+    {
+      "id": 37,
+      "metin": "Urine levels of BPA fell by 66 percent, and the breakdown products of a common phthalate fell by more than half. BPA climbed back when the old diet returned. The families included children, and the group was much younger than many of our viewers.",
+      "gorsel": "a neat row of small capped laboratory sample jars with golden liquid at falling heights beside a basket of fresh produce",
+      "baslik": {
+        "satirlar": [
+          "IN 3 DAYS"
+        ],
+        "vurgu": "–66%",
+        "not": "BPA in urine on fresh food"
+      }
+    },
+    {
+      "id": 38,
+      "metin": "A 2026 Australian pilot trial randomly assigned 60 healthy adults for one week. Those on the low plastic plans got food, kitchenware or personal care products chosen to reduce plastic contact.",
+      "gorsel": "a kitchen counter with glass jars, a wooden cutting board, a metal pot, fresh bread and a plain bar of soap",
+      "etiket": "Harray et al. · Nat Med · 2026"
+    },
+    {
+      "id": 39,
+      "metin": "Compared with no change, the low plastic diet cut BPA in urine by about 60 percent, and two phthalate markers fell too, though not every chemical measured went down.",
+      "gorsel": "laboratory glassware with a small rack of sample tubes next to a glass jar of dried beans and fresh greens",
+      "baslik": {
+        "satirlar": [
+          "ONE WEEK"
+        ],
+        "vurgu": "–60%",
+        "not": "urine BPA versus no change, pilot trial"
+      }
+    },
+    {
+      "id": 40,
+      "metin": "Two cautions. Both studies changed many things at once, so we can't say how much came from reheating. And neither one showed that anyone became healthier. They measured chemicals in urine, not heart attacks, memory or anything else you would feel.",
+      "gorsel": "a kitchen table holding many mixed items, cans, plastic containers, jars and bottles, with a magnifying glass",
+      "baslik": {
+        "satirlar": [
+          "LOWER LEVELS,",
+          "NOT PROOF"
+        ]
+      }
+    },
+    {
+      "id": 41,
+      "metin": "The bowl itself can matter too. In a small trial in Taiwan, young adults ate hot soup from melamine bowls, a hard plastic dinnerware, or from ceramic ones. There were just 12 volunteers, aged 20 to 27, and the soup was very hot.",
+      "gorsel": "a steaming bowl of noodle soup in a glossy hard plastic bowl beside an identical soup in a ceramic bowl",
+      "etiket": "Wu et al. · JAMA Intern Med · 2013"
+    },
+    {
+      "id": 42,
+      "metin": "After the melamine bowls, about six times more melamine showed up in their urine. The Food and Drug Administration advises against microwaving food in melamine dinnerware. The trial tested just one brand, and what those levels mean for health is unclear.",
+      "gorsel": "a hard plastic dinner plate and bowl set beside an open microwave oven on a kitchen counter",
+      "baslik": {
+        "satirlar": [
+          "MELAMINE:",
+          "DON'T HEAT IT"
+        ]
+      }
+    },
+    {
+      "id": 43,
+      "bolum": "Simple safer habits",
+      "tip": "kart",
+      "metin": "So what should you actually do? Here are five easy habits.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Five easy kitchen swaps",
+        "alt": "Glass · Ceramic · Less heat on plastic"
+      }
+    },
+    {
+      "id": 44,
+      "metin": "One. Move food into glass or ceramic before you heat it. You can keep your plastic containers for cold storage if you like.",
+      "gorsel": "a spoon moving leftover stew from a plastic container into a ceramic bowl on a wooden counter",
+      "baslik": {
+        "satirlar": [
+          "MOVE IT",
+          "THEN HEAT IT"
+        ]
+      }
+    },
+    {
+      "id": 45,
+      "metin": "Look for glass and ceramic marked for microwave use, and skip anything with metal trim. Some traditional or decorative pottery can leach lead, so keep food out of it.",
+      "gorsel": "a plain glass dish and a plain white ceramic bowl in front, a brightly painted clay pot set apart on a high shelf"
+    },
+    {
+      "id": 46,
+      "metin": "Two. Do not microwave margarine tubs, yogurt cups, takeout boxes or water bottles. They usually were not made for heating. The same goes for plastic storage bags and grocery bags, and single use dinner trays are meant for one use only.",
+      "gorsel": "an empty margarine tub, a yogurt cup, a takeout box and a plastic water bottle grouped on a kitchen table",
+      "baslik": {
+        "satirlar": [
+          "NOT MADE",
+          "FOR HEAT"
+        ]
+      }
+    },
+    {
+      "id": 47,
+      "metin": "Three. Keep plastic wrap from touching your food. A paper towel, parchment paper, wax paper or a ceramic plate on top works well. Leave a gap, or tilt the cover slightly, so steam can escape.",
+      "gorsel": "a ceramic bowl of vegetables covered loosely with an upturned ceramic plate beside a folded white paper towel"
+    },
+    {
+      "id": 48,
+      "metin": "Four. Replace plastic containers that are cracked, scratched or worn from heating many times.",
+      "gorsel": "an old scratched and clouded plastic food container with a small crack next to a new clear glass one",
+      "baslik": {
+        "satirlar": [
+          "RETIRE THE",
+          "WORN ONES"
+        ]
+      }
+    },
+    {
+      "id": 49,
+      "metin": "Five. Think beyond the microwave. In the fresh food studies, packaging and canned foods mattered too. More fresh or frozen food moved out of its bag before cooking is a sensible step.",
+      "gorsel": "fresh carrots, spinach and apples beside a glass bowl of frozen peas on a kitchen counter"
+    },
+    {
+      "id": 50,
+      "metin": "One safety note matters most, especially after 65. Food poisoning can be serious, so never cut heating short just to be gentle on a dish.",
+      "gorsel": "a kitchen food thermometer resting in a steaming ceramic bowl of thick soup",
+      "baslik": {
+        "satirlar": [
+          "HEAT IT",
+          "THOROUGHLY"
+        ]
+      }
+    },
+    {
+      "id": 51,
+      "metin": "The Department of Agriculture says to reheat leftovers to 165 degrees Fahrenheit. Cover them, stir, turn the dish, and check several spots with a food thermometer.",
+      "gorsel": "a food thermometer with a blank dial standing in a ceramic casserole dish, a wooden spoon beside it",
+      "etiket": "USDA FSIS · Leftovers and Food Safety",
+      "baslik": {
+        "satirlar": [
+          "LEFTOVERS"
+        ],
+        "vurgu": "165°F",
+        "not": "check several spots"
+      }
+    },
+    {
+      "id": 52,
+      "metin": "And if heavy glass is hard to lift or grip, choose a small ceramic or glass dish for each portion. Safety in your hands counts too.",
+      "gorsel": "two small ceramic ramekins and a light glass bowl with a pair of soft kitchen mitts on a counter"
+    },
+    {
+      "id": 53,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "Reheat in glass or ceramic",
+        "alt": "A cheap, sensible precaution"
+      }
+    },
+    {
+      "id": 54,
+      "metin": "Laboratory tests show that microwaving plastic can release huge numbers of tiny particles. A microwave safe label speaks to chemical testing and normal use, not to particle counts.",
+      "gorsel": "a plastic food container in an open microwave oven with a magnified circle of tiny specks beside it"
+    },
+    {
+      "id": 55,
+      "metin": "The health evidence is still uncertain. One study linked plastic in artery buildup with more heart trouble, but it did not show cause, or where the plastic came from.",
+      "gorsel": "a small red heart symbol, a magnifying glass and a stack of journals with blank covers on a desk"
+    },
+    {
+      "id": 56,
+      "metin": "Moving your food into glass or ceramic takes seconds. It is a reasonable precaution while science catches up, with no need to worry about yesterday's lunch.",
+      "gorsel": "a warm ceramic bowl of rice and vegetables on a set table by a sunny window"
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
