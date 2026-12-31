@@ -2,7 +2,7 @@
 import json,html
 ONEK='Photorealistic horizontal still frame, realistic documentary photography, natural available light, true-to-life color, 50mm lens, observational framing, low-key, dark and moody lighting, natural colors, warm color temperature, color palette #120e08, #4b362d, #928e8d, #d1d2d1, #746457. The subject is large and clear, the background stays calm. No text, no letters, no numbers, no logos. '
 KART={'T':'Taşçı','N':'Öğütücü kadın','M':'Tepe ve ocak','Y':'Yapının içi','-':''}
-KONTROL={'Kimi hesaplar küçük':'15 kişi hesabı Banning 2011 tablosundan, 500 kişi yalnızca popüler kaynaklarda; hangi taş için olduğu doğrulanamadı','Taşın ayağı yuvada':'yuvanın sığlığı arama sonuçlarında doğrulanamadı','En ünlüsünde kanat':'akbaba doğrulandı, akrep ve başsız insan ayrıntısı arama sonuçlarında doğrulanamadı'}   # emin olunmayan bilgiler: sayfada gorunur, okunmaz
+KONTROL={}   # emin olunmayan bilgiler: sayfada gorunur, okunmaz
 HIZ=13.5; ARA=2.5; t=1.0; B=[]; no=0
 for l in open('cekim.txt',encoding='utf8').read().split('\n'):
     if l.startswith('#'):
