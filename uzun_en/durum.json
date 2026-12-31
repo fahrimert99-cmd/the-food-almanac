@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "rinsing-canned-foods-sodium",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -521,6 +521,12 @@
       "slot": "2027-05-07T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2026-12-30T14:12:04Z",
+      "sahne_deneme": 0
+    },
+    "rinsing-canned-foods-sodium": {
+      "slot": "2027-05-10T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2026-12-31T03:10:10Z",
       "sahne_deneme": 0
     }
   }
