@@ -1,5 +1,5 @@
 {
-  "aktif": "microwaving-food-in-plastic",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -537,7 +537,7 @@
     },
     "microwaving-food-in-plastic": {
       "slot": "2027-05-14T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2026-12-31T11:12:59Z",
       "sahne_deneme": 0
     }
