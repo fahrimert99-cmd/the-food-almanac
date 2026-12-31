@@ -1042,6 +1042,102 @@
         "fiber supplement for seniors"
       ],
       "durum": "yayinda"
+    },
+    {
+      "slug": "microwaving-food-in-plastic",
+      "soru": "Is it safe to microwave food in plastic containers?",
+      "aci": "Lab measurements of microplastic and chemical release when plastic is heated, what a 'microwave safe' label does and does not test, how sure (and unsure) the human health evidence is, and easy swaps like glass or ceramic.",
+      "anahtar": [
+        "is it safe to microwave plastic",
+        "microwave safe plastic containers",
+        "microplastics in food containers",
+        "glass vs plastic food storage"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "black-licorice-heart",
+      "soru": "Can black licorice really affect your heart and blood pressure?",
+      "aci": "The FDA caution for people 40 and older (about 2 ounces a day for two weeks), how glycyrrhizin lowers potassium and raises blood pressure, meta-analyses in people, licorice root tea, anise-flavored candy that contains no licorice, and interactions with water pills and other medicines.",
+      "anahtar": [
+        "black licorice blood pressure",
+        "is black licorice bad for your heart",
+        "licorice root tea side effects",
+        "black licorice and potassium"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "sea-salt-vs-table-salt",
+      "soru": "Is sea salt or pink Himalayan salt healthier than table salt?",
+      "aci": "Sodium by weight versus by teaspoon, how little the trace minerals in pink salt add, iodine in iodized table salt and who may run low, why most sodium comes from packaged food anyway, and what heart guidelines advise.",
+      "anahtar": [
+        "is sea salt healthier than table salt",
+        "pink himalayan salt benefits",
+        "iodized vs non iodized salt",
+        "healthiest salt for high blood pressure"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "chia-seeds-blood-pressure",
+      "soru": "What do chia seeds really do to your blood pressure and blood sugar?",
+      "aci": "Meta-analyses of chia trials showing at most a modest blood pressure drop and weak blood sugar evidence, the amounts used, fiber and plant omega-3 per tablespoon, soaking them first because of the swallowing risk with dry seeds, and care with blood pressure medicines.",
+      "anahtar": [
+        "chia seeds blood pressure",
+        "chia seeds blood sugar",
+        "chia seeds benefits after 60",
+        "how to eat chia seeds safely"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "cooking-rice-arsenic",
+      "soru": "Can the way you cook rice remove arsenic?",
+      "aci": "Why rice takes up more arsenic than other grains, cooking it in extra water and draining versus rinsing, the parboil-and-absorb method tested at the University of Sheffield, the nutrients lost along the way, brown versus white rice, and how much it matters for someone who eats rice now and then.",
+      "anahtar": [
+        "arsenic in rice how to remove",
+        "should you rinse rice",
+        "best way to cook rice arsenic",
+        "brown rice arsenic"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "whey-protein-after-60",
+      "soru": "Does a whey protein shake help you keep muscle after 60?",
+      "aci": "Meta-analyses of whey protein in older adults with and without strength training, why frail people may gain more than healthy ones, grams per scoop compared with food, what to check on the tub, and who should ask a doctor first (kidney disease).",
+      "anahtar": [
+        "whey protein for seniors",
+        "protein shakes after 60",
+        "best protein powder for older adults",
+        "is whey protein bad for kidneys"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "thawing-meat-on-counter",
+      "soru": "Is it safe to thaw meat on the kitchen counter?",
+      "aci": "USDA guidance on the 40°F to 140°F danger zone, why the outside warms while the middle is still frozen, the three safe methods (fridge, cold water, microwave), how long each takes, refreezing, and why food poisoning hits harder after 60.",
+      "anahtar": [
+        "can you thaw meat on the counter",
+        "how to defrost chicken safely",
+        "thawing frozen meat in water",
+        "can you refreeze thawed meat"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "cola-bone-density",
+      "soru": "Does drinking cola weaken your bones?",
+      "aci": "The Framingham Osteoporosis Study linking cola, including diet cola, to lower hip bone density in women but not men, the phosphoric acid and caffeine hypotheses, why observational data cannot prove cause, what the drink replaces, and what does protect bones after 60.",
+      "anahtar": [
+        "does soda weaken bones",
+        "cola and osteoporosis",
+        "diet coke bone density",
+        "phosphoric acid bones"
+      ],
+      "durum": "bekliyor"
     }
   ]
 }
