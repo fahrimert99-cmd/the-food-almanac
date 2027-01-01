@@ -1138,6 +1138,102 @@
         "phosphoric acid bones"
       ],
       "durum": "yayinda"
+    },
+    {
+      "slug": "washing-fruits-vegetables",
+      "soru": "Do you need vinegar or baking soda to wash fruits and vegetables?",
+      "aci": "What FDA advises (running water and rubbing, no soap or produce wash), the University of Massachusetts apple study on baking soda soaks and why it tested only two pesticides, what vinegar does for germs versus residues, and why washing matters more for germs after 60.",
+      "anahtar": [
+        "how to wash fruits and vegetables",
+        "baking soda to wash produce",
+        "vinegar fruit wash",
+        "does washing remove pesticides"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "almonds-cholesterol",
+      "soru": "What do almonds really do to your cholesterol?",
+      "aci": "Meta-analyses of almond trials showing a modest LDL drop (around 5 mg/dL), how many ounces were eaten, why the food almonds replace matters, whole versus salted or sugar-coated almonds, calories, and chewing concerns for older teeth.",
+      "anahtar": [
+        "almonds cholesterol",
+        "how many almonds a day",
+        "do almonds lower ldl",
+        "almonds benefits after 60"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "nonstick-pans-safety",
+      "soru": "Is it safe to keep cooking with a scratched nonstick pan?",
+      "aci": "PFOA versus PTFE and what changed in US manufacturing, what overheating an empty pan does, what lab studies of scratched coatings measured and how little is known about health effects, how ceramic, stainless and cast iron compare, and when to replace a pan.",
+      "anahtar": [
+        "are nonstick pans safe",
+        "scratched nonstick pan",
+        "is teflon safe",
+        "safest cookware"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "watermelon-blood-pressure",
+      "soru": "Can watermelon really lower your blood pressure?",
+      "aci": "L-citrulline and blood vessels: meta-analyses that pool watermelon with citrulline supplements, the smaller and mixed results for watermelon itself, how much was used compared with a normal serving, the sugar in juice, and cautions with kidney disease and blood pressure medicines.",
+      "anahtar": [
+        "watermelon blood pressure",
+        "watermelon benefits after 60",
+        "citrulline blood pressure",
+        "watermelon juice benefits"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "grilled-charred-meat-cancer",
+      "soru": "Does the char on grilled meat really cause cancer?",
+      "aci": "How heterocyclic amines and PAHs form at high heat, the National Cancer Institute's view that animal evidence is clear but human studies are not conclusive, what marinades, frequent flipping and lower heat change, and safe internal temperatures so meat is not undercooked.",
+      "anahtar": [
+        "is charred meat bad for you",
+        "does grilling cause cancer",
+        "burnt meat cancer risk",
+        "healthiest way to grill"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "mushrooms-memory",
+      "soru": "Can eating mushrooms help your memory after 60?",
+      "aci": "The Singapore study linking two or more mushroom servings a week with less mild cognitive impairment in adults over 60, small short trials of lion's mane and oyster mushroom, why supplement claims run ahead of the evidence, and everyday grocery mushrooms versus pills.",
+      "anahtar": [
+        "mushrooms memory",
+        "mushrooms brain health",
+        "lion's mane memory seniors",
+        "best mushrooms for the brain"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "butter-on-the-counter",
+      "soru": "Is it safe to leave butter out on the counter?",
+      "aci": "USDA guidance of about one to two days, why salted butter behaves differently from unsalted and whipped, rancidity versus food poisoning, what room temperature means in a warm kitchen, and a simple covered-dish routine.",
+      "anahtar": [
+        "can you leave butter out",
+        "how long can butter sit out",
+        "is room temperature butter safe",
+        "salted vs unsalted butter on counter"
+      ],
+      "durum": "bekliyor"
+    },
+    {
+      "slug": "electrolyte-drinks-after-60",
+      "soru": "Do you really need electrolyte drinks after 60?",
+      "aci": "What electrolyte drinks and powders contain, when water and meals are enough, when illness or heat changes that, the sodium and potassium on the label, and why people with high blood pressure, heart or kidney disease should ask a doctor first.",
+      "anahtar": [
+        "electrolyte drinks for seniors",
+        "do i need electrolytes",
+        "electrolyte powder blood pressure",
+        "best hydration drink after 60"
+      ],
+      "durum": "bekliyor"
     }
   ]
 }
