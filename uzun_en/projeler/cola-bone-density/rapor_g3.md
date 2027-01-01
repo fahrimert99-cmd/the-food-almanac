@@ -1,0 +1,11 @@
+# Sahne raporu, grup 3 (17–25)
+- **17:** "HIPS: YES" + üç onay, sonra SPINE etiketi ve "SPINE: NO". Kusur yok.
+- **18:** 1,125 rozeti, "MEN: NO LINK", kalça ve omurga için çarpılar. Kusur yok.
+- **19:** "OTHER SOFT DRINKS" ve "BUBBLES" etiketleri, "NOT THE BUBBLES". Kusur yok.
+- **20:** Bölüm kartı (21 ve 22 görselleri) + DIET COLA hapı.
+- **21:** DIET COLA ve SUGAR etiketleri, "No sugar, same link", kadınlarda kalça yoğunluğu notu.
+- **22:** Sayısız, "ILLUSTRATIVE" etiketli iki çubuk (kola / kafeinsiz), CAFFEINE etiketi.
+- **23:** Terazide PHOSPHORUS / CALCIUM; fosfor, denge ve kalça kırığı çalışmaları sırayla.
+- **24:** Bölüm kartı (26, 27, 29 görselleri) + INSIDE THE BODY hapı.
+- **25:** Kaynak hapı, etiketler, üç maddelik test düzeni. Saat kadranındaki bozuk rakamlar sade kadranla örtüldü.
+- Yeniden üretilen görsel yok.
