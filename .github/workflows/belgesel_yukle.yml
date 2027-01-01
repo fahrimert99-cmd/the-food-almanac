@@ -3,6 +3,7 @@ name: Belgesel - YouTube yukleme
 #   mod=kontrol : yalnizca token'in hangi kanala bagli oldugunu gosterir    mod=yukle : filmi gizli yukler ("yayin" doluysa o saatte acilir)
 #   mod=gizle   : belgesel/gizle.json listesindeki videolari ozel yapar ya da yeniden acar (silmez)
 #   mod=sayfa   : kanal.json -> sayfa: kanal aciklamasi, anahtar kelimeler, ust gorsel
+#   mod=zamanla : yuklenmis gizli videoyu ("video": kimlik) "yayin" saatinde herkese acar
 # Token baska kanala bagliysa hicbir sey yuklenmez. Film gizli Hugging Face aktarim deposundan alinir (secret: HF_TOKEN).
 on:
   push:
@@ -37,14 +38,17 @@ jobs:
           python3 - <<'PY' >> "$GITHUB_OUTPUT"
           import json, re
           a = json.load(open("belgesel/yukle.json"))
-          assert a["mod"] in ("kontrol", "yukle", "gizle", "sayfa") and re.fullmatch(r"[a-z0-9-]+", a["proje"]) and re.fullmatch(r"[0-9T:Z.+-]*", a.get("yayin", ""))
-          for k in ("mod", "proje", "yayin"): print(f"{k}={a.get(k, '')}")
+          assert a["mod"] in ("kontrol", "yukle", "gizle", "sayfa", "zamanla") and re.fullmatch(r"[a-z0-9-]+", a["proje"]) and re.fullmatch(r"[0-9T:Z.+-]*", a.get("yayin", "")) and re.fullmatch(r"[A-Za-z0-9_-]*", a.get("video", ""))
+          for k in ("mod", "proje", "yayin", "video"): print(f"{k}={a.get(k, '')}")
           PY
       - name: Kanal kontrolu
         run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --kontrol
       - name: Kanal sayfasi
         if: steps.a.outputs.mod == 'sayfa'
         run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --sayfa
+      - name: Zamanla
+        if: steps.a.outputs.mod == 'zamanla'
+        run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --zamanla="${{ steps.a.outputs.video }}" --yayin "${{ steps.a.outputs.yayin }}"
       - name: Gizle
         if: steps.a.outputs.mod == 'gizle'
         run: python3 belgesel/araclar/yukle.py --proje "${{ steps.a.outputs.proje }}" --gizle

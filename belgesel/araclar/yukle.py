@@ -2,11 +2,12 @@
 Guvenlik: token'in kanali kanal.json -> kanal_id ile AYNI degilse yuklemez; "yayinlanmaz": true projeyi yuklemez; ayni baslik kanalda varsa yuklemez; hep "private" yukler
 (yukle.json -> "yayin": "2027-01-12T19:00:00Z" verilirse o saatte kendiliginden acilir). Yapay icerik beyani her zaman acik.
 --gizle: belgesel/gizle.json -> "ozel" listesindeki videolari ozel yapar, "ac" listesindekileri yeniden herkese acar. Hicbir video silinmez.
+--zamanla VIDEO_ID --yayin SAAT: yuklenmis gizli videoyu o saatte herkese acilacak sekilde zamanlar.
 --sayfa: kanal.json -> sayfa: kanal aciklamasi, anahtar kelimeler ve ust gorsel (ad ve profil resmi yalnizca Studio'dan elle degisir).
 Ortam: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"""
 import datetime,os,re,sys,time
 import ortak as O
-P,a=O.arguman(__doc__,('--video',{}),('--srt',{}),('--kapak',{}),('--yayin',dict(default='')),('--kontrol',dict(action='store_true')),('--gizle',dict(action='store_true')),('--sayfa',dict(action='store_true')),('--kuru',dict(action='store_true'))); K=P.kanal; Y=P.a.get('youtube',{})
+P,a=O.arguman(__doc__,('--video',{}),('--srt',{}),('--kapak',{}),('--zamanla',dict(default='')),('--yayin',dict(default='')),('--kontrol',dict(action='store_true')),('--gizle',dict(action='store_true')),('--sayfa',dict(action='store_true')),('--kuru',dict(action='store_true'))); K=P.kanal; Y=P.a.get('youtube',{})
 def ozet(s):
     print(s); f=os.environ.get('GITHUB_STEP_SUMMARY')
     if f: open(f,'a').write(s+'\n\n')
@@ -37,6 +38,13 @@ if a.kontrol:
     I=[v['snippet']['resourceId']['videoId'] for v in yt.playlistItems().list(part='snippet',playlistId=k['contentDetails']['relatedPlaylists']['uploads'],maxResults=5).execute().get('items',[])]
     for v in yt.videos().list(part='snippet,status,contentDetails,processingDetails',id=','.join(I)).execute().get('items',[]) if I else []: ozet(f"- {v['id']} {v['snippet']['publishedAt']} {v['snippet']['title']} | {v['status']['privacyStatus']} {v['status'].get('publishAt','')} | {v['contentDetails'].get('duration')} {v['contentDetails'].get('definition')} | islem: {v.get('processingDetails',{}).get('processingStatus')} | yapay icerik: {v['status'].get('containsSyntheticMedia')} | dil: {v['snippet'].get('defaultAudioLanguage')} | aciklama: {len(v['snippet'].get('description',''))} harf, etiket: {len(v['snippet'].get('tags',[]))}")
     ozet('Kontrol modu: hicbir sey yuklenmedi.'); sys.exit()
+if a.zamanla:
+    v=(yt.videos().list(part='snippet,status',id=a.zamanla).execute().get('items') or [None])[0]
+    if not yayin: sys.exit('yayin saati yok')
+    if not v or v['snippet']['channelId']!=K['kanal_id'] or v['snippet']['title']!=baslik: sys.exit('video bu kanalda yok ya da basligi bu projenin degil')
+    if v['status']['privacyStatus']!='private': sys.exit('video zaten '+v['status']['privacyStatus'])
+    yt.videos().update(part='status',body=dict(id=a.zamanla,status=dict(privacyStatus='private',publishAt=yayin,selfDeclaredMadeForKids=False,containsSyntheticMedia=True,embeddable=True,license='youtube',publicStatsViewable=True))).execute()
+    st=yt.videos().list(part='status',id=a.zamanla).execute()['items'][0]['status']; ozet(f"Zamanlandi: https://youtu.be/{a.zamanla} {st.get('publishAt')} | {st}"); sys.exit()
 if a.sayfa:
     G=K['sayfa']; c=yt.channels().list(part='brandingSettings',id=K['kanal_id']).execute()['items'][0]['brandingSettings'].get('channel',{}); c.pop('title',None); ozet('Eski aciklama:\n'+c.get('description','')[:1000])
     c.update(description=G['aciklama'],keywords=' '.join(f'"{w}"' if ' ' in w else w for w in G['anahtar'])); c.pop('unsubscribedTrailer',None) if G.get('fragman_kaldir') else None; g=dict(id=K['kanal_id'],brandingSettings=dict(channel=c))
