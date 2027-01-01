@@ -1,5 +1,5 @@
 {
-  "aktif": null,
+  "aktif": "cola-bone-density",
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -575,6 +575,12 @@
       "slot": "2027-05-28T14:00:00Z",
       "asama": "yuklendi",
       "baslangic": "2027-01-01T00:40:27Z",
+      "sahne_deneme": 0
+    },
+    "cola-bone-density": {
+      "slot": "2027-05-31T14:00:00Z",
+      "asama": "senaryo",
+      "baslangic": "2027-01-01T07:41:12Z",
       "sahne_deneme": 0
     }
   }
