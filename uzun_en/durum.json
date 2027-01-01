@@ -1,5 +1,5 @@
 {
-  "aktif": "thawing-meat-on-counter",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -573,7 +573,7 @@
     },
     "thawing-meat-on-counter": {
       "slot": "2027-05-28T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2027-01-01T00:40:27Z",
       "sahne_deneme": 0
     }
