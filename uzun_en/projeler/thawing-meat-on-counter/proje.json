@@ -1,0 +1,402 @@
+{
+  "slug": "thawing-meat-on-counter",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is It Safe to Thaw Meat on the Counter?",
+  "yorum": "How do you usually thaw meat or chicken at home: refrigerator, cold water, microwave, or the counter? Is there a habit you learned from family that you still follow?",
+  "aciklama_giris": "That frozen package on the kitchen counter can feel icy in the middle while its surface is already warm enough for bacteria to multiply. USDA advises against counter thawing and names three safe methods: the refrigerator, cold water and the microwave.\n\nThis video covers the 40 to 140 degree danger zone, what laboratory studies found, why food poisoning can hit harder after 65, how long each method takes, when you can refreeze, and what to do if you forgot to thaw anything.",
+  "kaynaklar": [
+    "USDA Food Safety and Inspection Service. The Big Thaw: Safe Defrosting Methods for Consumers. Revised July 2010. https://www.govinfo.gov/content/pkg/GOVPUB-A110-PURL-gpo127393/pdf/GOVPUB-A110-PURL-gpo127393.pdf",
+    "Clemson University Home and Garden Information Center. How to Thaw Food Safely. https://hgic.clemson.edu/factsheet/how-to-thaw-food-safely/",
+    "Ingham SC, Wadhera RK, Fanslau MA, Buege DR. Growth of Salmonella serovars, Escherichia coli O157:H7, and Staphylococcus aureus during thawing of whole chicken and retail ground beef portions at 22 and 30 degrees C. Journal of Food Protection. 2005;68(7):1457-1461. PMID 16013387.",
+    "Park MH, Kim M. Effects of thawing conditions on the physicochemical and microbiological quality of thawed beef. Preventive Nutrition and Food Science. 2024;29(1):80-86. doi:10.3746/pnf.2024.29.1.80",
+    "Roccato A, Uyttendaele M, Cibin V, et al. Effects of domestic storage and thawing practices on Salmonella in poultry-based meat preparations. Journal of Food Protection. 2015;78(12):2117-2125. doi:10.4315/0362-028X.JFP-15-048",
+    "Centers for Disease Control and Prevention. People at Increased Risk for Food Poisoning. https://www.cdc.gov/food-safety/risk-factors/index.html",
+    "University of Illinois Extension. Thawing Food. https://extension.illinois.edu/food-safety/thawing-food",
+    "Centers for Disease Control and Prevention. Preventing Food Poisoning. https://www.cdc.gov/food-safety/prevention/index.html",
+    "Centers for Disease Control and Prevention. Symptoms of Food Poisoning. https://www.cdc.gov/food-safety/signs-symptoms/index.html",
+    "Centers for Disease Control and Prevention. Chicken and Food Poisoning. https://www.cdc.gov/food-safety/foods/chicken.html"
+  ],
+  "kapak": {
+    "satirlar": ["THAW ON", "COUNTER?"],
+    "vurgu": "40°F",
+    "vurgu_alt": "limit",
+    "gorsel": "a very large frozen raw chicken and a thick red beef steak, glistening with frost and melting drops, close up on a white plate resting on a wooden kitchen counter, a kitchen thermometer with a blank dial leaning against the plate, tightly grouped"
+  },
+  "kahraman": "meat",
+  "etiketler": [
+    "thawing meat on counter",
+    "how to defrost chicken safely",
+    "thaw frozen meat in water",
+    "refreeze thawed meat",
+    "food safety",
+    "danger zone food",
+    "food poisoning seniors",
+    "defrost ground beef",
+    "kitchen safety",
+    "healthy aging"
+  ],
+  "seslendirme_duzelt": {
+    "USDA": "U S D A",
+    "CDC": "C D C"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Frozen middle, warm outside",
+      "metin": "If you thaw meat on the counter, its outer layer can pass 40 degrees while the center is still frozen, the USDA warns.",
+      "gorsel": "a block of frozen meat on a wooden kitchen counter, frosty in the middle and soft at the edges, a small puddle forming around it, morning sun through a window",
+      "etiket": "USDA FSIS · The Big Thaw · 2010",
+      "baslik": {"satirlar": ["FROZEN INSIDE,", "WARM OUTSIDE"], "vurgu": "40°F"}
+    },
+    {
+      "id": 2,
+      "metin": "Yet one lab study found little growth on some meat left out nine hours. The catch was size.",
+      "gorsel": "a whole raw chicken meat beside a small flat patty of ground beef on two white plates on a laboratory bench, an antique clock with a blank face behind them"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know three safe ways to thaw, and what you can refreeze.",
+      "gorsel": "a frozen meat package inside an open refrigerator, a bowl of water holding a sealed bag of meat nearby, and a small microwave oven on the counter"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what happens to a frozen package of meat or chicken as it sits on your kitchen counter through an ordinary afternoon.",
+      "gorsel": "a sealed tray of frozen meat sitting alone on a quiet kitchen counter beside a teapot and a folded dish towel, soft window light"
+    },
+    {
+      "id": 5,
+      "bolum": "The danger zone",
+      "tip": "kart",
+      "metin": "Food safety experts use a simple temperature range to explain the risk. They call it the danger zone, and your kitchen sits comfortably inside it.",
+      "kart": {"ust": "INSIDE YOUR KITCHEN", "baslik": "The danger zone", "alt": "40°F to 140°F"}
+    },
+    {
+      "id": 6,
+      "metin": "The danger zone runs from 40 to 140 degrees Fahrenheit. In that range, some bacteria can double in number in as little as 20 minutes.",
+      "gorsel": "a tall antique glass thermometer with a blank scale standing beside a raw meat cut on a cutting board, warm red glow around the middle of the thermometer",
+      "etiket": "Clemson Extension · Thawing factsheet",
+      "baslik": {"satirlar": ["DANGER ZONE"], "vurgu": "40–140°F", "not": "some bacteria can double in 20 minutes"}
+    },
+    {
+      "id": 7,
+      "metin": "Freezing does not make raw meat sterile. Bacteria that were there before it went into the freezer can begin to multiply once it thaws and warms above 40 degrees.",
+      "gorsel": "a frost covered package of meat inside a freezer drawer, delicate ice crystals drawn around it, tiny simple rod shapes resting quietly within a magnifying circle",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["FREEZING", "IS A PAUSE"]}
+    },
+    {
+      "id": 8,
+      "metin": "Ice melts from the outside in. So the surface of a roast or a chicken softens first, while the middle stays hard for hours. By the time the center gives way, the outside may have been warm for a long while.",
+      "gorsel": "a large frozen meat roast cut open in half on a board, icy pale core in the center and a soft red outer ring, textbook engraving style",
+      "baslik": {"satirlar": ["OUTSIDE", "THAWS FIRST"]}
+    },
+    {
+      "id": 9,
+      "metin": "That is why pressing the middle with your finger can fool you. A hard center tells you nothing about how warm the outside has become.",
+      "gorsel": "a hand pressing one finger gently into the center of a frosty meat package on a kitchen counter, water droplets collecting along the edges"
+    },
+    {
+      "id": 10,
+      "metin": "Bacteria also do not need to change how food looks or smells to make you ill. A package can seem perfectly fresh after a long afternoon on the counter. So a sniff or a quick glance is not a safety test.",
+      "gorsel": "a fresh looking red meat steak on a white plate beside a round magnifying glass showing tiny simple rod shapes on its surface"
+    },
+    {
+      "id": 11,
+      "metin": "The USDA's advice is direct. Never thaw perishable food on the counter or in hot water, and do not leave it at room temperature for more than two hours.",
+      "gorsel": "a frozen meat package resting on a kitchen counter next to a steaming pot of hot water, an hourglass with fine sand between them",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["NOT ON THE", "COUNTER"], "vurgu": "2 HOURS", "not": "maximum time at room temperature"}
+    },
+    {
+      "id": 12,
+      "metin": "The same warning covers a few other spots people try: the garage, the basement, the porch, the car, the dishwasher, and a plastic garbage bag. None of them holds your food at a steady, safe temperature.",
+      "gorsel": "a quiet back porch with a wooden table holding a wrapped frozen meat package, an old garage door and a garden path behind it"
+    },
+    {
+      "id": 13,
+      "metin": "And when the weather is hot, above 90 degrees, the CDC shortens the time limit for perishable food to just one hour.",
+      "gorsel": "a bright summer picnic table with a tray of raw meat sitting under a blazing sun, a glass of iced tea sweating beside it",
+      "etiket": "CDC · Preventing Food Poisoning",
+      "baslik": {"satirlar": ["HOT DAY?"], "vurgu": "1 HOUR", "not": "above 90°F"}
+    },
+    {
+      "id": 14,
+      "bolum": "What lab tests show",
+      "tip": "kart",
+      "metin": "Now, many people have thawed on the counter for decades without getting sick. So what does laboratory testing actually find?",
+      "kart": {"ust": "THE HONEST PART", "baslik": "What lab tests show", "alt": "Size, time and temperature matter"}
+    },
+    {
+      "id": 15,
+      "metin": "In 2005, researchers at the University of Wisconsin froze whole chickens and ground beef that they had deliberately seeded with Salmonella, a harmful strain of E. coli, and staph bacteria.",
+      "gorsel": "a research bench with a whole raw chicken meat and portions of ground beef on steel trays, glass flasks and an antique brass microscope",
+      "etiket": "Ingham et al. · J Food Prot · 2005"
+    },
+    {
+      "id": 16,
+      "metin": "Then they thawed the meat for nine hours at 72 or 86 degrees, a mild room and a warm one, and compared the results with computer predictions.",
+      "gorsel": "a row of frozen meat portions thawing on steel trays in a laboratory, a wall clock with a blank face and a thermometer with a blank dial",
+      "baslik": {"satirlar": ["NINE HOURS", "OUT"], "vurgu": "72–86°F"}
+    },
+    {
+      "id": 17,
+      "metin": "The computer model predicted no growth on the whole chickens or on the larger portions of beef. A big frozen mass stays cold for a long time, a bit like a block of ice that takes all day to melt.",
+      "gorsel": "a very large frozen whole chicken meat covered in thick frost on a platter, cool pale tones, icy crystals around it",
+      "baslik": {"satirlar": ["BIG STAYS", "COLD LONGER"]}
+    },
+    {
+      "id": 18,
+      "metin": "The smaller packages were different. On one pound portions of ground beef, tests found that bacteria on the surface did increase, by roughly one and a half to three times.",
+      "gorsel": "a small one pound package of ground beef meat fully softened on a white plate, a magnifying circle showing clusters of tiny simple rod shapes",
+      "etiket": "Ingham et al. · J Food Prot · 2005",
+      "baslik": {"satirlar": ["ONE POUND", "PACKAGE"], "not": "bacteria increased on the surface"}
+    },
+    {
+      "id": 19,
+      "metin": "The authors concluded that large pieces were not especially hazardous under those conditions. But they advised against thawing smaller portions warmer or longer.",
+      "gorsel": "a large meat roast and a small thin cutlet side by side on a wooden board, an open notebook with blank pages and reading glasses"
+    },
+    {
+      "id": 20,
+      "metin": "Please don't read that as a green light. It was one experiment, with set temperatures and set portion sizes, and your kitchen, your package and your timing will differ.",
+      "gorsel": "a sunny home kitchen counter with a forgotten package of meat, a cat clock with a blank face on the wall and an open window"
+    },
+    {
+      "id": 21,
+      "metin": "A small 2024 Korean study of beef also found that a long, drawn-out thaw at room temperature left far more bacteria than the fresh meat had.",
+      "gorsel": "two pieces of red beef meat on separate glass dishes on a laboratory bench, beside one dish several small round culture plates with faint dots",
+      "etiket": "Park & Kim · Prev Nutr Food Sci · 2024",
+      "baslik": {"satirlar": ["BEEF AT ROOM", "TEMPERATURE"], "not": "long thaw · higher total bacteria count"}
+    },
+    {
+      "id": 22,
+      "metin": "The same researchers judged the refrigerator best overall for keeping the quality of the beef, with less fluid lost as it thawed. So the safer choice may also give you a juicier piece of meat on the plate.",
+      "gorsel": "a plump red beef meat steak on a plate inside a tidy refrigerator shelf, fresh and moist looking, a few vegetables behind it",
+      "etiket": "Park & Kim · 2024"
+    },
+    {
+      "id": 23,
+      "metin": "And an Italian study of poultry burgers, sausages and kebabs seeded with Salmonella found that overnight thawing in the refrigerator left the numbers the same or somewhat lower.",
+      "gorsel": "poultry burgers, fresh sausages and meat kebabs on skewers arranged on a white tray on a refrigerator shelf",
+      "etiket": "Roccato et al. · J Food Prot · 2015"
+    },
+    {
+      "id": 24,
+      "metin": "That study carried a second lesson. In kebabs stored in a warm refrigerator, at about 54 degrees, Salmonella grew substantially. Your refrigerator should be at 40 degrees or colder. An inexpensive appliance thermometer on the shelf will show you where yours stands.",
+      "gorsel": "meat kebabs on a refrigerator shelf beside a small appliance thermometer with a blank dial, the door slightly open",
+      "baslik": {"satirlar": ["CHECK YOUR", "FRIDGE"], "vurgu": "≤40°F"}
+    },
+    {
+      "id": 25,
+      "bolum": "Why it matters after 60",
+      "tip": "kart",
+      "metin": "For a younger, healthy adult, a bout of food poisoning is often miserable but brief. With age, the stakes can rise.",
+      "kart": {"ust": "AFTER 60", "baslik": "Why the stakes rise", "alt": "Immune defenses change with age"}
+    },
+    {
+      "id": 26,
+      "metin": "The CDC lists adults 65 and older among those at higher risk. As people age, the immune system and organs don't recognize and clear harmful germs as well as they once did.",
+      "gorsel": "an older couple seen from behind preparing dinner together at a kitchen counter, a wrapped meat package and fresh vegetables before them",
+      "etiket": "CDC · People at Increased Risk",
+      "baslik": {"satirlar": ["HIGHER RISK"], "vurgu": "65+"}
+    },
+    {
+      "id": 27,
+      "metin": "The CDC also reports that nearly half of people 65 and older with a laboratory confirmed infection from Salmonella, Campylobacter, Listeria or E. coli end up in the hospital.",
+      "gorsel": "a quiet hospital room with an empty neatly made bed, a bedside table with a glass of water and a window with soft light",
+      "etiket": "CDC · People at Increased Risk",
+      "baslik": {"satirlar": ["HOSPITAL STAY"], "vurgu": "≈ HALF", "not": "of confirmed cases at 65 and older"}
+    },
+    {
+      "id": 28,
+      "metin": "That figure counts infections serious enough to be tested, so it doesn't mean half of all upset stomachs. Still, it is a good reason to be careful with raw meat.",
+      "gorsel": "a plate of raw meat held carefully with both hands above a clean kitchen counter, a bar of soap and a folded towel beside the sink"
+    },
+    {
+      "id": 29,
+      "metin": "The same care matters if your immune system is weakened, for example by cancer treatment or certain medicines. Your doctor or pharmacist can tell you whether yours is affected.",
+      "gorsel": "a pharmacy counter with a few plain medicine bottles, a pharmacist's mortar and pestle and a small paper bag"
+    },
+    {
+      "id": 30,
+      "metin": "In the next part, there's one method that feels quick and easy, but changes what you are allowed to do with leftovers you didn't cook.",
+      "gorsel": "a sealed bag of frozen meat held above a large bowl of cold water on a kitchen counter, a kitchen timer with a blank face nearby"
+    },
+    {
+      "id": 31,
+      "bolum": "Three safe ways to thaw",
+      "tip": "kart",
+      "metin": "There are three safe ways to thaw: in the refrigerator, in cold water, and in the microwave. Each one has its own rules.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Three safe methods", "alt": "Fridge · Cold water · Microwave"}
+    },
+    {
+      "id": 32,
+      "metin": "Method one is the refrigerator. It is the most hands-off choice, because the meat stays at a safe, steady temperature the whole time it thaws.",
+      "gorsel": "a wrapped frozen meat package on a plate on the bottom shelf of a clean open refrigerator, milk and vegetables on shelves above",
+      "baslik": {"satirlar": ["1. THE", "REFRIGERATOR"]}
+    },
+    {
+      "id": 33,
+      "metin": "The price is time. Even a pound of ground meat or boneless chicken breasts needs a full day. A turkey needs at least a day for every five pounds. So a 15 pound bird should go in at least three days ahead.",
+      "gorsel": "a large frozen turkey meat on a deep roasting tray in a refrigerator, a small package of ground beef beside it, a blank wall calendar nearby",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["PLAN AHEAD"], "vurgu": "1 DAY", "not": "even for one pound"}
+    },
+    {
+      "id": 34,
+      "metin": "Put the package on a plate or in a container on a low shelf, so juices cannot drip onto salad, fruit, or anything you'll eat without cooking.",
+      "gorsel": "a frozen meat package in a shallow glass dish on the lowest refrigerator shelf, fresh salad greens and berries safely above",
+      "etiket": "University of Illinois Extension",
+      "baslik": {"satirlar": ["LOW SHELF,", "DEEP DISH"]}
+    },
+    {
+      "id": 35,
+      "metin": "Once thawed, ground meat, poultry and seafood should keep for another day or two before cooking. Beef, pork and lamb roasts, chops and steaks can wait three to five days. That gives you some breathing room if your dinner plans change.",
+      "gorsel": "a plate of ground beef and a raw chicken meat on one side, thick pork chops and a lamb roast on the other, on a wooden board",
+      "etiket": "USDA FSIS · The Big Thaw"
+    },
+    {
+      "id": 36,
+      "metin": "Method two is cold water. Keep the meat in a leakproof bag, submerge it in cold tap water, and change the water every 30 minutes.",
+      "gorsel": "a sealed clear bag of frozen meat submerged in a large glass bowl of cold water in a kitchen sink, a running tap above",
+      "baslik": {"satirlar": ["2. COLD", "WATER"], "vurgu": "30 MIN", "not": "change the water"}
+    },
+    {
+      "id": 37,
+      "metin": "The bag matters. A leak can let bacteria from the surroundings into your food, and the meat can soak up water and turn mushy. If the store wrap has holes, slip the whole package into a second sealed bag.",
+      "gorsel": "a torn plastic bag of raw meat floating in a bowl of cloudy water, a fresh sealed bag lying beside the bowl"
+    },
+    {
+      "id": 38,
+      "tip": "grafik",
+      "metin": "It is far quicker. A package of about a pound may thaw in an hour or less in cold water, compared with a full day in the refrigerator.",
+      "grafik": {
+        "baslik": "Time to thaw about 1 pound",
+        "alt": "Approximate USDA guidance, in hours",
+        "cubuklar": [
+          {"etiket": "Fridge", "deger": 24, "metin": "≈ 24 hr"},
+          {"etiket": "Cold water", "deger": 1, "metin": "≤ 1 hr"}
+        ],
+        "kaynak": "USDA FSIS, The Big Thaw (2010) · consumer guidance"
+      }
+    },
+    {
+      "id": 39,
+      "metin": "A three to four pound package may take two to three hours. For a whole turkey, allow about 30 minutes per pound. Then cook it right away.",
+      "gorsel": "a large sealed turkey meat in a deep tub of cold water beside a medium package of chicken, a kitchen timer with a blank face",
+      "baslik": {"satirlar": ["THEN COOK", "IT NOW"]}
+    },
+    {
+      "id": 40,
+      "metin": "Never swap in hot water to speed things up. It warms the outside of the meat into the danger zone while the inside is still catching up. It is the counter problem again, only faster. Cold water feels slow at first, but it does the job.",
+      "gorsel": "a steaming kettle pouring toward a bowl holding a frozen meat package, clouds of steam rising, a hand held up to stop"
+    },
+    {
+      "id": 41,
+      "metin": "Method three is the microwave. Take off the store packaging, set the meat in a microwave safe dish, and use the defrost setting or low power.",
+      "gorsel": "a raw meat portion in a round glass dish placed inside an open microwave oven, the discarded foam tray on the counter beside it",
+      "etiket": "University of Illinois Extension",
+      "baslik": {"satirlar": ["3. THE", "MICROWAVE"]}
+    },
+    {
+      "id": 42,
+      "metin": "Microwaves heat unevenly. Edges can start to cook while the middle is icy, which puts parts of the meat right in the danger zone.",
+      "gorsel": "a piece of meat on a glass turntable with pale cooked edges and a frosty red center, soft wavy lines around it",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["UNEVEN", "HEAT"]}
+    },
+    {
+      "id": 43,
+      "metin": "So cook it immediately, in the microwave, the oven, a pan, or on the grill. Don't set half cooked meat aside for later. Partial cooking does not destroy the bacteria, and the warmth may help them grow.",
+      "gorsel": "a thawed meat cutlet going straight from a glass dish into a hot cast iron skillet on a stove, gentle steam rising",
+      "baslik": {"satirlar": ["COOK IT", "RIGHT AWAY"]}
+    },
+    {
+      "id": 44,
+      "bolum": "Refreezing and last-minute dinners",
+      "tip": "kart",
+      "metin": "Plans change. You thawed dinner, and now you're going out. Can it go back in the freezer?",
+      "kart": {"ust": "COMMON QUESTION", "baslik": "Can you refreeze it?", "alt": "It depends on how it thawed"}
+    },
+    {
+      "id": 45,
+      "metin": "If it thawed in the refrigerator, yes. The USDA says you can refreeze it without cooking it first, although it may lose some quality.",
+      "gorsel": "a hand placing a thawed meat package back into an open freezer drawer full of frosty containers",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["FRIDGE THAWED?"], "not": "safe to refreeze raw"}
+    },
+    {
+      "id": 46,
+      "metin": "If it thawed in cold water or the microwave, cook it first, then freeze it. This is the catch with the quick methods.",
+      "gorsel": "a cooked sliced meat portion cooling in a shallow container beside a frying pan, an open freezer drawer behind",
+      "baslik": {"satirlar": ["COLD WATER?", "COOK FIRST"]}
+    },
+    {
+      "id": 47,
+      "metin": "And food that has been out of the refrigerator for more than two hours should not go back into the freezer at all. Throwing food away is never pleasant, but a package of meat costs far less than a hospital visit.",
+      "gorsel": "a softened meat package sitting in a puddle on a counter beside an hourglass that has run out, a closed freezer behind",
+      "etiket": "University of Illinois Extension"
+    },
+    {
+      "id": 48,
+      "metin": "What if you forgot to take anything out? You can skip thawing altogether. The USDA says it is safe to cook meat and poultry straight from frozen. Just don't use a slow cooker for that.",
+      "gorsel": "a frozen chicken breast meat with frost on it being laid into a roasting pan beside an open warm oven",
+      "etiket": "USDA FSIS · The Big Thaw",
+      "baslik": {"satirlar": ["COOK FROM", "FROZEN"]}
+    },
+    {
+      "id": 49,
+      "metin": "Expect it to take about 50 percent longer than usual. A dinner that normally needs 20 minutes may need around 30.",
+      "gorsel": "a roasting pan of meat inside a glowing oven, a round kitchen timer with a blank face on the counter",
+      "baslik": {"satirlar": ["ALLOW MORE", "TIME"], "vurgu": "+50%"}
+    },
+    {
+      "id": 50,
+      "metin": "Check doneness with a food thermometer, not by color. The CDC target is 165 degrees for all poultry and 160 degrees for ground beef or ground pork.",
+      "gorsel": "a food thermometer with a blank dial inserted into the thickest part of a roasted chicken meat on a carving board",
+      "etiket": "CDC · Preventing Food Poisoning",
+      "baslik": {"satirlar": ["USE A", "THERMOMETER"], "vurgu": "165°F", "not": "poultry · ground meats 160°F"}
+    },
+    {
+      "id": 51,
+      "metin": "Afterward, wash your hands, the plate, and the counter with soap and water, so raw juices don't travel to other food. And skip rinsing raw chicken. The CDC says it is ready to cook and doesn't need washing first.",
+      "gorsel": "soapy hands washing at a kitchen sink, an empty meat dish and a cutting board waiting to be scrubbed"
+    },
+    {
+      "id": 52,
+      "metin": "If you do get sick, call a doctor for bloody diarrhea, a fever over 102, diarrhea lasting more than three days, vomiting so often you can't keep liquids down, or signs of dehydration. Those signs include very little urine, a dry mouth, or feeling dizzy when you stand up.",
+      "gorsel": "a bedside table with a thermometer with a blank dial, a glass of water, a telephone handset and folded blanket",
+      "etiket": "CDC · Food poisoning symptoms",
+      "baslik": {"satirlar": ["CALL A", "DOCTOR IF"]}
+    },
+    {
+      "id": 53,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Keep it cold while it thaws", "alt": "Fridge · Cold water · Microwave"}
+    },
+    {
+      "id": 54,
+      "metin": "Skip the counter. The surface can warm into the danger zone while the middle is still frozen, and small packages are the ones most likely to warm through.",
+      "gorsel": "a frozen meat package on a kitchen counter being lifted away toward an open refrigerator door"
+    },
+    {
+      "id": 55,
+      "metin": "Use the refrigerator if you can plan a day ahead. Use cold water in a sealed bag, or the microwave, if you can't, and cook right away.",
+      "gorsel": "a refrigerator shelf with a thawing meat dish, a bowl of cold water with a sealed bag and a microwave arranged together in a tidy kitchen"
+    },
+    {
+      "id": 56,
+      "metin": "Tonight, try one small habit. Move a one pound package of tomorrow's meat from the freezer to a plate on the bottom shelf of your refrigerator. Tomorrow evening, dinner will be ready to cook.",
+      "gorsel": "a wrapped frozen meat package on a blue plate placed on the bottom refrigerator shelf, warm evening light in the kitchen behind"
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
