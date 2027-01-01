@@ -113,13 +113,12 @@ Ayrıntılar: `uzun_en/README.md`. Burası yalnızca "bilmen gerekenler".
    doldurulur) ve `walnuts-heart_almanac_studio.txt` (Almanac Studio'ya yapıştırılacak metin). Kullanıcıdan MP4 gelince:
    `son_islem.py` → sürüme yükle → JSON'u `uzun_en/projeler/walnuts-heart/flow_kisa.json` olarak main'e koy → hat 19 Aralık
    Cumartesi 17:00 UTC'ye zamanlar (o gün otomatik Shorts kaydırılır).
-2. **11 Aralık analizi geç geldi, 20 Aralık'ta yapıldı** (veri: `uzun_en/analiz/2026-12-15.json`).
-   **Aylık analiz görevi 22 Aralık 2026'da yeniden kuruldu** (`trig_01EqAJ6BhfFyXrmLLvsPNQqn`; eskisi hesapta yoktu): her ayın 7'si
-   09:34 TR, ilki 7 Ocak 2027 (aylık karşılaştırma + üç kapak denemesi + ses kararının verileri). "The Food Almanac aylık analiz
-   (arşivlemeyin)" oturumunda çalışır: her seferinde yeni oturum açan görev depoya yazamıyor (403, denendi). 20 Aralık sonucu: yeni yapılı **chamomile-sleep** ilk örnekte kötü (18 izlenme, ort. 0:28 = %4; 30 sn'de %38,
-   1. dk'da %8; yulaf %50, sarımsak %9). Örnek çok küçük, kesin değil. 4 yenilenen kapağın tıklanma oranı %2,5–3,2
-   (kümülatif; yenileme öncesi/sonrası ayrıştırılamıyor). Kanal 29 Kasım→15 Aralık: 125→128 abone, 8.197→8.668 izlenme.
-   Yeni yapı kalsın mı: kullanıcı **eski yapıya dön** dedi (yapıldı). Üretim durdurulmuş kalır; yeniden başlatma ve **ses kararı** hâlâ kullanıcıya sorulmadı.
+2. **Aylık analiz: her ayın 1'i 12:47 TR** (`trig_01KpzunTgZdwxufFEt6HCBnr`, bu oturumda çalışır). 22 Aralık'ta kurulan 7 Ocak görevi hesapta bulunamadı (silinmiş); kullanıcı istemeden yeniden kurma.
+   **1 Ocak 2027 raporu** (`uzun_en/analiz/2027-01-01.json`): Kasım → Aralık uzun izlenme 573 → 341, Shorts 2.003 → 330, abone 124 → 130, gösterim ~8.350 (aynı), tıklanma %2,3 → %1,8. Aralık videolarında ortanca 20 izlenme,
+   30 sn'de kalan %56 (Kasım %61). Shorts akışı 27 Ekim'den beri kapalı gibi: o günden sonra her Shorts 10–110 izlenme (tek istisna 2 Kasım, 994). Aramadan gelen uzun izlenme 47 → 80 (artıyor).
+   Kapak denemesi: kontrol %1,7 (1.060 gösterim), soru %2,1 (680), dev sayı %1,6 (560): anlamlı fark yok. "By the end you'll know…" ve kanal tanıtımı cümlesi kopuşun sebebi değil (benzer videolara göre puan
+   baştan beri 0,26–0,30; o cümlelerde değişmiyor): bu kalıbı suçlama. **Ses:** tıklanma düşükken sesin etkisi ölçülemez; öneri "Michael kalsın". Kullanıcıya Ocak planı soruldu (ses kalsın + üretimi duraklat +
+   üç videoda gerçekçi kapak), yanıt bekleniyor.
 3. Make bağlantıları (Facebook/Instagram): kullanıcı 21 Aralık 2026'da "gerek yok" dedi, yenilenmeyecek. Hatırlatma. Reels/Facebook paylaşım hataları beklenen sonuçtur, kullanıcıya hata diye sunma.
 4. Eski Shorts yükleme hataları: issue #339, #341, #363 çözüldü (Shorts'lar sonradan yüklendi), kapatmak için kullanıcı onayı bekleniyor.
    #370 (gluten-free-healthier 1) açık: üretim durdurulmuşken günlük tarama yeniden denemez.
