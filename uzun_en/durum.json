@@ -567,11 +567,9 @@
     },
     "whey-protein-after-60": {
       "slot": "2027-05-26T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2026-12-31T17:44:06Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2026-12-31T18:00:26Z",
-      "gorsel_bekle": "2027-01-01T00:06:57Z"
+      "sahne_deneme": 0
     }
   }
 }
