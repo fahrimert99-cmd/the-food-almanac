@@ -1,5 +1,5 @@
 """kurgu.py --proje SLUG [adimlar: muzik ses props render teslim srt] : CALISMA/{ses,sec,klip}/ + secim.json -> CALISMA/SLUG.mp4 (1920x1080, 24 kare/sn), SLUG_telefon.mp4, SLUG.srt
-secim.json: {"04":{"klip":"c04_7","bas":3,"db":-30,"ses_klip":"c04_8"}, "02":{"odak":[50,40],"hareket":"içeri"}}. Klip secilmemis K cekimi duragan gorselle dolar (on izleme).
+secim.json: {"04":{"klip":"c04_7","bas":3,"db":-30,"ses_klip":"c04_8","hiz":1.4}, "02":{"odak":[50,40],"hareket":"içeri"}}. Klip secilmemis K cekimi duragan gorselle dolar (on izleme).
 Ortam: PARCA (12) render parcasi, ES (2) ayni anda, YALNIZ=0,3 yalnizca bu parcalar. Var olan parcayi yeniden cizmez: degisiklikten sonra out/pNN.mp4 sil."""
 import concurrent.futures as cf,os,shutil,subprocess,numpy as np
 import ortak as O
@@ -26,7 +26,7 @@ if 'props' in AD:
     os.makedirs(PUB+'sahne',exist_ok=True); os.makedirs(PUB+'klip',exist_ok=True); shutil.copytree(R+'public/fonts',PUB+'fonts',dirs_exist_ok=True); L=[]; yok=[]
     for x in Z['L']:
         s=S.get(x['no'],{}); g=f"{C}sec/c{x['no']}.jpg"; d=dict(no=x['no'],tur=x['tur'],k0=x['k0'],k1=x['k1'],hareket=s.get('hareket',x['hareket']))
-        if x['tur']=='K' and s.get('klip'): shutil.copy(f"{C}klip/{s['klip']}.mp4",f"{PUB}klip/c{x['no']}.mp4"); d['bas']=s.get('bas',3)
+        if x['tur']=='K' and s.get('klip'): shutil.copy(f"{C}klip/{s['klip']}.mp4",f"{PUB}klip/c{x['no']}.mp4"); d['bas']=s.get('bas',3); d.update(hiz=s['hiz']) if s.get('hiz') else None
         else:
             if x['tur']=='K': d.update(tur='G',hareket='içeri')
             if os.path.exists(g): shutil.copy(g,PUB+'sahne/')
@@ -45,7 +45,9 @@ if 'render' in AD:
     def bir(i):
         o=f'{C}out/p{i:02d}.mp4'
         if os.path.exists(o): return i,'var'
-        r=subprocess.run(['./node_modules/.bin/remotion','render','src/index.tsx','Belgesel',o+'.p.mp4',f'--props={C}props.json',f'--public-dir={PUB}',f'--frames={s[i]}-{s[i+1]-1}','--concurrency=2','--crf=16','--muted','--log=error',*tar],cwd=R,capture_output=True,text=True)
+        for cc in (2,1):   # tarayici arada bir kopuyor: ikinci deneme tek sekmeyle
+            r=subprocess.run(['./node_modules/.bin/remotion','render','src/index.tsx','Belgesel',o+'.p.mp4',f'--props={C}props.json',f'--public-dir={PUB}',f'--frames={s[i]}-{s[i+1]-1}',f'--concurrency={cc}','--crf=16','--muted','--log=error',*tar],cwd=R,capture_output=True,text=True)
+            if r.returncode==0: break
         if r.returncode==0: os.rename(o+'.p.mp4',o)
         return i,(r.stdout+r.stderr)[-300:] or 'tamam'
     L=[int(q) for q in os.environ['YALNIZ'].split(',')] if os.environ.get('YALNIZ') else range(N)

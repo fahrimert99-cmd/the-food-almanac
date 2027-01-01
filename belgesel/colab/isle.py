@@ -1,7 +1,7 @@
 """isle.py : Colab tarafi. Girdi paketi /content/is altina acilinca:
   kart()                        karakter ve mekan kartlari (4 aday) -> sec('k_T','k_T_1')
   gorsel([no..])                cekim gorselleri; istem/ref/ek ile yeniden cizim -> al('01_14 02_12')
-  klip([no..], tohum, istem)    canli klipler (81 kare, dogal sesli); once butun isleri yaz, sonra sh_d'yi baslat
+  klip([no..], tohum, istem)    canli klipler (boyu cekim.json -> kare, yoksa 81; dogal sesli); once butun isleri yaz, sonra sh_d'yi baslat
   levhalar()                    yeni adaylarin kontrol levhalari + paket;  durum()  makineyi ayakta tutan yoklama"""
 import json,os,glob,shutil,subprocess,sys
 sys.path.insert(0,'/content/is/y'); import kopru
@@ -21,7 +21,7 @@ def al(s):   # '04b_24 05_14' -> sec/c04.jpg, sec/c05.jpg
     for x in s.split(): n=x[:2]; sec('c'+n,'c'+x); SC[n]='c'+x
     print(len(SC),'secili, eksik:',[n for n in C if n not in SC])
 def klip(nolar=None,tohum=7,istem=None,ek='',resim=None):
-    for n in nolar or [n for n,c in C.items() if c['tur']=='K']: W(f'{I}v/{n}{ek}_{tohum}.json',dict(ad=f'c{n}{ek}_{tohum}',resim=f"{I}sec/{resim or 'c'+n}.jpg",kare=81,istem='Photorealistic documentary footage, one continuous shot, natural available light. '+(istem or C[n]['hareket'])+' No speech, no music.',tohum=tohum,w=1920,h=1088))
+    for n in nolar or [n for n,c in C.items() if c['tur']=='K']: W(f'{I}v/{n}{ek}_{tohum}.json',dict(ad=f'c{n}{ek}_{tohum}',resim=f"{I}sec/{resim or 'c'+n}.jpg",kare=C[n].get('kare',81),istem='Photorealistic documentary footage, one continuous shot, natural available light. '+(istem or C[n]['hareket'])+' No speech, no music.',tohum=tohum,w=1920,h=1088))
 def levha(adlar,ad,sut=4,w=480):
     F=[f for a in adlar for f in sorted(glob.glob(f'{I}aday/{a}_*.jpg')) if os.path.basename(f).rsplit('_',1)[0]==a]; h=round(w*1088/1920); L=Image.new('RGB',(sut*w,max(1,-(-len(F)//sut))*h)); d=ImageDraw.Draw(L)
     for i,f in enumerate(F): im=Image.open(f); im.thumbnail((w,h)); x,y=i%sut*w,i//sut*h; L.paste(im,(x,y)); d.rectangle((x,y,x+70,y+14),fill='black'); d.text((x+3,y+1),os.path.basename(f)[:-4],fill='yellow')

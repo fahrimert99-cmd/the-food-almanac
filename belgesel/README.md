@@ -19,7 +19,7 @@ Depoya özel olanlar: `kanal.json` (kanal kimliği, ses, görsel üslubu), `yukl
 
 Hepsi `araclar/` içinden, `--proje SLUG` ile. Büyük dosyalar `~/belgesel_is/SLUG` altında (`BELGESEL_IS` ile değişir), repoya girmez.
 
-1. `python3 yeni.py SLUG "Başlık"` → `projeler/SLUG/proje.json` (kartlar, bölüm yazıları, YouTube metni) ve `cekim.txt` (biçimi `tablo.py` başında). Klip cümlesi en çok ~41 harf, durağan ~100 harf.
+1. `python3 yeni.py SLUG "Başlık"` → `projeler/SLUG/proje.json` (kartlar, bölüm yazıları, YouTube metni) ve `cekim.txt` (biçimi `tablo.py` başında). Klip cümlesi en çok ~41 harf (`proje.json` → `klip_en_cok_sn: 5.6` ile ~75 harf; kare sayısını `zaman.py` yazar, seslendirme görsel paketinden önce biter), durağan ~100 harf. İsteğe bağlı `ceviri.txt` onay sayfasında Türkçesini gösterir.
 2. `tablo.py` → süre tahmini + `senaryo.html` → **1. onay**.
 3. `kokoro_kur.sh` (bir kez, ~2 dk), sonra `~/belgesel_kokoro/bin/python seslendir.py` → `zaman.py` (kesin kesmeler). `denet.py anlatim` okumayı denetler.
 4. Colab L4 aç. `paket.py gorsel` bir adres yazar; Colab'da: `curl` ile `/content/girdi.tar`, `/content/is` altına aç, `import isle`, `isle.kart()`, `y/isci.py`'yi arka planda başlat.
@@ -33,13 +33,17 @@ Hepsi `araclar/` içinden, `--proje SLUG` ile. Büyük dosyalar `~/belgesel_is/S
 
 ## Ölçülen süreler (L4, 98 çekim)
 
-Kurulum 5–9 dk; görsel 8,4 sn (örnekli 13,2 sn), yeniden çizimlerle toplam ~1 sa 40 dk; klip 195 sn (20 klip ~1 sa 10 dk); müzik 2 dk; render ~25 dk; son sıkıştırma ~20 dk (4 çekirdek).
+Kurulum 5–9 dk; görsel 8,4 sn (örnekli 13,2 sn), yeniden çizimlerle toplam ~1 sa 40 dk; klip 195 sn (81 kare), 300 sn (105 kare), 390 sn (145 kare): 63 uzun klip ~5 sa 10 dk; müzik 2 dk; render ~25 dk; son sıkıştırma ~20 dk (4 çekirdek).
 
 ## Öğrenilenler
 
 - **Dönem hataları:** "quarry", "leather clothes", "hunters" günümüze kayıyor (baret, pantolon, metal uç). "Prehistoric people with long hair, bare arms, brown animal hides, bare feet, no trousers" gibi ayrıntılı yaz. "Column" Yunan sütunu çiziyor.
+- **"Lamp" deme:** modern duvar lambası çiziyor ("oil lamp" bile). "Torch", "naked flame in a flat clay dish" yaz; "no electric lights" ekle. "Like a pine tree" gibi benzetme gerçek ağaç çizdirir, "column of smoke" taş sütun/baca çıkarır: sonucu düz anlat.
+- Genel öneke kent adı koyma: yakın çekimlerin arkasına bugünkü kasaba sızıyor. Önek kısa ve yersiz olsun, kent yalnızca dış çekimde geçsin.
 - **Mekân kartı** örnek verilince kamera hep aynı açıda kalıyor: değişik açı için `ref='-'` ile örneksiz çiz, biçimi sözle anlat. Kişi kartı verilen boş sahneye kişi ekleniyor; kişisiz çekimde kart `-`.
 - Yatan ya da gölgesi düşen T biçimi haça dönüyor; seçerken bak. Uzaktaki küçük ayrıntılara (yol, ışık, çadır, şapka) yakından bak; kırpma, inpaint ya da bulanıklıkla temizlenir.
+- **Kalabalık eklenmesin:** klip tarifine "all people ..." yazmak boş sokağa insan doldurdu; boş sahnede "the street stays completely empty" yaz. Kişi dönmesin/konuşmasın istiyorsan açıkça yaz.
+- **Patlama:** duman zaten görünen kareden başlatınca neredeyse hareketsiz kalıyor; sakin kareden başlat ("after one calm second the summit bursts open"). Yavaş kalan klip için `secim.json` → `hiz`.
 - **Eller:** "hands stay resting on the stone and never lift, the hands keep their natural shape". Sabit kalması gerekeni tarife açıkça yaz.
 - Görsel sunucusu iş listesini tur başında okur: sıradaki işin dosyasını değiştirmek işe yarar, yeni iş turun sonunu bekler.
 - Colab bağlayıcısının çağrısı 60 sn'de kesiliyor: uzun bekleme yazma, en geç ~10 dk'da bir `isle.durum()` ile yokla; yoksa makine kapanır ve üzerindekiler silinir. A100 hiç açılmadı, L4 yeterli.
