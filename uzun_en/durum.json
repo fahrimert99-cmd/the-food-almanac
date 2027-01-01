@@ -573,11 +573,9 @@
     },
     "thawing-meat-on-counter": {
       "slot": "2027-05-28T14:00:00Z",
-      "asama": "varlik",
+      "asama": "sahne",
       "baslangic": "2027-01-01T00:40:27Z",
-      "sahne_deneme": 0,
-      "gorsel_ilk": "2027-01-01T00:58:48Z",
-      "gorsel_bekle": "2027-01-01T07:05:57Z"
+      "sahne_deneme": 0
     }
   }
 }
