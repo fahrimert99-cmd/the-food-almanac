@@ -1,5 +1,5 @@
 {
-  "aktif": "mushrooms-memory",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -615,7 +615,7 @@
     },
     "mushrooms-memory": {
       "slot": "2027-06-14T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2027-01-02T15:51:27Z",
       "sahne_deneme": 0
     }
