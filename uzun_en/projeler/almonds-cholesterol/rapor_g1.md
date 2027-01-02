@@ -1,12 +1,8 @@
-# Sahne raporu, grup 1 (sahne 1–8)
+# Sahne raporu, grup 1 (sahne 17–21)
 
-- **S01:** Badem kasesi, sağda başlık. Vuruşlar: başlık, 2.485 yetişkin, LDL, "almonds" etiketi, –5 rozeti, kaynak. Görselin sert sağ kenarı yumuşatıldı.
-- **S02:** Avuç ve muffin. "THE CATCH", küçük avuç etiketi, "denemelerden az olabilir" notu, "yerine geçtiği şey" etiketi.
-- **S03:** "HOW MANY?" ve "SWAP FOR WHAT?" başlıkları, badem etiketi, soru simgesi.
-- **S04:** Açık kitap. Kanal adı (MARKA), "INSIDE" etiketi, "INSIDE AN ALMOND". Sayfa köşelerindeki sahte harfler yamayla kapatıldı.
-- **S05:** PART 1 bölüm kartı (06, 07, 04 kırpımları) + "içinde ne var / neyin yerine" hapları.
-- **S06:** Görsel yeniden üretildi (ölçü kabında bozuk yazı vardı; yenisi Hugging Face'ten). ≈23 rozeti, sonra 4 besin değeri.
-- **S07:** Zeytinyağı ve badem etiketleri, tekli doymamış başlığı, "ILLUSTRATIVE" yağ şeridi (sayısız), "PUSH LDL ↑".
-- **S08:** LDL başlığı, kalp hastalığı riski, mg/dL rozeti, "POINTS = mg/dL". Görselin sağ kenarı yumuşatıldı.
-
-**Açık kalan:** yok. Kütüphanede hata görülmedi.
+- **17** Bölüm kartı (PART 3) + 18, 19, 20 görsellerinden üç kart; "controlled"da "CONTROLLED FOOD INTAKE" hapı.
+- **18** Penn State: kaynak, "48" rozeti, diyet etiketi, 2 × 6 hafta akışı, "ALL FOOD PLANNED", "BOTH SNACKS, SAME PEOPLE" + badem kavanozu etiketi.
+- **19** Yeni görsel (badem + muffin). Başlık, "1.5 OZ" rozeti, badem, muffin ve tereyağı etiketleri, "SIMILAR CALORIES".
+- **20** Yeni görsel (terazide badem; ilk adaydaki bozuk mezura rakamları yüzünden 2. deneme). Başlık, "–5.3" rozeti, "kilo farkı yok" etiketi.
+- **21** Yeni görsel (kavanoz + rakamsız mezura; 2. deneme). "SLIGHTLY LESS", "BELLY FAT", "TINY DIFFERENCE", çarpı + "Not a weight loss tool".
+- Çözülmeyen: sahne 22'nin görseli hâlâ yok (bu grubun işi değil).
