@@ -1,0 +1,564 @@
+{
+  "slug": "watermelon-blood-pressure",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Can 2 Cups of Watermelon Lower Blood Pressure?",
+  "kahraman": "watermelon",
+  "yorum": "How often is watermelon on your table, and how much do you usually eat at one sitting? Do you check your blood pressure at home?",
+  "aciklama_giris": "Watermelon contains L-citrulline, a compound the body can turn into a signal that relaxes blood vessels. Pooled trials in older adults found a drop of about 4 points in systolic blood pressure, but they mix watermelon with concentrated citrulline supplements. When people ate the fruit itself, the results were much weaker.\n\nThis video covers what the trials found, how much citrulline is in a cup, the sugar in larger amounts, juice, and who should check first, including people with kidney disease or on blood pressure medicine.",
+  "kaynaklar": [
+    "Singh K, Liao H, Edirisinghe I, Burton-Freeman B, Sandhu AK. Dose-Response Effect of Watermelon Consumption on Ambulatory Blood Pressure in Adults with Elevated Blood Pressure: A Randomized Controlled Pilot Trial. Nutrients. 2025;17(19):3073. doi:10.3390/nu17193073",
+    "Luo P, Chen J, Liu K, Zhang J. A systematic review and meta-analysis of randomized controlled trials on whether L-citrulline supplementation and watermelon intake reduce blood pressure in middle-aged and older adults. Clinical Nutrition ESPEN. 2025;69:653-664. doi:10.1016/j.clnesp.2025.07.1130",
+    "Barkhidarian B, Khorshidi M, Shab-Bidar S, Hashemi B. Effects of L-citrulline supplementation on blood pressure: A systematic review and meta-analysis. Avicenna Journal of Phytomedicine. 2019;9(1):10-20. PMID 30788274",
+    "Karimi E, Abaj F, Gholizadeh M, et al. A systematic review and meta-analysis of randomized controlled trials on watermelon consumption and cardiovascular disease risk factors. Diabetes Research and Clinical Practice. 2023;202:110801. doi:10.1016/j.diabres.2023.110801",
+    "Figueroa A, Sanchez-Gonzalez MA, Wong A, Arjmandi BH. Watermelon extract supplementation reduces ankle blood pressure and carotid augmentation index in obese adults with prehypertension or hypertension. American Journal of Hypertension. 2012. doi:10.1038/ajh.2012.20",
+    "Figueroa A, Wong A, Hooshmand S, Sanchez-Gonzalez MA. Effects of watermelon supplementation on arterial stiffness and wave reflection amplitude in postmenopausal women. Menopause. 2013;20(5):573-577. doi:10.1097/gme.0b013e3182733794",
+    "Lum T, Connolly M, Marx A, et al. Effects of Fresh Watermelon Consumption on the Acute Satiety Response and Cardiometabolic Risk Factors in Overweight and Obese Adults. Nutrients. 2019;11(3):595. doi:10.3390/nu11030595",
+    "Ellis AC, Mehta T, Nagabooshanam VA, Dudenbostel T, Locher JL, Crowe-White KM. Daily 100% watermelon juice consumption and vascular function among postmenopausal women: A randomized controlled trial. Nutr Metab Cardiovasc Dis. 2021. doi:10.1016/j.numecd.2021.06.022",
+    "Rimando AM, Perkins-Veazie PM. Determination of citrulline in watermelon rind. Journal of Chromatography A. 2005;1078:196-200. doi:10.1016/j.chroma.2005.05.009",
+    "Davis AR, Webber CL III, Fish WW, Wehner TC, King S, Perkins-Veazie P. L-citrulline levels in watermelon cultigens tested in two environments. HortScience. 2011;46(12):1572-1575.",
+    "North Carolina State Extension. Watermelon Nutrition Facts and Benefits. 2024.",
+    "DaVita. Food Facts Friday: Watermelon (potassium and fluid in a kidney diet).",
+    "U.S. Food and Drug Administration. Daily Value on the Nutrition and Supplement Facts Labels.",
+    "National Kidney Foundation. Potassium in Your CKD Diet; High Blood Pressure and Your Kidneys.",
+    "WebMD. L-citrulline: Uses and Risks.",
+    "American Heart Association. New high blood pressure guideline emphasizes prevention, early treatment to reduce CVD risk. 2025."
+  ],
+  "kapak": {
+    "satirlar": [
+      "2 CUPS",
+      "LOWER BP?"
+    ],
+    "gorsel": "a huge juicy red watermelon wedge seen close up, a bowl heaped with watermelon cubes overlapping in front of it, a sphygmomanometer cuff tucked tightly behind, bright and appetizing"
+  },
+  "etiketler": [
+    "watermelon blood pressure",
+    "watermelon benefits after 60",
+    "citrulline blood pressure",
+    "watermelon juice benefits",
+    "l-citrulline",
+    "high blood pressure foods",
+    "nitric oxide foods",
+    "heart health after 60",
+    "watermelon and kidney disease",
+    "nutrition science"
+  ],
+  "seslendirme_duzelt": {
+    "L-citrulline": "L citrulline",
+    "L-arginine": "L arginine",
+    "DASH": "Dash"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Can two cups do it?",
+      "metin": "Can two cups of watermelon a day lower your blood pressure? In a four-week trial of 39 adults with elevated readings, it made no clear difference.",
+      "gorsel": "two glass measuring cups heaped with red watermelon cubes on a kitchen table, a sphygmomanometer cuff with its rubber bulb resting beside them",
+      "etiket": "Singh et al. · Nutrients · 2025",
+      "baslik": {
+        "satirlar": ["2 CUPS", "A DAY?"]
+      }
+    },
+    {
+      "id": 2,
+      "metin": "Yet pooled trials in older adults do show a drop. The catch is what they counted.",
+      "gorsel": "a large watermelon wedge beside a small brown supplement bottle and a few white capsules, balanced on an old brass pan scale",
+      "baslik": {
+        "satirlar": ["THE CATCH"]
+      }
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know the real dose, and who should ask first.",
+      "gorsel": "a whole striped watermelon and a freshly cut half on a wooden counter, a stethoscope curled gently next to them"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with what is inside a watermelon, and why researchers became curious about this summer fruit in the first place.",
+      "gorsel": "a sunny garden patch with a ripe striped watermelon among broad leaves and curling vines, a wicker basket nearby"
+    },
+    {
+      "id": 5,
+      "bolum": "Inside a watermelon",
+      "tip": "kart",
+      "metin": "Watermelon is almost 92 percent water. But the small part that isn't water includes something unusual.",
+      "kart": {
+        "ust": "THE BASICS",
+        "baslik": "More than water",
+        "alt": "Water · natural sugar · L-citrulline"
+      }
+    },
+    {
+      "id": 6,
+      "metin": "It's called L-citrulline, an amino acid. Watermelon is one of the best known food sources of it, and it's found in both the red flesh and the pale rind.",
+      "gorsel": "a watermelon slice showing red flesh, pale rind and green striped skin, drawn large like a botanical textbook engraving",
+      "baslik": {
+        "satirlar": ["L-CITRULLINE"],
+        "not": "an amino acid in flesh and rind"
+      },
+      "etiket": "Rimando and Perkins-Veazie · J Chromatogr A · 2005"
+    },
+    {
+      "id": 7,
+      "metin": "Your body can turn citrulline into another amino acid, L-arginine. And arginine is the raw material for nitric oxide, a tiny gas that tells the muscle in your vessel walls to relax.",
+      "gorsel": "simple chains of small connected spheres changing shape in three steps, flowing from a watermelon wedge toward a tube-shaped vessel with small red discs",
+      "baslik": {
+        "satirlar": ["CITRULLINE", "→ ARGININE", "→ NITRIC OXIDE"]
+      }
+    },
+    {
+      "id": 8,
+      "metin": "When vessels relax, they widen a little, and the pressure inside them can ease. That is the theory. It's a reasonable one, but a good theory still has to be tested in people.",
+      "gorsel": "two tube-shaped vessels with small red discs side by side, one narrow and one gently widened, drawn as a clean textbook engraving with a small watermelon slice",
+      "baslik": {
+        "satirlar": ["WIDER", "VESSELS"]
+      }
+    },
+    {
+      "id": 9,
+      "metin": "First, a quick guide to the numbers. The top number, systolic pressure, is the push while your heart beats. The bottom number, diastolic, is the pressure between beats.",
+      "gorsel": "an antique round pressure gauge with a blank face and needle, a sphygmomanometer cuff, and a small watermelon wedge on a wooden desk",
+      "baslik": {
+        "satirlar": ["TOP AND", "BOTTOM"]
+      }
+    },
+    {
+      "id": 10,
+      "metin": "Under the 2025 American Heart Association and American College of Cardiology guideline, stage 1 high blood pressure begins at 130 on top or 80 on the bottom.",
+      "gorsel": "a home pressure monitor with a blank screen and its cuff on a kitchen table, a cup of tea and a small bowl of watermelon cubes",
+      "etiket": "AHA and ACC guideline · 2025",
+      "baslik": {
+        "satirlar": ["STAGE 1"],
+        "vurgu": "130/80",
+        "not": "mm Hg, either number"
+      }
+    },
+    {
+      "id": 11,
+      "bolum": "What the pooled trials found",
+      "tip": "kart",
+      "metin": "So what happens when researchers put this to the test? Let's look at the reviews that combine many small trials.",
+      "kart": {
+        "ust": "THE BIG PICTURE",
+        "baslik": "Pooled trials",
+        "alt": "Watermelon and citrulline, combined"
+      }
+    },
+    {
+      "id": 12,
+      "metin": "A 2025 review in Clinical Nutrition ESPEN gathered fifteen randomized trials, with 415 middle-aged and older participants. Some tested watermelon. Others tested L-citrulline taken as a supplement.",
+      "gorsel": "a neat stack of research papers with blank pages on a desk, a watermelon wedge on one side and a small brown supplement bottle on the other",
+      "etiket": "Luo et al. · Clin Nutr ESPEN · 2025",
+      "baslik": {
+        "satirlar": ["15 TRIALS"],
+        "not": "415 middle-aged and older adults"
+      }
+    },
+    {
+      "id": 13,
+      "metin": "In the older adults, systolic pressure fell by about 4 points, and diastolic by about 2 and a half points, compared with the control groups. That is a modest change, but a real signal.",
+      "gorsel": "a sphygmomanometer cuff with its gauge needle pointing slightly lower, a large watermelon wedge standing next to it on a clean table",
+      "baslik": {
+        "satirlar": ["OLDER ADULTS"],
+        "vurgu": "–4",
+        "not": "mm Hg systolic, watermelon and citrulline pooled"
+      }
+    },
+    {
+      "id": 14,
+      "metin": "The biggest drop came when citrulline was combined with arginine, about 10 points systolic. The authors concluded that this combination worked better than citrulline or watermelon alone.",
+      "tip": "grafik",
+      "grafik": {
+        "baslik": "Drop in systolic pressure",
+        "alt": "Points of mm Hg, pooled trials",
+        "cubuklar": [
+          {"etiket": "Older adults, all", "deger": 4.02, "metin": "−4"},
+          {"etiket": "Citrulline + arginine", "deger": 10.44, "metin": "−10"}
+        ],
+        "kaynak": "Luo et al., Clin Nutr ESPEN 2025 · 15 trials, 415 participants"
+      }
+    },
+    {
+      "id": 15,
+      "metin": "That matters, because a capsule with two concentrated amino acids is not the same thing as a bowl of fruit. The headline number can't simply be moved onto your plate.",
+      "gorsel": "a white bowl of watermelon cubes on the left and a heap of white capsules on the right, separated by a wooden ruler",
+      "baslik": {
+        "satirlar": ["CAPSULES", "ARE NOT FRUIT"]
+      }
+    },
+    {
+      "id": 16,
+      "metin": "An earlier 2019 review of citrulline supplements pooled eight trials. Systolic pressure fell by about 4 points, but the uncertainty ran from almost nothing to nearly 8. Diastolic pressure did not clearly change.",
+      "gorsel": "a brown supplement bottle and capsules beside an open notebook with blank pages, round eyeglasses and a small watermelon slice",
+      "etiket": "Barkhidarian et al. · Avicenna J Phytomed · 2019",
+      "baslik": {
+        "satirlar": ["WIDE", "UNCERTAINTY"]
+      }
+    },
+    {
+      "id": 17,
+      "metin": "And a 2023 review focused on watermelon, with nine randomized trials, reported lower systolic pressure and LDL cholesterol. It also found that fasting blood sugar went up.",
+      "gorsel": "a large halved watermelon on a laboratory bench beside a glucose meter with a blank screen and a rack of small glass tubes",
+      "etiket": "Karimi et al. · Diabetes Res Clin Pract · 2023",
+      "baslik": {
+        "satirlar": ["A MIXED", "RESULT"]
+      }
+    },
+    {
+      "id": 18,
+      "metin": "Its authors called the blood pressure evidence promising, and asked for larger and longer trials. So the signal is worth attention. It just isn't settled.",
+      "gorsel": "a long wooden research desk with an oil lamp, stacked journals with blank covers and a single watermelon wedge on a plate",
+      "baslik": {
+        "satirlar": ["PROMISING,", "NOT SETTLED"]
+      }
+    },
+    {
+      "id": 19,
+      "bolum": "Watermelon on its own",
+      "tip": "kart",
+      "metin": "Now for the question most people are really asking. What happens when people simply eat or drink watermelon?",
+      "kart": {
+        "ust": "THE HONEST PART",
+        "baslik": "Just the fruit",
+        "alt": "Smaller and mixed results"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "The most direct test came in 2025 from the Illinois Institute of Technology. Thirty-nine adults with elevated blood pressure got no watermelon, one cup a day, or two cups a day, for four weeks.",
+      "gorsel": "three bowls in a row on a research table, the first empty, the second with a little watermelon, the third heaped with watermelon cubes",
+      "etiket": "Singh et al. · Nutrients · 2025",
+      "baslik": {
+        "satirlar": ["0, 1 OR", "2 CUPS"]
+      }
+    },
+    {
+      "id": 21,
+      "metin": "Their pressure was tracked around the clock with a wearable monitor. That is a more thorough method than a single reading in the office, which can jump from minute to minute.",
+      "gorsel": "a portable pressure monitor with a blank screen and soft arm cuff on a bedside table, an alarm clock with a blank face and watermelon slice",
+      "baslik": {
+        "satirlar": ["24 HOURS"],
+        "not": "ambulatory monitoring"
+      }
+    },
+    {
+      "id": 22,
+      "metin": "Systolic pressure edged down in all three groups, including the one with no watermelon. The differences between groups were too small to rule out chance.",
+      "tip": "grafik",
+      "grafik": {
+        "baslik": "Change in 24-hour systolic",
+        "alt": "Drop in mm Hg at 4 weeks · no significant difference",
+        "cubuklar": [
+          {"etiket": "No watermelon", "deger": 1.8, "metin": "−1.8"},
+          {"etiket": "1 cup a day", "deger": 1.1, "metin": "−1.1"},
+          {"etiket": "2 cups a day", "deger": 3.2, "metin": "−3.2"}
+        ],
+        "kaynak": "Singh et al., Nutrients 2025 · 39 adults with elevated blood pressure"
+      }
+    },
+    {
+      "id": 23,
+      "metin": "It was a small pilot study, and the volunteers averaged about 41 years old. The researchers said a larger study or a higher intake might be needed. The National Watermelon Promotion Board paid for it.",
+      "gorsel": "a small group of empty wooden chairs around a table holding a plate of watermelon wedges, a tall window behind",
+      "baslik": {
+        "satirlar": ["A SMALL", "PILOT STUDY"]
+      }
+    },
+    {
+      "id": 24,
+      "metin": "A 2019 trial with the same funder had 33 adults with overweight or obesity eat two cups of watermelon daily for four weeks, and low-fat cookies during another four weeks.",
+      "gorsel": "a plate of fresh watermelon cubes on one side of a wooden table and a plate of plain round cookies on the other side",
+      "etiket": "Lum et al. · Nutrients · 2019",
+      "baslik": {
+        "satirlar": ["FRUIT OR", "COOKIES"]
+      }
+    },
+    {
+      "id": 25,
+      "metin": "The clearest pressure change was that it went up during the cookie weeks. With watermelon it did not significantly change in the detailed results. Swapping a refined snack for fruit may still be a good trade.",
+      "gorsel": "a hand reaching past a plate of cookies toward a bright bowl of watermelon cubes on a sunny kitchen counter",
+      "baslik": {
+        "satirlar": ["THE SWAP", "MATTERS"]
+      }
+    },
+    {
+      "id": 26,
+      "metin": "Then there's juice. In a 2021 trial, 21 healthy women past menopause drank two 12-ounce glasses of watermelon juice a day for four weeks, and a placebo drink for another four.",
+      "gorsel": "two tall glasses of red watermelon juice beside a cut watermelon and a jug, on a kitchen table in morning light",
+      "etiket": "Ellis et al. · Nutr Metab Cardiovasc Dis · 2021",
+      "baslik": {
+        "satirlar": ["THE JUICE", "TEST"]
+      }
+    },
+    {
+      "id": 27,
+      "metin": "Measures of blood vessel health, including round-the-clock pressure, did not improve. Fasting blood sugar rose slightly, although the researchers judged the rise too small to matter for these healthy women.",
+      "gorsel": "a glass of watermelon juice next to a glucose meter with a blank screen and a home pressure cuff on a wooden tray",
+      "baslik": {
+        "satirlar": ["NO VESSEL", "BENEFIT"]
+      }
+    },
+    {
+      "id": 28,
+      "metin": "So why do some studies look better? The encouraging ones often used a concentrated watermelon supplement, and studied people whose pressure was already high. In the practical part, we'll see why that difference in dose is so large.",
+      "gorsel": "a large watermelon beside a small glass jar of red powder and a wooden spoon, drawn like an old apothecary illustration"
+    },
+    {
+      "id": 29,
+      "metin": "In 2012, Florida State University researchers gave 14 adults with obesity, and prehypertension or stage 1 hypertension, a watermelon extract supplying 6 grams a day of citrulline and arginine. Over six weeks, arm and ankle pressure fell compared with placebo.",
+      "gorsel": "a glass apothecary jar of red powder with a measuring spoon, a sphygmomanometer cuff and a watermelon slice on a pharmacy counter",
+      "etiket": "Figueroa et al. · Am J Hypertens · 2012",
+      "baslik": {
+        "satirlar": ["AN EXTRACT"],
+        "vurgu": "6 G",
+        "not": "citrulline + arginine a day, 14 adults"
+      }
+    },
+    {
+      "id": 30,
+      "metin": "The same research group then studied 12 women past menopause with obesity and high blood pressure. With the supplement, pressure in the body's main artery near the heart dropped by about 10 points.",
+      "gorsel": "a textbook engraving of a heart shape with a large curved tube-shaped vessel rising from it, a watermelon wedge beside it",
+      "etiket": "Figueroa et al. · Menopause · 2013",
+      "baslik": {
+        "satirlar": ["12 WOMEN"],
+        "vurgu": "–10",
+        "not": "mm Hg in the aorta, supplement"
+      }
+    },
+    {
+      "id": 31,
+      "metin": "Those results are interesting, but the studies were tiny. And a supplement made to deliver a set amount is a very different thing from a slice at a picnic.",
+      "gorsel": "a picnic blanket with watermelon slices, a woven basket and two plates under a shady tree",
+      "baslik": {
+        "satirlar": ["SMALL", "STUDIES"]
+      }
+    },
+    {
+      "id": 32,
+      "bolum": "How much is a dose?",
+      "tip": "kart",
+      "metin": "This brings us to the number that surprises most people. How much citrulline is in a serving?",
+      "kart": {
+        "ust": "DO THE MATH",
+        "baslik": "Bowl versus capsule",
+        "alt": "Citrulline per cup"
+      }
+    },
+    {
+      "id": 33,
+      "metin": "A U.S. Department of Agriculture team measured about 1.9 milligrams of citrulline per gram of watermelon flesh. In a one-cup serving, that works out to roughly 300 milligrams.",
+      "gorsel": "a single glass measuring cup filled with watermelon cubes on a brass kitchen scale, a few seeds beside it",
+      "etiket": "Rimando and Perkins-Veazie · J Chromatogr A · 2005",
+      "baslik": {
+        "satirlar": ["ONE CUP"],
+        "vurgu": "~300 MG",
+        "not": "of citrulline, estimated"
+      }
+    },
+    {
+      "id": 34,
+      "metin": "It varies with the variety and where the melon was grown, so treat that as an estimate. Some melons carry more, some less. In another study, averages from two growing sites work out to about 250 and 470 milligrams a cup.",
+      "gorsel": "several different watermelon varieties, striped, dark green and pale, with red and yellow cut halves arranged on a market table"
+    },
+    {
+      "id": 35,
+      "metin": "The citrulline trials used about 3 to 9 grams a day. To reach just 3 grams from fruit, you'd need around ten cups of watermelon. Every day.",
+      "gorsel": "ten small glass cups of watermelon cubes arranged in two neat rows on a long wooden table",
+      "baslik": {
+        "satirlar": ["ABOUT", "10 CUPS"],
+        "not": "to match 3 grams of citrulline"
+      }
+    },
+    {
+      "id": 36,
+      "metin": "Ten cups bring roughly 94 grams of natural sugar and about 460 calories. That's not a plan anyone should follow to lower their pressure, especially with diabetes or prediabetes.",
+      "gorsel": "a towering heap of watermelon cubes in a huge bowl next to a glucose meter with a blank screen",
+      "etiket": "NC State Extension · 2024",
+      "baslik": {
+        "satirlar": ["SUGAR", "ADDS UP"],
+        "vurgu": "94 G",
+        "not": "in ten cups"
+      }
+    },
+    {
+      "id": 37,
+      "metin": "One cup, though, is a pleasant, modest food. It has about 46 calories and a little over 9 grams of sugar, and it helps you get some fluid on a warm day.",
+      "gorsel": "one small white bowl of watermelon cubes with a silver fork on a light tablecloth, a glass of water beside it",
+      "baslik": {
+        "satirlar": ["ONE CUP"],
+        "vurgu": "46",
+        "not": "calories"
+      }
+    },
+    {
+      "id": 38,
+      "metin": "What about juice? It's easy to drink several cups of fruit in one glass, and the sugar comes with it. Whole pieces are usually the better choice, and they fill you up more.",
+      "gorsel": "a tall glass of watermelon juice next to a plate of whole watermelon cubes and a fork, on a kitchen counter",
+      "baslik": {
+        "satirlar": ["EAT IT,", "DON'T POUR IT"]
+      }
+    },
+    {
+      "id": 39,
+      "bolum": "Who should be careful",
+      "tip": "kart",
+      "metin": "Watermelon is safe for most people as a normal food. A few groups should pause before eating large amounts.",
+      "kart": {
+        "ust": "SAFETY",
+        "baslik": "Ask before you load up",
+        "alt": "Kidneys · fluid limits · medicines"
+      }
+    },
+    {
+      "id": 40,
+      "metin": "First, kidney disease. One cup has about 180 milligrams of potassium, under 5 percent of the daily value, and the National Kidney Foundation lists watermelon as lower in potassium, with a limit of one cup.",
+      "gorsel": "a single measured cup of watermelon cubes beside a textbook engraving of two kidneys on a clean desk",
+      "etiket": "National Kidney Foundation",
+      "baslik": {
+        "satirlar": ["KIDNEY", "DISEASE"],
+        "vurgu": "1 CUP",
+        "not": "the listed limit"
+      }
+    },
+    {
+      "id": 41,
+      "metin": "Bigger bowls add up quickly. Ten cups would be about 1,800 milligrams of potassium. If your kidneys can't clear it well, that can be a real problem.",
+      "gorsel": "a very large bowl overflowing with watermelon cubes beside a textbook engraving of a kidney on a wooden table"
+    },
+    {
+      "id": 42,
+      "metin": "Second, fluid limits. Because watermelon is mostly water, people told to restrict fluids, for heart or kidney reasons, may need to count it toward their daily total.",
+      "gorsel": "a juicy watermelon wedge dripping into a glass measuring jug, a stethoscope resting nearby on the table",
+      "etiket": "DaVita",
+      "baslik": {
+        "satirlar": ["IT COUNTS", "AS FLUID"]
+      }
+    },
+    {
+      "id": 43,
+      "metin": "Third, medicines. Some blood pressure drugs, including ACE inhibitors and ARBs, can raise potassium, especially with kidney disease. Ask your doctor or pharmacist what amount of fruit makes sense for you.",
+      "gorsel": "a weekly pill organizer and a pharmacy bottle without markings beside a small bowl of watermelon cubes on a counter",
+      "baslik": {
+        "satirlar": ["CHECK YOUR", "MEDICINES"]
+      }
+    },
+    {
+      "id": 44,
+      "metin": "And citrulline supplements need extra care. WebMD advises not combining them with nitrates or erectile dysfunction drugs such as sildenafil, because pressure may drop dangerously. Be cautious with blood pressure medicines too.",
+      "gorsel": "a brown supplement bottle with capsules set apart from several pill bottles without markings by a wooden divider",
+      "etiket": "WebMD · L-citrulline",
+      "baslik": {
+        "satirlar": ["SUPPLEMENTS:", "ASK FIRST"]
+      }
+    },
+    {
+      "id": 45,
+      "metin": "Please don't stop or change a prescribed medicine because of a fruit or a capsule. Nothing in these studies shows that watermelon can replace treatment. If your readings are high, that is a conversation to have with your doctor, not something to fix at the fruit stand.",
+      "gorsel": "a doctor's consultation desk with a stethoscope, a closed notebook, a pill organizer and a small watermelon slice"
+    },
+    {
+      "id": 46,
+      "bolum": "How to enjoy it",
+      "tip": "kart",
+      "metin": "So how can you use all of this without overdoing it? Here are four practical ideas, starting with the one in your own fruit bowl.",
+      "kart": {
+        "ust": "HOW TO USE IT",
+        "baslik": "Enjoy it, sensibly",
+        "alt": "Four practical ideas"
+      }
+    },
+    {
+      "id": 47,
+      "metin": "One. Have a cup or so of fresh watermelon in place of a salty or sugary snack. Treat it as a good food, not as a medicine.",
+      "gorsel": "a bowl of watermelon cubes taking center place on a table while a bowl of chips and cookies sits pushed to the edge",
+      "baslik": {
+        "satirlar": ["SWAP A", "SNACK"]
+      }
+    },
+    {
+      "id": 48,
+      "metin": "Two. Build on habits with stronger support. The DASH eating pattern, rich in vegetables, fruits, whole grains, beans and low-fat dairy, is recommended for blood pressure. Watermelon fits right in.",
+      "gorsel": "a colorful spread of vegetables, beans, oats, a glass of milk, nuts and watermelon slices on a large kitchen table",
+      "etiket": "AHA and ACC guideline · 2025",
+      "baslik": {
+        "satirlar": ["THE DASH", "PATTERN"]
+      }
+    },
+    {
+      "id": 49,
+      "metin": "Keep sodium in check too. The guideline advises under 2,300 milligrams a day, ideally 1,500. Much of it comes from packaged and restaurant food, so go easy on salty toppings on your melon.",
+      "gorsel": "a salt shaker set aside from a plate of watermelon wedges, with canned soup and deli meat in the background",
+      "baslik": {
+        "satirlar": ["WATCH THE", "SODIUM"],
+        "vurgu": "1,500",
+        "not": "mg a day is the ideal"
+      }
+    },
+    {
+      "id": 50,
+      "metin": "Three. Keep moving. The guideline suggests 75 to 150 minutes of exercise a week, whether walking, strength work or both. Even a walk to the market for a melon is a start.",
+      "gorsel": "comfortable walking shoes on a park path beside a canvas shopping bag holding a small round watermelon",
+      "baslik": {
+        "satirlar": ["75 TO 150", "MINUTES"]
+      }
+    },
+    {
+      "id": 51,
+      "metin": "Four. Measure your own pressure at home. Sit quietly for a few minutes, use a validated arm cuff, and write the readings down to share with your doctor.",
+      "gorsel": "a home arm cuff monitor with a blank screen, a notebook with blank pages, a pencil and a slice of watermelon on a table",
+      "baslik": {
+        "satirlar": ["CHECK AT", "HOME"]
+      }
+    },
+    {
+      "id": 52,
+      "metin": "One week of fruit won't tell you much on its own, because readings bounce from day to day. Look at the trend over weeks, and let your doctor help you read it.",
+      "gorsel": "an open paper calendar with blank squares, a pencil, a sphygmomanometer cuff and a few watermelon cubes in a small dish"
+    },
+    {
+      "id": 53,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {
+        "ust": "THE TAKEAWAY",
+        "baslik": "Good fruit, not a remedy",
+        "alt": "One cup is food, not a dose"
+      }
+    },
+    {
+      "id": 54,
+      "metin": "Pooled trials in older adults show a drop of about 4 points on top. But they mix watermelon with concentrated citrulline, and the biggest effects came from combining it with arginine.",
+      "gorsel": "a watermelon wedge and a small supplement bottle side by side on a wooden desk with a sphygmomanometer cuff",
+      "baslik": {
+        "satirlar": ["POOLED:", "ABOUT –4"]
+      }
+    },
+    {
+      "id": 55,
+      "metin": "The fruit itself is less convincing. Two cups a day made no clear difference in the 2025 pilot trial, and juice did not help healthy women after menopause.",
+      "gorsel": "two cups of watermelon cubes and a glass of watermelon juice arranged together on a breakfast table",
+      "baslik": {
+        "satirlar": ["FRUIT ALONE:", "UNPROVEN"]
+      }
+    },
+    {
+      "id": 56,
+      "metin": "So enjoy a cup because it's refreshing and light. Check first if you have kidney disease, a fluid limit, or take blood pressure medicine.",
+      "gorsel": "a cheerful bowl of watermelon cubes on a porch table with two chairs and a summer garden beyond",
+      "baslik": {
+        "satirlar": ["ENJOY,", "SENSIBLY"]
+      }
+    },
+    {
+      "id": 57,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {
+        "ust": "THE FOOD ALMANAC",
+        "baslik": "Evidence over hype",
+        "alt": "For education only · not medical advice"
+      }
+    }
+  ]
+}
