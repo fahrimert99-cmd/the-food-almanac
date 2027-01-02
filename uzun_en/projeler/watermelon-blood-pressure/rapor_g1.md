@@ -9,3 +9,11 @@
 - **S07:** CITRULLINE → L-ARGININE → NITRIC OXIDE akışı, boncuk halkaları, parçacıklar, "RAW MATERIAL", "VESSEL WALL", "RELAX".
 - **S08:** dar ve geniş hortum (benzetme). "BEFORE", "RELAXED", "PRESSURE CAN EASE", "THEORY → TEST IN PEOPLE". Görsel yenilendi (eskisi şişe ve kirazdı); fazladan üçüncü hortum yamayla örtüldü.
 - **Not:** görsel yenilemede Cloudflare kotası doluydu, adaylar Hugging Face'ten geldi (günlük ücretsiz haktan kullanıldı).
+
+## Grup 1, ek iş: sahne 48–51
+
+- **S48:** DASH masası. "2", "stronger support", başlık, 5 grup etiketi (sözüyle), kaynak + onay işareti, "WATERMELON". Görsel kusuru görülmedi.
+- **S49:** sodyum. Başlık, "<2,300" ve "1,500" rozetleri, paketli / restoran / tuzlu süs / karpuz etiketleri.
+- **S50:** yürüyüş. "3", "75 TO 150 MINUTES", yürüme / kuvvet / ikisi birden, markete yürüyüş etiketleri, "A START".
+- **S51:** evde ölçüm. "4", başlık, 4 adımlı liste, cihaz ve defter etiketleri. Görsel yenilendi (eskisinde manşon kopuk kol gibiydi, cihazda sahte yazı vardı). Yeni görselde kol manşonu belirgin değil (küçük bant), bu yüzden manşona etiket konmadı.
+- **Not:** hazirla.py "sahne 52: görsel yok -> tam/51" uyarısı verdi; 52 bu grubun işi değil, kontrol edilmeli.
