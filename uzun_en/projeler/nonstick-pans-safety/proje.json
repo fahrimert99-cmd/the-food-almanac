@@ -1,0 +1,393 @@
+{
+  "slug": "nonstick-pans-safety",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Is a Scratched Nonstick Pan Safe to Cook With?",
+  "yorum": "How old is the nonstick pan you use most, and what does its surface look like today? Have you switched to another kind of pan?",
+  "aciklama_giris": "That scratched frying pan in your cupboard raises a fair question. Scratches do release tiny particles, but what they mean for health is still largely unknown. The clearer risk is heat, especially an empty pan left on the burner.\n\nWe explain the difference between PFOA and PTFE, what changed in US manufacturing, what lab studies of damaged coatings measured, how ceramic, stainless steel and cast iron compare, and when it makes sense to replace a pan.",
+  "kaynaklar": [
+    "Luo Y, Gibson CT, Chuah C, Tang Y, Naidu R, Fang C. Raman imaging for the identification of Teflon microplastics and nanoplastics released from non-stick cookware. Science of the Total Environment. 2022. doi:10.1016/j.scitotenv.2022.158293",
+    "Begley TH, et al. Perfluorochemicals: potential sources of and migration from food packaging. Food Additives and Contaminants. 2005. PMID 16227186",
+    "US Environmental Protection Agency. Fact sheet: 2010/2015 PFOA Stewardship Program.",
+    "American Cancer Society. Perfluorooctanoic acid (PFOA), Teflon, and related chemicals.",
+    "International Agency for Research on Cancer. IARC Monographs Volume 135: Questions and Answers. 2023.",
+    "Agency for Toxic Substances and Disease Registry. ToxFAQs for Perfluoroalkyls.",
+    "US Food and Drug Administration. Authorized uses of PFAS in food contact applications.",
+    "German Federal Institute for Risk Assessment (BfR). Questions and answers on cookware with a non-stick coating made of PTFE. 2025.",
+    "Cole M, Gomiero A, Jaén-Gil A, Haave M, Lusher A. Microplastic and PTFE contamination of food from cookware. Science of the Total Environment. 2024. PMID 38641111",
+    "America's Poison Centers, Poison Control. Teflon flu. poison.org.",
+    "Hamaya R, et al. Polytetrafluoroethylene fume-induced pulmonary edema: a case report and review of the literature. Journal of Medical Case Reports. 2015. PMID 25971706",
+    "Rossi S, Valdrè F, Calovi M. Validation of adhesion characterization methods for antistick coatings applied in cooking systems. Journal of Coatings Technology and Research. 2022. doi:10.1007/s11998-022-00611-3",
+    "Kamerud KL, Hobbie KA, Anderson KA. Stainless steel leaches nickel and chromium into foods during cooking. Journal of Agricultural and Food Chemistry. 2013. PMID 23984718",
+    "Brittin HC, Nossaman CE. Iron content of food cooked in iron utensils. Journal of the American Dietetic Association. 1986. PMID 3722654",
+    "NIH Office of Dietary Supplements. Iron: fact sheet for consumers.",
+    "Consumer Reports. How to make your nonstick frying pan last.",
+    "America's Test Kitchen. How often should I replace my nonstick pan?"
+  ],
+  "kapak": {
+    "satirlar": ["SCRATCHED", "PAN SAFE?"],
+    "vurgu": "500°F",
+    "vurgu_alt": "BREAKDOWN",
+    "gorsel": "a large black nonstick frying pan seen close up at an angle, several bright silver scratches across its surface, a golden fried egg and a wooden spatula overlapping its rim, tightly grouped, bright and appetizing"
+  },
+  "kahraman": "pan",
+  "etiketler": [
+    "are nonstick pans safe",
+    "scratched nonstick pan",
+    "is teflon safe",
+    "safest cookware",
+    "pfoa",
+    "ptfe",
+    "ceramic pans",
+    "cast iron",
+    "stainless steel cookware",
+    "kitchen safety"
+  ],
+  "seslendirme_duzelt": {
+    "PFOA": "P F O A",
+    "PTFE": "P T F E",
+    "PFAS": "P fass"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "A scratch in your pan",
+      "metin": "If your nonstick pan is scratched, consider this. In a 2022 laboratory study, researchers estimated that one crack in the coating could release about 9,100 tiny plastic particles.",
+      "gorsel": "a black nonstick frying pan on a wooden kitchen table with one long bright scratch across its surface, a magnifying glass held above the scratch",
+      "etiket": "Luo et al. · Sci Total Environ · 2022",
+      "baslik": {"satirlar": ["ONE CRACK"], "vurgu": "9,100", "not": "particles, a laboratory estimate"}
+    },
+    {
+      "id": 2,
+      "metin": "But something you can do to a brand new pan matters more.",
+      "gorsel": "a brand new shiny nonstick pan sitting empty on a glowing gas burner, thin wisps of vapor rising from it",
+      "baslik": {"satirlar": ["NOT JUST", "THE SCRATCH"]}
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know when to replace yours, and which cooking habit to stop.",
+      "gorsel": "three kitchen pans side by side on a counter, a worn nonstick pan, a steel pan and a black iron skillet"
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with two names that often get mixed up, even though they describe very different chemicals.",
+      "gorsel": "a vintage kitchen shelf with an old nonstick pan, two small plain glass bottles and a wooden spoon"
+    },
+    {
+      "id": 5,
+      "bolum": "Two chemicals, often confused",
+      "tip": "kart",
+      "metin": "The first is PTFE, best known by the brand name Teflon. The second is PFOA. One is the coating. The other was a helper used to make it.",
+      "kart": {"ust": "THE BASICS", "baslik": "PTFE is not PFOA", "alt": "The coating and the processing aid"}
+    },
+    {
+      "id": 6,
+      "metin": "PTFE is the slippery surface itself. It is a very long, stable molecule that resists heat and most chemicals, which is why eggs slide right off it.",
+      "gorsel": "a fried egg sliding smoothly across the glossy surface of a tilted nonstick pan above a wooden table",
+      "baslik": {"satirlar": ["PTFE"], "not": "the nonstick coating itself"}
+    },
+    {
+      "id": 7,
+      "metin": "It belongs to a large family called PFAS, often nicknamed forever chemicals, because many of them break down extremely slowly in the environment and some build up in the body. So the name matters, but the details matter more.",
+      "gorsel": "a quiet river winding past a distant old factory with smokestacks, a forgotten rusty pan lying among the reeds on the bank"
+    },
+    {
+      "id": 8,
+      "metin": "PFOA was a processing aid used in making PTFE. In 2005, scientists at the Food and Drug Administration reported small leftover traces in nonstick cookware, measured in parts per billion.",
+      "gorsel": "an antique laboratory bench with a brass balance, glass flasks and a nonstick pan waiting to be tested",
+      "etiket": "Begley et al. · Food Addit Contam · 2005",
+      "baslik": {"satirlar": ["PFOA"], "not": "a processing aid, traces in parts per billion"}
+    },
+    {
+      "id": 9,
+      "metin": "PFOA is the chemical behind most of the alarming headlines. In 2023, the International Agency for Research on Cancer classified it as carcinogenic to humans.",
+      "gorsel": "a stack of folded old newspapers with blank pages beside a pair of reading glasses and a nonstick pan",
+      "etiket": "IARC Monographs Volume 135 · 2023"
+    },
+    {
+      "id": 10,
+      "metin": "That rating says PFOA can cause cancer. It does not say how much risk a particular pan carries. The evidence in people was limited, and pointed to kidney and testicular cancer.",
+      "gorsel": "a scientist's desk with a brass microscope, a closed notebook and a small nonstick pan under a warm reading lamp",
+      "baslik": {"satirlar": ["HAZARD", "IS NOT RISK"]}
+    },
+    {
+      "id": 11,
+      "metin": "Here is what changed. In 2006, the Environmental Protection Agency asked eight major manufacturers to phase PFOA out. The companies reported that they met the goal, which aimed for elimination by 2015.",
+      "gorsel": "an old factory building with tall chimneys beside a newer clean workshop where fresh pans are stacked in neat rows",
+      "etiket": "US EPA · PFOA Stewardship Program",
+      "baslik": {"satirlar": ["PHASED OUT"], "vurgu": "2015", "not": "target year for companies in the program"}
+    },
+    {
+      "id": 12,
+      "metin": "So a pan made in the United States in recent years should not have been made with PFOA. Older pans may have been. And PFOA is still made in some other countries, so some imported goods may contain it.",
+      "gorsel": "an old dented nonstick pan with a faded handle next to a glossy new pan on a kitchen counter",
+      "baslik": {"satirlar": ["HOW OLD IS", "YOUR PAN?"]}
+    },
+    {
+      "id": 13,
+      "metin": "It also helps to know that for most people, the main sources of PFOA exposure are usually contaminated food and drinking water, according to the federal toxic substances agency.",
+      "gorsel": "a glass of tap water filling under a kitchen faucet, a bowl of vegetables and a clean pan beside the sink",
+      "etiket": "ATSDR · ToxFAQs for Perfluoroalkyls"
+    },
+    {
+      "id": 14,
+      "metin": "One caution. The replacement chemicals are newer, and the American Cancer Society notes they have not been studied long enough to be fully understood. So a label saying free of PFOA tells you what is missing, not everything that is there.",
+      "gorsel": "a row of plain unmarked glass bottles on a laboratory shelf, a new nonstick pan leaning beside them"
+    },
+    {
+      "id": 15,
+      "bolum": "What a scratch releases",
+      "tip": "kart",
+      "metin": "Now to the scratch itself. What actually comes off a damaged coating, and does it matter? The first question has better answers than the second.",
+      "kart": {"ust": "UNDER THE SURFACE", "baslik": "What comes off", "alt": "Particles measured in the laboratory"}
+    },
+    {
+      "id": 16,
+      "metin": "The Australian team behind that 2022 study used a light-based imaging method to examine damaged nonstick pots. They estimated that a badly broken coating could shed around 2.3 million micro and nanoplastic particles.",
+      "gorsel": "a narrow beam of light from an antique optical instrument shining onto the scratched surface of a nonstick pan",
+      "etiket": "Luo et al. · Sci Total Environ · 2022"
+    },
+    {
+      "id": 17,
+      "metin": "Micro means pieces smaller than a few millimeters, and many are far too small to see. Nanoplastics are smaller still. Counting them is difficult, so treat these numbers as rough estimates.",
+      "gorsel": "a scratched pan with a large round magnified inset showing many tiny irregular flakes of dark coating",
+      "baslik": {"satirlar": ["ROUGH", "ESTIMATES"]}
+    },
+    {
+      "id": 18,
+      "metin": "A 2024 study led from the Plymouth Marine Laboratory in England cooked and cooled a jelly that stood in for food. Cookware made without plastic added no detectable microplastics.",
+      "gorsel": "a glass bowl of clear wobbly jelly on a kitchen bench beside a steel pot, a pan and a wooden spoon",
+      "etiket": "Cole et al. · Sci Total Environ · 2024"
+    },
+    {
+      "id": 19,
+      "metin": "Plastic and nonstick items did add particles, including PTFE. The researchers estimated roughly 2,400 to 5,000 pieces a year in home-cooked food, at one prepared meal a day.",
+      "gorsel": "a dinner plate of home cooked food with a black spatula and a worn nonstick pan behind it, tiny dark flecks scattered nearby",
+      "baslik": {"satirlar": ["PER YEAR"], "vurgu": "2,400+", "not": "estimated particles from plastic cookware"}
+    },
+    {
+      "id": 20,
+      "metin": "What do those particles do inside a person? Honestly, we know very little. Neither study measured any health effect, and the authors of the jelly study said the implications remain unclear.",
+      "gorsel": "a quiet research desk with an open notebook of blank pages, an oil lamp and a scratched pan",
+      "baslik": {"satirlar": ["HEALTH EFFECTS", "UNKNOWN"]}
+    },
+    {
+      "id": 21,
+      "metin": "Germany's risk assessment institute takes a reassuring view of swallowed flakes. It says PTFE is inert, leaves the body unchanged, and particles from a scratched pan are not expected to cause harm.",
+      "gorsel": "a scratched nonstick pan beside a calm engraving of a human digestive tract drawn as a simple textbook plate",
+      "etiket": "BfR · Germany · 2025",
+      "baslik": {"satirlar": ["SWALLOWED", "FLAKES"], "not": "no harm expected, says the German agency"}
+    },
+    {
+      "id": 22,
+      "metin": "The Food and Drug Administration still authorizes these coatings, and says studies show negligible amounts of PFAS can migrate from them into food. Its explanation is that manufacturing at very high heat drives off nearly all the small molecules that could move.",
+      "gorsel": "a neatly set kitchen counter with a nonstick pan of sauteed vegetables and a closed folder beside it",
+      "etiket": "US FDA"
+    },
+    {
+      "id": 23,
+      "metin": "So a scratched pan is not a known emergency. But reassurance from a regulator is not the same as long-term proof. Both facts can be true. The part with real, documented harm is heat.",
+      "gorsel": "a balance scale holding a scratched pan on one side and a small flame on the other side",
+      "baslik": {"satirlar": ["THE BIGGER", "RISK: HEAT"]}
+    },
+    {
+      "id": 24,
+      "bolum": "When a pan gets too hot",
+      "tip": "kart",
+      "metin": "When PTFE gets hot enough, it starts to break down and gives off fumes. An empty pan can get there surprisingly easily.",
+      "kart": {"ust": "THE REAL CONCERN", "baslik": "Heat changes everything", "alt": "Empty pans and high flames"}
+    },
+    {
+      "id": 25,
+      "tip": "grafik",
+      "metin": "The German institute puts decomposition at about 680 degrees Fahrenheit. Watery food holds a pan near 212 degrees. A home oven tops out at around 480.",
+      "grafik": {
+        "baslik": "Where the coating breaks down",
+        "alt": "Temperatures in degrees Fahrenheit",
+        "cubuklar": [
+          {"etiket": "Watery food", "deger": 212, "metin": "212°F"},
+          {"etiket": "Oven, about max", "deger": 482, "metin": "480°F"},
+          {"etiket": "PTFE breaks down", "deger": 680, "metin": "680°F"}
+        ],
+        "kaynak": "German Federal Institute for Risk Assessment (BfR), 2025"
+      }
+    },
+    {
+      "id": 26,
+      "metin": "US poison experts are more cautious. They say the coating starts to break down above about 500 degrees. Either way, the sensible goal is to stay well below both figures.",
+      "gorsel": "an antique kitchen thermometer with a blank face leaning against a pan on a stove with a low blue flame",
+      "etiket": "Poison Control · poison.org",
+      "baslik": {"satirlar": ["STAY WELL", "BELOW"], "vurgu": "500°F"}
+    },
+    {
+      "id": 27,
+      "metin": "Here is the habit to stop: preheating an empty nonstick pan. With nothing inside to absorb the heat, a dry pan can reach an extremely high temperature while you're chopping an onion or answering the phone.",
+      "gorsel": "an empty nonstick pan smoking on a lit stove while a cutting board with a half chopped onion and a knife waits nearby",
+      "baslik": {"satirlar": ["NEVER HEAT", "IT EMPTY"]}
+    },
+    {
+      "id": 28,
+      "metin": "Breathing those fumes can cause polymer fume fever, sometimes called Teflon flu. Chills, fever, headache, body aches, and sometimes chest tightness can follow, usually within a few hours.",
+      "gorsel": "a cozy armchair with a folded blanket, a cup of hot tea and a glass thermometer on a side table",
+      "baslik": {"satirlar": ["TEFLON FLU"], "not": "symptoms usually start within hours"}
+    },
+    {
+      "id": 29,
+      "metin": "Symptoms usually pass in a day or two. People with asthma or other lung disease are more likely to have breathing trouble. Rarely, serious lung injury has occurred. Because it can feel like a cold or the flu, mention the pan if you see a doctor.",
+      "gorsel": "an open kitchen window with curtains blowing gently, fresh air drawn as fine lines flowing past a cooling pan",
+      "etiket": "Poison Control · poison.org"
+    },
+    {
+      "id": 30,
+      "metin": "In one published case from Japan, a 35-year-old man developed severe breathing problems after a coated pan sat on a gas flame for about ten hours. He recovered with hospital treatment.",
+      "gorsel": "a blackened warped pan on an old gas stove in a dim kitchen with a round wall clock with a blank face",
+      "etiket": "Hamaya et al. · J Med Case Rep · 2015"
+    },
+    {
+      "id": 31,
+      "metin": "If it happens to you, turn off the heat, open windows, run the exhaust fan, and leave the area. Call Poison Help at 1-800-222-1222, and call 911 if someone has trouble breathing.",
+      "gorsel": "a hand turning off a stove knob beneath a running range hood, a hot pan resting on the burner",
+      "baslik": {"satirlar": ["HEAT OFF,", "AIR IN"], "not": "Poison Help: 1-800-222-1222"}
+    },
+    {
+      "id": 32,
+      "metin": "And if you keep a pet bird, take special care. Birds are extremely sensitive to these fumes, and sudden death can be the first sign. Keep them out of the kitchen.",
+      "gorsel": "a small yellow canary in a wire cage by a sunny window, far from a stove and pan in the next room",
+      "baslik": {"satirlar": ["PET BIRDS"], "not": "extremely sensitive to these fumes"}
+    },
+    {
+      "id": 33,
+      "bolum": "How other pans compare",
+      "tip": "kart",
+      "metin": "Maybe you're thinking of switching. Ceramic, stainless steel and cast iron each avoid a PTFE coating, and each comes with its own trade-off.",
+      "kart": {"ust": "THE ALTERNATIVES", "baslik": "Every pan has a trade-off", "alt": "Ceramic · Stainless · Cast iron"}
+    },
+    {
+      "id": 34,
+      "metin": "Ceramic nonstick pans usually have a coating made by what is called a sol-gel process. In a 2022 laboratory test, that type released food less well than PTFE, both before and after wear.",
+      "gorsel": "a pale cream ceramic coated pan with an egg partly stuck to its surface, a wooden spatula lifting the edge",
+      "etiket": "Rossi et al. · J Coat Technol Res · 2022",
+      "baslik": {"satirlar": ["CERAMIC"], "not": "lost out to PTFE on nonstick durability"}
+    },
+    {
+      "id": 35,
+      "metin": "It also degraded more easily. So expect to replace a ceramic pan sooner. And we found little research on the health effects of worn ceramic coatings, so I wouldn't call it proven healthier.",
+      "gorsel": "a well used ceramic pan with a dull worn patch in its center resting on a dish towel"
+    },
+    {
+      "id": 36,
+      "metin": "Stainless steel has no coating to flake. It can release some nickel and chromium, though, especially when acidic food simmers for hours. Both are metals that are part of the steel itself.",
+      "gorsel": "a gleaming stainless steel saucepan with rich red tomato sauce bubbling gently, fresh tomatoes beside the pan",
+      "baslik": {"satirlar": ["STAINLESS", "STEEL"]}
+    },
+    {
+      "id": 37,
+      "metin": "In a 2013 study, after six hours of cooking tomato sauce, nickel levels had risen up to 26-fold and chromium up to 7-fold, depending on the grade of steel.",
+      "gorsel": "a tall steel pot of tomato sauce on a stove with an antique timer beside it and a wooden spoon",
+      "etiket": "Kamerud et al. · J Agric Food Chem · 2013",
+      "baslik": {"satirlar": ["6 HOURS OF", "TOMATO SAUCE"], "vurgu": "UP TO 26X", "not": "nickel in the sauce"}
+    },
+    {
+      "id": 38,
+      "metin": "New pans released the most, and the amounts fell with repeated use, leveling off by about the sixth round of cooking. If you have a nickel allergy, ask your doctor whether this matters for you.",
+      "gorsel": "a row of stainless steel pots from shiny new to gently used arranged on a wooden shelf with a small pan"
+    },
+    {
+      "id": 39,
+      "metin": "Cast iron adds iron to food. In a study of 20 foods, 90 percent picked up significantly more iron in iron cookware, especially moist, acidic foods cooked longer.",
+      "gorsel": "a black cast iron skillet pan filled with simmering tomato and bean stew on a rustic stove",
+      "etiket": "Brittin and Nossaman · J Am Diet Assoc · 1986",
+      "baslik": {"satirlar": ["CAST IRON"], "vurgu": "90%", "not": "of foods tested gained more iron"}
+    },
+    {
+      "id": 40,
+      "metin": "Extra iron isn't good for everyone. If you have hemochromatosis, a condition where the body stores too much iron, ask your doctor before cooking this way often.",
+      "gorsel": "a heavy iron skillet pan on a table beside a stethoscope and a closed notebook"
+    },
+    {
+      "id": 41,
+      "metin": "Weight matters too. A large cast iron skillet can be heavy to lift when it's full, so if your wrists or shoulders are sore, choose a smaller pan or one with a second handle.",
+      "gorsel": "two hands carefully holding a heavy iron skillet pan by both handles above a kitchen counter"
+    },
+    {
+      "id": 42,
+      "bolum": "When to replace your pan",
+      "tip": "kart",
+      "metin": "So should the scratched pan go? We found no firm rule from a US agency, and even kitchen testing experts disagree. Here is how they see it.",
+      "kart": {"ust": "HOW TO DECIDE", "baslik": "Keep it or replace it?", "alt": "A practical checklist"}
+    },
+    {
+      "id": 43,
+      "metin": "Consumer Reports advises throwing out nonstick pans with chips or scratches. America's Test Kitchen says a scratched pan may still be usable, though food will stick more.",
+      "gorsel": "two nearly identical scratched pans on a test kitchen counter, one beside a bin and one holding an omelet"
+    },
+    {
+      "id": 44,
+      "metin": "Our practical reading is this. A few light surface marks are not a reason to panic. Replace the pan if the coating is flaking or peeling, or deeply scratched down to the metal.",
+      "gorsel": "a close view of a nonstick pan with the dark coating peeling away in patches to show bare silver metal",
+      "baslik": {"satirlar": ["FLAKING OR", "PEELING?"], "not": "time to replace it"}
+    },
+    {
+      "id": 45,
+      "metin": "Replace it if the bottom is warped, so it rocks on the burner and heats unevenly. A wobbly pan can also tip and cause a burn. To check, set the cold, empty pan on a flat counter and press gently on one side.",
+      "gorsel": "a warped pan tilting unevenly on a flat stove top with a small gap of light visible beneath its base"
+    },
+    {
+      "id": 46,
+      "metin": "Consider replacing it if it's old enough to date from before 2015 and you don't know how it was made. That is a cautious choice, not a proven necessity.",
+      "gorsel": "a vintage nonstick pan with a worn handle hanging on a hook in an old fashioned kitchen"
+    },
+    {
+      "id": 47,
+      "bolum": "Cook safely tonight",
+      "tip": "kart",
+      "metin": "And whatever pan you keep, a few simple habits lower the chance of overheating and help the surface last.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "Five easy habits", "alt": "For any nonstick pan"}
+    },
+    {
+      "id": 48,
+      "metin": "One. Put oil, butter, or food in the pan before you turn on the heat. Two. Use low or medium heat. Eggs, fish, and pancakes rarely need more.",
+      "gorsel": "a pat of butter melting gently in a nonstick pan over a small low flame, eggs waiting in a bowl",
+      "baslik": {"satirlar": ["LOW OR", "MEDIUM"]}
+    },
+    {
+      "id": 49,
+      "metin": "Three. Treat smoking oil as a warning to take the pan off the heat. And save broiling, grilling and high-heat searing for steel or cast iron.",
+      "gorsel": "a thick steak searing in a black iron skillet pan while a nonstick pan rests safely to the side",
+      "baslik": {"satirlar": ["HIGH HEAT?", "USE IRON"]}
+    },
+    {
+      "id": 50,
+      "metin": "Four. Turn on the exhaust fan or open a window. Five. Use wooden or silicone utensils, wash with a soft sponge, and avoid stacking other pans on the coating without a cloth between them.",
+      "gorsel": "a wooden spoon, a silicone spatula and a soft sponge laid out beside a clean nonstick pan and a folded cloth"
+    },
+    {
+      "id": 51,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Watch the heat", "alt": "Then look at the surface"}
+    },
+    {
+      "id": 52,
+      "metin": "PTFE is the coating, and PFOA was a chemical used to make it. Major manufacturers reported phasing PFOA out by 2015.",
+      "gorsel": "an old pan and a new pan side by side on a wooden table in soft morning light"
+    },
+    {
+      "id": 53,
+      "metin": "Damaged coatings do shed tiny particles. The long-term effects are still unknown, while regulators do not expect harm from normal use.",
+      "gorsel": "a scratched pan under a magnifying glass with a few tiny dark flakes beside it on a white cloth"
+    },
+    {
+      "id": 54,
+      "metin": "The clearest danger is overheating, especially an empty pan. Keep the heat moderate, and replace a pan that is flaking, deeply scratched, or warped.",
+      "gorsel": "a pan of vegetables cooking gently over a low flame beneath an open window with herbs on the sill"
+    },
+    {
+      "id": 55,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
