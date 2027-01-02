@@ -1,12 +1,6 @@
-# Sahne raporu — grup 2 (9–16)
+# Grup 2: sahne 22, 23, 24
 
-- **S09:** Terazi. Vuruşlar: doymuş yağ, rafine nişasta, badem etiketleri; "THE FOOD MIX" başlığı; lif hapı. Kusur yok.
-- **S10:** Bölüm kartı (11, 12, 14 kırpımları); "FAIRLY CONSISTENT / MODEST" hapları.
-- **S11:** Görsel solda, sağda 36 yayın ile LDL, toplam kolesterol, ApoB kartları. Gözlük sapındaki sahte yazı boyandı; görsel kenarı maskeyle yumuşatıldı.
-- **S12:** 2019, 15 çalışma, 534 kişi, "–6" rozeti. Kitaplardaki sahte yazılar ve dikey kâğıt ek izi örtüldü.
-- **S13:** "REAL, BUT SMALL", 150'lik LDL'de 5 puanlık ölçekli çubuk, "≈ 3%" rozeti.
-- **S14:** HDL başlığı, "BARELY MOVED", yeni ve eski derleme kutuları.
-- **S15:** Ölçülen: kolesterol; test edilmeyen: kalp krizi ve inme. "BLOOD CHOLESTEROL" etiketi kalp simgesini gösteriyor.
-- **S16:** İki tabak arasında takas okları ve soru işareti, "ONE SWAP".
-
-Yeniden üretilen görsel yok. Çözülemeyen sorun yok.
+- **22:** Üç tabak. "A SECOND STUDY" → 27 yetişkin → 3 plan, 1'er ay → MUFFINS / ALMONDS / HALF OF EACH etiketleri; kaynak hapı. Görsel yeniden üretildi (önceden 21'in kavanoz görseli kullanılıyordu; Cloudflare, kabul edildi). Not: 3. tabak yarım kek yerine ekmek dilimi + 2 beyaz bademe benziyor.
+- **23:** Doz grafiği. Tam porsiyon −9,4% → yarım −4,4% → muffin "NO CLEAR CHANGE"; her biri sözüyle gelir. Görsel yok, kusur yok.
+- **24:** Badem kasesi. 2.5 OZ rozeti → ≈400 kalori (etikete göre) → küçük/kısa çalışma → miktar önemli olabilir → herkes için hedef değil. Görselde kusur yok, yeniden üretilmedi.
+- Açık sorun yok.
