@@ -1,5 +1,5 @@
 {
-  "aktif": "grilled-charred-meat-cancer",
+  "aktif": null,
   "videolar": {
     "food-order-blood-sugar": {
       "asama": "yuklendi",
@@ -609,7 +609,7 @@
     },
     "grilled-charred-meat-cancer": {
       "slot": "2027-06-11T14:00:00Z",
-      "asama": "sahne",
+      "asama": "yuklendi",
       "baslangic": "2027-01-02T15:06:26Z",
       "sahne_deneme": 0
     }
