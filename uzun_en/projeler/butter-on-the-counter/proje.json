@@ -1,0 +1,393 @@
+{
+  "slug": "butter-on-the-counter",
+  "kanal": "The Food Almanac",
+  "dil": "en",
+  "baslik": "Butter on the Counter: Is It Safe?",
+  "yorum": "Where does your butter live, on the counter or in the fridge? And how long does a stick usually last in your kitchen?",
+  "aciklama_giris": "Can butter stay out on the counter? Guidance quoted from the USDA allows about one to two days, but the kind of butter and the warmth of your kitchen matter. In one laboratory test, germs added to salted whipped butter grew within one to two days at 70 degrees Fahrenheit.\n\nWe cover salted, unsalted and whipped butter, why rancid flavor is not the same as food poisoning, who should be extra careful, the limits of the research, and a simple covered-dish routine.",
+  "kaynaklar": [
+    "Holliday SL, Adler BB, Beuchat LR. Viability of Salmonella, Escherichia coli O157:H7, and Listeria monocytogenes in butter, yellow fat spreads, and margarine as affected by temperature and physical abuse. Food Microbiology. 2003;20:159-168. doi:10.1016/S0740-0020(02)00127-2",
+    "Gayton A, Akdemir Evrendilek G. Is It Actually Safe to Leave Butter on the Counter? An Expert Weighs In. University of Maine Cooperative Extension. 2026. https://extension.umaine.edu/food-health/2026/05/21/butter/",
+    "21 U.S.C. § 321a. Definition of butter.",
+    "Safety+Health Magazine, National Safety Council. Is butter better (and safer) in the fridge? Quoting USDA and the FoodKeeper app.",
+    "Institute of Food Technologists. Evaluation and Definition of Potentially Hazardous Foods. Report for the US Food and Drug Administration. 2001.",
+    "Veberg A, Olsen E, Nilsen AN, Wold JP. Front-face fluorescence measurement of photosensitizers and lipid oxidation products during the photooxidation of butter. Journal of Dairy Science. 2007;90(5):2189-2199. PMID 17430917",
+    "Adler BB, Beuchat LR. Death of Salmonella, Escherichia coli O157:H7, and Listeria monocytogenes in garlic butter as affected by storage temperature. Journal of Food Protection. 2002;65(12):1976-1980. PMID 12495019",
+    "Holliday SL, Beuchat LR. Viability of Salmonella, Escherichia coli O157:H7, and Listeria monocytogenes in yellow fat spreads as affected by storage temperature. Journal of Food Protection. 2003;66(4):549-558. PMID 12696676",
+    "StateFoodSafety. An age-old debate: can you leave butter out?",
+    "US Food and Drug Administration. Food Safety for Older Adults and People with Cancer, Diabetes, HIV/AIDS, Organ Transplants, and Autoimmune Diseases."
+  ],
+  "kapak": {
+    "satirlar": ["BUTTER", "LEFT OUT?"],
+    "vurgu": "1–2",
+    "vurgu_alt": "DAYS",
+    "gorsel": "a very large golden stick of butter seen close up on a white butter dish, its glass lid leaning against it, a butter knife and a thick slice of crusty toast overlapping behind, tightly grouped, bright and appetizing"
+  },
+  "kahraman": "butter",
+  "etiketler": [
+    "can you leave butter out",
+    "how long can butter sit out",
+    "butter on the counter",
+    "salted vs unsalted butter",
+    "room temperature butter",
+    "whipped butter",
+    "rancid butter",
+    "food safety",
+    "food safety for seniors",
+    "butter storage"
+  ],
+  "seslendirme_duzelt": {
+    "USDA": "U S D A",
+    "FDA": "F D A",
+    "E. coli": "E coli"
+  },
+  "sahneler": [
+    {
+      "id": 1,
+      "bolum": "Counter or fridge?",
+      "metin": "If your butter lives on the counter, the type matters. In a lab test, germs added to salted whipped butter grew within one to two days at 70 degrees.",
+      "gorsel": "a golden stick of butter on a white dish on a sunny kitchen counter, glass lid set beside it, a butter knife resting nearby",
+      "etiket": "Holliday et al. · Food Microbiology · 2003"
+    },
+    {
+      "id": 2,
+      "metin": "Yet an unsalted whipped butter in that test grew none, so salt isn't the whole story.",
+      "gorsel": "two small round tubs of fluffy whipped butter standing side by side on a wooden table, a small salt cellar behind one of them"
+    },
+    {
+      "id": 3,
+      "metin": "By the end, you'll know which butter can stay out, and for how long.",
+      "gorsel": "a covered ceramic butter dish on a tidy kitchen counter beside a toaster and two slices of bread, morning light from a window",
+      "baslik": {"satirlar": ["WHICH BUTTER?", "HOW LONG?"]}
+    },
+    {
+      "id": 4,
+      "metin": "This is The Food Almanac. Let's start with the simple official answer, and then look at why it comes with conditions.",
+      "gorsel": "an open pantry shelf with a covered butter dish, a loaf of bread, a jar of honey and a teapot arranged neatly"
+    },
+    {
+      "id": 5,
+      "metin": "Guidance quoted from the United States Department of Agriculture says butter is safe at room temperature. But if it sits out for several days, its flavor can turn rancid.",
+      "gorsel": "a stick of butter on a saucer on a kitchen table, an antique wall calendar with blank pages hanging behind it",
+      "etiket": "USDA guidance, quoted by Safety+Health"
+    },
+    {
+      "id": 6,
+      "metin": "So the practical advice is to leave out only what you can use within a day or two. The rest stays cold.",
+      "gorsel": "a small pat of butter on a dish on the counter while wrapped sticks of butter sit on a shelf inside an open refrigerator",
+      "baslik": {"satirlar": ["LEAVE OUT", "A LITTLE"], "vurgu": "1–2", "not": "days at room temperature"}
+    },
+    {
+      "id": 7,
+      "metin": "The University of Maine Cooperative Extension adds two conditions. That window is for salted butter, in a covered dish, in a kitchen below 70 degrees Fahrenheit.",
+      "gorsel": "a covered butter dish on a cool stone counter next to an old fashioned kitchen thermometer with a plain unmarked face",
+      "etiket": "University of Maine Extension · 2026",
+      "baslik": {"satirlar": ["SALTED", "COVERED", "COOL ROOM"]}
+    },
+    {
+      "id": 8,
+      "bolum": "What butter is made of",
+      "tip": "kart",
+      "metin": "To understand those conditions, it helps to know what is actually inside a stick of butter.",
+      "kart": {"ust": "THE BASICS", "baslik": "Fat, water and salt", "alt": "Why butter behaves unlike milk"}
+    },
+    {
+      "id": 9,
+      "metin": "Under United States law, butter must be at least 80 percent milk fat. It is made from milk or cream, with or without salt.",
+      "gorsel": "a glass jug of cream beside a wooden butter churn and a fresh block of butter on a farmhouse table",
+      "baslik": {"satirlar": ["MOSTLY FAT"], "vurgu": "80%", "not": "milk fat, at least"}
+    },
+    {
+      "id": 10,
+      "metin": "The rest is mostly water, plus a little material from the milk. The water is scattered through the fat as tiny separate droplets.",
+      "gorsel": "a textbook engraving of tiny round droplets scattered evenly inside a smooth golden block of butter, viewed through a large magnifying glass"
+    },
+    {
+      "id": 11,
+      "metin": "That matters because bacteria need water to grow, along with food such as protein or sugars, and butter offers little protein or sugar. When the water is broken into tiny pockets inside fat, germs have very little room to spread.",
+      "gorsel": "a magnified circle showing small isolated water droplets surrounded by golden butter fat, drawn beside a block of butter"
+    },
+    {
+      "id": 12,
+      "metin": "Salt adds a second barrier, because it dissolves into those droplets. A report prepared for the FDA puts the usual salt level in that watery part at around 16 percent, and butter with less salt gets less protection.",
+      "gorsel": "a wooden spoon of coarse salt beside a block of butter and a magnified droplet filled with small salt crystals",
+      "etiket": "Institute of Food Technologists · 2001",
+      "baslik": {"satirlar": ["SALT IN THE", "WATER"], "vurgu": "≈16%", "not": "figure from a 2001 report"}
+    },
+    {
+      "id": 13,
+      "metin": "The same report notes that traditional butter has a long record of safety without strict temperature control. That is reassuring, but it is not a blank check. The word butter now covers several quite different products.",
+      "gorsel": "an old farmhouse kitchen with a butter crock on a wooden shelf, copper pans hanging above and a small window"
+    },
+    {
+      "id": 14,
+      "metin": "The few problems it describes involved modified products. Less fat, more water or less salt can all weaken the natural defenses. Even uneven churning can leave wetter pockets.",
+      "gorsel": "three different butter products on a counter, a solid stick, a fluffy whipped mound and a soft tub of butter spread"
+    },
+    {
+      "id": 15,
+      "bolum": "The lab test",
+      "tip": "kart",
+      "metin": "Now to the experiment from the opening, because its details are more useful than any single rule.",
+      "kart": {"ust": "THE EXPERIMENT", "baslik": "Germs added on purpose", "alt": "University of Georgia researchers · 2003"}
+    },
+    {
+      "id": 16,
+      "metin": "Holliday and colleagues took six store products, including butters, spreads and a light margarine. They deliberately added Salmonella, E. coli and Listeria to them.",
+      "gorsel": "a quiet laboratory bench with six small dishes of butter and spreads in a row, glass droppers and an antique brass microscope",
+      "etiket": "Holliday et al. · Food Microbiology · 2003"
+    },
+    {
+      "id": 17,
+      "metin": "Then they stored the products at 40 degrees, like a refrigerator, or at 70 degrees, like a comfortable kitchen, for up to three weeks.",
+      "gorsel": "a dish of butter inside an open vintage refrigerator on one side and another dish of butter on a kitchen table on the other",
+      "baslik": {"satirlar": ["COLD VS", "COUNTER"]}
+    },
+    {
+      "id": 18,
+      "metin": "One product stood out. In salted whipped butter at 70 degrees, all three germs grew within one to two days.",
+      "gorsel": "a fluffy swirl of whipped butter in a small bowl on a lab bench beside a round glass culture dish dotted with tiny colonies",
+      "baslik": {"satirlar": ["SALTED", "WHIPPED"], "vurgu": "1–2", "not": "days until germs grew"}
+    },
+    {
+      "id": 19,
+      "metin": "Cold slowed things down a lot, but did not stop everything. In the same salted whipped butter at 40 degrees, Listeria began growing after seven to fourteen days. The refrigerator bought time, but it did not make contaminated butter safe forever.",
+      "tip": "grafik",
+      "grafik": {
+        "baslik": "When Listeria began to grow",
+        "alt": "Salted whipped butter with germs added in a lab",
+        "cubuklar": [
+          {"etiket": "Counter 70°F", "deger": 2, "metin": "1–2 days"},
+          {"etiket": "Fridge 40°F", "deger": 14, "metin": "7–14 days"}
+        ],
+        "kaynak": "Holliday et al., Food Microbiology 2003 · lab inoculation test"
+      }
+    },
+    {
+      "id": 20,
+      "metin": "In the other five products, including unsalted whipped butter and salted light butter, none of the three germs grew at either temperature. Remember, the researchers put those germs there. The test does not show that butter from the store already carries them.",
+      "gorsel": "five small covered dishes of butter and spreads lined up calmly on a shelf, each with a neat glass lid"
+    },
+    {
+      "id": 21,
+      "metin": "Why would an unsalted butter resist germs? That particular sample was quite acidic, and acid holds bacteria back. So it does not mean every unsalted butter behaves the same way.",
+      "gorsel": "a block of pale unsalted butter on a plate beside a small glass pitcher of cultured cream and a halved lemon",
+      "baslik": {"satirlar": ["ACIDITY", "MATTERS TOO"]}
+    },
+    {
+      "id": 22,
+      "metin": "The researchers also roughed up the products before adding germs. After that treatment, only Salmonella grew, and again only in the salted whipped butter, at 70 degrees.",
+      "gorsel": "a wooden butter paddle working a soft mound of butter in a wide bowl on a laboratory bench"
+    },
+    {
+      "id": 23,
+      "metin": "Notice what was missing. An ordinary salted stick, the kind most people keep in a butter dish, was not one of the six products. So for your everyday stick, the advice rests on guidance and long experience more than on this experiment.",
+      "gorsel": "a single plain stick of butter standing alone on a white plate on an empty wooden table",
+      "baslik": {"satirlar": ["NOT TESTED:", "PLAIN STICK"]}
+    },
+    {
+      "id": 24,
+      "metin": "And whipped butter has come up outside the lab. The report for the FDA links an outbreak of staph food poisoning to whipped butter left too warm for a long time.",
+      "gorsel": "a large serving bowl of whipped butter left on a warm buffet table in bright sunshine beside a basket of rolls",
+      "etiket": "Institute of Food Technologists · 2001"
+    },
+    {
+      "id": 25,
+      "bolum": "Rancid is not the same as sick",
+      "tip": "kart",
+      "metin": "People often mix up two very different problems: butter that tastes off, and butter that makes you ill.",
+      "kart": {"ust": "TWO PROBLEMS", "baslik": "Rancid or contaminated?", "alt": "One is flavor, one is germs"}
+    },
+    {
+      "id": 26,
+      "metin": "Rancid flavor comes from the fat itself changing. Oxygen from the air slowly reacts with it, and light and warmth can speed that process along.",
+      "gorsel": "a block of butter on a windowsill in strong sunlight, its surface turning a deeper darker yellow, curtains moving gently",
+      "baslik": {"satirlar": ["AIR", "LIGHT", "WARMTH"]}
+    },
+    {
+      "id": 27,
+      "metin": "A 2007 study in the Journal of Dairy Science exposed butter to light. Some of its light sensitive compounds broke down within just four hours.",
+      "gorsel": "a dish of butter under a brass laboratory lamp casting a bright cone of light, an antique timer beside it",
+      "etiket": "Veberg et al. · J Dairy Sci · 2007"
+    },
+    {
+      "id": 28,
+      "metin": "Clear signs of oxidation showed up after five days, and they tracked with tasters' scores for rancid flavor. Butter packed with air oxidized more than butter packed without oxygen.",
+      "gorsel": "two glass jars each holding a block of butter, one open to the air and one tightly sealed, on a laboratory shelf",
+      "baslik": {"satirlar": ["LESS AIR,", "LESS RANCID"]}
+    },
+    {
+      "id": 29,
+      "metin": "That is why a cover matters so much. An opaque lid keeps light off the butter, limits fresh air, and keeps dust and crumbs away. A clear glass lid helps with dust, but it still lets light through, so keep that dish out of the sun.",
+      "gorsel": "a solid ceramic lid being lowered over a stick of butter on its dish, crumbs from a nearby loaf kept outside"
+    },
+    {
+      "id": 30,
+      "metin": "Food poisoning is another matter. It comes from germs, and a sniff of the fat was never designed to detect them.",
+      "gorsel": "a butter dish beside a large magnifying glass revealing tiny rod shaped microbes in a circular inset",
+      "baslik": {"satirlar": ["SNIFF TEST", "IS NOT ENOUGH"]}
+    },
+    {
+      "id": 31,
+      "metin": "So rancid butter is mainly a quality problem, and it is still best thrown out. But butter that smells fine is not proof that it was handled safely. Time, temperature and clean handling tell you more than your nose can.",
+      "gorsel": "a dried and darkened end of a butter stick on a saucer beside a fresh pale stick of butter on another saucer"
+    },
+    {
+      "id": 32,
+      "metin": "In the practical part, there's one habit with your knife that protects both the flavor and the safety of your butter dish.",
+      "gorsel": "a clean butter knife laid beside a covered butter dish on a linen napkin"
+    },
+    {
+      "id": 33,
+      "bolum": "Salted, unsalted and whipped",
+      "tip": "kart",
+      "metin": "So which kinds can stay out? Here is where the type of butter really counts.",
+      "kart": {"ust": "SORT YOUR BUTTER", "baslik": "Which one can stay out?", "alt": "Salted · Unsalted · Whipped"}
+    },
+    {
+      "id": 34,
+      "metin": "Regular salted butter is the most forgiving. Covered, in a cool kitchen, the guidance allows one to two days. Salted European style butter may also manage a short stay.",
+      "gorsel": "a covered butter dish holding a salted stick of butter beside a small bowl of coarse salt on a cool counter",
+      "baslik": {"satirlar": ["SALTED:", "SHORT STAY OK"]}
+    },
+    {
+      "id": 35,
+      "metin": "Unsalted butter belongs in the refrigerator, according to the Maine extension. Take out what you need shortly before you use it. A thin slice softens much faster than a whole stick, so you won't wait long.",
+      "gorsel": "pale sticks of unsalted butter stacked on a cold refrigerator shelf next to a carton of eggs and a bottle of milk",
+      "baslik": {"satirlar": ["UNSALTED:", "FRIDGE"]}
+    },
+    {
+      "id": 36,
+      "metin": "In fairness, a 2002 study added germs to unsalted butter, and they did not grow over 48 hours, even when warm. That test lasted only two days, so the fridge advice is a sensible extra caution.",
+      "gorsel": "a plate of butter mixed with chopped garlic on a laboratory bench beside a whole head of garlic and glass culture dishes",
+      "etiket": "Adler and Beuchat · J Food Prot · 2002"
+    },
+    {
+      "id": 37,
+      "metin": "Whipped butter should go back in the refrigerator, tightly covered. It is the modified kind that showed growth in the lab, even though it was salted.",
+      "gorsel": "a round tub of airy whipped butter with its lid being closed, an open refrigerator behind it",
+      "baslik": {"satirlar": ["WHIPPED:", "FRIDGE"]}
+    },
+    {
+      "id": 38,
+      "metin": "The same goes for reduced salt butter, and for butter mixed with garlic, herbs or honey. Extra ingredients can bring in moisture and microbes.",
+      "gorsel": "small rounds of herb butter and garlic butter on parchment with sprigs of parsley and a jar of honey"
+    },
+    {
+      "id": 39,
+      "metin": "Unpasteurized or homemade butter should not sit at room temperature at all. And spreads or butter blends are best kept cold, since Listeria grew slightly in one butter blend in a lab.",
+      "gorsel": "a hand shaped mound of homemade butter on a cloth beside a wooden churn and a tub of soft butter blend",
+      "etiket": "Holliday and Beuchat · J Food Prot · 2003"
+    },
+    {
+      "id": 40,
+      "metin": "Ghee and clarified butter are different again. Most of the water has been removed, and they are considered shelf stable in a sealed container. Even so, refrigeration can help ghee keep its flavor over long periods.",
+      "gorsel": "a sealed glass jar of clear golden ghee beside a block of butter and a small copper saucepan"
+    },
+    {
+      "id": 41,
+      "bolum": "Warm kitchens and the honest part",
+      "tip": "kart",
+      "metin": "Room temperature sounds like one thing. In real homes, it is not.",
+      "kart": {"ust": "THE HONEST PART", "baslik": "How warm is your kitchen?", "alt": "And who should be extra careful"}
+    },
+    {
+      "id": 42,
+      "metin": "The guidance draws its line at about 70 degrees Fahrenheit. On a July afternoon, or beside the stove, your counter may be well above that. On those days, the safer home for your butter is the refrigerator.",
+      "gorsel": "a dish of butter slumping softly beside a hot kitchen stove, steam rising from a pot, strong summer sun through the window",
+      "baslik": {"satirlar": ["ABOVE 70°F?", "REFRIGERATE"]}
+    },
+    {
+      "id": 43,
+      "metin": "The lab test stopped at 70 degrees, so it cannot tell us how fast germs would grow in a hotter room. Warmth also turns butter rancid sooner.",
+      "gorsel": "a soft melting stick of butter on a plate next to an old fashioned thermometer with a tall red column and no markings"
+    },
+    {
+      "id": 44,
+      "metin": "A cheap thermometer on the counter settles the question. Avoid spots near the oven, the toaster, the dishwasher or a sunny window. Check on a warm afternoon, not just in the cool of the morning.",
+      "gorsel": "a small round kitchen thermometer standing beside a covered butter dish in a shaded corner, far from the stove"
+    },
+    {
+      "id": 45,
+      "metin": "Age matters too. The FDA says people 65 and older face a higher risk of hospital stays and death from foodborne illness.",
+      "gorsel": "an older couple seen from behind having breakfast at a sunny table with toast and a covered butter dish",
+      "etiket": "US Food and Drug Administration",
+      "baslik": {"satirlar": ["65 AND OLDER", "EXTRA CARE"]}
+    },
+    {
+      "id": 46,
+      "metin": "If you are in that group, or your immune system is weakened, keeping butter cold is a sensible choice. Your doctor can tell you which foods need extra care. The same caution makes sense when you serve someone whose health you don't know well.",
+      "gorsel": "a butter dish on a refrigerator shelf beside fresh vegetables and a pitcher of water"
+    },
+    {
+      "id": 47,
+      "bolum": "A simple counter routine",
+      "tip": "kart",
+      "metin": "You can have soft butter and still be careful. Here are five easy steps.",
+      "kart": {"ust": "HOW TO USE IT", "baslik": "The covered dish routine", "alt": "Five easy steps"}
+    },
+    {
+      "id": 48,
+      "metin": "One. Put out only a small piece. A stick holds eight tablespoons, so cut off what you expect to use in a day or two.",
+      "gorsel": "a knife slicing a short piece from a stick of butter on a wooden board, the rest rewrapped in plain paper",
+      "baslik": {"satirlar": ["SMALL PIECE"]}
+    },
+    {
+      "id": 49,
+      "metin": "Two. Use a dish with a solid lid, or a butter crock. Wash it between refills, rather than adding new butter on top of old.",
+      "gorsel": "a clean empty butter dish and a stoneware butter crock drying on a rack beside a sink",
+      "baslik": {"satirlar": ["CLEAN", "COVERED DISH"]}
+    },
+    {
+      "id": 50,
+      "metin": "Three. Here is that knife habit. Use a clean knife each time, so crumbs, jam and raw food juices never end up in the butter.",
+      "gorsel": "a clean butter knife resting beside a butter dish, a separate spoon in a jar of jam a little farther away",
+      "baslik": {"satirlar": ["CLEAN KNIFE"]}
+    },
+    {
+      "id": 51,
+      "metin": "Four. Keep the backup cold. In the refrigerator, butter keeps for about one to two months, and in the freezer for about six to nine months. Keep it wrapped, and note the date so the oldest gets used first.",
+      "gorsel": "neatly wrapped sticks of butter in a freezer drawer with frost, and one more on a refrigerator shelf",
+      "etiket": "FoodKeeper, quoted by Safety+Health",
+      "baslik": {"satirlar": ["BACKUP", "STAYS COLD"]}
+    },
+    {
+      "id": 52,
+      "metin": "Five. When in doubt, throw it out. That means butter that smells sour or stale, looks darker or fuzzy, or has been out longer than you remember.",
+      "gorsel": "a saucer with an old piece of butter being tipped into a kitchen bin"
+    },
+    {
+      "id": 53,
+      "metin": "And if butter has made you feel unwell, or symptoms are severe or last a while, contact a health care provider rather than waiting it out.",
+      "gorsel": "a telephone on a kitchen table beside a glass of water and a closed butter dish"
+    },
+    {
+      "id": 54,
+      "bolum": "Recap",
+      "tip": "kart",
+      "metin": "Let's recap.",
+      "kart": {"ust": "THE TAKEAWAY", "baslik": "Small, covered, cool", "alt": "One to two days for salted butter"}
+    },
+    {
+      "id": 55,
+      "metin": "Salted butter can sit out, covered, for about one to two days, in a kitchen below 70 degrees.",
+      "gorsel": "a covered butter dish on a tidy cool counter beside a slice of toast"
+    },
+    {
+      "id": 56,
+      "metin": "Whipped, unsalted, blended, flavored and homemade butters go in the refrigerator. In a lab, germs added to salted whipped butter grew within two days.",
+      "gorsel": "whipped butter, herb butter and pale butter sticks arranged together on a cold refrigerator shelf"
+    },
+    {
+      "id": 57,
+      "metin": "Rancid flavor comes from air, light and warmth. Germs are a separate risk, so a good smell is not a guarantee. A small piece and a clean knife go a long way.",
+      "gorsel": "a fresh small piece of butter on a clean dish with a clean knife and a warm slice of bread"
+    },
+    {
+      "id": 58,
+      "tip": "kart",
+      "metin": "If you found this useful, subscribe to The Food Almanac for more food science, explained calmly and honestly. This video is for education only, and it isn't medical advice. See you in the next one.",
+      "kart": {"ust": "THE FOOD ALMANAC", "baslik": "Evidence over hype", "alt": "For education only · not medical advice"}
+    }
+  ]
+}
